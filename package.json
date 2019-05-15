@@ -1,0 +1,38 @@
+{
+  "name": "champion-mode-tech-tree",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AoEO's Champion Mode techs and unit stats, similar to how the in-game tech tree works, but for Champion Mode PvP.",
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "lint": "vue-cli-service lint"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://gitlab.com/celeste-webdev/champion-mode-tech-tree.git"
+  },
+  "author": "Jérémy LAMBERT (SystemGlitch)",
+  "license": "GPL-3.0",
+  "bugs": {
+    "url": "https://gitlab.com/celeste-webdev/champion-mode-tech-tree/issues"
+  },
+  "homepage": "https://gitlab.com/celeste-webdev/champion-mode-tech-tree#readme",
+  "dependencies": {
+    "bootstrap-4-grid": "^2.4.1",
+    "core-js": "^2.6.5",
+    "vue": "^2.6.10",
+    "vue-router": "^3.0.3"
+  },
+  "devDependencies": {
+    "@vue/cli-plugin-babel": "^3.7.0",
+    "@vue/cli-plugin-eslint": "^3.7.0",
+    "@vue/cli-service": "^3.7.0",
+    "babel-eslint": "^10.0.1",
+    "eslint": "^5.16.0",
+    "eslint-plugin-vue": "^5.0.0",
+    "node-sass": "^4.9.0",
+    "sass-loader": "^7.1.0",
+    "vue-template-compiler": "^2.5.21"
+  }
+}
