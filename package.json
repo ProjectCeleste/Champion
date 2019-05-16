@@ -19,7 +19,6 @@
   },
   "homepage": "https://gitlab.com/celeste-webdev/champion-mode-tech-tree#readme",
   "dependencies": {
-    "bootstrap-4-grid": "^2.4.1",
     "core-js": "^2.6.5",
     "vue": "^2.6.10",
     "vue-router": "^3.0.3"
