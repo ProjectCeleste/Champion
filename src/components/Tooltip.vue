@@ -15,8 +15,8 @@
         </div>
         <div class="tooltip-content">
             <span class="tooltip-description">{{ description }}</span>
-            <ul class="stats-list" v-if="upgrades">
-                <li v-for="upgrade in upgrades" v-bind:key="upgrade"
+            <ul class="upgrades-list" v-if="upgrades">
+                <li v-for="(upgrade, key) in upgrades" v-bind:key="key"
                     v-bind:class="{
                         'text-positive': upgrade.positive === true,
                         'text-negative': upgrade.positive === false,
@@ -25,6 +25,14 @@
                     {{ upgrade.text }}
                 </li>
             </ul>
+            <div class="stats-list" v-if="stats">
+                <div class="stat-row"><span class="stat-title" v-if="type">Type: </span><span class="stat-value text-type" v-if="type">{{ type }}</span></div>
+                <div v-for="(value, key) in stats" v-bind:key="key" class="stat-row">
+                    <span class="stat-title">{{ key /* TODO bind key with display text */ }}: </span>
+                    <span class="stat-value">{{ value }}</span>
+                    <img src="https://images.projectceleste.com/Art/UserInterface/Icons/UnitStats/US_MaxHealth_ua.png" class="stat-icon"> <!-- TODO bind key with icon -->
+                </div>
+            </div>
         </div>
     </div>
 </template>
@@ -35,6 +43,7 @@
             title: String,
             icon: String,
             description: String,
+            type: String,
             cost: {
                 type: Object,
                 default: function() { 
@@ -55,6 +64,13 @@
             //     {text: 'Neutral', positive: null},
             // ],
             // TODO separate value from text?
+            stats: Object,
+            // Example value:
+            // {
+            //     MaxHitpoints: 2000,
+            //     Damage: 10.5,
+            //     TrainTime: '12s',
+            // },
         }
     }
 </script>
@@ -66,10 +82,11 @@
     position: relative;
     margin: 0 auto;
     background: $background-color-tooltip;
-    padding: .35rem;
+    padding: 5px;
     font-size: $font-size;
     color: $font-color;
     text-align: left;
+    float: left;
 }
 
 .tooltip .tooltip-header {
@@ -120,24 +137,25 @@
     margin-bottom: 0.75rem;
 }
 
-.text-positive, .text-negative, .text-neutral {
-    font-weight: 700;
-}
-
 .text-positive {
     color: $color-positive;
 }
 
 .text-negative {
     color: $color-negative;
-    text-shadow: 1px 0 1px #192b33;
 }
 
 .text-neutral {
     color: $color-neutral;
 }
 
-.tooltip .stats-list {
+.text-type {
+    color: $color-unit-type;
+    font-weight: 700;
+    text-shadow: 1px 0 1px #192b33;
+}
+
+.tooltip .upgrades-list {
     line-height: $line-height-ul;
     list-style: none;
     position: relative;
@@ -145,11 +163,11 @@
     margin: 0;
 }
 
-.tooltip .stats-list li {
+.tooltip .upgrades-list li {
     position: relative;
 }
 
-.tooltip .stats-list li:before {
+.tooltip .upgrades-list li:before {
     content: '';
     position: absolute;
     top: 50%;
@@ -165,5 +183,36 @@
     -ms-user-select: none;
     user-select: none;
     box-shadow: 1px 0 1px #000;
+}
+
+.tooltip .stats-list {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.tooltip .stats-list .stat-row:not(:last-child) {
+    margin-bottom: 5px;
+}
+
+.tooltip .stats-list .stat-row {
+    display: flex;
+    align-items: center;
+}
+
+.tooltip .stats-list .stat-row .stat-title {
+    flex-grow: 1;
+    line-height: 18px;
+}
+
+.tooltip .stats-list .stat-row .stat-value {
+    text-align: right;
+    line-height: 18px;
+}
+
+.tooltip .stats-list .stat-row .stat-icon {
+    width: 16px;
+    height: 16px;
+    margin-left: 3px;
 }
 </style>

@@ -4,12 +4,18 @@
     <tooltip title="Bowman"
              icon="Units/BBowman64_ua.png"
              description="Able to absorb things."
+             type="Infantry"
              :cost="{food: 100, wood: 20, gold: 20, stone: 5, pop: 2}"
              :upgrades="[
                 {text: '+x% Upgrade', positive: true},
                 {text: '-x% Downgrade', positive: false},
                 {text: 'Can Be Toggled On/Off', positive: null},
-              ]"/>
+              ]"
+              :stats="{
+                MaxHitpoints: 150,
+                Damage: 10.5,
+                TrainTime: '12s'
+              }"/>
   </div>
 </template>
 

@@ -5,6 +5,7 @@ $color-negative: #e83030;
 $color-neutral: #ffff00;
 $color-muted: #a6a6a6;
 $color-category: #0a7396;
+$color-unit-type: #51a4fc;
 
 $background-color-tooltip: rgba(25, 43, 51, 0.85);
 
@@ -20,8 +21,8 @@ $font-size-lg: 120%;
 
 $line-height-ul: 21px;
 
-// TODO font family
+$font-family: 'Calibri', 'Carlito', sans-serif;
 
 /* ----- MISC ----- */
 
-$border-radius-tooltip: .75rem;
+$border-radius-tooltip: 6px;
