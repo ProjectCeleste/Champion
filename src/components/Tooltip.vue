@@ -79,7 +79,6 @@
     box-shadow: 0 2px 4px -1px rgba(25,43,51,.2),0 4px 5px 0 rgba(25,43,51,.14),0 1px 10px 0 rgba(25,43,51,.12);
     border: .2rem solid $border-color-tooltip;
     border-radius: $border-radius-tooltip;
-    position: relative;
     margin: 0 auto;
     background: $background-color-tooltip;
     padding: 5px;
@@ -103,6 +102,7 @@
 .tooltip .tooltip-title {
     font-size: $font-size-lg;
     font-weight: 700;
+    white-space: nowrap;
 }
 
 .tooltip .tooltip-title, .tooltip .tooltip-cost {
