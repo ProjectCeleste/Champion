@@ -14,7 +14,7 @@
             </div>
         </div>
         <div class="tooltip-content">
-            <span class="tooltip-description">{{ description }}</span>
+            <span class="tooltip-description" v-html="$options.filters.highlight(description)"></span>
             <ul class="upgrades-list" v-if="upgrades">
                 <li v-for="(upgrade, key) in upgrades" v-bind:key="key"
                     v-bind:class="{
@@ -26,9 +26,9 @@
                 </li>
             </ul>
             <div class="stats-list" v-if="stats">
-                <div class="stat-row"><span class="stat-title" v-if="type">Type: </span><span class="stat-value text-type" v-if="type">{{ type }}</span></div>
+                <div class="stat-row"><span class="stat-title" v-if="type">Type: </span><span class="stat-value" v-if="type" v-html="$options.filters.highlight(type)"></span></div>
                 <div v-for="(value, key) in stats" v-bind:key="key" class="stat-row">
-                    <span class="stat-title">{{ key /* TODO bind key with display text */ }}: </span>
+                    <span class="stat-title" v-html="$options.filters.highlight(key) + ':'">{{ /* TODO bind key with display text */ }}</span>
                     <span class="stat-value">{{ value }}</span>
                     <img src="https://images.projectceleste.com/Art/UserInterface/Icons/UnitStats/US_MaxHealth_ua.png" class="stat-icon"> <!-- TODO bind key with icon -->
                 </div>
@@ -135,24 +135,6 @@
 
 .tooltip .tooltip-description {
     margin-bottom: 0.75rem;
-}
-
-.text-positive {
-    color: $color-positive;
-}
-
-.text-negative {
-    color: $color-negative;
-}
-
-.text-neutral {
-    color: $color-neutral;
-}
-
-.text-type {
-    color: $color-unit-type;
-    font-weight: 700;
-    text-shadow: 1px 0 1px #192b33;
 }
 
 .tooltip .upgrades-list {

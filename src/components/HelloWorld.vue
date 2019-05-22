@@ -3,7 +3,7 @@
     <h1>{{ msg }}</h1>
     <tooltip title="Bowman"
              icon="Units/BBowman64_ua.png"
-             description="Able to absorb things."
+             description="Able to absorb things and efficient against Infantry."
              type="Infantry"
              :cost="{food: 100, wood: 20, gold: 20, stone: 5, pop: 2}"
              :upgrades="[
@@ -14,7 +14,8 @@
               :stats="{
                 MaxHitpoints: 150,
                 Damage: 10.5,
-                TrainTime: '12s'
+                ArmorInfantry: 0.57,
+                TrainTime: '12s',
               }"/>
   </div>
 </template>

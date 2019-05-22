@@ -21,6 +21,16 @@ Vue.mixin({
     }
 })
 
+Vue.filter('highlight', function(words) {
+	let str = words
+	if(str) {
+		for (let i = 0; i < C.highlight.length; i++) {
+			str = str.replace(C.highlight[i], '<span class="text-highlight">' + C.highlight[i] + '</span>')
+		}
+	}
+    return str
+})
+
 new Vue({
   router,
   render: h => h(App)

@@ -9,3 +9,26 @@ body {
 	background-color: #322f21;
 	overflow-x: hidden;
 }
+
+.text-positive {
+    color: $color-positive;
+}
+
+.text-negative {
+    color: $color-negative;
+}
+
+.text-neutral {
+    color: $color-neutral;
+}
+
+.text-category {
+    color: $color-category;
+    /* TODO font family and size */
+}
+
+.text-highlight {
+    color: $color-hightlight;
+    font-weight: 700;
+    text-shadow: 1px 0 1px #192b33;
+}
