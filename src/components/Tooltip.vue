@@ -86,115 +86,119 @@
     color: $font-color;
     text-align: left;
     float: left;
-}
+    max-width: $tooltip-max-width;
 
-.tooltip .tooltip-header {
-    display: flex;
-    flex-direction: row;
-    margin-bottom: 0.75rem;
-}
+    .tooltip-content {
+        display: flex;
+        flex-direction: column;
 
-.tooltip .tooltip-header .tooltip-header-text {
-    display: flex;
-    flex-direction: column;
-}
+        .tooltip-description {
+            margin-bottom: 0.75rem;
+        }
+    }
 
-.tooltip .tooltip-title {
-    font-size: $font-size-lg;
-    font-weight: 700;
-    white-space: nowrap;
-}
+    .tooltip-header {
+        display: flex;
+        flex-direction: row;
+        margin-bottom: 0.75rem;
 
-.tooltip .tooltip-title, .tooltip .tooltip-cost {
-    margin-top: 0;
-    margin-bottom: 0.25rem;
-}
+        .tooltip-header-text {
+            display: flex;
+            flex-direction: column;
+        }
+    }
 
-.tooltip .tooltip-cost .tooltip-cost-item:not(:last-child) {
-    margin-right: 0.5rem;
-}
+    .tooltip-title {
+        font-size: $font-size-lg;
+        font-weight: 700;
+        white-space: nowrap;
+    }
 
-.tooltip .tooltip-cost .tooltip-cost-item > img {
-    width: 16px;
-    height: 16px;
-    vertical-align: text-bottom;
-    margin-right: 0.075rem;
-}
+    .tooltip-title, .tooltip-cost {
+        margin-top: 0;
+        margin-bottom: 0.25rem;
+    }
 
-.tooltip .tooltip-icon {
-    display: inline-block;
-    width: 54px;
-    height: 54px;
-    margin-right: 0.75rem;
-}
+    .tooltip-cost {
+        .tooltip-cost-item:not(:last-child) {
+            margin-right: 0.5rem;
+        }
 
-.tooltip .tooltip-content {
-    display: flex;
-    flex-direction: column;
-}
+        .tooltip-cost-item > img {
+            width: 16px;
+            height: 16px;
+            vertical-align: text-bottom;
+            margin-right: 0.075rem;
+        }
+    }
 
-.tooltip .tooltip-description {
-    margin-bottom: 0.75rem;
-}
+    .tooltip-icon {
+        display: inline-block;
+        width: 54px;
+        height: 54px;
+        margin-right: 0.75rem;
+    }
 
-.tooltip .upgrades-list {
-    line-height: $line-height-ul;
-    list-style: none;
-    position: relative;
-    padding-left: 1rem;
-    margin: 0;
-}
+    .upgrades-list {
+        line-height: $line-height-ul;
+        list-style: none;
+        position: relative;
+        padding-left: 1rem;
+        margin: 0;
 
-.tooltip .upgrades-list li {
-    position: relative;
-}
+        li {
+            position: relative;
+        }
 
-.tooltip .upgrades-list li:before {
-    content: '';
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    left: -0.75rem;
-    background: $font-color;
-    border-radius: 50%;
-    width: .375rem;
-    height: .375rem;
-    pointer-events: none;
-    -webkit-user-select: none;
-    -moz-user-select: none;
-    -ms-user-select: none;
-    user-select: none;
-    box-shadow: 1px 0 1px #000;
-}
+        li:before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            left: -0.75rem;
+            background: $font-color;
+            border-radius: 50%;
+            width: .375rem;
+            height: .375rem;
+            pointer-events: none;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+            box-shadow: 1px 0 1px #000;
+        }
+    }
 
-.tooltip .stats-list {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-}
+    .stats-list {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
 
-.tooltip .stats-list .stat-row:not(:last-child) {
-    margin-bottom: 5px;
-}
+        .stat-row {
+            display: flex;
+            align-items: center;
 
-.tooltip .stats-list .stat-row {
-    display: flex;
-    align-items: center;
-}
+            .stat-title {
+                flex-grow: 1;
+                line-height: 18px;
+            }
 
-.tooltip .stats-list .stat-row .stat-title {
-    flex-grow: 1;
-    line-height: 18px;
-}
+            .stat-value {
+                text-align: right;
+                line-height: 18px;
+            }
 
-.tooltip .stats-list .stat-row .stat-value {
-    text-align: right;
-    line-height: 18px;
-}
+            .stat-icon {
+                width: 16px;
+                height: 16px;
+                margin-left: 3px;
+            }
+        }
 
-.tooltip .stats-list .stat-row .stat-icon {
-    width: 16px;
-    height: 16px;
-    margin-left: 3px;
+        .stat-row:not(:last-child) {
+            margin-bottom: 5px;
+        }
+    }
+
 }
 </style>
