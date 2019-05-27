@@ -1,6 +1,7 @@
 import Vue from 'vue'
 import Router from 'vue-router'
 import Home from './views/Home.vue'
+import TechTreeContainer from './views/TechTreeContainer.vue'
 import TechTree from './views/TechTree.vue'
 import TechTreeTab from './components/TechTreeTab.vue'
 
@@ -22,14 +23,14 @@ export default new Router({
       // route level code-splitting
       // this generates a separate chunk (about.[hash].js) for this route
       // which is lazy-loaded when the route is visited.
-      component: () => import(/* webpackChunkName: "about" */ './views/TechTree.vue'),
+      component: TechTreeContainer,
       children: [
         {
           path: 'greek',
           name: 'greek',
-          component: TechTree,
           props: {civ: 'greek'},
           redirect: 'greek/military',
+          component: TechTree,
           children: [
             {path: 'military', name: 'military', component: TechTreeTab, props: {civ: 'greek', tab: 'military'}},
             {path: 'economy', name: 'economy', component: TechTreeTab, props: {civ: 'greek', tab: 'economy'}},

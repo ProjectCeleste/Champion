@@ -33,9 +33,9 @@
             tabBackground: function() {
                 let img = this.C.imagesHost
 
-                if(this.clicked)       img += this.C.tabs[this.tab].clicked
-                else if(this.selected) img += this.C.tabs[this.tab].selected
-                else if(this.hover)    img += this.C.tabs[this.tab].hover
+                if (this.selected)     img += this.C.tabs[this.tab].selected
+                else if (this.clicked) img += this.C.tabs[this.tab].clicked
+                else if (this.hover)   img += this.C.tabs[this.tab].hover
                 else                   img += this.C.tabs[this.tab].unselected
 
                 return img
