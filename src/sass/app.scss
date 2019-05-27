@@ -7,7 +7,6 @@
 
 body {
 	background-color: #322f21;
-	overflow-x: hidden;
 }
 
 .text-positive {
@@ -24,6 +23,9 @@ body {
 
 .text-category {
     color: $color-category;
+    font-size: 18px;
+    text-transform: uppercase;
+    text-shadow: none;
     /* TODO font family and size */
 }
 
