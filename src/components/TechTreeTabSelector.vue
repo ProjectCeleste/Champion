@@ -69,7 +69,7 @@
         position: absolute;
         left: 0;
         right: 0;
-        bottom: 7px;
+        bottom: 10px;
     }
 
 }

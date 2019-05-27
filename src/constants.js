@@ -14,6 +14,14 @@ module.exports = {
 			utility: 'Art/UserInterface/CapitalTech/C01/UtilityTechBackgroundC01_ua.png'
 		}
 	},
+	civIcons: {
+		greek: 'Art/UserInterface/Avatar/RegionShieldGreece4_ua.png',
+		celt: 'Art/UserInterface/Avatar/RegionShieldC03_4_ua.png',
+		persia: 'Art/UserInterface/Avatar/RegionShieldC03_4_ua.png',
+		babylon: 'Art/UserInterface/Avatar/RegionShieldC06_4_ua.png',
+		norse: 'Art/UserInterface/Avatar/RegionShieldC07_4_ua.png',
+		egypt: 'Art/UserInterface/Avatar/RegionShieldEgypt4_ua.png'
+	},
 	tabs: {
 		economy: {
 			unselected: 'Art/UserInterface/CapitalTech/EconomyTabUnselected_ua.png',

@@ -5,12 +5,17 @@
             <techtreetabselector tab="economy"/>
             <techtreetabselector tab="utility"/>
         </div>
+        <img class="techtree-civ-icon" :src="C.imagesHost + C.civIcons[civ]">
+        <span class="techtree-header text-heading">Technology</span>
         <router-view></router-view>
     </div>
 </template>
 <script>
     export default {
         name: 'TechTree',
+        props: {
+            civ: {type: String, required: true},
+        },
         data() {
             return {}
         },
@@ -29,12 +34,28 @@
         z-index: 1;
 
         position: absolute;
-        top: 28px;
-        right: 30px;
+        top: 27px;
+        right: 31px;
 
         .techtree-tab-selector:not(:last-child) {
             margin-right: 3px;
         }
+    }
+
+    .techtree-header {
+        position: absolute;
+        z-index: 1;
+        left: 163px;
+        top: 62px;
+    }
+
+    .techtree-civ-icon {
+        position: absolute;
+        z-index: 1;
+        width: 100px;
+        height: 100px;
+        left: 13px;
+        top: 12px;
     }
 
     .techtree-tab {
