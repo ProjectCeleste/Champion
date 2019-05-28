@@ -22,13 +22,19 @@ Vue.mixin({
 })
 
 Vue.filter('highlight', function(words) {
-	let str = words
-	if(str) {
-		for (let i = 0; i < C.highlight.length; i++) {
-			str = str.replace(C.highlight[i], '<span class="text-highlight">' + C.highlight[i] + '</span>')
-		}
-	}
+    let str = words
+    if(str) {
+        for (let i = 0; i < C.highlight.length; i++) {
+            str = str.replace(C.highlight[i], '<span class="text-highlight">' + C.highlight[i] + '</span>')
+        }
+    }
     return str
+})
+
+Vue.filter('capitalize', function (value) {
+    if (!value) return ''
+    value = value.toString()
+    return value.charAt(0).toUpperCase() + value.slice(1)
 })
 
 new Vue({

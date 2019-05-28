@@ -5,7 +5,9 @@
         @mousedown="clicked = true"
         @mouseup="clicked = false"
         @click="$router.push(tab)">
-        <img class="techtree-tab-selector-background" :src="tabBackground">
+        <keep-alive>
+            <img class="techtree-tab-selector-background" :src="tabBackground">
+        </keep-alive>
         <span class="techtree-tab-selector-text text-category">{{ C.tabs[tab].text }}</span>
     </div>
 </template>

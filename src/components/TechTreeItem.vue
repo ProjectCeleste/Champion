@@ -5,17 +5,18 @@
         @mousemove="onMouseMove">
 
         <img src="https://images.projectceleste.com/Art/UserInterface/Icons/Techs/C02/C02_Military_TechTree/C02_UnitWarElephant_Normal_ua.png">
-        <tooltip v-if="hover" 
-            :title="item.title"
-            :icon="item.icon"
-            :description="item.description"
-            :type="item.type"
-            :cost="item.cost"
-            :upgrades="item.upgrades"
-            :stats="item.stats"
-            :style="'top:' + y + 'px; left:' + x + 'px;'"
-            ref="tooltip"/>
-
+        <keep-alive>
+            <tooltip v-if="hover"
+                :title="item.title"
+                :icon="item.icon"
+                :description="item.description"
+                :type="item.type"
+                :cost="item.cost"
+                :upgrades="item.upgrades"
+                :stats="item.stats"
+                :style="'top:' + y + 'px; left:' + x + 'px;'"
+                ref="tooltip"/>
+        </keep-alive>
     </div>
 </template>
 <script>

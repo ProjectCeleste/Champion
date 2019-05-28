@@ -1,6 +1,9 @@
 <template>
     <div class="techtree-container">
-        <router-view/>
+        <civdrawer/>
+        <keep-alive>
+            <router-view/>
+        </keep-alive>
     </div>
 </template>
 <script>
@@ -12,5 +15,6 @@
 .techtree-container {
     display: flex;
     position: relative;
+    padding: 2rem;
 }
 </style>

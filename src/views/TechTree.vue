@@ -6,8 +6,10 @@
             <techtreetabselector tab="utility"/>
         </div>
         <img class="techtree-civ-icon" :src="C.imagesHost + C.civIcons[civ]">
-        <span class="techtree-header text-heading">Technology</span>
-        <router-view></router-view>
+        <h1 class="techtree-header text-heading">Technology</h1>
+        <keep-alive>
+            <router-view></router-view>
+        </keep-alive>
     </div>
 </template>
 <script>
