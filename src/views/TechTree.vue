@@ -8,10 +8,10 @@
         <img class="techtree-civ-icon" :src="C.imagesHost + C.civIcons[civ]">
         <h1 class="techtree-header text-heading">Technology</h1>
         <div class="techtree-age-container">
-            <techtreeage age="1"/>
-            <techtreeage age="2"/>
-            <techtreeage age="3"/>
-            <techtreeage age="4"/>
+            <techtreeage :age="1"/>
+            <techtreeage :age="2"/>
+            <techtreeage :age="3"/>
+            <techtreeage :age="4"/>
         </div>
         <keep-alive>
             <router-view></router-view>

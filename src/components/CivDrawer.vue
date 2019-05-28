@@ -3,7 +3,7 @@
         <h4 class="text-heading">Civilizations</h4>
         <ul class="civ-drawer-list">
             <li v-for="(value, civ) in C.civs" :key="civ" @click="$router.push('/' + civ)">
-                <img :src="C.imagesHost + C.civIcons[civ]" class="civ-drawer-list-img">
+                <img :src="icon(civ)" class="civ-drawer-list-img">
                 {{ civ | capitalize }}
             </li>
         </ul>
@@ -16,23 +16,33 @@
             return {
             }
         },
+        watch:{
+            $route() {
+                this.$forceUpdate()
+            }
+        },
+        methods: {
+            icon: function(civ) {
+                return this.$route.name.startsWith(civ) ? this.C.imagesHost + this.C.civIcons[civ] : require(`../assets/img/civ/${civ}-Unselected.png`)
+            }
+        }
     }
 </script>
 <style scoped lang="scss">
 .civ-drawer {
 
-    background-image: url(#{$images-host}/Art/UserInterface/PreGame/CivCards/DefaultCardBackground.png);
+    background-image: url('~@/assets/img/civ/CivsListBG.png');
     background-repeat: no-repeat;
-    background-position: left top;
+    background-position: center;
     background-size: cover;
     width: 300px;
-    height: 370px;
+    height: 550px;
     min-width: 300px;
-    min-height: 370px;
+    min-height: 550px;
 
     .civ-drawer-list {
-        margin-top: 0.5rem;
-        margin-bottom: 0.5rem;
+        margin-top: 23px;
+        margin-bottom: 23px;
         list-style: none;
         text-align: left;
         padding: 4px 20px;
@@ -43,23 +53,27 @@
 
         li {
             color: $font-color;
-            font-size: 18px;
+            font-size: 20px;
             text-shadow: 2px 0 2px #192b33;
             font-family: 'Ashley Crawford MT';
             padding: 0.5rem;
         }
 
+        li:not(:last-child) {
+            margin-bottom: 11px;
+        }
+
         .civ-drawer-list-img {
-            width: 32px;
-            height: 32px;
+            width: 40px;
+            height: 40px;
+            margin-right: 0.5rem;
             vertical-align: middle;
         }
     }
 
     .text-heading {
-        padding-right: 35px;
-        margin-top: 6px;
-        font-size: 22px;
+        margin-top: 18px;
+        font-size: 18px;
     }
 
 }
