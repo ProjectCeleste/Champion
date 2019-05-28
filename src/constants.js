@@ -7,17 +7,23 @@ module.exports = {
 		'Siege',
 		// TODO add all highlit words
 	],
+	civs: {
+		greek:   'C01',
+		egypt:   'C02',
+		celt:    'C03',
+		babylon: 'C06',
+		persia:  'C04',
+		norse:   'C07',
+	},
 	backgrounds: {
-		greek: {
-			economy: 'Art/UserInterface/CapitalTech/C01/EconomyTechBackgroundC01_ua.png',
-			military: 'Art/UserInterface/CapitalTech/C01/MilitaryTechBackgroundC01_ua.png',
-			utility: 'Art/UserInterface/CapitalTech/C01/UtilityTechBackgroundC01_ua.png'
-		}
+		economy: 'Art/UserInterface/CapitalTech/%CIV%/EconomyTechBackground%CIV%_ua.png',
+		military: 'Art/UserInterface/CapitalTech/%CIV%/MilitaryTechBackground%CIV%_ua.png',
+		utility: 'Art/UserInterface/CapitalTech/%CIV%/UtilityTechBackground%CIV%_ua.png'
 	},
 	civIcons: {
 		greek: 'Art/UserInterface/Avatar/RegionShieldGreece4_ua.png',
 		celt: 'Art/UserInterface/Avatar/RegionShieldC03_4_ua.png',
-		persia: 'Art/UserInterface/Avatar/RegionShieldC03_4_ua.png',
+		persia: 'Art/UserInterface/Avatar/RegionShieldC04_4_ua.png',
 		babylon: 'Art/UserInterface/Avatar/RegionShieldC06_4_ua.png',
 		norse: 'Art/UserInterface/Avatar/RegionShieldC07_4_ua.png',
 		egypt: 'Art/UserInterface/Avatar/RegionShieldEgypt4_ua.png'

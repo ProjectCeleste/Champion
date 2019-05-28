@@ -1,6 +1,6 @@
 <template>
     <div class="techtree-tab">
-        <img class="techtree-background" :src="C.imagesHost + C.backgrounds[civ][tab]">
+        <img class="techtree-background" :src="C.imagesHost + C.backgrounds[tab].replace(/%CIV%/g, C.civs[civ])">
     </div>
 </template>
 <script>
