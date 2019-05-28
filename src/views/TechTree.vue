@@ -7,6 +7,12 @@
         </div>
         <img class="techtree-civ-icon" :src="C.imagesHost + C.civIcons[civ]">
         <h1 class="techtree-header text-heading">Technology</h1>
+        <div class="techtree-age-container">
+            <techtreeage age="1"/>
+            <techtreeage age="2"/>
+            <techtreeage age="3"/>
+            <techtreeage age="4"/>
+        </div>
         <keep-alive>
             <router-view></router-view>
         </keep-alive>
@@ -29,6 +35,7 @@
 .techtree {
     position: relative;
     margin: auto;
+    padding-left: 74px;
 
     .techtree-tab-selectors {
         display: flex;
@@ -47,7 +54,7 @@
     .techtree-header {
         position: absolute;
         z-index: 1;
-        left: 163px;
+        left: 237px;
         top: 62px;
     }
 
@@ -56,12 +63,22 @@
         z-index: 1;
         width: 100px;
         height: 100px;
-        left: 13px;
+        left: 87px;
         top: 12px;
     }
 
     .techtree-tab {
         z-index: 0;
+    }
+
+    .techtree-age-container {
+        position: absolute;
+        left: 0;
+        top: 137px;
+
+        .techtree-age:not(:last-child) {
+            margin-bottom: 50px;
+        }
     }
 }
 </style>
