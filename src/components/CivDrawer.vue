@@ -75,7 +75,7 @@
         background-repeat: no-repeat;
         background-position: center;
         background-size: cover;
-        width: 300px;
+        width: 316px;
         height: 550px;
         min-width: 300px;
         min-height: 550px;
@@ -88,7 +88,9 @@
             margin-bottom: 23px;
             list-style: none;
             text-align: left;
-            padding: 4px 20px;
+            padding-top: 3px;
+            padding-left: 28px;
+            padding-right: 32px;
 
             &:hover {
                 cursor: pointer;
@@ -99,11 +101,15 @@
                 font-size: 20px;
                 text-shadow: 2px 0 2px #192b33;
                 font-family: 'Ashley Crawford MT';
-                padding: 0.5rem;
+                padding: 8px;
             }
 
             li:not(:last-child) {
-                margin-bottom: 11px;
+                margin-bottom: 9px;
+            }
+
+            li:nth-child(3), li:nth-child(4) {
+                margin-bottom: 10px;
             }
 
             .civ-drawer-list-img {
@@ -117,6 +123,7 @@
         .text-heading {
             padding-top: 18px;
             font-size: 18px;
+            padding-right: 11px;
         }
 
     }

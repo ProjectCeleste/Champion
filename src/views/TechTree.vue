@@ -36,6 +36,7 @@
     position: relative;
     margin: auto;
     padding-left: 74px;
+    padding-right: 105px;
 
     .techtree-tab-selectors {
         display: flex;
@@ -44,7 +45,7 @@
 
         position: absolute;
         top: 27px;
-        right: 31px;
+        right: 136px;
 
         .techtree-tab-selector:not(:last-child) {
             margin-right: 3px;

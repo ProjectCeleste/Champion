@@ -10,9 +10,9 @@ module.exports = {
 	civs: {
 		greek:   'C01',
 		egypt:   'C02',
+		persia:  'C04',
 		celt:    'C03',
 		babylon: 'C06',
-		persia:  'C04',
 		norse:   'C07',
 	},
 	backgrounds: {
