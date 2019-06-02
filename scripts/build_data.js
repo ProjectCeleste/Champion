@@ -26,7 +26,7 @@ const options = {
 }
 
 const equipment = parser.parse(equipmentXML, options).equipmentdata.equipment
-const proto     = parser.parse(protoXML, options).Proto
+const proto     = parser.parse(protoXML, options).Proto.Unit
 const language  = parser.parse(stringsXML, options).stringtable.language.string
 const techtree  = parser.parse(techtreeXML, options).TechTree.Tech
 const overrides = parser.parse(overridesXML, options).TechTreeOverrides.Tech
@@ -59,32 +59,44 @@ for(let key in equipment) {
 
         if(info) {
             const upgrades = []
-            const food  = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'Food')
-            const wood  = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'Wood')
-            const gold  = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'Gold')
-            const stone = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'stone')
-            const time  = info.ResearchPoints
 
+            let unit, food, wood, gold, stone, time
             let description = helpers.findByAttributeValue(language, '_locid', info.RolloverTextID)
 
             if(description) {
+                food  = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'Food')
+                wood  = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'Wood')
+                gold  = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'Gold')
+                stone = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'stone')
+                time  = info.ResearchPoints
                 const split = description['#text'].split('*')
                 description = split[0].replace(/&lt;color=0\.32 0\.65 1\.0&gt;(.*?)&lt;\/color&gt;/g, "$1")
 
                 for(let i = 1 ; i < split.length ; i++) {
                     upgrades.push(helpers.parseUpgrade(split[i]))
                 }
+            } else {
+                const effect = info.Effects.Effect
+                unit = helpers.findByAttributeValue(proto, 'name', Array.isArray(effect) ? effect[0].Target['#text'] : effect.Target['#text'])
+                console.log(unit)
+
+                food  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Food')
+                wood  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Wood')
+                gold  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Gold')
+                stone = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'stone')
+                time  = unit.TrainPoints | unit.BuildPoints
+                // If no description, then it's a unit or building
+                // TODO handle unit stats
             }
 
-            // TODO handle units
 
             const entry = {
                 tech: tech,
-                title: helpers.findByAttributeValue(language, '_locid', info.DisplayNameID)['#text'],
+                title: helpers.findByAttributeValue(language, '_locid', description ? info.DisplayNameID : unit.DisplayNameID)['#text'],
                 // type: 'TODO',
-                description: description,
+                description: description ? description : unit.RolloverTextID['#text'],
                 icon: 'Art/' + e.icon.replace(/\\/g, '/') + '_Normal_ua.png',
-                iconHover: 'Art/' + info.Icon.replace(/\\/g, '/') + '.png',
+                iconHover: 'Art/' + (description ? info.Icon.replace(/\\/g, '/') : unit.Icon.replace(/\\/g, '/')) + '.png',
                 position: {
                     row: e.uirow, // TODO is it really useful?
                     col: e.uicol,
