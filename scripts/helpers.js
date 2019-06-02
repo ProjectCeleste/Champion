@@ -53,6 +53,8 @@ module.exports = {
         highlitWords.sort()
 
         // TODO woad raiders conflict with raiders
+        // TODO "building" and "buildings" (should they be highlighted?)
+        // TODO "caravans", "villagers", some question (plural)
 
         return highlitWords
     },

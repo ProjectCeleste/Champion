@@ -94,7 +94,7 @@ for(let key in equipment) {
                 tech: tech,
                 title: helpers.findByAttributeValue(language, '_locid', description ? info.DisplayNameID : unit.DisplayNameID)['#text'],
                 // type: 'TODO',
-                description: description ? description : unit.RolloverTextID['#text'],
+                description: description ? description : helpers.findByAttributeValue(language, '_locid', unit.RolloverTextID)['#text'],
                 icon: 'Art/' + e.icon.replace(/\\/g, '/') + '_Normal_ua.png',
                 iconHover: 'Art/' + (description ? info.Icon.replace(/\\/g, '/') : unit.Icon.replace(/\\/g, '/')) + '.png',
                 position: {
