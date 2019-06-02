@@ -24,5 +24,30 @@ module.exports = {
             }
         }
         return undefined;
+    },
+    buildHighlitWords(language) {
+        const highlitWords = []
+        const regex = /&lt;color=0\.32 0\.65 1\.0&gt;(.*?)&lt;\/color&gt;/g
+        for(let key in language) {
+            const string = language[key]
+            if(string['#text']) {
+                const text = new String(string['#text']).valueOf()
+                while (words = regex.exec(text)) {
+                    if(highlitWords.indexOf(words[1]) === -1) {
+                        highlitWords.push(words[1])
+                    }
+                }
+            }
+        }
+        highlitWords.sort()
+        return highlitWords
+    },
+    // Save a JSON element to a file
+    save(json, file) {
+        const fs = require('fs');
+        fs.writeFile(file, JSON.stringify(json), 'utf8', err => {
+            if(err) throw err
+            console.log('Saved ' + file)
+        });
     }
 }

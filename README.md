@@ -5,6 +5,7 @@ A repository used to display AoEO's Champion Mode techs and unit stats, similar 
 ## Project setup
 ```
 npm install
+npm run prebuild
 ```
 
 ### Compiles and hot-reloads for development

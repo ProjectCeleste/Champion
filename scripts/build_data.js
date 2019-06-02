@@ -31,6 +31,9 @@ const language  = parser.parse(stringsXML, options).stringtable.language.string
 const techtree  = parser.parse(techtreeXML, options).TechTree.Tech
 const overrides = parser.parse(overridesXML, options).TechTreeOverrides.Tech
 
+const highlitWords = helpers.buildHighlitWords(language)
+helpers.save(highlitWords, './src/highlight.json')
+
 const data = {}
 
 for(let key in constants.civs) {
@@ -41,7 +44,8 @@ for(let key in constants.civs) {
     }
 }
 
-equipment.forEach(e => {
+for(let key in equipment) {
+    const e = equipment[key]
     let civ = e.civ
     let tech = Array.isArray(e.ranks.rank) ? helpers.findByAttribute(e.ranks.rank, 'tech') : e.ranks.rank.attr.tech
     const override = helpers.findByAttributeValue(overrides, 'name', tech)
@@ -61,7 +65,10 @@ equipment.forEach(e => {
             const stone = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'stone')
 
             const description = helpers.findByAttributeValue(language, '_locid', info.RolloverTextID)
-            // TODO handle description html entities
+
+            if(description) {
+                // TODO handle description html entities
+            }
 
             // TODO handle effects
 
@@ -120,4 +127,4 @@ equipment.forEach(e => {
         }
 
     }
-})
+}
