@@ -1,6 +1,5 @@
 <template>
     <div class="techtree-element"
-        @mouseover="onMouseOver"
         @mouseleave="onMouseLeave"
         @mousemove="onMouseMove">
 
@@ -14,14 +13,11 @@
             item: Object
         },
         methods: {
-            onMouseOver() {
-                window.GlobalEvent.$emit('TechTreeItemHover', this.item)
-            },
             onMouseLeave() {
                 window.GlobalEvent.$emit('TechTreeItemHover', null)
             },
             onMouseMove(event) {
-                window.GlobalEvent.$emit('TechTreeItemHoverMove', event)
+                window.GlobalEvent.$emit('TechTreeItemHoverMove', event, this.item)
             }
         }
     }

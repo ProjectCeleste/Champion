@@ -7,6 +7,7 @@ require('./sass/app.scss')
 const C = require('./constants.js')
 Vue.config.productionTip = false
 
+window.Vue = Vue
 window.GlobalEvent = new Vue;
 // Load all components
 const files = require.context('./', true, /\.vue$/i)
