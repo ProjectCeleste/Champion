@@ -1,6 +1,7 @@
-const fs      = require('fs')
-const parser  = require('fast-xml-parser')
-const helpers = require('./helpers.js')
+const fs        = require('fs')
+const parser    = require('fast-xml-parser')
+const helpers   = require('./helpers.js')
+const constants = require('../src/constants.js')
 
 const equipmentXML = fs.readFileSync('./gamedata/equipment.xml').toString()
 const protoXML     = fs.readFileSync('./gamedata/protoAge4.xml').toString()
@@ -30,8 +31,18 @@ const language  = parser.parse(stringsXML, options).stringtable.language.string
 const techtree  = parser.parse(techtreeXML, options).TechTree.Tech
 const overrides = parser.parse(overridesXML, options).TechTreeOverrides.Tech
 
+const data = {}
+
+for(let key in constants.civs) {
+    data[key] = {
+        military: [], // Split by age?
+        economy: [],
+        utility: [],
+    }
+}
+
 equipment.forEach(e => {
-    const civ = e.civ
+    let civ = e.civ
     let tech = Array.isArray(e.ranks.rank) ? helpers.findByAttribute(e.ranks.rank, 'tech') : e.ranks.rank.attr.tech
     const override = helpers.findByAttributeValue(overrides, 'name', tech)
 
@@ -60,9 +71,9 @@ equipment.forEach(e => {
                 description: description ? description['#text'] : null,
                 icon: 'Art/' + e.icon.replace(/\\/g, '/'),
                 position: {
-                    tab: e.uipanel, // TODO separate tech in one array per tab
-                    row: e.uirow,
-                    col: e.uicol
+                    row: e.uirow, // TODO is it really useful?
+                    col: e.uicol,
+                    age: e.agerequirement
                 },
                 cost: {
                     food:  food  ? food['#text']  | 0 : 0,
@@ -72,6 +83,38 @@ equipment.forEach(e => {
                     pop:   0,
                 }
             }
+
+            let tab
+
+            switch(e.uipanel) {
+                case 1: 
+                    tab = 'military'
+                    break
+                case 2: 
+                    tab = 'economy'
+                    break
+                case 3: 
+                    tab = 'utility'
+                    break
+            }
+
+            // Exceptions (different name)
+            switch(civ) {
+                case 'Egyptian':
+                    civ = 'egypt'
+                    break
+                case 'Celtic':
+                    civ = 'celt'
+                    break
+                case 'Persian':
+                    civ = 'persia'
+                    break
+                case 'Babylonian':
+                    civ = 'babylon'
+                    break
+            }
+
+            data[civ.toLowerCase()][tab].push(entry)
 
             console.log(entry)
         }
