@@ -1,6 +1,7 @@
 <template>
     <div class="techtree-tab">
         <img class="techtree-background" :src="C.imagesHost + C.backgrounds[tab].replace(/%CIV%/g, C.civs[civ])">
+        <techtreeitem v-for="item in C.data[civ][tab]" :key="item.tech" :item="item"/>
     </div>
 </template>
 <script>
@@ -27,11 +28,16 @@
 
     .techtree-background {
         position: absolute;
-        z-index: 0;
+        z-index: -1;
         top: 0;
         left: 0;
         right: 0;
         bottom: 0;
+    }
+
+    .techtree-element {
+        float: left;
+        z-index: 1;
     }
 
 }

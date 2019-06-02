@@ -2,11 +2,22 @@ module.exports = {
     // Returns the first object having the given value for the
     // given attribute in the given array
     findByAttributeValue(arr, attributeName, value) {
-        for(let key in arr) {
-            const obj = arr[key]
-            for(let keyAttr in obj.attr) {
-                if(keyAttr == attributeName && obj.attr[keyAttr] == value) {
-                    return obj
+        if(Array.isArray(arr)) {
+            for(let key in arr) {
+                const obj = arr[key]
+                for(let keyAttr in obj.attr) {
+                    if(keyAttr == attributeName && obj.attr[keyAttr] == value) {
+                        return obj
+                    }
+                }
+            }
+            return null;
+        }
+
+        if(arr) {
+            for(let keyAttr in arr.attr) {
+                if(keyAttr == attributeName && arr.attr[keyAttr] == value) {
+                    return arr
                 }
             }
         }
@@ -40,7 +51,28 @@ module.exports = {
             }
         }
         highlitWords.sort()
+
+        // TODO woad raiders conflict with raiders
+
         return highlitWords
+    },
+    parseUpgrade(string) {
+        const positive = string.match(/&lt;color=0\.0 1\.0 0\.0&gt;(.*?)&lt;\/color&gt;/)
+        if(positive) {
+            return {text: positive[1], positive: true}
+        }
+
+        const negative = string.match(/&lt;color=1\.0 0\.0 0\.0&gt;(.*?)&lt;\/color&gt;/)
+        if(negative) {
+            return {text: negative[1], positive: false}
+        }
+
+        const neutral = string.match(/&lt;color=1\.0 1\.0 0\.0&gt;(.*?)&lt;\/color&gt;/)
+        if(neutral) {
+            return {text: neutral[1], positive: null}
+        }
+
+        return string
     },
     // Save a JSON element to a file
     save(json, file) {

@@ -32,7 +32,6 @@ const techtree  = parser.parse(techtreeXML, options).TechTree.Tech
 const overrides = parser.parse(overridesXML, options).TechTreeOverrides.Tech
 
 const highlitWords = helpers.buildHighlitWords(language)
-helpers.save(highlitWords, './src/highlight.json')
 
 const data = {}
 
@@ -59,24 +58,33 @@ for(let key in equipment) {
         const info = helpers.findByAttributeValue(techtree, 'name', tech)
 
         if(info) {
+            const upgrades = []
             const food  = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'Food')
             const wood  = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'Wood')
             const gold  = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'Gold')
             const stone = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'stone')
+            const time  = info.ResearchPoints
 
-            const description = helpers.findByAttributeValue(language, '_locid', info.RolloverTextID)
+            let description = helpers.findByAttributeValue(language, '_locid', info.RolloverTextID)
 
             if(description) {
-                // TODO handle description html entities
+                const split = description['#text'].split('*')
+                description = split[0].replace(/&lt;color=0\.32 0\.65 1\.0&gt;(.*?)&lt;\/color&gt;/g, "$1")
+
+                for(let i = 1 ; i < split.length ; i++) {
+                    upgrades.push(helpers.parseUpgrade(split[i]))
+                }
             }
 
-            // TODO handle effects
+            // TODO handle units
 
             const entry = {
                 tech: tech,
-                displayName: helpers.findByAttributeValue(language, '_locid', info.DisplayNameID)['#text'],
-                description: description ? description['#text'] : null,
-                icon: 'Art/' + e.icon.replace(/\\/g, '/'),
+                title: helpers.findByAttributeValue(language, '_locid', info.DisplayNameID)['#text'],
+                // type: 'TODO',
+                description: description,
+                icon: 'Art/' + e.icon.replace(/\\/g, '/') + '_Normal_ua.png',
+                iconHover: 'Art/' + info.Icon.replace(/\\/g, '/') + '.png',
                 position: {
                     row: e.uirow, // TODO is it really useful?
                     col: e.uicol,
@@ -88,7 +96,12 @@ for(let key in equipment) {
                     gold:  gold  ? gold['#text']  | 0 : 0,
                     stone: stone ? stone['#text'] | 0 : 0,
                     pop:   0,
-                }
+                    time:  time | 0
+                },
+            }
+
+            if(upgrades.length) {
+                entry.upgrades = upgrades
             }
 
             let tab
@@ -122,9 +135,10 @@ for(let key in equipment) {
             }
 
             data[civ.toLowerCase()][tab].push(entry)
-
-            console.log(entry)
         }
 
     }
 }
+
+helpers.save(highlitWords, './src/highlight.json')
+helpers.save(data, './src/data.json')

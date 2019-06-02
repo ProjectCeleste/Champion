@@ -1,8 +1,8 @@
 <template>
     <div class="tooltip">
         <div class="tooltip-header">
-            <img :src="C.imagesHost + '/Art/UserInterface/Icons/' + icon" class="tooltip-icon">
-            <div class="tooltip-header-text">
+            <img :src="C.imagesHost + icon" class="tooltip-icon">
+            <div class="tooltip-header-text no-wrap">
                 <span class="tooltip-title">{{ title }}</span>
                 <div class="tooltip-cost">
                     <span class="tooltip-cost-item" v-if="cost.food"><img :src="C.imagesHost + 'Art/UserInterface/InGame/ResourceFood_ua.png'">{{ cost.food }}</span>
@@ -10,6 +10,7 @@
                     <span class="tooltip-cost-item" v-if="cost.gold"><img :src="C.imagesHost + 'Art/UserInterface/InGame/ResourceGold_ua.png'">{{ cost.gold }}</span>
                     <span class="tooltip-cost-item" v-if="cost.stone"><img :src="C.imagesHost + 'Art/UserInterface/InGame/ResourceStone_ua.png'">{{ cost.stone }}</span>
                     <span class="tooltip-cost-item" v-if="cost.pop"><img :src="C.imagesHost + 'Art/UserInterface/InGame/ResourcePopulationHover_ua.png'">{{ cost.pop }}</span>
+                    <span class="tooltip-cost-item" v-if="cost.time"><img :src="C.imagesHost + 'Art/UserInterface/Icons/UnitStats/US_BuildTime_ua.png'">{{ cost.time }}</span>
                 </div>
             </div>
         </div>
@@ -52,7 +53,8 @@
                         wood: 0,
                         gold: 0,
                         stone: 0,
-                        pop: 0
+                        pop: 0,
+                        time: 0
                     }
                 }
             },
@@ -63,7 +65,6 @@
             //     {text: '-x% downgrade', positive: false},
             //     {text: 'Neutral', positive: null},
             // ],
-            // TODO separate value from text?
             stats: Object,
             // Example value:
             // {
@@ -77,9 +78,9 @@
 <style scoped lang="scss">
 .tooltip {
     box-shadow: 0 2px 4px -1px rgba(25,43,51,.2),0 4px 5px 0 rgba(25,43,51,.14),0 1px 10px 0 rgba(25,43,51,.12);
-    border: .2rem solid $border-color-tooltip;
+    border: 3px solid $border-color-tooltip;
     border-radius: $border-radius-tooltip;
-    margin: 0 auto;
+    margin: 0;
     background: $background-color-tooltip;
     padding: 5px;
     font-size: $font-size;
@@ -87,6 +88,7 @@
     text-align: left;
     float: left;
     max-width: $tooltip-max-width;
+    min-width: $tooltip-min-width;
 
     .tooltip-content {
         display: flex;

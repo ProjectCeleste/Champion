@@ -22,3 +22,4 @@ yarn-error.log*
 
 # Generated files
 src/highlight.json
+src/data.json

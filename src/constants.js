@@ -1,5 +1,6 @@
 module.exports = {
 	imagesHost: 'https://images.projectceleste.com/',
+	data: require('./data.json'),
 	highlight: require('./highlight.json'),
 	civs: {
 		greek:   'C01',

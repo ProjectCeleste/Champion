@@ -4,11 +4,11 @@
         @mouseleave="hover = false"
         @mousemove="onMouseMove">
 
-        <img src="https://images.projectceleste.com/Art/UserInterface/Icons/Techs/C02/C02_Military_TechTree/C02_UnitWarElephant_Normal_ua.png">
+        <img :src="C.imagesHost + item.icon">
         <keep-alive>
             <tooltip v-if="hover"
                 :title="item.title"
-                :icon="item.icon"
+                :icon="item.iconHover"
                 :description="item.description"
                 :type="item.type"
                 :cost="item.cost"
@@ -34,25 +34,25 @@
         },
         methods: {
             onMouseMove(event) {
-                if(this.hover) {
-                    this.x = event.clientX + 15;
+                if(this.hover) { // Making it relative to body would be better (prevent resizing relative to tech tree container)
+                    this.x = event.clientX + 15 - this.$el.parentElement.getBoundingClientRect().left
 
-                    if(this.x + this.$refs.tooltip.$el.clientWidth > window.innerWidth) {
-                        this.x = event.clientX - this.$refs.tooltip.$el.clientWidth - 15;
+                    if(this.x + this.$el.parentElement.getBoundingClientRect().left + this.$refs.tooltip.$el.clientWidth + 6 > document.body.clientWidth) {
+                        this.x = event.clientX - this.$refs.tooltip.$el.clientWidth - 15 - this.$el.parentElement.getBoundingClientRect().left - 6
                     }
 
                     if(this.x < 0) {
-                        this.x = window.innerWidth - this.$refs.tooltip.$el.clientWidth;
+                        this.x = window.innerWidth - this.$refs.tooltip.$el.clientWidth - this.$el.parentElement.getBoundingClientRect().left - 6
                     }
 
-                    this.y = event.clientY + 15;
+                    this.y = event.clientY + 15 - this.$el.parentElement.getBoundingClientRect().top
 
-                    if(this.y + this.$refs.tooltip.$el.clientHeight > window.innerHeight) {
-                        this.y = event.clientY - this.$refs.tooltip.$el.clientHeight - 15;
+                    if(this.y + this.$el.parentElement.getBoundingClientRect().top + this.$refs.tooltip.$el.clientHeight + 6 > window.innerHeight) {
+                        this.y = event.clientY - this.$refs.tooltip.$el.clientHeight - 15 - this.$el.parentElement.getBoundingClientRect().top
                     }
 
                     if(this.y < 0) {
-                        this.y = window.innerHeight - this.$refs.tooltip.$el.clientHeight;
+                        this.y = window.innerHeight - this.$refs.tooltip.$el.clientHeight - this.$el.parentElement.getBoundingClientRect().top - 6
                     }
                 }
             }
