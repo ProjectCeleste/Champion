@@ -59,6 +59,7 @@ for(let key in equipment) {
 
         if(info) {
             const upgrades = []
+            const stats    = {}
 
             let unit, food, wood, gold, stone, time
             let description = helpers.findByAttributeValue(language, '_locid', info.RolloverTextID)
@@ -78,17 +79,73 @@ for(let key in equipment) {
             } else {
                 const effect = info.Effects.Effect
                 unit = helpers.findByAttributeValue(proto, 'name', Array.isArray(effect) ? effect[0].Target['#text'] : effect.Target['#text'])
-                console.log(unit)
+                // console.log(unit)
 
                 food  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Food')
                 wood  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Wood')
                 gold  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Gold')
                 stone = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'stone')
-                time  = unit.TrainPoints | unit.BuildPoints
                 // If no description, then it's a unit or building
                 // TODO handle unit stats
-            }
 
+                if(unit.TrainPoints) {
+                    stats.TrainPoints = unit.TrainPoints + 's'
+                } else if(unit.BuildPoints) {
+                    stats.BuildPoints = unit.BuildPoints + 's'
+                }
+
+                //Armor
+                if(Array.isArray(unit.Armor)) {
+                    for(let keyArmor in unit.Armor) {
+                        const armor = unit.Armor[keyArmor]
+                        stats['Armor' + armor.attr.type] = armor.attr.value //undefined?
+                    }
+                } else if(unit.Armor) {
+                    stats['Armor' + unit.Armor.attr.type] = unit.Armor.attr.value
+                }
+
+                //Action effects and bonuses
+                for(let keyAction in unit.ProtoAction) {
+                    const action = unit.ProtoAction[keyAction]
+                    const name = action.Name
+
+                    if(action.DamageType) {
+                        stats['Damage' + action.DamageType] = action.Damage // Not always working (ex: Ballista)
+                    }
+
+                    if(name == 'Convert') {
+                        // TODO specific convert range and rate
+                        /* ACTION CONVERT
+                        { Name: 'Convert',
+                          Rate:
+                           [ { '#text': 10, attr: [Object] },
+                             { '#text': 10, attr: [Object] },
+                             { '#text': 10, attr: [Object] },
+                             { '#text': 10, attr: [Object] } ],
+                          MaxRange: [ 32, 32, 32, 32 ] }
+                          */
+                    } else if(action.MaxRange) {
+                        if(name == 'Heal') {
+                            stats['MaxRange' + name] = action.MaxRange
+                        } else {
+                            stats.MaxRange = action.MaxRange
+                        }
+                    }
+
+                    // TODO Rate
+
+                    if(action.DamageBonus) {
+                        if(Array.isArray(action.DamageBonus)) {
+                            for(let keyDmgBonus in action.DamageBonus) {
+                                const bonus = action.DamageBonus[keyDmgBonus]
+                                stats['DamageBonus' + bonus.attr.type] = 'x' + bonus['#text']
+                            }
+                        } else {
+                            stats['DamageBonus' + action.DamageBonus.attr.type] = 'x' + action.DamageBonus['#text'] // Not always working (ex: Ballista)
+                        }
+                    }
+                }
+            }
 
             const entry = {
                 tech: tech,
@@ -109,11 +166,16 @@ for(let key in equipment) {
                     stone: stone ? stone['#text'] | 0 : 0,
                     pop:   0,
                     time:  time | 0
-                },
+                }
             }
 
             if(upgrades.length) {
                 entry.upgrades = upgrades
+            }
+
+            if(Object.entries(stats).length !== 0) {
+                console.log(stats)
+                entry.stats = stats
             }
 
             let tab
