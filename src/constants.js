@@ -1,7 +1,22 @@
+let data
+let highlight
+
+try {
+	data = require('./data.json')
+} catch(err) {
+	data = {}
+}
+
+try {
+	highlight = require('./highlight.json')
+} catch(err) {
+	highlight = []
+}
+
 module.exports = {
 	imagesHost: 'https://images.projectceleste.com/',
-	data: require('./data.json'),
-	highlight: require('./highlight.json'),
+	data: data,
+	highlight: highlight,
 	civs: {
 		greek:   'C01',
 		egypt:   'C02',

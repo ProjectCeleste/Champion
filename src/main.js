@@ -28,7 +28,7 @@ Vue.filter('highlight', function(words) {
     let str = words
     if(str) {
         for (let i = 0; i < C.highlight.length; i++) {
-            str = str.replace(C.highlight[i], '<span class="text-highlight">' + C.highlight[i] + '</span>')
+            str = str.replace(new RegExp('(^|\\s)(' + C.highlight[i] + ')(?=\\s|\\.|,|$)', 'g'), '$1<span class="text-highlight">$2</span>')
         }
     }
     return str

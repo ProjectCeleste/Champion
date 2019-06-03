@@ -37,26 +37,31 @@ module.exports = {
         return undefined;
     },
     buildHighlitWords(language) {
-        const highlitWords = []
+        const highlightedWords = []
         const regex = /&lt;color=0\.32 0\.65 1\.0&gt;(.*?)&lt;\/color&gt;/g
         for(let key in language) {
             const string = language[key]
             if(string['#text']) {
                 const text = new String(string['#text']).valueOf()
                 while (words = regex.exec(text)) {
-                    if(highlitWords.indexOf(words[1]) === -1) {
-                        highlitWords.push(words[1])
+                    if(highlightedWords.indexOf(words[1]) === -1) {
+                        highlightedWords.push(words[1])
                     }
                 }
             }
         }
-        highlitWords.sort()
+        highlightedWords.sort()
 
-        // TODO woad raiders conflict with raiders
-        // TODO "building" and "buildings" (should they be highlighted?)
-        // TODO "caravans", "villagers", some question (plural)
+        // Woad raiders conflict with raiders
+        // Swap them to solve this
+        const indexR  = highlightedWords.indexOf('Raider')
+        const indexWR = highlightedWords.indexOf('Woad Raider')
 
-        return highlitWords
+        const tmp = highlightedWords[indexR]
+        highlightedWords[indexR]  = highlightedWords[indexWR]
+        highlightedWords[indexWR] = tmp
+
+        return highlightedWords
     },
     parseUpgrade(string) {
         const positive = string.match(/&lt;color=0\.0 1\.0 0\.0&gt;(.*?)&lt;\/color&gt;/)
