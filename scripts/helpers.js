@@ -36,7 +36,7 @@ module.exports = {
         }
         return undefined;
     },
-    buildHighlitWords(language) {
+    buildHighlitWords(language, progress) {
         const highlightedWords = []
         const regex = /&lt;color=0\.32 0\.65 1\.0&gt;(.*?)&lt;\/color&gt;/g
         for(let key in language) {
@@ -60,6 +60,7 @@ module.exports = {
         const tmp = highlightedWords[indexR]
         highlightedWords[indexR]  = highlightedWords[indexWR]
         highlightedWords[indexWR] = tmp
+        progress.update(language.length + 1)
 
         return highlightedWords
     },

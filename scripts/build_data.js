@@ -1,13 +1,22 @@
-const fs        = require('fs')
-const parser    = require('fast-xml-parser')
-const helpers   = require('./helpers.js')
-const constants = require('../src/constants.js')
+const fs          = require('fs')
+const parser      = require('fast-xml-parser')
+const helpers     = require('./helpers.js')
+const constants   = require('../src/constants.js')
+const ProgressBar = require('./progress_bar.js')
+
+let progress = new ProgressBar()
+progress.init('Parsing game files', 10)
 
 const equipmentXML = fs.readFileSync('./gamedata/equipment.xml').toString()
+progress.update(1)
 const protoXML     = fs.readFileSync('./gamedata/protoAge4.xml').toString()
+progress.update(2)
 const stringsXML   = fs.readFileSync('./gamedata/stringtablex.xml').toString()
+progress.update(3)
 const techtreeXML  = fs.readFileSync('./gamedata/techtreex.xml').toString()
+progress.update(4)
 const overridesXML = fs.readFileSync('./gamedata/techtreexStatlessOverrides.xml').toString()
+progress.update(5)
 
 const options = {
     attributeNamePrefix : "",
@@ -26,13 +35,23 @@ const options = {
 }
 
 const equipment = parser.parse(equipmentXML, options).equipmentdata.equipment
+progress.update(6)
 const proto     = parser.parse(protoXML, options).Proto.Unit
+progress.update(7)
 const language  = parser.parse(stringsXML, options).stringtable.language.string
+progress.update(8)
 const techtree  = parser.parse(techtreeXML, options).TechTree.Tech
+progress.update(9)
 const overrides = parser.parse(overridesXML, options).TechTreeOverrides.Tech
+progress.update(10)
 
-const highlitWords = helpers.buildHighlitWords(language)
+progress = new ProgressBar()
+progress.init('Generating highlighted words', language.length + 1)
+const highlitWords = helpers.buildHighlitWords(language, progress)
 
+let index = 1
+progress = new ProgressBar()
+progress.init('Importing tech', equipment.length)
 const data = {}
 
 for(let key in constants.civs) {
@@ -79,7 +98,6 @@ for(let key in equipment) {
             } else {
                 const effect = info.Effects.Effect
                 unit = helpers.findByAttributeValue(proto, 'name', Array.isArray(effect) ? effect[0].Target['#text'] : effect.Target['#text'])
-                // console.log(unit)
 
                 food  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Food')
                 wood  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Wood')
@@ -104,7 +122,7 @@ for(let key in equipment) {
                 if(Array.isArray(unit.Armor)) {
                     for(let keyArmor in unit.Armor) {
                         const armor = unit.Armor[keyArmor]
-                        stats['Armor' + armor.attr.type] = armor.attr.value //undefined?
+                        stats['Armor' + armor.attr.type] = armor.attr.value
                     }
                 } else if(unit.Armor) {
                     stats['Armor' + unit.Armor.attr.type] = unit.Armor.attr.value
@@ -153,7 +171,6 @@ for(let key in equipment) {
             }
 
             if(Object.entries(stats).length !== 0) {
-                console.log(stats)
                 entry.stats = stats
             }
 
@@ -189,8 +206,9 @@ for(let key in equipment) {
 
             data[civ.toLowerCase()][tab].push(entry)
         }
-
     }
+
+    progress.update(index++)
 }
 
 helpers.save(highlitWords, './src/highlight.json')
