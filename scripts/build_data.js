@@ -218,5 +218,6 @@ for(let key in equipment) {
     progress.update(index++)
 }
 
+console.log('\nSaving...')
 helpers.save(highlitWords, './src/highlight.json')
 helpers.save(data, './src/data.json')

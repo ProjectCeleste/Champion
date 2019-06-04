@@ -1,4 +1,4 @@
-const { bgWhite, bgGreen, green } = require("chalk")
+const { bgWhite, bgGreen, green, bold } = require("chalk")
 
 module.exports = class ProgressBar {
     constructor() {
@@ -11,7 +11,7 @@ module.exports = class ProgressBar {
         this.text = text
         this.total = total
         this.current = 0
-        console.log('\n' + this.text + ':')
+        console.log('\n' + bold(this.text) + ':')
         this.update(this.current)
     }
 
