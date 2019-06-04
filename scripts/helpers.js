@@ -81,6 +81,55 @@ module.exports = {
 
         return string
     },
+    // Parse the given ProtoAction object and puts the result in the
+    // given stats object
+    parseAction(action, stats) {
+        const name = action.Name
+
+        if(action.DamageType) {
+            stats['Damage' + action.DamageType] = action.Damage // Not always working (ex: Ballista)
+        }
+
+        if(action.DamageBonus) {
+            if(Array.isArray(action.DamageBonus)) {
+                for(let keyDmgBonus in action.DamageBonus) {
+                    const bonus = action.DamageBonus[keyDmgBonus]
+                    stats['DamageBonus' + bonus.attr.type] = 'x' + bonus['#text']
+                }
+            } else {
+                stats['DamageBonus' + action.DamageBonus.attr.type] = 'x' + action.DamageBonus['#text'] // Not always working (ex: Ballista)
+            }
+        }
+
+        if(name == 'Convert') {
+            for(let i = 0 ; i < action.Rate.length ; i++) {
+                const rate = action.Rate[i]
+                const range = action.MaxRange[i]
+
+                stats['Rate' + rate.attr.type] = rate['#text']
+                stats['MaxRangeConvert' + rate.attr.type] = range // TODO show only one convert range as they are all the same
+            }
+        } else if(action.MaxRange) {
+            if(name == 'Heal') {
+                stats['MaxRange' + name] = action.MaxRange
+            } else {
+                stats.MaxRange = action.MaxRange
+            }
+        }
+
+        if(name == 'Gather') {
+            if(Array.isArray(action.Rate)) {
+                for(let keyGather in action.Rate) {
+                    const gather = action.Rate[keyGather]
+                    stats[name + gather.attr.type] = gather['#text']
+                }
+            } else {
+                stats[name + action.Rate.attr.type] = action.Rate['#text']
+            }
+        } else if(name == 'FishGather') {
+            stats[name] = action.Rate['#text']
+        }
+    },
     // Save a JSON element to a file
     save(json, file) {
         const fs = require('fs');

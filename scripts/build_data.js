@@ -88,10 +88,16 @@ for(let key in equipment) {
                 // If no description, then it's a unit or building
                 // TODO handle unit stats
 
-                if(unit.TrainPoints) {
-                    stats.TrainPoints = unit.TrainPoints + 's'
-                } else if(unit.BuildPoints) {
-                    stats.BuildPoints = unit.BuildPoints + 's'
+                stats['MaxHitpoints'] = unit.MaxHitpoints
+
+                //Action effects and bonuses
+                if(Array.isArray(unit.ProtoAction)) {
+                    for(let keyAction in unit.ProtoAction) {
+                        const action = unit.ProtoAction[keyAction]
+                        helpers.parseAction(action, stats)
+                    }
+                } else if(unit.ProtoAction) {
+                    helpers.parseAction(unit.ProtoAction, stats)
                 }
 
                 //Armor
@@ -104,47 +110,20 @@ for(let key in equipment) {
                     stats['Armor' + unit.Armor.attr.type] = unit.Armor.attr.value
                 }
 
-                //Action effects and bonuses
-                for(let keyAction in unit.ProtoAction) {
-                    const action = unit.ProtoAction[keyAction]
-                    const name = action.Name
-
-                    if(action.DamageType) {
-                        stats['Damage' + action.DamageType] = action.Damage // Not always working (ex: Ballista)
-                    }
-
-                    if(name == 'Convert') {
-                        // TODO specific convert range and rate
-                        /* ACTION CONVERT
-                        { Name: 'Convert',
-                          Rate:
-                           [ { '#text': 10, attr: [Object] },
-                             { '#text': 10, attr: [Object] },
-                             { '#text': 10, attr: [Object] },
-                             { '#text': 10, attr: [Object] } ],
-                          MaxRange: [ 32, 32, 32, 32 ] }
-                          */
-                    } else if(action.MaxRange) {
-                        if(name == 'Heal') {
-                            stats['MaxRange' + name] = action.MaxRange
-                        } else {
-                            stats.MaxRange = action.MaxRange
-                        }
-                    }
-
-                    // TODO Rate
-
-                    if(action.DamageBonus) {
-                        if(Array.isArray(action.DamageBonus)) {
-                            for(let keyDmgBonus in action.DamageBonus) {
-                                const bonus = action.DamageBonus[keyDmgBonus]
-                                stats['DamageBonus' + bonus.attr.type] = 'x' + bonus['#text']
-                            }
-                        } else {
-                            stats['DamageBonus' + action.DamageBonus.attr.type] = 'x' + action.DamageBonus['#text'] // Not always working (ex: Ballista)
-                        }
-                    }
+                if(unit.LOS) {
+                    stats['LOS'] = unit.LOS
                 }
+
+                if(unit.MaxVelocity) {
+                    stats['MaxVelocity'] = unit.MaxVelocity
+                }
+
+                if(unit.TrainPoints) {
+                    stats.TrainPoints = unit.TrainPoints + 's'
+                } else if(unit.BuildPoints) {
+                    stats.BuildPoints = unit.BuildPoints + 's'
+                }
+
             }
 
             const entry = {
