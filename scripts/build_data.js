@@ -56,9 +56,17 @@ const data = {}
 
 for(let key in constants.civs) {
     data[key] = {
-        military: [], // Split by age?
+        military: [],
         economy: [],
-        utility: [],
+        utility: []
+    }
+
+    // Split by age
+    for(let keyTab in data[key]) {
+        data[key][keyTab] = []
+        for(let i = 0 ; i < 4 ; i++) {
+            data[key][keyTab][i] = []
+        }
     }
 }
 
@@ -104,7 +112,6 @@ for(let key in equipment) {
                 gold  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Gold')
                 stone = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'stone')
                 // If no description, then it's a unit or building
-                // TODO handle unit stats
 
                 stats['MaxHitpoints'] = unit.MaxHitpoints
 
@@ -152,7 +159,7 @@ for(let key in equipment) {
                 icon: 'Art/' + e.icon.replace(/\\/g, '/') + '_Normal_ua.png',
                 iconHover: 'Art/' + (description ? info.Icon.replace(/\\/g, '/') : unit.Icon.replace(/\\/g, '/')) + '.png',
                 position: {
-                    row: e.uirow, // TODO is it really useful?
+                    row: e.uirow,
                     col: e.uicol,
                     age: e.agerequirement
                 },
@@ -204,7 +211,7 @@ for(let key in equipment) {
                     break
             }
 
-            data[civ.toLowerCase()][tab].push(entry)
+            data[civ.toLowerCase()][tab][e.agerequirement - 1].push(entry)
         }
     }
 

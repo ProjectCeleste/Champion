@@ -29,9 +29,9 @@
             <div class="stats-list" v-if="stats">
                 <div class="stat-row"><span class="stat-title" v-if="type">Type: </span><span class="stat-value" v-if="type" v-html="$options.filters.highlight(type)"></span></div>
                 <div v-for="(value, key) in stats" v-bind:key="key" class="stat-row">
-                    <span class="stat-title" v-html="$options.filters.highlight(key) + ':'">{{ /* TODO bind key with display text */ }}</span>
+                    <span class="stat-title" v-html="$options.filters.highlight(C.unitStats[key].text) + ':'"></span>
                     <span class="stat-value">{{ value }}</span>
-                    <img src="https://images.projectceleste.com/Art/UserInterface/Icons/UnitStats/US_MaxHealth_ua.png" class="stat-icon"> <!-- TODO bind key with icon -->
+                    <img :src="C.imagesHost + C.unitStatsIconsPrefix + C.unitStats[key].icon" class="stat-icon">
                 </div>
             </div>
         </div>
@@ -183,6 +183,7 @@
             .stat-title {
                 flex-grow: 1;
                 line-height: 18px;
+                margin-right: 5px;
             }
 
             .stat-value {

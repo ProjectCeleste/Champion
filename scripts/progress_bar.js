@@ -35,7 +35,6 @@ module.exports = class ProgressBar {
         const filledBar = this.getBar(filledBarLength, " ", bgGreen)
         const emptyBar = this.getBar(emptyBarLength, " ", bgWhite)
 
-        process.stdout.clearLine()
         process.stdout.cursorTo(0)
         process.stdout.write(
             `${filledBar}${emptyBar} ${green.bold(percentageProgress + '%')} (${this.current}/${this.total})`
