@@ -87,7 +87,11 @@ module.exports = {
         const name = action.Name
 
         if(action.DamageType) {
-            stats['Damage' + action.DamageType] = action.Damage // Not always working (ex: Ballista)
+            stats['Damage' + action.DamageType] = action.Damage
+        }
+
+        if(action.DamageArea) {
+            stats['DamageArea'] = action.DamageArea
         }
 
         if(action.DamageBonus) {
@@ -97,7 +101,7 @@ module.exports = {
                     stats['DamageBonus' + bonus.attr.type] = 'x' + bonus['#text']
                 }
             } else {
-                stats['DamageBonus' + action.DamageBonus.attr.type] = 'x' + action.DamageBonus['#text'] // Not always working (ex: Ballista)
+                stats['DamageBonus' + action.DamageBonus.attr.type] = 'x' + action.DamageBonus['#text']
             }
         }
 
