@@ -109,6 +109,7 @@ module.exports = {
 		'DamageBonusAbstractPriest': {text: 'Support Unit Bonus Damage', icon: 'US_BonusDamagevsPriests_ua.png'},
 		'RateStandardConvertable': {text: 'Convertion Rate', icon: 'US_ConvertRate_ua.png'},
 		'MaxRangeConvertStandardConvertable': {text: 'Conversion Range', icon: 'US_WeaponRange_ua.png'},
+		'MaxRangeConvert': {text: 'Conversion Range', icon: 'US_WeaponRange_ua.png'},
 		'DamageBonusDeer': {text: '?', icon: 'US_BonusDamagevsHuntable_ua.png'},
 		'DamageBonusAntelope': {text: '?', icon: 'US_BonusDamagevsHuntable_ua.png'},
 		'DamageBonusDeerAlpine': {text: '?', icon: 'US_BonusDamagevsHuntable_ua.png'},

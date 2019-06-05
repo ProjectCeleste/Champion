@@ -114,12 +114,12 @@ module.exports = {
                 const range = action.MaxRange[i]
 
                 stats['Rate' + rate.attr.type] = rate['#text']
-                stats['MaxRangeConvert' + rate.attr.type] = range // TODO show only one convert range as they are all the same
+                stats['MaxRangeConvert'] = range
             }
         } else if(action.MaxRange) {
             if(name == 'Heal') {
-                stats['MaxRange' + name] = action.MaxRange
                 stats['Rate' + name] = action.Rate['#text']
+                stats['MaxRange' + name] = action.MaxRange
             } else {
                 stats.MaxRange = action.MaxRange
             }
