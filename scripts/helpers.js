@@ -34,7 +34,7 @@ module.exports = {
                 }
             }
         }
-        return undefined;
+        return undefined
     },
     buildHighlitWords(language, progress) {
         const highlightedWords = []
@@ -157,6 +157,29 @@ module.exports = {
             }
         }
         return null
+    },
+    getOverridesLength(overrides) {
+        let count = 0
+        for(let keyCiv in overrides) {
+            const civ = overrides[keyCiv]
+            for(let keyTab in civ) {
+                const tab = civ[keyTab]
+                for(let keyAge in tab) {
+                    count += tab[keyAge].length
+                }
+            }
+        }
+        return count
+    },
+    findTech(arr, techName) {
+        for(let key in arr) {
+            const tech = arr[key]
+            if(tech.tech == techName) {
+                return tech
+            }
+        }
+
+        return undefined
     },
     // Save a JSON element to a file
     save(json, file) {

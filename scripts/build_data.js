@@ -42,16 +42,17 @@ const language  = parser.parse(stringsXML, options).stringtable.language.string
 progress.update(8)
 const techtree  = parser.parse(techtreeXML, options).TechTree.Tech
 progress.update(9)
-const overrides = parser.parse(overridesXML, options).TechTreeOverrides.Tech
+const pvpOverrides = parser.parse(overridesXML, options).TechTreeOverrides.Tech
 progress.update(10)
 
 progress = new ProgressBar()
 progress.init('Generating highlighted words', language.length + 1)
 const highlitWords = helpers.buildHighlitWords(language, progress)
 
+const overrides = require('../gamedata/overrides.json')
 let index = 1
 progress = new ProgressBar()
-progress.init('Importing tech', equipment.length)
+progress.init('Importing tech', equipment.length + helpers.getOverridesLength(overrides))
 const data = {}
 
 for(let key in constants.civs) {
@@ -74,7 +75,7 @@ for(let key in equipment) {
     const e = equipment[key]
     let civ = e.civ
     let tech = Array.isArray(e.ranks.rank) ? helpers.findByAttribute(e.ranks.rank, 'tech') : e.ranks.rank.attr.tech
-    const override = helpers.findByAttributeValue(overrides, 'name', tech)
+    const override = helpers.findByAttributeValue(pvpOverrides, 'name', tech)
 
     if(override) {
         tech = override['#text']
@@ -218,6 +219,36 @@ for(let key in equipment) {
     }
 
     progress.update(index++)
+}
+
+// Overrides
+for(let keyCiv in overrides) {
+    const civ = overrides[keyCiv]
+    for(let keyTab in civ) {
+        const tab = civ[keyTab]
+        for(let keyAge in tab) {
+            const age = tab[keyAge]
+            for(let keyTech in age) {
+                const tech = age[keyTech]
+                const originalAge = data[keyCiv][keyTab][keyAge]
+                const originalData = helpers.findTech(originalAge, tech.tech)
+                if(!originalData) {
+                    originalAge.push(tech)
+                } else {
+                    for(let key in tech) {
+                        if(Object.entries(originalData[key]).length !== 0) {
+                            for(let keySub in tech[key]) {
+                                originalData[key][keySub] = tech[key][keySub]
+                            }
+                        } else {
+                            originalData[key] = tech[key]
+                        }
+                    }
+                }
+                progress.update(index++)
+            }
+        }
+    }
 }
 
 console.log('\nSaving...')

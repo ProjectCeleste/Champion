@@ -2,6 +2,8 @@
 
 A repository used to display AoEO's Champion Mode techs and unit stats, similar to how the in-game tech tree works, but for Champion Mode PvP.
 
+Age of Empires Online © Microsoft Corporation. This website was created under Microsoft's [Game Content Usage Rules](https://www.xbox.com/en-us/developers/rules) using assets from Age of Empires Online, and it is not endorsed by or affiliated with Microsoft.
+
 ## Project setup
 ```
 npm install
