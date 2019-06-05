@@ -88,7 +88,7 @@ for(let key in equipment) {
             const upgrades = []
             const stats    = {}
 
-            let unit, food, wood, gold, stone, time
+            let unit, food, wood, gold, stone, time, type
             let description = helpers.findByAttributeValue(language, '_locid', info.RolloverTextID)
 
             if(description) {
@@ -106,6 +106,8 @@ for(let key in equipment) {
             } else {
                 const effect = info.Effects.Effect
                 unit = helpers.findByAttributeValue(proto, 'name', Array.isArray(effect) ? effect[0].Target['#text'] : effect.Target['#text'])
+
+                type = helpers.findType(unit)
 
                 food  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Food')
                 wood  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Wood')
@@ -154,7 +156,7 @@ for(let key in equipment) {
             const entry = {
                 tech: tech,
                 title: helpers.findByAttributeValue(language, '_locid', description ? info.DisplayNameID : unit.DisplayNameID)['#text'],
-                // type: 'TODO',
+                type: type,
                 description: description ? description : helpers.findByAttributeValue(language, '_locid', unit.RolloverTextID)['#text'],
                 icon: 'Art/' + e.icon.replace(/\\/g, '/') + '_Normal_ua.png',
                 iconHover: 'Art/' + (description ? info.Icon.replace(/\\/g, '/') : unit.Icon.replace(/\\/g, '/')) + '.png',

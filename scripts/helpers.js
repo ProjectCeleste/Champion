@@ -50,6 +50,8 @@ module.exports = {
                 }
             }
         }
+        highlightedWords.push("Ship")
+        highlightedWords.push("Support")
         highlightedWords.sort()
 
         // Woad raiders conflict with raiders
@@ -135,6 +137,27 @@ module.exports = {
         } else if(name == 'FishGather') {
             stats[name] = action.Rate['#text']
         }
+    },
+    findType(unit) {
+        const typeMapping = {
+            AbstractInfantry: 'Infantry',
+            AbstractCavalry: 'Cavalry',
+            AbstractArcher: 'Ranged',
+            Building: 'Building',
+            Ship: 'Ship',
+            AbstractArtillery: 'Siege',
+            UnitTypeVillager1: 'Villager', // TODO check in-game type
+            UnitTypeMobileStorehouse1: 'Villager',
+            AbstractPriest: 'Support', // TODO check in-game type
+        }
+
+        for(let key in unit.UnitType) {
+            const type = typeMapping[unit.UnitType[key]]
+            if(type) {
+                return type
+            }
+        }
+        return null
     },
     // Save a JSON element to a file
     save(json, file) {
