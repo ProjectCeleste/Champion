@@ -21,7 +21,7 @@ The overrides file has the same structure as `data.json`:
 
 When overriding data, the `build_data.js` script checks for an existing tech by comparing the `tech` attribute between the overrides and the original data. This attribute is **required**.
 
-If the tech already exists, the attributes from the override replace the ones in the original. All unspecified attributes remain the same so you can skip everything you don't want to change.
+If the tech already exists, the attributes from the override replace the ones in the original. All unspecified attributes remain the same so you can skip everything you don't want to change. Arrays are fully overriden if specified.
 
 If the tech doesn't already exists, it's added as-is, so you should specify all attributes.
 
