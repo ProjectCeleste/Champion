@@ -146,8 +146,7 @@ module.exports = {
             Building: 'Building',
             Ship: 'Ship',
             AbstractArtillery: 'Siege',
-            UnitTypeVillager1: 'Villager', // TODO check in-game type
-            UnitTypeMobileStorehouse1: 'Villager',
+            AbstractVillager: 'Villager', // TODO check in-game type
             AbstractPriest: 'Support', // TODO check in-game type
         }
 
