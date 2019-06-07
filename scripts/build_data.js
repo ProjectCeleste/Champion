@@ -215,6 +215,7 @@ for(let key in equipment) {
             }
 
             data[civ.toLowerCase()][tab][e.agerequirement - 1].push(entry)
+
         }
     }
 
@@ -246,6 +247,28 @@ for(let keyCiv in overrides) {
                     }
                 }
                 progress.update(index++)
+            }
+        }
+    }
+}
+
+const ignoredReq = ['EgyptCapStartCiv', 'GreekCivOld', 'Advisor_Aapep_R']
+// Remove tech if override requirements are not met
+for(let keyCiv in data) {
+    const civ = data[keyCiv]
+    for(let keyTab in civ) {
+        const tab = civ[keyTab]
+        for(let keyAge in tab) {
+            const age = tab[keyAge]
+            for(let i = age.length - 1 ; i >= 0 ; i--) {
+                const tech = age[i]
+                const info = helpers.findByAttributeValue(techtree, 'name', tech.tech)
+                if(info.Prereqs && info.Prereqs.TechStatus) {
+                    const req = info.Prereqs.TechStatus['#text']
+                    if(ignoredReq.indexOf(req) == -1 && !helpers.findTechInTab(tab, req)) {
+                        age.splice(i, 1)
+                    }
+                }
             }
         }
     }

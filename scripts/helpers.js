@@ -180,6 +180,16 @@ module.exports = {
         }
         return count
     },
+    findTechInTab(tab, techName) {
+        for(let key in tab) {
+            const tech = this.findTech(tab[key], techName)
+            if(tech) {
+                return tech
+            }
+        }
+
+        return undefined
+    },
     findTech(arr, techName) {
         for(let key in arr) {
             const tech = arr[key]
