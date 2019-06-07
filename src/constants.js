@@ -78,7 +78,6 @@ module.exports = {
 		'DamageRanged': {text: 'Pierce DPS', icon: 'US_RangeDPS_ua.png'},
 		'MaxRange': {text: 'Maximum Range', icon: 'US_WeaponRange_ua.png'},
 		'DamageBonusAbstractArcher': {text: 'Ranged Bonus Damage', icon: 'US_BonusDamagevsRanged_ua.png'},
-		// 'DamageBonusGr_Cav_Sarissophoroi': {text: '?', icon: 'US_CavalryDPS_ua.png'},
 		'DamageCavalry': {text: 'Melee-Cavalry DPS', icon: 'US_CavalryDPS_ua.png'},
 		'DamageBonusBuilding': {text: 'Building Bonus Damage', icon: 'US_BonusDamagevsBuilding_ua.png'},
 		'DamageSiege': {text: 'Crush DPS', icon: 'US_CrushDPS_ua.png'},
@@ -96,7 +95,6 @@ module.exports = {
 		'GatherCon_Res_BerryBush_C': {text: 'Gathering Berries', icon: 'US_FoodGatherRate_ua.png'},
 		'GatherStone': {text: 'Gathering Stone', icon: 'US_StoneGatherRate_ua.png'},
 		'GatherAbstractFarm': {text: 'Gathering Farms', icon: 'US_FoodGatherRate_ua.png'},
-		// 'GatherEconomic': {text: '?', icon: 'US_GoldGatherRate_ua.png'},
 		'FishGather': {text: 'Gathering Fish', icon: 'US_FoodGatherRate_ua.png'},
 		'GatherTree': {text: 'Gathering Wood', icon: 'US_WoodGatherRate_ua.png'},
 		'GatherHuntable': {text: 'Gathering Huntable', icon: 'US_FoodGatherRate_ua.png'},
@@ -105,14 +103,9 @@ module.exports = {
 		'DamageBonusAbstractArtillery': {text: 'Siege Bonus Damage', icon: 'US_BonusDamagevsSiege_ua.png'},
 		'DamageBonusHuntable': {text: 'Huntable Bonus Damage', icon: 'US_BonusDamagevsHuntable_ua.png'},
 		'DamageBonusUnitTypeVillager1': {text: 'Villager Bonus Damage', icon: 'US_BonusDamagevsVillager_ua.png'},
-		// 'DamageBonusUnitTypeMobileStorehouse1': {text: '?', icon: 'US_BonusDamagevsVillager_ua.png'},
 		'DamageBonusAbstractPriest': {text: 'Support Unit Bonus Damage', icon: 'US_BonusDamagevsPriests_ua.png'},
 		'RateStandardConvertable': {text: 'Convertion Rate', icon: 'US_ConvertRate_ua.png'},
 		'MaxRangeConvertStandardConvertable': {text: 'Conversion Range', icon: 'US_WeaponRange_ua.png'},
-		'MaxRangeConvert': {text: 'Conversion Range', icon: 'US_WeaponRange_ua.png'},
-		// 'DamageBonusDeer': {text: '?', icon: 'US_BonusDamagevsHuntable_ua.png'},
-		// 'DamageBonusAntelope': {text: '?', icon: 'US_BonusDamagevsHuntable_ua.png'},
-		// 'DamageBonusDeerAlpine': {text: '?', icon: 'US_BonusDamagevsHuntable_ua.png'},
-		// 'DamageBonusCamel': {text: '?', icon: 'US_BonusDamagevsHuntable_ua.png'}
+		'MaxRangeConvert': {text: 'Conversion Range', icon: 'US_WeaponRange_ua.png'}
 	}
 }
