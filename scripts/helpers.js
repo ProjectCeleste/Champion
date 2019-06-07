@@ -87,6 +87,11 @@ module.exports = {
     // Parse the given ProtoAction object and puts the result in the
     // given stats object
     parseAction(action, stats) {
+        const ignoredEffects = [
+        'DamageBonusGr_Cav_Sarissophoroi', 'GatherEconomic', 'DamageBonusUnitTypeMobileStorehouse1',
+        'DamageBonusDeer', 'DamageBonusAntelope', 'DamageBonusDeerAlpine', 'DamageBonusCamel'
+        ]
+
         const name = action.Name
 
         if(action.DamageType) {
@@ -101,9 +106,11 @@ module.exports = {
             if(Array.isArray(action.DamageBonus)) {
                 for(let keyDmgBonus in action.DamageBonus) {
                     const bonus = action.DamageBonus[keyDmgBonus]
-                    stats['DamageBonus' + bonus.attr.type] = 'x' + bonus['#text']
+                    if(ignoredEffects.indexOf('DamageBonus' + bonus.attr.type) == -1) {
+                       stats['DamageBonus' + bonus.attr.type] = 'x' + bonus['#text']
+                    }
                 }
-            } else {
+            } else if(ignoredEffects.indexOf('DamageBonus' + action.DamageBonus.attr.type) == -1) {
                 stats['DamageBonus' + action.DamageBonus.attr.type] = 'x' + action.DamageBonus['#text']
             }
         }
@@ -129,9 +136,11 @@ module.exports = {
             if(Array.isArray(action.Rate)) {
                 for(let keyGather in action.Rate) {
                     const gather = action.Rate[keyGather]
-                    stats[name + gather.attr.type] = gather['#text']
+                    if(ignoredEffects.indexOf(name + gather.attr.type) == -1) {
+                        stats[name + gather.attr.type] = gather['#text']
+                    }
                 }
-            } else {
+            } else if(ignoredEffects.indexOf(name + action.Rate.attr.type) == -1) {
                 stats[name + action.Rate.attr.type] = action.Rate['#text']
             }
         } else if(name == 'FishGather') {
