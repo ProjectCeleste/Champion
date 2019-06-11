@@ -42,7 +42,10 @@
                 {"tech": "PVP_TechScoutHPRegen1", "position": {"row":7,"col":52,"age":1}}
             ],
             [],
-            [],
+            [
+                {"tech":"PVP_Ce_Ct_BldgGoldMine1", "position": {"row":1,"col":5,"age":3}},
+                {"tech":"PVP_CeltTechGoldmine1", "position": {"row":7,"col":5,"age":3}}
+            ],
             []
         ],
         "utility":  [ [], [], [], [] ]
