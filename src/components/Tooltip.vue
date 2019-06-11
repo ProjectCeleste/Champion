@@ -31,7 +31,7 @@
                 <div v-for="(value, key) in stats" v-bind:key="key" class="stat-row">
                     <span class="stat-title" v-html="$options.filters.highlight(C.unitStats[key].text) + ':'"></span>
                     <span class="stat-value">{{ value }}</span>
-                    <img :src="C.imagesHost + C.unitStatsIconsPrefix + C.unitStats[key].icon" class="stat-icon">
+                    <img :src="require(`../assets/img/Art/UserInterface/Icons/UnitStats/${C.unitStats[key].icon}`)" class="stat-icon">
                 </div>
             </div>
         </div>

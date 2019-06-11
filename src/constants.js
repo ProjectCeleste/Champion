@@ -59,7 +59,6 @@ module.exports = {
 			text: 'Utility'
 		}
 	},
-	unitStatsIconsPrefix: 'Art/UserInterface/Icons/UnitStats/',
 	unitStats: {
 		'MaxHitpoints': {text: 'Health', icon: 'US_MaxHealth_ua.png'},
 		'ArmorRanged': {text: 'Pierce Armor', icon: 'US_RangedArmor_ua.png'},
