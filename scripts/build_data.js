@@ -5,7 +5,7 @@ const constants   = require('../src/constants.js')
 const ProgressBar = require('./progress_bar.js')
 
 let progress = new ProgressBar()
-progress.init('Parsing game files', 10)
+progress.init('Parsing game files', 12)
 
 const equipmentXML = fs.readFileSync('./gamedata/equipment.xml').toString()
 progress.update(1)
@@ -17,6 +17,8 @@ const techtreeXML  = fs.readFileSync('./gamedata/techtreex.xml').toString()
 progress.update(4)
 const overridesXML = fs.readFileSync('./gamedata/techtreexStatlessOverrides.xml').toString()
 progress.update(5)
+const mapsXML = fs.readFileSync('./gamedata/Set_Multiplayer.set').toString()
+progress.update(6)
 
 const options = {
     attributeNamePrefix : "",
@@ -35,19 +37,25 @@ const options = {
 }
 
 const equipment = parser.parse(equipmentXML, options).equipmentdata.equipment
-progress.update(6)
-const proto     = parser.parse(protoXML, options).Proto.Unit
 progress.update(7)
-const language  = parser.parse(stringsXML, options).stringtable.language.string
+const proto     = parser.parse(protoXML, options).Proto.Unit
 progress.update(8)
-const techtree  = parser.parse(techtreeXML, options).TechTree.Tech
+const language  = parser.parse(stringsXML, options).stringtable.language.string
 progress.update(9)
-const pvpOverrides = parser.parse(overridesXML, options).TechTreeOverrides.Tech
+const techtree  = parser.parse(techtreeXML, options).TechTree.Tech
 progress.update(10)
+const pvpOverrides = parser.parse(overridesXML, options).TechTreeOverrides.Tech
+progress.update(11)
+const mapsSrc = parser.parse(mapsXML, options).randomMaps.map
+progress.update(12)
 
 progress = new ProgressBar()
 progress.init('Generating highlighted words', language.length + 1)
 const highlitWords = helpers.buildHighlitWords(language, progress)
+
+progress = new ProgressBar()
+progress.init('Importing maps', mapsSrc.length)
+const maps = helpers.buildMaps(mapsSrc, progress)
 
 const overrides = require('../gamedata/overrides.json')
 let index = 1
@@ -277,3 +285,4 @@ for(let keyCiv in data) {
 console.log('\nSaving...')
 helpers.save(highlitWords, './src/highlight.json')
 helpers.save(data, './src/data.json')
+helpers.save(maps, './src/maps.json')

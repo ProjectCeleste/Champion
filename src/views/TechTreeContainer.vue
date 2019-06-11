@@ -1,6 +1,6 @@
 <template>
     <div class="techtree-container">
-        <civdrawer/>
+        <navigation/>
         <keep-alive>
             <router-view/>
         </keep-alive>

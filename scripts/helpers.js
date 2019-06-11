@@ -200,6 +200,16 @@ module.exports = {
 
         return undefined
     },
+    buildMaps(mapsSrc, progress) {
+        const maps = []
+        let index = 0
+        for(let key in mapsSrc) {
+            const map = mapsSrc[key]
+            maps.push(map['#text'].substring(map['#text'].lastIndexOf('\\') + 1))
+            progress.update(++index)
+        }
+        return maps
+    },
     // Save a JSON element to a file
     save(json, file) {
         const fs = require('fs');

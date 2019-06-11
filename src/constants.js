@@ -1,5 +1,6 @@
 let data
 let highlight
+let maps
 
 try {
 	data = require('./data.json')
@@ -11,6 +12,12 @@ try {
 	highlight = require('./highlight.json')
 } catch(err) {
 	highlight = []
+}
+
+try {
+	maps = require('./maps.json')
+} catch(err) {
+	maps = []
 }
 
 module.exports = {
@@ -107,5 +114,6 @@ module.exports = {
 		'RateStandardConvertable': {text: 'Convertion Rate', icon: 'US_ConvertRate_ua.png'},
 		'MaxRangeConvertStandardConvertable': {text: 'Conversion Range', icon: 'US_WeaponRange_ua.png'},
 		'MaxRangeConvert': {text: 'Conversion Range', icon: 'US_WeaponRange_ua.png'}
-	}
+	},
+	maps: maps
 }

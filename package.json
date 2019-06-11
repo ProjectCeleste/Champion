@@ -4,8 +4,8 @@
   "private": true,
   "description": "AoEO's Champion Mode techs and unit stats, similar to how the in-game tech tree works, but for Champion Mode PvP.",
   "scripts": {
-    "serve": "vue-cli-service serve",
     "prebuild": "node ./scripts/build_data.js",
+    "serve": "npm run prebuild && vue-cli-service serve",
     "build": "vue-cli-service build",
     "lint": "vue-cli-service lint"
   },
