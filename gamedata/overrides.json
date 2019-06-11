@@ -20,7 +20,15 @@
         "utility":  [ [], [], [], [] ]
     },
     "babylon": {
-        "military": [ [], [], [], [] ],
+        "military": [
+            [],
+            [],
+            [
+                {"tech": "BabylonTechShieldBearer_Upgrade1", "position": {"row":2,"col":6,"age":3}},
+                {"tech": "PVP_Ba_Ct_UnitRoyalGuard1", "position": {"row":7,"col":6,"age":3}}
+            ],
+            []
+        ],
         "economy":  [ [], [], [], [] ],
         "utility":  [ [], [], [], [] ]
     },

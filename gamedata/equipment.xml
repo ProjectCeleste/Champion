@@ -1585,7 +1585,7 @@
 		<displaynameid>700183</displaynameid>
 		<uipanel>1</uipanel>
 		<uirow>2</uirow>
-		<uicol>7</uicol>
+		<uicol>6.5</uicol>
 		<agerequirement>1</agerequirement>
 		<grantedatlevel>false</grantedatlevel>
 		<grantinglevel>0</grantinglevel>

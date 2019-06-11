@@ -79,6 +79,163 @@ for(let key in constants.civs) {
     }
 }
 
+function parseTech(e, tech, data) {
+    // Info from techtreex.xml
+    const info = helpers.findByAttributeValue(techtree, 'name', tech)
+
+    if(info) {
+        const upgrades = []
+        const stats    = {}
+
+        let unit, food, wood, gold, stone, time, type
+        let description = helpers.findByAttributeValue(language, '_locid', info.RolloverTextID)
+
+        if(description) {
+            food  = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'Food')
+            wood  = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'Wood')
+            gold  = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'Gold')
+            stone = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'stone')
+            time  = info.ResearchPoints
+            const split = description['#text'].split('*')
+            description = split[0].replace(/&lt;color=0\.32 0\.65 1\.0&gt;(.*?)&lt;\/color&gt;/g, "$1")
+
+            for(let i = 1 ; i < split.length ; i++) {
+                upgrades.push(helpers.parseUpgrade(split[i]))
+            }
+        } else {
+            const effect = info.Effects.Effect
+            unit = helpers.findByAttributeValue(proto, 'name', Array.isArray(effect) ? effect[0].Target['#text'] : effect.Target['#text'])
+
+            if(Array.isArray(effect)) {
+                for(let keyEffect in effect) {
+                    const ef = effect[keyEffect]
+                    if(ef.attr.subtype == 'AllowedAge') {
+                        e.agerequirement += ef.attr.amount
+                    }
+                }
+            }
+
+            if(unit.Tech) {
+                if(Array.isArray(unit.Tech)) {
+                    // TODO second pass for unexisting techs
+                } else {
+                    // unit.Tech['#text']
+                }
+            }
+
+            type = helpers.findType(unit)
+
+            food  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Food')
+            wood  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Wood')
+            gold  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Gold')
+            stone = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'stone')
+            // If no description, then it's a unit or building
+
+            stats['MaxHitpoints'] = unit.MaxHitpoints
+
+            //Action effects and bonuses
+            if(Array.isArray(unit.ProtoAction)) {
+                for(let keyAction in unit.ProtoAction) {
+                    const action = unit.ProtoAction[keyAction]
+                    helpers.parseAction(action, stats)
+                }
+            } else if(unit.ProtoAction) {
+                helpers.parseAction(unit.ProtoAction, stats)
+            }
+
+            //Armor
+            if(Array.isArray(unit.Armor)) {
+                for(let keyArmor in unit.Armor) {
+                    const armor = unit.Armor[keyArmor]
+                    stats['Armor' + armor.attr.type] = armor.attr.value
+                }
+            } else if(unit.Armor) {
+                stats['Armor' + unit.Armor.attr.type] = unit.Armor.attr.value
+            }
+
+            if(unit.LOS) {
+                stats['LOS'] = unit.LOS
+            }
+
+            if(unit.MaxVelocity) {
+                stats['MaxVelocity'] = unit.MaxVelocity
+            }
+
+            if(unit.TrainPoints) {
+                stats.TrainPoints = unit.TrainPoints + 's'
+            } else if(unit.BuildPoints) {
+                stats.BuildPoints = unit.BuildPoints + 's'
+            }
+
+        }
+
+        const entry = {
+            tech: tech,
+            title: helpers.findByAttributeValue(language, '_locid', description ? info.DisplayNameID : unit.DisplayNameID)['#text'],
+            type: type,
+            description: description ? description : helpers.findByAttributeValue(language, '_locid', unit.RolloverTextID)['#text'],
+            icon: 'Art/' + e.icon.replace(/\\/g, '/') + '_Normal_ua.png',
+            iconHover: 'Art/' + (description ? info.Icon.replace(/\\/g, '/') : unit.Icon.replace(/\\/g, '/')) + '.png',
+            position: {
+                row: helpers.isFloat(e.uirow) ? helpers.convertFloat(e.uirow) : e.uirow,
+                col: helpers.isFloat(e.uicol) ? helpers.convertFloat(e.uicol) : e.uicol,
+                age: e.agerequirement
+            },
+            cost: {
+                food:  food  ? food['#text']  | 0 : 0,
+                wood:  wood  ? wood['#text']  | 0 : 0,
+                gold:  gold  ? gold['#text']  | 0 : 0,
+                stone: stone ? stone['#text'] | 0 : 0,
+                pop:   0,
+                time:  time | 0
+            }
+        }
+
+        if(upgrades.length) {
+            entry.upgrades = upgrades
+        }
+
+        if(Object.entries(stats).length !== 0) {
+            entry.stats = stats
+        }
+
+        let tab
+
+        switch(e.uipanel) {
+            case 1:
+                tab = 'military'
+                break
+            case 2:
+                tab = 'economy'
+                break
+            case 3:
+                tab = 'utility'
+                break
+        }
+
+        // Exceptions (different name)
+        let civ
+        switch(e.civ) {
+            case 'Egyptian':
+                civ = 'egypt'
+                break
+            case 'Celtic':
+                civ = 'celt'
+                break
+            case 'Persian':
+                civ = 'persia'
+                break
+            case 'Babylonian':
+                civ = 'babylon'
+                break
+            default: civ = e.civ
+        }
+
+        data[civ.toLowerCase()][tab][e.agerequirement - 1].push(entry)
+
+    }
+}
+
 for(let key in equipment) {
     const e = equipment[key]
     let civ = e.civ
@@ -90,141 +247,7 @@ for(let key in equipment) {
     }
 
     if(tech) {
-        // Info from techtreex.xml
-        const info = helpers.findByAttributeValue(techtree, 'name', tech)
-
-        if(info) {
-            const upgrades = []
-            const stats    = {}
-
-            let unit, food, wood, gold, stone, time, type
-            let description = helpers.findByAttributeValue(language, '_locid', info.RolloverTextID)
-
-            if(description) {
-                food  = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'Food')
-                wood  = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'Wood')
-                gold  = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'Gold')
-                stone = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'stone')
-                time  = info.ResearchPoints
-                const split = description['#text'].split('*')
-                description = split[0].replace(/&lt;color=0\.32 0\.65 1\.0&gt;(.*?)&lt;\/color&gt;/g, "$1")
-
-                for(let i = 1 ; i < split.length ; i++) {
-                    upgrades.push(helpers.parseUpgrade(split[i]))
-                }
-            } else {
-                const effect = info.Effects.Effect
-                unit = helpers.findByAttributeValue(proto, 'name', Array.isArray(effect) ? effect[0].Target['#text'] : effect.Target['#text'])
-
-                type = helpers.findType(unit)
-
-                food  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Food')
-                wood  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Wood')
-                gold  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Gold')
-                stone = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'stone')
-                // If no description, then it's a unit or building
-
-                stats['MaxHitpoints'] = unit.MaxHitpoints
-
-                //Action effects and bonuses
-                if(Array.isArray(unit.ProtoAction)) {
-                    for(let keyAction in unit.ProtoAction) {
-                        const action = unit.ProtoAction[keyAction]
-                        helpers.parseAction(action, stats)
-                    }
-                } else if(unit.ProtoAction) {
-                    helpers.parseAction(unit.ProtoAction, stats)
-                }
-
-                //Armor
-                if(Array.isArray(unit.Armor)) {
-                    for(let keyArmor in unit.Armor) {
-                        const armor = unit.Armor[keyArmor]
-                        stats['Armor' + armor.attr.type] = armor.attr.value
-                    }
-                } else if(unit.Armor) {
-                    stats['Armor' + unit.Armor.attr.type] = unit.Armor.attr.value
-                }
-
-                if(unit.LOS) {
-                    stats['LOS'] = unit.LOS
-                }
-
-                if(unit.MaxVelocity) {
-                    stats['MaxVelocity'] = unit.MaxVelocity
-                }
-
-                if(unit.TrainPoints) {
-                    stats.TrainPoints = unit.TrainPoints + 's'
-                } else if(unit.BuildPoints) {
-                    stats.BuildPoints = unit.BuildPoints + 's'
-                }
-
-            }
-
-            const entry = {
-                tech: tech,
-                title: helpers.findByAttributeValue(language, '_locid', description ? info.DisplayNameID : unit.DisplayNameID)['#text'],
-                type: type,
-                description: description ? description : helpers.findByAttributeValue(language, '_locid', unit.RolloverTextID)['#text'],
-                icon: 'Art/' + e.icon.replace(/\\/g, '/') + '_Normal_ua.png',
-                iconHover: 'Art/' + (description ? info.Icon.replace(/\\/g, '/') : unit.Icon.replace(/\\/g, '/')) + '.png',
-                position: {
-                    row: e.uirow,
-                    col: e.uicol,
-                    age: e.agerequirement
-                },
-                cost: {
-                    food:  food  ? food['#text']  | 0 : 0,
-                    wood:  wood  ? wood['#text']  | 0 : 0,
-                    gold:  gold  ? gold['#text']  | 0 : 0,
-                    stone: stone ? stone['#text'] | 0 : 0,
-                    pop:   0,
-                    time:  time | 0
-                }
-            }
-
-            if(upgrades.length) {
-                entry.upgrades = upgrades
-            }
-
-            if(Object.entries(stats).length !== 0) {
-                entry.stats = stats
-            }
-
-            let tab
-
-            switch(e.uipanel) {
-                case 1: 
-                    tab = 'military'
-                    break
-                case 2: 
-                    tab = 'economy'
-                    break
-                case 3: 
-                    tab = 'utility'
-                    break
-            }
-
-            // Exceptions (different name)
-            switch(civ) {
-                case 'Egyptian':
-                    civ = 'egypt'
-                    break
-                case 'Celtic':
-                    civ = 'celt'
-                    break
-                case 'Persian':
-                    civ = 'persia'
-                    break
-                case 'Babylonian':
-                    civ = 'babylon'
-                    break
-            }
-
-            data[civ.toLowerCase()][tab][e.agerequirement - 1].push(entry)
-
-        }
+        parseTech(e, tech, data)
     }
 
     progress.update(index++)

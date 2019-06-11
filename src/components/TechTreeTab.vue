@@ -74,6 +74,10 @@ $maxcol: 58;
     }
 }
 
+.tt-col-6-5 {
+    left: (6.5 / $maxcol) * 100%;
+}
+
 $maxrow: 7;
 @for $i from 1 through $maxrow {
     .tt-row-#{$i} {

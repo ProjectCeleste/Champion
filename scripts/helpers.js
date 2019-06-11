@@ -210,6 +210,12 @@ module.exports = {
         }
         return maps
     },
+    isFloat(n){
+        return Number(n) === n && n % 1 !== 0;
+    },
+    convertFloat(n) {
+        return n.toString().replace(/\./, '-')
+    },
     // Save a JSON element to a file
     save(json, file) {
         const fs = require('fs');
