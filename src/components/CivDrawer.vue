@@ -101,7 +101,7 @@
                 font-size: 20px;
                 text-shadow: 2px 0 2px #192b33;
                 font-family: 'Ashley Crawford MT';
-                padding: 8px;
+                padding: 3px 8px;
             }
 
             li:not(:last-child) {
@@ -113,8 +113,8 @@
             }
 
             .civ-drawer-list-img {
-                width: 40px;
-                height: 40px;
+                width: 50px;
+                height: 50px;
                 margin-right: 0.5rem;
                 vertical-align: middle;
             }
