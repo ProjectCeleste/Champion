@@ -80,8 +80,19 @@ for(let key in constants.civs) {
 }
 
 function parseTech(e, tech, data) {
+
+    if(tech == 'PersiaTechVillagerUnlock1') {
+        return;
+    }
+
     // Info from techtreex.xml
     const info = helpers.findByAttributeValue(techtree, 'name', tech)
+
+    let age = e.agerequirement
+
+    if(tech == 'PVP_EgpytTechPtolemysMight1' || tech == 'PersiaTechBarracksUnlock1') {
+        age++
+    }
 
     let tab
 
@@ -116,7 +127,7 @@ function parseTech(e, tech, data) {
     }
 
     // Ignore if already parsed
-    if(helpers.findByAttributeValue(data[civ.toLowerCase()][tab][e.agerequirement - 1], 'tech', tech)) {
+    if(helpers.findByAttributeValue(data[civ.toLowerCase()][tab][age - 1], 'tech', tech)) {
         return
     }
 
@@ -147,7 +158,7 @@ function parseTech(e, tech, data) {
                 for(let keyEffect in effect) {
                     const ef = effect[keyEffect]
                     if(ef.attr.subtype == 'AllowedAge') {
-                        e.agerequirement += ef.attr.amount
+                        age += ef.attr.amount
                     }
                 }
             }
@@ -228,7 +239,7 @@ function parseTech(e, tech, data) {
             position: {
                 row: helpers.isFloat(e.uirow) ? helpers.convertFloat(e.uirow) : e.uirow,
                 col: helpers.isFloat(e.uicol) ? helpers.convertFloat(e.uicol) : e.uicol,
-                age: e.agerequirement
+                age: age
             },
             cost: {
                 food:  food  ? food['#text']  | 0 : 0,
@@ -248,7 +259,7 @@ function parseTech(e, tech, data) {
             entry.stats = stats
         }
 
-        data[civ.toLowerCase()][tab][e.agerequirement - 1].push(entry)
+        data[civ.toLowerCase()][tab][age - 1].push(entry)
 
     }
 }
@@ -270,36 +281,6 @@ for(let key in equipment) {
     progress.update(index++)
 }
 
-// Overrides
-for(let keyCiv in overrides) {
-    const civ = overrides[keyCiv]
-    for(let keyTab in civ) {
-        const tab = civ[keyTab]
-        for(let keyAge in tab) {
-            const age = tab[keyAge]
-            for(let keyTech in age) {
-                const tech = age[keyTech]
-                const originalAge = data[keyCiv][keyTab][keyAge]
-                const originalData = helpers.findTech(originalAge, tech.tech)
-                if(!originalData) {
-                    originalAge.push(tech)
-                } else {
-                    for(let key in tech) {
-                        if(Object.entries(originalData[key]).length !== 0) {
-                            for(let keySub in tech[key]) {
-                                originalData[key][keySub] = tech[key][keySub]
-                            }
-                        } else {
-                            originalData[key] = tech[key]
-                        }
-                    }
-                }
-                progress.update(index++)
-            }
-        }
-    }
-}
-
 const ignoredReq = ['EgyptCapStartCiv', 'GreekCivOld', 'Advisor_Aapep_R']
 // Remove tech if override requirements are not met
 for(let keyCiv in data) {
@@ -317,6 +298,36 @@ for(let keyCiv in data) {
                         age.splice(i, 1)
                     }
                 }
+            }
+        }
+    }
+}
+
+// Overrides
+for(let keyCiv in overrides) {
+    const civ = overrides[keyCiv]
+    for(let keyTab in civ) {
+        const tab = civ[keyTab]
+        for(let keyAge in tab) {
+            const age = tab[keyAge]
+            for(let keyTech in age) {
+                const tech = age[keyTech]
+                const originalAge = data[keyCiv][keyTab][keyAge]
+                const originalData = helpers.findTech(originalAge, tech.tech)
+                if(!originalData) {
+                    originalAge.push(tech)
+                } else {
+                    for(let key in tech) {
+                        if(typeof tech[key] != 'string' && Object.entries(tech[key]).length !== 0) {
+                            for(let keySub in tech[key]) {
+                                originalData[key][keySub] = tech[key][keySub]
+                            }
+                        } else {
+                            originalData[key] = tech[key]
+                        }
+                    }
+                }
+                progress.update(index++)
             }
         }
     }

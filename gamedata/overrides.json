@@ -12,7 +12,15 @@
         "utility":  [ [], [], [], [] ]
     },
     "egypt": {
-        "military": [ [], [], [], [] ],
+        "military": [
+            [],
+            [],
+            [],
+            [
+                {"tech": "PVP_EgyptTechWarElephant_Upgrade1", "position": {"row":2,"col":35,"age":4}},
+                {"tech": "PVP_EgpytTechPtolemysMight1", "icon": "Art/Celeste/UserInterface/Icons/techs/EgyptCapTechPtolemysMasonry.png", "position": {"row":6,"col":35,"age":4}}
+            ]
+        ],
         "economy":  [
             [
                 {"tech": "PVP_TechScoutHPRegen1", "position": {"row":7,"col":52,"age":1}}
@@ -33,7 +41,18 @@
             [],
             []
         ],
-        "utility":  [ [], [], [], [] ]
+        "utility":  [
+            [],
+            [],
+            [
+                {"tech": "PVP_Pe_Ct_BldgWarAcademy1", "position": {"row":1, "col":25,"age":3}},
+                {"tech": "Pe_Ct_UnitMagus1", "position": {"row":6, "col":21,"age":3}},
+                {"tech": "PVP_PersiaTechSparabaraArmor1", "position": {"row":6, "col":29,"age":3}},
+                {"tech": "PersiaTechBarracksUnlock1", "position": {"row":4, "col":25,"age":3}},
+                {"tech": "PVP_PersiaTechVillagerUnlock1", "icon": "Art/UserInterface/Icons/techs/c04/c04_utility_techtree/c04_buildingtechpaidlabor_Normal_ua.png", "position": {"row":7, "col":25,"age":3}}
+            ],
+            []
+        ]
     },
     "celt": {
         "military": [ [], [], [], [] ],
