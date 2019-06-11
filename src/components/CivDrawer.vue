@@ -21,7 +21,7 @@
         },
         methods: {
             icon: function (civ) {
-                return this.$route.name.startsWith(civ) ? this.C.imagesHost + this.C.civIcons[civ] : require(`../assets/img/civ/${civ}-Unselected.png`)
+                return this.$route.name.startsWith(civ) ? require(`../assets/img/civ/${civ}.png`) : require(`../assets/img/civ/${civ}-Unselected.png`)
             }
         }
     }

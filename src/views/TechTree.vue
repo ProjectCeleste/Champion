@@ -5,7 +5,7 @@
             <techtreetabselector tab="economy"/>
             <techtreetabselector tab="utility"/>
         </div>
-        <img class="techtree-civ-icon" :src="C.imagesHost + C.civIcons[civ]">
+        <img class="techtree-civ-icon" :src="require(`../assets/img/civ/${civ}.png`)">
         <h1 class="techtree-header text-heading">Technology</h1>
         <div class="techtree-age-container">
             <techtreeage :age="1"/>
