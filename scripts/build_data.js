@@ -83,6 +83,43 @@ function parseTech(e, tech, data) {
     // Info from techtreex.xml
     const info = helpers.findByAttributeValue(techtree, 'name', tech)
 
+    let tab
+
+    switch(e.uipanel) {
+        case 1:
+            tab = 'military'
+            break
+        case 2:
+            tab = 'economy'
+            break
+        case 3:
+            tab = 'utility'
+            break
+    }
+
+    // Exceptions (different name)
+    let civ
+    switch(e.civ) {
+        case 'Egyptian':
+            civ = 'egypt'
+            break
+        case 'Celtic':
+            civ = 'celt'
+            break
+        case 'Persian':
+            civ = 'persia'
+            break
+        case 'Babylonian':
+            civ = 'babylon'
+            break
+        default: civ = e.civ
+    }
+
+    // Ignore if already parsed
+    if(helpers.findByAttributeValue(data[civ.toLowerCase()][tab][e.agerequirement - 1], 'tech', tech)) {
+        return
+    }
+
     if(info) {
         const upgrades = []
         const stats    = {}
@@ -117,9 +154,14 @@ function parseTech(e, tech, data) {
 
             if(unit.Tech) {
                 if(Array.isArray(unit.Tech)) {
-                    // TODO second pass for unexisting techs
-                } else {
-                    // unit.Tech['#text']
+                    for(let keyTech in unit.Tech) {
+                        const techName = unit.Tech[keyTech]['#text']
+                        if(techName && techName.startsWith('PVP_')) {
+                            parseTech(e, techName, data)
+                        }
+                    }
+                } else if(unit.Tech['#text'].startsWith('PVP_')) {
+                    parseTech(e, unit.Tech['#text'], data)
                 }
             }
 
@@ -171,7 +213,7 @@ function parseTech(e, tech, data) {
 
         const entry = {
             tech: tech,
-            title: helpers.findByAttributeValue(language, '_locid', description ? info.DisplayNameID : unit.DisplayNameID)['#text'],
+            title: helpers.findByAttributeValue(language, '_locid', description ? info.DisplayNameID : unit.DisplayNameID)['#text'].replace(/&apos;/g, '\''),
             type: type,
             description: description ? description : helpers.findByAttributeValue(language, '_locid', unit.RolloverTextID)['#text'],
             icon: 'Art/' + e.icon.replace(/\\/g, '/') + '_Normal_ua.png',
@@ -197,38 +239,6 @@ function parseTech(e, tech, data) {
 
         if(Object.entries(stats).length !== 0) {
             entry.stats = stats
-        }
-
-        let tab
-
-        switch(e.uipanel) {
-            case 1:
-                tab = 'military'
-                break
-            case 2:
-                tab = 'economy'
-                break
-            case 3:
-                tab = 'utility'
-                break
-        }
-
-        // Exceptions (different name)
-        let civ
-        switch(e.civ) {
-            case 'Egyptian':
-                civ = 'egypt'
-                break
-            case 'Celtic':
-                civ = 'celt'
-                break
-            case 'Persian':
-                civ = 'persia'
-                break
-            case 'Babylonian':
-                civ = 'babylon'
-                break
-            default: civ = e.civ
         }
 
         data[civ.toLowerCase()][tab][e.agerequirement - 1].push(entry)

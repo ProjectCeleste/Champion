@@ -1,22 +1,50 @@
 {
     "greek": {
         "military": [ [], [], [], [] ],
-        "economy":  [ [], [], [], [] ],
+        "economy":  [
+            [
+                {"tech": "PVP_TechScoutHPRegen1", "position": {"row":7,"col":52,"age":1}}
+            ],
+            [],
+            [],
+            []
+        ],
         "utility":  [ [], [], [], [] ]
     },
     "egypt": {
         "military": [ [], [], [], [] ],
-        "economy":  [ [], [], [], [] ],
+        "economy":  [
+            [
+                {"tech": "PVP_TechScoutHPRegen1", "position": {"row":7,"col":52,"age":1}}
+            ],
+            [],
+            [],
+            []
+        ],
         "utility":  [ [], [], [], [] ]
     },
     "persia": {
         "military": [ [], [], [], [] ],
-        "economy":  [ [], [], [], [] ],
+        "economy":  [
+            [
+                {"tech": "PVP_TechScoutHPRegen1", "position": {"row":7,"col":52,"age":1}}
+            ],
+            [],
+            [],
+            []
+        ],
         "utility":  [ [], [], [], [] ]
     },
     "celt": {
         "military": [ [], [], [], [] ],
-        "economy":  [ [], [], [], [] ],
+        "economy":  [
+            [
+                {"tech": "PVP_TechScoutHPRegen1", "position": {"row":7,"col":52,"age":1}}
+            ],
+            [],
+            [],
+            []
+        ],
         "utility":  [ [], [], [], [] ]
     },
     "babylon": {
@@ -29,12 +57,26 @@
             ],
             []
         ],
-        "economy":  [ [], [], [], [] ],
+        "economy":  [
+            [
+                {"tech": "PVP_TechScoutHPRegen1", "position": {"row":7,"col":3,"age":1}}
+            ],
+            [],
+            [],
+            []
+        ],
         "utility":  [ [], [], [], [] ]
     },
     "norse": {
         "military": [ [], [], [], [] ],
-        "economy":  [ [], [], [], [] ],
+        "economy":  [
+            [
+                {"tech": "PVP_TechScoutHPRegen1", "position": {"row":7,"col":52,"age":1}}
+            ],
+            [],
+            [],
+            []
+        ],
         "utility":  [ [], [], [], [] ]
     }
 }

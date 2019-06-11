@@ -3,7 +3,7 @@
         @mouseleave="onMouseLeave"
         @mousemove="onMouseMove">
 
-        <img :src="C.imagesHost + item.icon">
+        <img :src="C.imagesHost + item.icon" :class="{'small-bldg-img': item.tech.indexOf('BldgFarm') != -1 || item.tech.indexOf('GoldMine') != -1 }">
     </div>
 </template>
 <script>
@@ -22,3 +22,9 @@
         }
     }
 </script>
+<style scoped lang="scss">
+.small-bldg-img {
+    width: 100px;
+    height: 100px;
+}
+</style>
