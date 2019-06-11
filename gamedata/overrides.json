@@ -3,7 +3,7 @@
         "military": [ [], [], [], [] ],
         "economy":  [
             [
-                {"tech": "PVP_TechScoutHPRegen1", "position": {"row":7,"col":52,"age":1}}
+                {"tech": "PVP_TechScoutHPRegen1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechScoutHP.png", "position": {"row":7,"col":52,"age":1}}
             ],
             [],
             [],
@@ -23,7 +23,7 @@
         ],
         "economy":  [
             [
-                {"tech": "PVP_TechScoutHPRegen1", "position": {"row":7,"col":52,"age":1}}
+                {"tech": "PVP_TechScoutHPRegen1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechScoutHP.png", "position": {"row":7,"col":52,"age":1}}
             ],
             [],
             [],
@@ -35,7 +35,7 @@
         "military": [ [], [], [], [] ],
         "economy":  [
             [
-                {"tech": "PVP_TechScoutHPRegen1", "position": {"row":7,"col":52,"age":1}}
+                {"tech": "PVP_TechScoutHPRegen1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechScoutHP.png", "position": {"row":7,"col":52,"age":1}}
             ],
             [],
             [],
@@ -58,7 +58,7 @@
         "military": [ [], [], [], [] ],
         "economy":  [
             [
-                {"tech": "PVP_TechScoutHPRegen1", "position": {"row":7,"col":52,"age":1}}
+                {"tech": "PVP_TechScoutHPRegen1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechScoutHP.png", "position": {"row":7,"col":52,"age":1}}
             ],
             [],
             [
@@ -81,7 +81,7 @@
         ],
         "economy":  [
             [
-                {"tech": "PVP_TechScoutHPRegen1", "position": {"row":7,"col":3,"age":1}}
+                {"tech": "PVP_TechScoutHPRegen1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechScoutHP.png", "position": {"row":7,"col":3,"age":1}}
             ],
             [],
             [],
@@ -93,7 +93,7 @@
         "military": [ [], [], [], [] ],
         "economy":  [
             [
-                {"tech": "PVP_TechScoutHPRegen1", "position": {"row":7,"col":52,"age":1}}
+                {"tech": "PVP_TechScoutHPRegen1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechScoutHP.png", "position": {"row":7,"col":52,"age":1}}
             ],
             [],
             [],
