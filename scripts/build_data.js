@@ -209,6 +209,10 @@ function parseTech(e, tech, data) {
                 stats.BuildPoints = unit.BuildPoints + 's'
             }
 
+            if(type == 'Building') {
+                unit.Icon = unit.Icon.replace(/\\/g, '/').replace(/Buildings/g, 'buildings').replace(/\/[^\/]*$/, function(v) { return v.toLowerCase() })
+            }
+
         }
 
         const entry = {
@@ -217,7 +221,10 @@ function parseTech(e, tech, data) {
             type: type,
             description: description ? description : helpers.findByAttributeValue(language, '_locid', unit.RolloverTextID)['#text'],
             icon: 'Art/' + e.icon.replace(/\\/g, '/') + '_Normal_ua.png',
-            iconHover: 'Art/' + (description ? info.Icon.replace(/\\/g, '/') : unit.Icon.replace(/\\/g, '/')) + '.png',
+            iconHover: 'Art/' + (description ?
+                                    info.Icon.replace(/\\/g, '/').replace(/Techs/g, 'techs') :
+                                    unit.Icon.replace(/\\/g, '/')
+                                ) + '.png',
             position: {
                 row: helpers.isFloat(e.uirow) ? helpers.convertFloat(e.uirow) : e.uirow,
                 col: helpers.isFloat(e.uicol) ? helpers.convertFloat(e.uicol) : e.uicol,
