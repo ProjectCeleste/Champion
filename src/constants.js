@@ -21,7 +21,6 @@ try {
 }
 
 module.exports = {
-	imagesHost: 'https://images.projectceleste.com/',
 	data: data,
 	highlight: highlight,
 	civs: {

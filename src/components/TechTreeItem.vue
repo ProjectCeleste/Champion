@@ -3,7 +3,7 @@
         @mouseleave="onMouseLeave"
         @mousemove="onMouseMove">
 
-        <img :src="C.imagesHost + item.icon" :class="{'small-bldg-img': item.tech.indexOf('BldgFarm') != -1 || item.tech.indexOf('GoldMine') != -1 }">
+        <img :src="require(`../assets/img/Art/UserInterface/Icons/Techs/CivShared/C00_BuildingTechNetWeights_Normal_ua.png`)" :class="{'small-bldg-img': item.tech.indexOf('BldgFarm') != -1 || item.tech.indexOf('GoldMine') != -1 }">
     </div>
 </template>
 <script>

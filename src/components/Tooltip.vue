@@ -1,16 +1,16 @@
 <template>
     <div class="tooltip">
         <div class="tooltip-header">
-            <img :src="C.imagesHost + icon" class="tooltip-icon">
+            <img :src="require(`../assets/img/${icon}`)" class="tooltip-icon">
             <div class="tooltip-header-text no-wrap">
                 <span class="tooltip-title">{{ title }}</span>
                 <div class="tooltip-cost">
-                    <span class="tooltip-cost-item" v-if="cost.food"><img :src="C.imagesHost + 'Art/UserInterface/InGame/ResourceFood_ua.png'">{{ cost.food }}</span>
-                    <span class="tooltip-cost-item" v-if="cost.wood"><img :src="C.imagesHost + 'Art/UserInterface/InGame/ResourceWood_ua.png'">{{ cost.wood }}</span>
-                    <span class="tooltip-cost-item" v-if="cost.gold"><img :src="C.imagesHost + 'Art/UserInterface/InGame/ResourceGold_ua.png'">{{ cost.gold }}</span>
-                    <span class="tooltip-cost-item" v-if="cost.stone"><img :src="C.imagesHost + 'Art/UserInterface/InGame/ResourceStone_ua.png'">{{ cost.stone }}</span>
-                    <span class="tooltip-cost-item" v-if="cost.pop"><img :src="C.imagesHost + 'Art/UserInterface/InGame/ResourcePopulationHover_ua.png'">{{ cost.pop }}</span>
-                    <span class="tooltip-cost-item" v-if="cost.time"><img :src="C.imagesHost + 'Art/UserInterface/Icons/UnitStats/US_BuildTime_ua.png'">{{ cost.time }}</span>
+                    <span class="tooltip-cost-item" v-if="cost.food"><img :src="require('../assets/img/Art/UserInterface/InGame/ResourceFood_ua.png')">{{ cost.food }}</span>
+                    <span class="tooltip-cost-item" v-if="cost.wood"><img :src="require('../assets/img/Art/UserInterface/InGame/ResourceWood_ua.png')">{{ cost.wood }}</span>
+                    <span class="tooltip-cost-item" v-if="cost.gold"><img :src="require('../assets/img/Art/UserInterface/InGame/ResourceGold_ua.png')">{{ cost.gold }}</span>
+                    <span class="tooltip-cost-item" v-if="cost.stone"><img :src="require('../assets/img/Art/UserInterface/InGame/ResourceStone_ua.png')">{{ cost.stone }}</span>
+                    <span class="tooltip-cost-item" v-if="cost.pop"><img :src="require('../assets/img/Art/UserInterface/InGame/ResourcePopulationHover_ua.png')">{{ cost.pop }}</span>
+                    <span class="tooltip-cost-item" v-if="cost.time"><img :src="require('../assets/img/Art/UserInterface/Icons/UnitStats/US_BuildTime_ua.png')">{{ cost.time }}</span>
                 </div>
             </div>
         </div>

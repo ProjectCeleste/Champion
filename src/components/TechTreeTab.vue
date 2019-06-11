@@ -1,6 +1,6 @@
 <template>
     <div class="techtree-tab">
-        <img class="techtree-background" :src="C.imagesHost + C.backgrounds[tab].replace(/%CIV%/g, C.civs[civ])">
+        <img class="techtree-background" :src="require(`../assets/img/${C.backgrounds[tab].replace(/%CIV%/g, C.civs[civ])}`)">
         <div class="techtree-age-container">
             <div v-for="i in 4" :class="['techtree-elements-container', 'age-' + i]" :key="i">
                 <techtreeitem

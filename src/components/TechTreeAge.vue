@@ -1,7 +1,7 @@
 <template>
     <div class="techtree-age">
-        <img class="techtree-age-background" :src="C.imagesHost + 'Art/UserInterface/CapitalTech/AgeTabBackground_ua.png'">
-        <img class="techtree-age-icon" :src="C.imagesHost + 'Art/UserInterface/CapitalTech/AgeUpIcon' + age + 'Active_ua.png'">
+        <img class="techtree-age-background" :src="require('../assets/img/Art/UserInterface/CapitalTech/AgeTabBackground_ua.png')">
+        <img class="techtree-age-icon" :src="require(`../assets/img/Art/UserInterface/CapitalTech/AgeUpIcon${age}Active_ua.png`)">
     </div>
 </template>
 <script>

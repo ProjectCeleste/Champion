@@ -33,14 +33,10 @@
                 return this.$route.path.endsWith(this.tab)
             },
             tabBackground: function() {
-                let img = this.C.imagesHost
-
-                if (this.selected)     img += this.C.tabs[this.tab].selected
-                else if (this.clicked) img += this.C.tabs[this.tab].clicked
-                else if (this.hover)   img += this.C.tabs[this.tab].hover
-                else                   img += this.C.tabs[this.tab].unselected
-
-                return img
+                if (this.selected)     return require(`../assets/img/${this.C.tabs[this.tab].selected}`)
+                else if (this.clicked) return require(`../assets/img/${this.C.tabs[this.tab].clicked}`)
+                else if (this.hover)   return require(`../assets/img/${this.C.tabs[this.tab].hover}`)
+                else                   return require(`../assets/img/${this.C.tabs[this.tab].unselected}`)
             }
         }
     }
