@@ -4,7 +4,7 @@
             <h4 class="text-heading">Maps</h4>
             <ul class="maps-list">
                 <li v-for="map in C.maps" :key="map">
-                    <img :src="require(`../assets/img/maps/MapsList${map}.png`)" class="maps-list-img">
+                    <img :src="require(`../assets/img/maps/MapPics${map}.png`)" class="maps-list-img">
                 </li>
             </ul>
         </div>
@@ -34,25 +34,24 @@
         margin-bottom: 23px;
         list-style: none;
         text-align: left;
-        padding-top: 4px;
-        padding-left: 32px;
+        padding-left: 26px;
         padding-right: 32px;
 
-        li {
-            margin-bottom: 7px;
+        li:not(:first-child) {
+            margin-top: -2px;
         }
 
-        li:nth-child(1) {
-            margin-bottom: 6px;
+        li:nth-child(2), li:nth-child(6) {
+            margin-top: -4px;
         }
 
-        li:nth-child(7) {
-            margin-bottom: 9px;
+        li:nth-child(8) {
+            margin-top: 0px;
         }
 
         .maps-list-img {
-            width: 288px;
-            height: 63px;
+            width: 298px;
+            height: 72px;
         }
     }
 
