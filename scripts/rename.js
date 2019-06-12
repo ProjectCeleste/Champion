@@ -1,7 +1,7 @@
 const fs = require('fs')
 const path = require('path')
 
-function filewalker(dir, done) {
+function filewalker(dir, mode, done) {
     let results = []
 
     fs.readdir(dir, function(err, list) {
@@ -17,15 +17,18 @@ function filewalker(dir, done) {
             fs.stat(file, function(err, stat){
                 // If directory, execute a recursive call
                 if (stat && stat.isDirectory()) {
-                    // Add directory to array [comment if you need to remove the directories from the array]
-                    //results.push(file)
+                    if(mode == 'DIR_ONLY') {
+                        results.push(file)
+                    }
 
-                    filewalker(file, function(err, res){
+                    filewalker(file, mode, function(err, res){
                         results = results.concat(res)
                         if (!--pending) done(null, results)
                     })
                 } else {
-                    results.push(file)
+                    if(mode == 'FILES_ONLY' && dir != '../src/assets/img/Art/UserInterface/Icons/Techs') {
+                        results.push(file)
+                    }
 
                     if (!--pending) done(null, results)
                 }
@@ -35,19 +38,22 @@ function filewalker(dir, done) {
 }
 
 const dirs = ["../src/assets/img/Art/UserInterface/Icons/Techs", "../src/assets/img/Art/UserInterface/Icons/Buildings"]
+const modes = ['FILES_ONLY', 'DIR_ONLY']
 
-for(let keyDir in dirs) {
-    filewalker(dirs[keyDir], function(err, data){
-        if(err) {
-            throw err
-        }
-        
-        for(let key in data) {
-         const path = data[key].replace(/\\/g, '/')
-         const file = path.substring(path.lastIndexOf('/') + 1).toLowerCase().replace(/normal/g, 'Normal')
-         fs.rename(path, path.replace(/\/([^\/]*)$/, '/' + file), function(err) {
-             if ( err ) console.log('ERROR: ' + err)
-            })
-        }
-    })
+for(let keyMode in modes) {
+    for(let keyDir in dirs) {
+        filewalker(dirs[keyDir], modes[keyMode], function(err, data) {
+            if(err) {
+                throw err
+            }
+            
+            for(let key in data) {
+             const path = data[key].replace(/\\/g, '/')
+             const file = path.substring(path.lastIndexOf('/') + 1).toLowerCase().replace(/normal/g, 'Normal')
+             fs.rename(path, path.replace(/\/([^\/]*)$/, '/' + file), function(err) {
+                 if ( err ) console.log('ERROR: ' + err)
+                })
+            }
+        })
+    }
 }

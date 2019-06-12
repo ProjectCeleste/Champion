@@ -10,6 +10,12 @@ npm install
 npm run prebuild
 ```
 
+You will likely have path sensitiveness issues with images. Solve this by running:
+```
+cd scripts
+node rename.js
+```
+
 ### Compiles and hot-reloads for development
 ```
 npm run serve
