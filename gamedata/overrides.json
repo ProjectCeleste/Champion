@@ -59,10 +59,10 @@
             [],
             [
                 {"tech": "PVP_Pe_Ct_BldgWarAcademy1", "position": {"row":1, "col":25}},
-                {"tech": "Pe_Ct_UnitMagus1", "position": {"row":6, "col":21}},
-                {"tech": "PVP_PersiaTechSparabaraArmor1", "position": {"row":6, "col":29}},
-                {"tech": "PersiaTechBarracksUnlock1", "position": {"row":4, "col":25}},
-                {"tech": "PVP_PersiaTechVillagerUnlock1", "icon": "Art/UserInterface/Icons/techs/c04/c04_utility_techtree/c04_buildingtechpaidlabor_Normal_ua.png", "position": {"row":7, "col":25}}
+                {"tech": "Pe_Ct_UnitMagus1", "position": {"row":7, "col":21}},
+                {"tech": "PersiaTechBarracksUnlock1", "position": {"row":"5-5", "col":25}},
+                {"tech": "PVP_PersiaTechSparabaraArmor1", "position": {"row":7, "col":29}},
+                {"tech": "PersiaTechVillagerUnlock1", "position": {"row":"8-5", "col":25}}
             ],
             []
         ]

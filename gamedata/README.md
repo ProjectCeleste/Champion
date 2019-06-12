@@ -11,7 +11,7 @@ The overrides file has the same structure as `data.json`:
 
 ```json
 "greek": {
-    "military": [ [/* Age 1 */], [/* Age 2 */], [/* Age 3 */], [/* Age 4 */] ],
+    "military": [ ["Age 1"], ["Age 2"], ["Age 3"], ["Age 4"] ],
     "economy":  [ [], [], [], [] ],
     "utility":  [ [], [], [], [] ]
 }
@@ -37,8 +37,7 @@ If the tech doesn't already exists, it's added as-is, so you should specify all 
     "iconHover":"Art/UserInterface/Icons/Units/Hoplite64_ua.png",
     "position":{
         "row":4,
-        "col":2,
-        "age":3
+        "col":2
     },
     "cost":{
         "food":40,
@@ -72,8 +71,7 @@ If the tech doesn't already exists, it's added as-is, so you should specify all 
     "iconHover":"Art/UserInterface/Icons/Techs/TechInfAttack3_ua.png",
     "position":{
         "row":4,
-        "col":6,
-        "age":4
+        "col":6
     },
     "cost":{
         "food":0,
@@ -95,3 +93,16 @@ If the tech doesn't already exists, it's added as-is, so you should specify all 
     ]
 }
 ```
+
+### Age overrides
+
+If a tech needs to be moved to another age, you'll have to use `ageOverrides.json`.
+
+In the example below, "Rigorous Training" is moved to age 3:
+```json
+{
+    "PersiaTechBarracksUnlock1": 3
+}
+```
+
+If you want to also override any attribute such as the position, proceed the same way as usual with `overrides.json` like the moved tech was in the desired age. Taking the example above, to override the position of "Rigorous Training", we would have to set it in the third array of the "Utility" tab.

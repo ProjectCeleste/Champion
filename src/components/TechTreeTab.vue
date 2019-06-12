@@ -84,4 +84,12 @@ $maxrow: 7;
         top: (($i - 1) / $maxrow) * 100%;
     }
 }
+
+.tt-row-5-5 {
+    top: ((5.5 - 1) / $maxrow) * 100%;
+}
+
+.tt-row-8-5 {
+    top: ((8.5 - 1) / $maxrow) * 100%;
+}
 </style>

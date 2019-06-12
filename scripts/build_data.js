@@ -58,6 +58,7 @@ progress.init('Importing maps', mapsSrc.length)
 const maps = helpers.buildMaps(mapsSrc, progress)
 
 const overrides = require('../gamedata/overrides.json')
+const ageOverrides = require('../gamedata/ageOverrides.json')
 let index = 1
 progress = new ProgressBar()
 progress.init('Importing tech', equipment.length + helpers.getOverridesLength(overrides))
@@ -87,10 +88,6 @@ function parseTech(e, tech, data) {
         tech = override['#text']
     }
 
-    if(tech == 'PersiaTechVillagerUnlock1') { // TODO ?
-        return;
-    }
-
     // Info from techtreex.xml
     const info = helpers.findByAttributeValue(techtree, 'name', tech)
 
@@ -98,6 +95,10 @@ function parseTech(e, tech, data) {
 
     if(info.Prereqs && info.Prereqs.SpecificAge && info.Icon != 'UserInterface\\Icons\\Techs\\GreekTrireme64_ua') {
         age = parseInt(info.Prereqs.SpecificAge.match(/\d$/)[0]) + 1
+    }
+
+    if(ageOverrides[tech]) {
+        age = ageOverrides[tech]
     }
 
     let tab
