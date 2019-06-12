@@ -90,8 +90,8 @@ function parseTech(e, tech, data) {
 
     let age = e.agerequirement
 
-    if(tech == 'PVP_EgpytTechPtolemysMight1' || tech == 'PersiaTechBarracksUnlock1') {
-        age++
+    if(info.Prereqs && info.Prereqs.SpecificAge && info.Icon != 'UserInterface\\Icons\\Techs\\GreekTrireme64_ua') {
+        age = parseInt(info.Prereqs.SpecificAge.match(/\d$/)[0]) + 1
     }
 
     let tab
@@ -126,11 +126,6 @@ function parseTech(e, tech, data) {
         default: civ = e.civ
     }
 
-    // Ignore if already parsed
-    if(helpers.findByAttributeValue(data[civ.toLowerCase()][tab][age - 1], 'tech', tech)) {
-        return
-    }
-
     if(info) {
         const upgrades = []
         const stats    = {}
@@ -159,20 +154,9 @@ function parseTech(e, tech, data) {
                     const ef = effect[keyEffect]
                     if(ef.attr.subtype == 'AllowedAge') {
                         age += ef.attr.amount
+                    } else if(ef.attr.type == 'TechStatus' && ef.attr.status == 'obtainable' && ef['#text'].startsWith('PVP_')) {
+                        parseTech(e, ef['#text'], data)
                     }
-                }
-            }
-
-            if(unit.Tech) {
-                if(Array.isArray(unit.Tech)) {
-                    for(let keyTech in unit.Tech) {
-                        const techName = unit.Tech[keyTech]['#text']
-                        if(techName && techName.startsWith('PVP_')) {
-                            parseTech(e, techName, data)
-                        }
-                    }
-                } else if(unit.Tech['#text'].startsWith('PVP_')) {
-                    parseTech(e, unit.Tech['#text'], data)
                 }
             }
 
@@ -238,8 +222,7 @@ function parseTech(e, tech, data) {
                                 ) + '.png',
             position: {
                 row: helpers.isFloat(e.uirow) ? helpers.convertFloat(e.uirow) : e.uirow,
-                col: helpers.isFloat(e.uicol) ? helpers.convertFloat(e.uicol) : e.uicol,
-                age: age
+                col: helpers.isFloat(e.uicol) ? helpers.convertFloat(e.uicol) : e.uicol
             },
             cost: {
                 food:  food  ? food['#text']  | 0 : 0,
@@ -260,7 +243,6 @@ function parseTech(e, tech, data) {
         }
 
         data[civ.toLowerCase()][tab][age - 1].push(entry)
-
     }
 }
 
