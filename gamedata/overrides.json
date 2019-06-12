@@ -9,7 +9,8 @@
             ],
             [],
             [
-                {"tech": "PVP_TechUtilityBoat_Upgrade1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechTradingContracts.png"}
+                {"tech": "PVP_TechUtilityBoat_Upgrade1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechTradingContracts.png", "position": {"row":6,"col":20}},
+                {"tech": "PVP_TechFishingBoat3", "position": {"row":2,"col":20}}
             ]
         ],
         "utility":  [ [], [], [], [] ]
