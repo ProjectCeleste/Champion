@@ -5,7 +5,7 @@
             <mapslist v-if="openMaps"/>
         </keep-alive>
         <div title="Civilizations" class="nav-button civ-drawer-button" @click="openCivs = !openCivs" @click.stop="openMaps = openPatchnotes = false"></div>
-        <div title="Map Rotation" class="nav-button maps-button" @click="openMaps = !openMaps" @click.stop="openCivs = openPatchnotes = false"></div>
+        <div title="Current Ranked Maps" class="nav-button maps-button" @click="openMaps = !openMaps" @click.stop="openCivs = openPatchnotes = false"></div>
         <div title="Patch Notes" class="nav-button patchnotes-button" @click="openPatchnotes = !openPatchnotes" @click.stop="openCivs = openMaps = false"></div>
     </div>
 </template>

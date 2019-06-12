@@ -7,7 +7,7 @@
                     <img :src="icon(civ)" class="civ-drawer-list-img">
                     {{ civ | capitalize }}
                 </li>
-                <li title="The Romans are not out yet!">
+                <li title="Coming soon!">
                     <img :src="icon('romans')" class="civ-drawer-list-img">
                     Romans
                 </li>
