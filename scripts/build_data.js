@@ -81,7 +81,13 @@ for(let key in constants.civs) {
 
 function parseTech(e, tech, data) {
 
-    if(tech == 'PersiaTechVillagerUnlock1') {
+    const override = helpers.findByAttributeValue(pvpOverrides, 'name', tech)
+
+    if(override) {
+        tech = override['#text']
+    }
+
+    if(tech == 'PersiaTechVillagerUnlock1') { // TODO ?
         return;
     }
 
@@ -126,12 +132,28 @@ function parseTech(e, tech, data) {
         default: civ = e.civ
     }
 
+    if(helpers.findTech(data[civ.toLowerCase()][tab][age - 1], tech)) {
+        return
+    }
+
     if(info) {
         const upgrades = []
         const stats    = {}
 
         let unit, food, wood, gold, stone, time, type
         let description = helpers.findByAttributeValue(language, '_locid', info.RolloverTextID)
+
+        const effect = info.Effects ? info.Effects.Effect : undefined
+        if(Array.isArray(effect)) {
+            for(let keyEffect in effect) {
+                const ef = effect[keyEffect]
+                if(ef.attr.subtype == 'AllowedAge') {
+                    age += ef.attr.amount
+                } else if(ef.attr.type == 'TechStatus' && ef.attr.status == 'obtainable' && ef['#text'].startsWith('PVP_')) {
+                    parseTech(e, ef['#text'], data)
+                }
+            }
+        }
 
         if(description) {
             food  = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'Food')
@@ -146,20 +168,7 @@ function parseTech(e, tech, data) {
                 upgrades.push(helpers.parseUpgrade(split[i]))
             }
         } else {
-            const effect = info.Effects.Effect
             unit = helpers.findByAttributeValue(proto, 'name', Array.isArray(effect) ? effect[0].Target['#text'] : effect.Target['#text'])
-
-            if(Array.isArray(effect)) {
-                for(let keyEffect in effect) {
-                    const ef = effect[keyEffect]
-                    if(ef.attr.subtype == 'AllowedAge') {
-                        age += ef.attr.amount
-                    } else if(ef.attr.type == 'TechStatus' && ef.attr.status == 'obtainable' && ef['#text'].startsWith('PVP_')) {
-                        parseTech(e, ef['#text'], data)
-                    }
-                }
-            }
-
             type = helpers.findType(unit)
 
             food  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Food')
@@ -214,7 +223,7 @@ function parseTech(e, tech, data) {
             tech: tech,
             title: helpers.findByAttributeValue(language, '_locid', description ? info.DisplayNameID : unit.DisplayNameID)['#text'].replace(/&apos;/g, '\''),
             type: type,
-            description: description ? description : helpers.findByAttributeValue(language, '_locid', unit.RolloverTextID)['#text'],
+            description: description ? helpers.parseDescription(description) : helpers.findByAttributeValue(language, '_locid', unit.RolloverTextID)['#text'],
             icon: 'Art/' + e.icon.replace(/\\/g, '/') + '_Normal_ua.png',
             iconHover: 'Art/' + (description ?
                                     info.Icon.replace(/\\/g, '/').replace(/Techs/g, 'techs') :
@@ -250,11 +259,6 @@ for(let key in equipment) {
     const e = equipment[key]
     let civ = e.civ
     let tech = Array.isArray(e.ranks.rank) ? helpers.findByAttribute(e.ranks.rank, 'tech') : e.ranks.rank.attr.tech
-    const override = helpers.findByAttributeValue(pvpOverrides, 'name', tech)
-
-    if(override) {
-        tech = override['#text']
-    }
 
     if(tech) {
         parseTech(e, tech, data)
@@ -297,6 +301,8 @@ for(let keyCiv in overrides) {
                 const originalAge = data[keyCiv][keyTab][keyAge]
                 const originalData = helpers.findTech(originalAge, tech.tech)
                 if(!originalData) {
+                    // PersiaTechBarracksUnlock1
+                    // PVP_PersiaTechVillagerUnlock
                     originalAge.push(tech)
                 } else {
                     for(let key in tech) {

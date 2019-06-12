@@ -84,6 +84,10 @@ module.exports = {
 
         return string
     },
+    parseDescription(string) {
+        return string.replace(/&lt;color=1\.0 0\.0 0\.0&gt;(.*?)&lt;\/color&gt;/g, '<span class="text-negative">$1</span>')
+                     .replace(/&lt;color=0\.0 1\.0 0\.0&gt;(.*?)&lt;\/color&gt;/g, '<span class="text-positive">$1</span>')
+    },
     // Parse the given ProtoAction object and puts the result in the
     // given stats object
     parseAction(action, stats) {
