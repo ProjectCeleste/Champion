@@ -124,7 +124,7 @@
             ],
             [],
             [
-                {"tech": "PVP_TechUtilityBoat_Upgrade1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechTradingContracts.png"}
+                {"tech": "PVP_TechUtilityBoat_Upgrade1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechTradingContracts.png", "position": {"row":4,"col":31}}
             ]
         ],
         "utility":  [ [], [], [], [] ]
@@ -139,7 +139,7 @@
             ],
             [],
             [
-                {"tech": "PVP_TechUtilityBoat_Upgrade1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechTradingContracts.png"}
+                {"tech": "PVP_TechUtilityBoat_Upgrade1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechTradingContracts.png", "position": {"row":4,"col":24}}
             ]
         ],
         "utility":  [ [], [], [], [] ]
