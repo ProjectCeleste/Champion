@@ -14,6 +14,7 @@
                 @mousemove="onMouseMove"
                 ref="tooltip"/>
         </keep-alive>
+        <!-- TODO LEGAL NOTICE -->
     </div>
 </template>
 <script>

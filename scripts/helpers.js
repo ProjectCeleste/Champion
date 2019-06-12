@@ -211,8 +211,7 @@ module.exports = {
             Building: 'Building',
             Ship: 'Ship',
             AbstractArtillery: 'Siege',
-            AbstractVillager: 'Villager', // TODO check in-game type
-            AbstractPriest: 'Support', // TODO check in-game type
+            AbstractPriest: 'Priest'
         }
 
         for(let key in unit.UnitType) {
