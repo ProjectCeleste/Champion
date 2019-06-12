@@ -33,7 +33,8 @@
             ],
             [],
             [
-                {"tech": "PVP_TechUtilityBoat_Upgrade1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechTradingContracts.png"}
+                {"tech": "PVP_TechUtilityBoat_Upgrade1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechTradingContracts.png", "position": {"row":6,"col":20}},
+                {"tech": "PVP_TechFishingBoat3", "position": {"row":2,"col":20}}
             ]
         ],
         "utility":  [ [], [], [], [] ]
@@ -46,9 +47,11 @@
                 {"tech": "TechTownWatch1", "position": {"row":2,"col":54}},
                 {"tech": "PVP_TechScoutHPRegen1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechScoutHP.png", "position": {"row":6,"col":54}}
             ],
-            [],
             [
-                {"tech": "PVP_TechUtilityBoat_Upgrade1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechTradingContracts.png"}
+                {"tech": "PVP_PersiaTechFishingBoat2", "icon": "Art/UserInterface/Icons/techs/civshared/c00_buildingtechnetweights_Normal_ua.png", "position": {"row":4,"col":20}}
+            ],
+            [
+                {"tech": "PVP_TechUtilityBoat_Upgrade1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechTradingContracts.png", "position": {"row":4,"col":20}}
             ]
         ],
         "utility":  [
