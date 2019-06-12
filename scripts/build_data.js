@@ -268,7 +268,7 @@ for(let key in equipment) {
     progress.update(index++)
 }
 
-const ignoredReq = ['EgyptCapStartCiv', 'GreekCivOld', 'Advisor_Aapep_R']
+const ignoredReq = ['EgyptCapStartCiv', 'GreekCivOld', 'Advisor_Aapep_R', 'Age1', 'PVP_NorseCapAge2']
 // Remove tech if override requirements are not met
 for(let keyCiv in data) {
     const civ = data[keyCiv]

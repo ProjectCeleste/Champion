@@ -22,8 +22,8 @@
                         'text-positive': upgrade.positive === true,
                         'text-negative': upgrade.positive === false,
                         'text-neutral': upgrade.positive === null
-                    }">
-                    {{ upgrade.text }}
+                    }"
+                    v-html="$options.filters.highlight(upgrade.text)">
                 </li>
             </ul>
             <div class="stats-list" v-if="stats">

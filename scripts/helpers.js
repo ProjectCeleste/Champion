@@ -67,9 +67,11 @@ module.exports = {
         return highlightedWords
     },
     parseUpgrade(string) {
+        string = string.replace(/&lt;color=0\.32 0\.65 1\.0&gt;(.*?)&lt;\/color&gt;/g, "$1")
         const positive = string.match(/&lt;color=0\.0 1\.0 0\.0&gt;(.*?)&lt;\/color&gt;/)
         if(positive) {
-            return {text: positive[1], positive: true}
+            string = string.replace(positive[0], '')
+            return {text: positive[1] + string, positive: true}
         }
 
         const negative = string.match(/&lt;color=1\.0 0\.0 0\.0&gt;(.*?)&lt;\/color&gt;/)

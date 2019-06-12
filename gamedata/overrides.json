@@ -142,6 +142,18 @@
                 {"tech": "PVP_TechUtilityBoat_Upgrade1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechTradingContracts.png", "position": {"row":4,"col":24}}
             ]
         ],
-        "utility":  [ [], [], [], [] ]
+        "utility":  [
+            [],
+            [
+                {"tech": "PVP_No_Ct_BldgGuardTower1", "position": {"row":2,"col":45}},
+                {"tech": "PVP_NorseTechTowerFreyja1", "icon": "Art/Celeste/UserInterface/Icons/techs/NorseCapTechFreyjasBlessing.png", "position": {"row":7,"col":45}}
+            ],
+            [
+                {"tech": "PVP_NorseTechHammerOfThor1", "icon": "Art/Celeste/UserInterface/Icons/techs/NorseCapTechHammerOfThor.png", "position": {"row":7,"col":8}},
+                {"tech": "TechMeleeArmor2", "position": {"row":3,"col":10}},
+                {"tech": "TechMeleeAttack2", "position": {"row":3,"col":6}}
+            ],
+            []
+        ]
     }
 }
