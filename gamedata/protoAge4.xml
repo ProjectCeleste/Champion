@@ -83886,8 +83886,8 @@
 		<PopulationCount>1</PopulationCount>
 		<Trait3>ArmorCloth</Trait3>
 		<Trait4>GearVill</Trait4>
-		<ObstructionRadiusX>0.9900</ObstructionRadiusX>
-		<ObstructionRadiusZ>0.9900</ObstructionRadiusZ>
+		<ObstructionRadiusX>0.3300</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.3300</ObstructionRadiusZ>
 		<FormationCategory>Protected</FormationCategory>
 		<MaxVelocity>6.0000</MaxVelocity>
 		<MaxRunVelocity>9.0000</MaxRunVelocity>
@@ -83916,7 +83916,7 @@
 		<CarryCapacity resourcetype ='stone'>1.0000</CarryCapacity>
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
-		<VisualScale>0.7000</VisualScale>
+		<VisualScale>0.7500</VisualScale>
 		<!--edit org 1.0000-->
 		<InputContext>GarrisonAccel</InputContext>
 		<SoundFile>Ba_Civ_OxCart</SoundFile>

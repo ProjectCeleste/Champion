@@ -10,7 +10,6 @@
                     <span class="tooltip-cost-item" v-if="cost.gold"><img :src="require('../assets/img/Art/UserInterface/InGame/ResourceGold_ua.png')">{{ cost.gold }}</span>
                     <span class="tooltip-cost-item" v-if="cost.stone"><img :src="require('../assets/img/Art/UserInterface/InGame/ResourceStone_ua.png')">{{ cost.stone }}</span>
                     <span class="tooltip-cost-item" v-if="cost.pop"><img :src="require('../assets/img/Art/UserInterface/InGame/ResourcePopulationHover_ua.png')">{{ cost.pop }}</span>
-                    <span class="tooltip-cost-item" v-if="cost.time"><img :src="require('../assets/img/Art/UserInterface/Icons/UnitStats/US_BuildTime_ua.png')">{{ cost.time }}</span>
                 </div>
             </div>
         </div>
@@ -28,11 +27,18 @@
             </ul>
             <div class="stats-list" v-if="stats">
                 <div class="stat-row"><span class="stat-title" v-if="type">Type: </span><span class="stat-value" v-if="type" v-html="$options.filters.highlight(type)"></span></div>
-                <div v-for="(value, key) in stats" v-bind:key="key" class="stat-row">
+                <div v-for="key in orderedStatsKeys" v-bind:key="key" class="stat-row">
                     <span class="stat-title" v-html="$options.filters.highlight(C.unitStats[key].text) + ':'"></span>
-                    <span class="stat-value">{{ value }}</span>
+                    <span class="stat-value">{{ stats[key] }}</span>
                     <img :src="require(`../assets/img/Art/UserInterface/Icons/UnitStats/${C.unitStats[key].icon}`)" class="stat-icon">
                 </div>
+            </div>
+        </div>
+        <div v-if="cost.time" class="stats-list research-time">
+            <div class="stat-row">
+                <span class="stat-title">Research Time:</span>
+                <span class="stat-value">{{ cost.time }}</span>
+                <img :src="require('../assets/img/Art/UserInterface/Icons/UnitStats/US_BuildTime_ua.png')" class="stat-icon">
             </div>
         </div>
     </div>
@@ -72,6 +78,13 @@
             //     Damage: 10.5,
             //     TrainTime: '12s',
             // },
+        },
+        computed: {
+            orderedStatsKeys: function() {
+                return Object.keys(this.stats).sort((a,b) => {
+                    return this.C.statsOrder[a] - this.C.statsOrder[b]
+                })
+            }
         }
     }
 </script>
@@ -203,5 +216,9 @@
         }
     }
 
+    .research-time {
+        margin-top: 10px;
+    }
 }
+
 </style>

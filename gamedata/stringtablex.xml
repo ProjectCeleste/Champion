@@ -7300,7 +7300,8 @@
 		<string _locid="57480" symbol="cStringCantCloseTab">You cannot remove this tab.</string>
 		<string _locid="57481" symbol="cStringCantMakeTab">You cannot create another tab.</string>
 		<string _locid="57482" symbol="cStringMailErrorItemNotSendable">This item cannot be sent in the mail.</string>
-		<string _locid="57483">Good ol&apos; Peepaw needs fresh Maple Sap to make his yummy maple syrup. No one tells him he&apos;s the only one who likes it. Used to craft items and construct city buildings.</string>
+		<string _locid="57483">Good ol&apos; Peepaw needs fresh Maple Sap to make his yummy maple syrup. No one tells him he&apos;s the only one who likes it.</string>
+		<!-- ORG <string _locid="57483">Good ol&apos; Peepaw needs fresh Maple Sap to make his yummy maple syrup. No one tells him he&apos;s the only one who likes it. Used to craft items and construct city buildings.</string> -->
 		<string _locid="57484">Only good ol&apos; Peepaw can gather Maple Sap from these trees for his syrup</string>
 		<string _locid="57485">Only good ol&apos; Peepaw can gather Maple Sap from these trees for his syrup</string>
 		<string _locid="57486">Mystic temple</string>
@@ -10940,7 +10941,7 @@
 		<string _locid="61934">16-slot Capital City warehouse</string>
 		<string _locid="61935">Perstockolis</string>
 		<string _locid="61936">Pe_Cap_Warehouse03CivReward__</string>
-		<string _locid="61937" symbol="cStringChatUIAllowedCharacters">abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789</string>
+		<string _locid="61937" symbol="cStringChatUIAllowedCharacters">abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_</string>
 		<string _locid="61938" symbol="cStringBuildLimit">Build Limit</string>
 		<string _locid="61939" symbol="cStringQuestRewardFactionPoints5Desc">Earn Crete Points to buy powerful items in Crete.</string>
 		<string _locid="61940" symbol="cStringTransferWarningDelete">&lt;color=1.0,0.0,0.0&gt;WARNING!&lt;/color&gt;\n \nThis transfer will permanently delete all in-game mail for this empire and all cities currently on the destination realm.\n \nDo you want to start the transfer?</string>
@@ -11976,7 +11977,8 @@
 		<string _locid="63747" symbol="cStringTechTreePointCost">Point Cost:</string>
 		<string _locid="63748" symbol="cStringTechTreeUpgrade">Upgrade: </string>
 		<string _locid="63765" symbol="cStringPartyMatchingPlayerLimit">You need to be in a Party with %d players before you can start matchmaking.</string>
-		<string _locid="63766">2v2 (Party or Random)</string>
+		<string _locid="63766">2v2 (Random Teams)</string>
+		<!-- <string _locid="63766">2v2 (Party or Random)</string> ORG -->
 		<string _locid="63767" symbol="cStringNonPartyLeaderMatchingNoStart">Only the party leader can start matchmaking.</string>
 		<string _locid="63768">Click &quot;Begin Quest&quot; to start your journey into world domination.</string>
 		<string _locid="63769">Talk to the Quest Giver to receive your first quest and start your journey into world domination.</string>
@@ -16761,6 +16763,8 @@
 		<string _locid="110092">Trading Contracts</string>
 		<string _locid="110093">Improves &lt;color=0.32 0.65 1.0&gt;Scout&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+2 Health Regen. Per Second&lt;/color&gt;</string>
 		<string _locid="110094">Healing Ointment</string>
+		<string _locid="110095">Improves &lt;color=0.32 0.65 1.0&gt;Sparabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Snare&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Pierce Armor&lt;/color&gt;</string>
+		<string _locid="110096">Improves &lt;color=0.32 0.65 1.0&gt;Caravan&lt;/color&gt; trading.*&lt;color=0.0 1.0 0.0&gt;+10% Gold Trade&lt;/color&gt;</string>
 		<!-- ====================================================-->
 		<!-- Celeste New PvP Maps -->
 		<string _locid="130001" symbol="cStringMarshlands">Marshlands</string>
@@ -16832,6 +16836,13 @@
 		<string _locid="140227">You have insufficient Sparta Points to reforge this item.</string>
 		<string _locid="140228">Reforge any Legendary Item of your choice to give it new statistics. All new statistics shall be within the ranges shown below. \n\n \n\nThe cost for reforging goes up every time you do it, so spend wisely!</string>
 		<string _locid="140229">Power Level</string>
+		<!-- ====================================================-->
+		<!-- New PvP UI + New Empire Points Icon -->
+		<string _locid="140240">Empire Points</string>
+		<string _locid="140241">Select PvP Game Mode</string>
+		<string _locid="140242">Play PvP</string>
+		<string _locid="140243">Custom</string>
+		<string _locid="140244">Ranked</string>
 		<!-- ====================================================-->
 		<!-- Celeste New Advisors -->
 		<string _locid="150001">Alexander The Great</string>
@@ -17190,6 +17201,7 @@
 		<string _locid="191016">Defeats</string>
 		<string _locid="191017">You need a score of at least %d to qualify for these rewards</string>
 		<string _locid="191018">(Not available in co-op) Enable and disable Skirmish Champion mode, which disables advisors, milestones and stats for gear. Enable this mode if you want to have a classic Age of Empires experience.</string>
+		<string _locid="191019">Do you want to travel to Sparta now?</string>
 		<!-- ====================================================-->
 		<!-- NORSE PACK -->
 		<!-- REGION -->

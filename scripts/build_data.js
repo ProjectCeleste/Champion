@@ -5,7 +5,7 @@ const constants   = require('../src/constants.js')
 const ProgressBar = require('./progress_bar.js')
 
 let progress = new ProgressBar()
-progress.init('Parsing game files', 12)
+progress.init('Parsing game files', 14)
 
 const equipmentXML = fs.readFileSync('./gamedata/equipment.xml').toString()
 progress.update(1)
@@ -17,8 +17,10 @@ const techtreeXML  = fs.readFileSync('./gamedata/techtreex.xml').toString()
 progress.update(4)
 const overridesXML = fs.readFileSync('./gamedata/techtreexStatlessOverrides.xml').toString()
 progress.update(5)
-const mapsXML = fs.readFileSync('./gamedata/Set_Multiplayer.set').toString()
+const protoOverridesXML = fs.readFileSync('./gamedata/protoAge4StatlessOverrides.xml').toString()
 progress.update(6)
+const mapsXML = fs.readFileSync('./gamedata/Set_Multiplayer.set').toString()
+progress.update(7)
 
 const options = {
     attributeNamePrefix : "",
@@ -37,17 +39,19 @@ const options = {
 }
 
 const equipment = parser.parse(equipmentXML, options).equipmentdata.equipment
-progress.update(7)
-const proto     = parser.parse(protoXML, options).Proto.Unit
 progress.update(8)
-const language  = parser.parse(stringsXML, options).stringtable.language.string
+const proto     = parser.parse(protoXML, options).Proto.Unit
 progress.update(9)
-const techtree  = parser.parse(techtreeXML, options).TechTree.Tech
+const language  = parser.parse(stringsXML, options).stringtable.language.string
 progress.update(10)
-const pvpOverrides = parser.parse(overridesXML, options).TechTreeOverrides.Tech
+const techtree  = parser.parse(techtreeXML, options).TechTree.Tech
 progress.update(11)
-const mapsSrc = parser.parse(mapsXML, options).randomMaps.map
+const pvpOverrides = parser.parse(overridesXML, options).TechTreeOverrides.Tech
 progress.update(12)
+const mapsSrc = parser.parse(mapsXML, options).randomMaps.map
+progress.update(13)
+const protoOverrides = parser.parse(protoOverridesXML, options).ProtoUnitOverrides.ProtoUnitOverride
+progress.update(14)
 
 progress = new ProgressBar()
 progress.init('Generating highlighted words', language.length + 1)
@@ -141,6 +145,8 @@ function parseTech(e, tech, data) {
         const upgrades = []
         const stats    = {}
 
+        // Proto overrides
+
         let unit, food, wood, gold, stone, time, type
         let description = helpers.findByAttributeValue(language, '_locid', info.RolloverTextID)
 
@@ -169,49 +175,41 @@ function parseTech(e, tech, data) {
                 upgrades.push(helpers.parseUpgrade(split[i]))
             }
         } else {
-            unit = helpers.findByAttributeValue(proto, 'name', Array.isArray(effect) ? effect[0].Target['#text'] : effect.Target['#text'])
+            const unitName = Array.isArray(effect) ? effect[0].Target['#text'] : effect.Target['#text']
+            unit = helpers.findByAttributeValue(proto, 'name', unitName)
             type = helpers.findType(unit)
+            const override = helpers.findByAttributeValue(protoOverrides, 'name', unitName)
 
             food  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Food')
             wood  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Wood')
             gold  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Gold')
             stone = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'stone')
-            // If no description, then it's a unit or building
-
-            stats['MaxHitpoints'] = unit.MaxHitpoints
-
-            //Action effects and bonuses
-            if(Array.isArray(unit.ProtoAction)) {
-                for(let keyAction in unit.ProtoAction) {
-                    const action = unit.ProtoAction[keyAction]
-                    helpers.parseAction(action, stats)
+            if(override && override.Cost) {
+                const foodTmp = helpers.findByAttributeValue(override.Cost, 'resourcetype', 'Food')
+                if(foodTmp) {
+                    food = foodTmp
                 }
-            } else if(unit.ProtoAction) {
-                helpers.parseAction(unit.ProtoAction, stats)
-            }
 
-            //Armor
-            if(Array.isArray(unit.Armor)) {
-                for(let keyArmor in unit.Armor) {
-                    const armor = unit.Armor[keyArmor]
-                    stats['Armor' + armor.attr.type] = armor.attr.value
+                const woodTmp = helpers.findByAttributeValue(override.Cost, 'resourcetype', 'Wood')
+                if(woodTmp) {
+                    wood = woodTmp
                 }
-            } else if(unit.Armor) {
-                stats['Armor' + unit.Armor.attr.type] = unit.Armor.attr.value
+
+                const goldTmp = helpers.findByAttributeValue(override.Cost, 'resourcetype', 'Gold')
+                if(goldTmp) {
+                    gold = goldTmp
+                }
+
+                const stoneTmp = helpers.findByAttributeValue(override.Cost, 'resourcetype', 'stone')
+                if(stoneTmp) {
+                    stone = stoneTmp
+                }
             }
 
-            if(unit.LOS) {
-                stats['LOS'] = unit.LOS
-            }
+            helpers.parseUnitStats(unit, stats)
 
-            if(unit.MaxVelocity) {
-                stats['MaxVelocity'] = unit.MaxVelocity
-            }
-
-            if(unit.TrainPoints) {
-                stats.TrainPoints = unit.TrainPoints + 's'
-            } else if(unit.BuildPoints) {
-                stats.BuildPoints = unit.BuildPoints + 's'
+            if(override) {
+                helpers.parseUnitStats(override, stats)
             }
 
             if(type == 'Building') {

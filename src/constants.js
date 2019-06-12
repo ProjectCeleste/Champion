@@ -31,6 +31,15 @@ module.exports = {
 		babylon: 'C06',
 		norse:   'C07',
 	},
+	civNames: {
+		greek: 'Greeks',
+		egypt: 'Egyptians',
+		persia: 'Persians',
+		celt: 'Celts',
+		babylon: 'Babylonians',
+		norse: 'Norse',
+		roman: 'Romans',
+	},
 	backgrounds: {
 		economy: 'Art/UserInterface/CapitalTech/%CIV%/EconomyTechBackground%CIV%_ua.png',
 		military: 'Art/UserInterface/CapitalTech/%CIV%/MilitaryTechBackground%CIV%_ua.png',
@@ -60,6 +69,7 @@ module.exports = {
 		}
 	},
 	unitStats: {
+		// TODO Snare
 		'MaxHitpoints': {text: 'Health', icon: 'US_MaxHealth_ua.png'},
 		'ArmorRanged': {text: 'Pierce Armor', icon: 'US_RangedArmor_ua.png'},
 		'LOS': {text: 'Line-of-sight', icon: 'US_SightRange_ua.png'},
@@ -72,6 +82,7 @@ module.exports = {
 		'MaxVelocity': {text: 'Speed', icon: 'US_Speed_ua.png'},
 		'TrainPoints': {text: 'Train Time', icon: 'US_BuildTime_ua.png'},
 		'DamageBonusAbstractInfantry': {text: 'Infantry Bonus Damage', icon: 'US_BonusDamagevsInfantry_ua.png'},
+		'DamageBonusUnitTypeBldgStorehouse': {text: 'Storehouse Bonus Damage', icon: 'US_BonusDamagevsBuilding_ua.png'},
 		'DamageRanged': {text: 'Pierce DPS', icon: 'US_RangeDPS_ua.png'},
 		'MaxRange': {text: 'Maximum Range', icon: 'US_WeaponRange_ua.png'},
 		'DamageBonusAbstractArcher': {text: 'Ranged Bonus Damage', icon: 'US_BonusDamagevsRanged_ua.png'},
@@ -80,7 +91,7 @@ module.exports = {
 		'DamageSiege': {text: 'Crush DPS', icon: 'US_CrushDPS_ua.png'},
 		'DamageArea': {text: 'Splash Area', icon: 'US_AreaDamage_ua.png'},
 		'DamageBonusShip': {text: 'Ship Bonus Damage', icon: 'US_BonusDamagevsShip_ua.png'},
-		'GatherAbstractFish': {text: 'Gathering Fish', icon: 'US_FoodGatherRate_ua.png'},
+		'GatherAbstractFish': {text: 'Fish Gather Rate', icon: 'US_FoodGatherRate_ua.png'},
 		'MaxRangeHeal': {text: 'Healing Range', icon: 'US_WeaponRange_ua.png'},
 		'RateHeal': {text: 'Healing Rate', icon: 'US_HealRate_ua.png'},
 		'RateConvertableCavalry': {text: 'Convert Cavalry Rate', icon: 'US_ConvertRate_ua.png'},
@@ -89,14 +100,14 @@ module.exports = {
 		'MaxRangeConvertConvertableInfantry': {text: 'Convert Infantry Range', icon: 'US_WeaponRange_ua.png'},
 		'RateConvertableSiege': {text: 'Convert Siege Rate', icon: 'US_ConvertRate_ua.png'},
 		'MaxRangeConvertConvertableSiege': {text: 'Convert Siege Range', icon: 'US_WeaponRange_ua.png'},
-		'GatherCon_Res_BerryBush_C': {text: 'Gathering Berries', icon: 'US_FoodGatherRate_ua.png'},
-		'GatherStone': {text: 'Gathering Stone', icon: 'US_StoneGatherRate_ua.png'},
-		'GatherAbstractFarm': {text: 'Gathering Farms', icon: 'US_FoodGatherRate_ua.png'},
-		'FishGather': {text: 'Gathering Fish', icon: 'US_FoodGatherRate_ua.png'},
-		'GatherTree': {text: 'Gathering Wood', icon: 'US_WoodGatherRate_ua.png'},
-		'GatherHuntable': {text: 'Gathering Huntable', icon: 'US_FoodGatherRate_ua.png'},
-		'GatherGold': {text: 'Gathering Gold', icon: 'US_GoldGatherRate_ua.png'},
-		'GatherAbstractFruit': {text: 'Gathering Berries', icon: 'US_FoodGatherRate_ua.png'},
+		'GatherCon_Res_BerryBush_C': {text: 'Berry Gather Rate', icon: 'US_FoodGatherRate_ua.png'},
+		'GatherStone': {text: 'Stone Gather Rate', icon: 'US_StoneGatherRate_ua.png'},
+		'GatherAbstractFarm': {text: 'Farm Gather Rate', icon: 'US_FoodGatherRate_ua.png'},
+		'FishGather': {text: 'Fish Gather Rate', icon: 'US_FoodGatherRate_ua.png'},
+		'GatherTree': {text: 'Wood Gather Rate', icon: 'US_WoodGatherRate_ua.png'},
+		'GatherHuntable': {text: 'Hunt. Gather Rate', icon: 'US_FoodGatherRate_ua.png'},
+		'GatherGold': {text: 'Gold Gather Rate', icon: 'US_GoldGatherRate_ua.png'},
+		'GatherAbstractFruit': {text: 'Berry Gather Rate', icon: 'US_FoodGatherRate_ua.png'},
 		'DamageBonusAbstractArtillery': {text: 'Siege Bonus Damage', icon: 'US_BonusDamagevsSiege_ua.png'},
 		'DamageBonusHuntable': {text: 'Huntable Bonus Damage', icon: 'US_BonusDamagevsHuntable_ua.png'},
 		'DamageBonusUnitTypeVillager1': {text: 'Villager Bonus Damage', icon: 'US_BonusDamagevsVillager_ua.png'},
@@ -105,5 +116,20 @@ module.exports = {
 		'MaxRangeConvertStandardConvertable': {text: 'Conversion Range', icon: 'US_WeaponRange_ua.png'},
 		'MaxRangeConvert': {text: 'Conversion Range', icon: 'US_WeaponRange_ua.png'}
 	},
+	statsOrder: {
+        MaxHitpoints: 0,
+        GatherAbstractFruit: 1, GatherCon_Res_BerryBush_C: 2, GatherHuntable: 3, GatherAbstractFarm: 4, GatherTree: 5, GatherGold: 6, GatherStone: 7, GatherAbstractFish: 8, FishGather: 8,
+        DamageHand: 9, DamageRanged: 9, DamageCavalry: 9, DamageSiege: 9,
+        DamageBonusAbstractCavalry: 10, DamageBonusAbstractInfantry: 10, DamageBonusAbstractArcher: 10, DamageBonusBuilding: 10, DamageBonusUnitTypeBldgStorehouse: 10,
+        DamageBonusAbstractArtillery: 10, DamageBonusHuntable: 10, DamageBonusUnitTypeVillager1: 10, DamageBonusAbstractPriest: 10, DamageBonusShip: 10,
+        Snare: 11,
+        MaxRange: 12, MaxRangeConvert: 12,
+        RateStandardConvertable: 13, RateConvertableCavalry: 14, RateConvertableInfantry: 15, RateConvertableSiege: 15,
+        MaxRangeHeal: 16, RateHeal: 17,
+        DamageArea: 18,
+        ArmorHand: 19, ArmorRanged: 20, ArmorCavalry: 21, ArmorSiege: 22,
+        LOS: 23, MaxVelocity: 24, TrainPoints: 25, BuildPoints: 26
+
+    },
 	maps: maps
 }

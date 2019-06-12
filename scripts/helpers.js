@@ -52,6 +52,7 @@ module.exports = {
         }
         highlightedWords.push("Ship")
         highlightedWords.push("Support")
+        highlightedWords.push("Storehouse")
         highlightedWords.sort()
 
         // Woad raiders conflict with raiders
@@ -90,6 +91,53 @@ module.exports = {
         return string.replace(/&lt;color=1\.0 0\.0 0\.0&gt;(.*?)&lt;\/color&gt;/g, '<span class="text-negative">$1</span>')
                      .replace(/&lt;color=0\.0 1\.0 0\.0&gt;(.*?)&lt;\/color&gt;/g, '<span class="text-positive">$1</span>')
     },
+    parseUnitStats(unit, stats) {
+        if(unit.MaxHitpoints) {
+            stats['MaxHitpoints'] = unit.MaxHitpoints
+        }
+
+        //Action effects and bonuses
+        if(Array.isArray(unit.ProtoAction)) {
+            for(let keyAction in unit.ProtoAction) {
+                const action = unit.ProtoAction[keyAction]
+                this.parseAction(action, stats)
+            }
+        } else if(unit.ProtoAction) {
+            this.parseAction(unit.ProtoAction, stats)
+        }
+
+        //Armor
+        if(Array.isArray(unit.Armor)) {
+            for(let keyArmor in unit.Armor) {
+                const armor = unit.Armor[keyArmor]
+                if(armor.attr.value == 0) {
+                    delete stats['Armor' + armor.attr.type]
+                } else {
+                    stats['Armor' + armor.attr.type] = armor.attr.value
+                }
+            }
+        } else if(unit.Armor) {
+            if(unit.Armor.attr.value == 0) {
+                delete stats['Armor' + unit.Armor.attr.type]
+            } else {
+                stats['Armor' + unit.Armor.attr.type] = unit.Armor.attr.value
+            }
+        }
+
+        if(unit.LOS) {
+            stats['LOS'] = unit.LOS
+        }
+
+        if(unit.MaxVelocity) {
+            stats['MaxVelocity'] = unit.MaxVelocity
+        }
+
+        if(unit.TrainPoints) {
+            stats.TrainPoints = unit.TrainPoints + 's'
+        } else if(unit.BuildPoints) {
+            stats.BuildPoints = unit.BuildPoints + 's'
+        }
+    },
     // Parse the given ProtoAction object and puts the result in the
     // given stats object
     parseAction(action, stats) {
@@ -124,10 +172,12 @@ module.exports = {
         if(name == 'Convert') {
             for(let i = 0 ; i < action.Rate.length ; i++) {
                 const rate = action.Rate[i]
-                const range = action.MaxRange[i]
+                const range = action.MaxRange ? action.MaxRange[i] : undefined
 
                 stats['Rate' + rate.attr.type] = rate['#text']
-                stats['MaxRangeConvert'] = range
+                if(range) {
+                    stats['MaxRangeConvert'] = range
+                }
             }
         } else if(action.MaxRange) {
             if(name == 'Heal') {

@@ -5,7 +5,7 @@
             <ul class="civ-drawer-list">
                 <li v-for="(value, civ) in C.civs" :key="civ" @click="$router.push('/' + civ)">
                     <img :src="icon(civ)" class="civ-drawer-list-img">
-                    {{ civ | capitalize }}
+                    {{ C.civNames[civ] }}
                 </li>
                 <li title="Coming soon!">
                     <img :src="icon('romans')" class="civ-drawer-list-img">

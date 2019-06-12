@@ -34309,4 +34309,50 @@
 			</Effect>
 		</Effects>
 	</Tech>
+	<Tech name="PVP_PersiaTechSparabara_Upgrade1" type="Normal">
+		<DBID>6649</DBID>
+		<DisplayNameID>64631</DisplayNameID>
+		<Cost resourcetype="Gold">250.0000</Cost>
+		<ResearchPoints>20.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\C04TechSparabaraS_ua</Icon>
+		<RolloverTextID>110095</RolloverTextID>
+		<ContentPack>6</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="MeleeAttack" amount="0.8696" scaling="0.0000" subtype="TargetSpeedBoost" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Inf_Sparabara</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Inf_Sparabara</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Inf_Sparabara</Target>
+			</Effect>
+			<Effect type="SetName" proto="Pe_Inf_Sparabara" culture="none" newName="64632"/>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_TechCaravan1" type="Normal">
+		<DBID>6650</DBID>
+		<DisplayNameID>49919</DisplayNameID>
+		<Cost resourcetype="Food">500.0000</Cost>
+		<Cost resourcetype="Wood">500.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechCaravan1_ua</Icon>
+		<RolloverTextID>110096</RolloverTextID>
+		<ContentPack>1</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="Trade" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="AbstractTownCenter" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeCaravan1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
 </TechTree>
