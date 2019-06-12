@@ -7,6 +7,10 @@
                     <img :src="icon(civ)" class="civ-drawer-list-img">
                     {{ civ | capitalize }}
                 </li>
+                <li title="The Romans are not out yet!">
+                    <img :src="icon('romans')" class="civ-drawer-list-img">
+                    Romans
+                </li>
             </ul>
         </div>
     </transition>
@@ -65,8 +69,16 @@
             margin-bottom: 9px;
         }
 
-        li:nth-child(3), li:nth-child(4) {
+        li:nth-child(3), li:nth-child(6) {
             margin-bottom: 10px;
+        }
+
+        li:nth-child(4) {
+            margin-bottom: 11px;
+        }
+
+        li:last-child:hover { /* TODO remove this when romans are out */
+            cursor: not-allowed;
         }
 
         .civ-drawer-list-img {
