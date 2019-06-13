@@ -135,7 +135,7 @@
             [],
             [],
             [
-                {"tech": "No_Ct_UnitUlfhednar1", "stats": {"Snare": 0.9}}
+                {"tech": "No_Ct_UnitUlfhednar1", "stats": {"Snare": "0.90"}}
             ]
         ],
         "economy":  [

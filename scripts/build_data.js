@@ -192,7 +192,7 @@ function parseTech(e, tech, data) {
                 for(let keyTactic in tactics) {
                     const tactic = tactics[keyTactic]
                     if(tactic.targetspeedboost && tactic.targetspeedboost < 1.0) {
-                        stats['Snare'] = tactic.targetspeedboost
+                        stats['Snare'] = tactic.targetspeedboost.toFixed(2)
                     }
                 }
             }
