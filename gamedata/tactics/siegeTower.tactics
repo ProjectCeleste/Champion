@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<tactics>
+	<action>
+		<name stringid="58251">MeleeAttack</name>
+		<type>Attack</type>
+		<maxrange>1.75</maxrange>
+		<rate type="Building">1.0 </rate>
+		<attackaction>1</attackaction>
+		<handlogic>1</handlogic>
+		<anim>MeleeAttack</anim>
+		<impacteffect>effects\impacts\melee</impacteffect>
+		<basedamagecap>1</basedamagecap>
+		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>
+		<hitpercent>1.0</hitpercent>
+		<hitpercenttype>CriticalAttack</hitpercenttype>
+	</action>
+	<action>
+		<name stringid="58250">RangedAttack</name>
+		<type>Attack</type>
+		<attackaction>1</attackaction>
+		<rangedlogic>1</rangedlogic>
+		<anim>RangedAttack</anim>
+		<reloadanim>Reload</reloadanim>
+		<idleanim>Idle</idleanim>
+		<trackrating>12</trackrating>
+		<rate type="Unit">1.0 </rate>
+		<basedamagecap>1</basedamagecap>
+		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>
+		<hitpercent>1.0</hitpercent>
+		<hitpercenttype>CriticalAttack</hitpercenttype>
+		<perfectaccuracy>1</perfectaccuracy>
+		<activeifcontainsunits>1</activeifcontainsunits>
+		<damagefactorcap>20</damagefactorcap> <!--EDIT ORG 12, INCREASED BECAUSE OF ADVISOR (Still contains 12 units by default in protoAge4.xml)-->
+		<scalebycontainedunits>1</scalebycontainedunits>
+	</action>
+	<action>
+		<name>Discover</name>
+		<type>Discover</type>
+		<anim>Idle</anim>
+		<maxrange>5.0</maxrange>
+		<rate type="AbstractNugget">0.1</rate>
+	</action>
+	<tactic>
+		Melee
+		<action priority="100">MeleeAttack</action>
+		<action priority="80">RangedAttack</action>
+		<action>Discover</action>
+		<speedmodifier>1.0</speedmodifier>
+		<attacktype>LogicalTypeHandUnitsAttack</attacktype>
+		<autoattacktype>LogicalTypeHandUnitsAutoAttack</autoattacktype>
+		<attackresponsetype>LogicalTypeHandUnitsAttack</attackresponsetype>
+		<runaway>1</runaway>
+		<autoretarget>1</autoretarget>
+		<idleanim>Idle</idleanim>
+		<boredanim>Bored</boredanim>
+		<deathanim>Death</deathanim>
+		<walkanim>Walk</walkanim>
+		<joganim>Jog</joganim>
+	</tactic>
+</tactics>

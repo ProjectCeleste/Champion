@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<tactics>
+	<action>
+		<name>Production</name>
+		<type>Production</type>
+		<persistent>1</persistent>
+	</action>
+	<tactic>
+		Normal
+		<action>Production</action>
+	</tactic>
+</tactics>

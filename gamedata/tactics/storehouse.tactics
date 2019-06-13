@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<tactics>
+	<action>
+		<name>Heal</name>
+		<type>Heal</type>
+		<active>0</active>
+		<maxrange>15</maxrange>
+		<rate type="LogicalTypeHealed">10.0</rate>
+		<anim>Heal</anim>
+		<affectstargetsincombat/>
+	</action>
+	<tactic>
+		Normal
+		<action>Heal</action>
+		<autoretarget>1</autoretarget>
+	</tactic>
+</tactics>

@@ -180,6 +180,23 @@ function parseTech(e, tech, data) {
             type = helpers.findType(unit)
             const override = helpers.findByAttributeValue(protoOverrides, 'name', unitName)
 
+            let tacticsFile = unit.Tactics
+            if(override && override.Tactics) {
+                tacticsFile = override.Tactics
+            }
+
+            let tactics
+            if(tacticsFile) {
+                tactics = parser.parse(fs.readFileSync('./gamedata/tactics/' + tacticsFile).toString(), options).tactics.action
+
+                for(let keyTactic in tactics) {
+                    const tactic = tactics[keyTactic]
+                    if(tactic.targetspeedboost && tactic.targetspeedboost < 1.0) {
+                        stats['Snare'] = tactic.targetspeedboost
+                    }
+                }
+            }
+
             food  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Food')
             wood  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Wood')
             gold  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Gold')

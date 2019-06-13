@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<tactics>
+	<action>
+		<name>Trade</name>
+		<type>Trade</type>
+		<maxrange>2.0</maxrange>
+	</action>
+	<action>
+		<name>Discover</name>
+		<type>Discover</type>
+		<anim>Idle</anim>
+		<maxrange>5.0</maxrange>
+		<rate type="AbstractNugget">0.1</rate>
+	</action>
+	<tactic>
+		Normal
+		<action>Trade</action>
+		<action>Discover</action>
+		<runaway>False</runaway>
+	</tactic>
+</tactics>

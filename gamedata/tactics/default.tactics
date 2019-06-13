@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<tactics>
+	<tactic>
+		Normal
+		<action>HandAttack</action>
+		<action>RangedAttack</action>
+		<action>Build</action>
+		<action>Gather</action>
+		<action>Hunting</action>
+		<action>Discover</action>
+		<action>AutoGather</action>
+		<action>Heal</action>
+		<action>Gate</action>
+		<action>Spawn</action>
+		<damageflags>GAIAAllySelfEnemy</damageflags>
+		<damageflags>GAIAEnemy</damageflags>
+	</tactic>
+</tactics>

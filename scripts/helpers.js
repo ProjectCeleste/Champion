@@ -172,11 +172,14 @@ module.exports = {
         if(name == 'Convert') {
             for(let i = 0 ; i < action.Rate.length ; i++) {
                 const rate = action.Rate[i]
-                const range = action.MaxRange ? action.MaxRange[i] : undefined
 
-                stats['Rate' + rate.attr.type] = rate['#text']
-                if(range) {
-                    stats['MaxRangeConvert'] = range
+                if(rate.attr.type == 'StandardConvertable') {
+                    const range = action.MaxRange ? (Array.isArray(action.MaxRange) ? action.MaxRange[i] : action.MaxRange) : undefined
+
+                    stats['Rate' + rate.attr.type] = rate['#text']
+                    if(range) {
+                        stats['MaxRangeConvert'] = range
+                    }
                 }
             }
         } else if(action.MaxRange) {

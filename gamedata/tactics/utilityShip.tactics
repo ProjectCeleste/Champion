@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<tactics>
+	<action>
+		<name>Trade</name>
+		<type>Trade</type>
+		<ignoreattacks>1</ignoreattacks>
+		<maxrange>2.0</maxrange>
+		<rate type="Bldg_Dock">0.511</rate>
+	</action>
+	<action>
+		<name>BoatManager</name>
+		<type>BoatManager</type>
+		<persistent>1</persistent>
+	</action>
+	<action>
+		<name stringid="58250">RangedAttack</name>
+		<type>Attack</type>
+		<attackaction>1</attackaction>
+		<rangedlogic>1</rangedlogic>
+		<maxheight>0</maxheight>
+		<anim>RangedAttack</anim>
+		<trackrating>12</trackrating>
+		<projectile>Proj_Arrow</projectile>
+		<rate type="All">1.0 </rate>
+		<doesnotneedtofacetarget>1</doesnotneedtofacetarget>
+		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>
+		<hitpercent>1.0</hitpercent>
+		<hitpercenttype>CriticalAttack</hitpercenttype>
+		<perfectaccuracy>1</perfectaccuracy>
+	</action>
+	<tactic>
+		Normal
+		<speedmodifier>1.0</speedmodifier>
+		<action>Trade</action>
+		<action>BoatManager</action>
+		<action priority="100">RangedAttack</action>
+		<idleanim>Idle</idleanim>
+		<moveanim>Walk</moveanim>
+		<deathanim>Death</deathanim>
+		<attacktype>LogicalTypeRangedUnitsAttack</attacktype>
+		<autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype>
+		<attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype>
+		<runaway>1</runaway>
+		<autoretarget>1</autoretarget>
+	</tactic>
+</tactics>

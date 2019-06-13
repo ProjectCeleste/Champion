@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<tactics>
+	<action>
+		<name stringid="61888">BurningAttack</name>
+		<type>Attack</type>
+		<attackaction>1</attackaction>
+		<rangedlogic>1</rangedlogic>
+		<anim>RangedAttack</anim>
+		<maxheight>0</maxheight>
+		<trackrating>24</trackrating>
+		<projectile>Proj_Arrow</projectile>
+		<rate type="Unit">1.0 </rate>
+		<hitpercentdamagemultiplier>3.0</hitpercentdamagemultiplier>
+		<hitpercent>1.0</hitpercent>
+		<hitpercenttype>CriticalAttack</hitpercenttype>
+		<targetground>1</targetground>
+		<maxspread>5.0</maxspread>
+		<spreadfactor>0.075</spreadfactor>
+		<damageovertimerate>10.0</damageovertimerate>
+		<damageovertimeduration>8.0</damageovertimeduration>
+		<fire>1.0</fire>
+		<active>0</active>
+	</action>
+	<action>
+		<name stringid="58250">RangedAttack</name>
+		<type>Attack</type>
+		<attackaction>1</attackaction>
+		<rangedlogic>1</rangedlogic>
+		<anim>RangedAttack</anim>
+		<maxheight>0</maxheight>
+		<trackrating>24</trackrating>
+		<projectile>Proj_Arrow</projectile>
+		<rate type="All">1.0 </rate>
+		<hitpercentdamagemultiplier>3.0</hitpercentdamagemultiplier>
+		<hitpercent>1.0</hitpercent>
+		<hitpercenttype>CriticalAttack</hitpercenttype>
+		<targetground>1</targetground>
+		<maxspread>5.0</maxspread>
+		<spreadfactor>0.075</spreadfactor>
+	</action>
+	<tactic>
+		Normal
+		<attacktype>LogicalTypeRangedUnitsAttack</attacktype>
+		<autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype>
+		<attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype>
+		<action priority="100">BurningAttack</action>
+		<action priority="80">RangedAttack</action>
+	</tactic>
+</tactics>

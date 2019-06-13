@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<tactics>
+	<action>
+		<name stringid="42178">Gather</name>
+		<type>Gather</type>
+		<anim/>
+		<maxrange>0.5</maxrange>
+		<rate type="Gold">1.0</rate>
+		<timer>1.0</timer>
+		<activeifcontainsunits>0</activeifcontainsunits>
+		<scalebycontainedunits>1</scalebycontainedunits>
+		<dropsitegathering>1</dropsitegathering>
+	</action>
+	<tactic>
+		Normal
+		<speedmodifier>1.0</speedmodifier>
+		<action>Gather</action>
+		<idleanim>Idle</idleanim>
+		<moveanim/>
+		<deathanim>Death</deathanim>
+		<runaway>0</runaway>
+	</tactic>
+</tactics>
