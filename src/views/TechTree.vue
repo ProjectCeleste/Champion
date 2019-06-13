@@ -16,6 +16,9 @@
         <keep-alive>
             <router-view></router-view>
         </keep-alive>
+        <div class="tech-tree-cover">
+            <span class="text-heading">These stats are for Champion Skirmish and PvP modes only</span>
+        </div>
     </div>
 </template>
 <script>
@@ -79,6 +82,25 @@
 
         .techtree-age:not(:last-child) {
             margin-bottom: 50px;
+        }
+    }
+
+    .tech-tree-cover {
+        position: absolute;
+        bottom: 128px;
+        left: (1024px - 983px) / 2 + 74px;
+        width: 983px;
+        height: 86px;
+
+        background-color: transparent;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        background-image: url('~@/assets/img/CoverCropped.png');
+
+        .text-heading {
+            font-size: 20px;
+            line-height: 83px;
         }
     }
 }
