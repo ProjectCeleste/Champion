@@ -147,7 +147,7 @@ function parseTech(e, tech, data) {
 
         // Proto overrides
 
-        let unit, food, wood, gold, stone, time, type
+        let unit, food, wood, gold, stone, pop, time, type
         let description = helpers.findByAttributeValue(language, '_locid', info.RolloverTextID)
 
         const effect = info.Effects ? info.Effects.Effect : undefined
@@ -201,6 +201,7 @@ function parseTech(e, tech, data) {
             wood  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Wood')
             gold  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Gold')
             stone = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'stone')
+            pop   = unit.PopulationCount
             if(override && override.Cost) {
                 const foodTmp = helpers.findByAttributeValue(override.Cost, 'resourcetype', 'Food')
                 if(foodTmp) {
@@ -220,6 +221,10 @@ function parseTech(e, tech, data) {
                 const stoneTmp = helpers.findByAttributeValue(override.Cost, 'resourcetype', 'stone')
                 if(stoneTmp) {
                     stone = stoneTmp
+                }
+
+                if(override.PopulationCount) {
+                    pop = override.PopulationCount
                 }
             }
 
@@ -254,7 +259,7 @@ function parseTech(e, tech, data) {
                 wood:  wood  ? wood['#text']  | 0 : 0,
                 gold:  gold  ? gold['#text']  | 0 : 0,
                 stone: stone ? stone['#text'] | 0 : 0,
-                pop:   0,
+                pop:   pop ? pop | 0 : 0,
                 time:  time | 0
             }
         }

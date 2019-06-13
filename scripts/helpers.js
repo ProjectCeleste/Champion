@@ -113,14 +113,14 @@ module.exports = {
                 if(armor.attr.value == 0) {
                     delete stats['Armor' + armor.attr.type]
                 } else {
-                    stats['Armor' + armor.attr.type] = armor.attr.value
+                    stats['Armor' + armor.attr.type] = armor.attr.value.toFixed(1)
                 }
             }
         } else if(unit.Armor) {
             if(unit.Armor.attr.value == 0) {
                 delete stats['Armor' + unit.Armor.attr.type]
             } else {
-                stats['Armor' + unit.Armor.attr.type] = unit.Armor.attr.value
+                stats['Armor' + unit.Armor.attr.type] = unit.Armor.attr.value.toFixed(2)
             }
         }
 
@@ -161,11 +161,11 @@ module.exports = {
                 for(let keyDmgBonus in action.DamageBonus) {
                     const bonus = action.DamageBonus[keyDmgBonus]
                     if(ignoredEffects.indexOf('DamageBonus' + bonus.attr.type) == -1) {
-                       stats['DamageBonus' + bonus.attr.type] = 'x' + bonus['#text']
+                       stats['DamageBonus' + bonus.attr.type] = 'x' + bonus['#text'].toFixed(1)
                     }
                 }
             } else if(ignoredEffects.indexOf('DamageBonus' + action.DamageBonus.attr.type) == -1) {
-                stats['DamageBonus' + action.DamageBonus.attr.type] = 'x' + action.DamageBonus['#text']
+                stats['DamageBonus' + action.DamageBonus.attr.type] = 'x' + action.DamageBonus['#text'].toFixed(1)
             }
         }
 
@@ -196,14 +196,14 @@ module.exports = {
                 for(let keyGather in action.Rate) {
                     const gather = action.Rate[keyGather]
                     if(ignoredEffects.indexOf(name + gather.attr.type) == -1) {
-                        stats[name + gather.attr.type] = gather['#text']
+                        stats[name + gather.attr.type] = gather['#text'].toFixed(1)
                     }
                 }
             } else if(ignoredEffects.indexOf(name + action.Rate.attr.type) == -1) {
-                stats[name + action.Rate.attr.type] = action.Rate['#text']
+                stats[name + action.Rate.attr.type] = action.Rate['#text'].toFixed(1)
             }
         } else if(name == 'FishGather') {
-            stats[name] = action.Rate['#text']
+            stats[name] = action.Rate['#text'].toFixed(1)
         }
     },
     findType(unit) {
