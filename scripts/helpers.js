@@ -113,7 +113,7 @@ module.exports = {
                 if(armor.attr.value == 0) {
                     delete stats['Armor' + armor.attr.type]
                 } else {
-                    stats['Armor' + armor.attr.type] = armor.attr.value.toFixed(1)
+                    stats['Armor' + armor.attr.type] = armor.attr.value.toFixed(2)
                 }
             }
         } else if(unit.Armor) {
