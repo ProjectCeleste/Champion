@@ -130,7 +130,14 @@
         "utility":  [ [], [], [], [] ]
     },
     "norse": {
-        "military": [ [], [], [], [] ],
+        "military": [
+            [],
+            [],
+            [],
+            [
+                {"tech": "No_Ct_UnitUlfhednar1", "stats": {"Snare": 0.9}}
+            ]
+        ],
         "economy":  [
             [],
             [
