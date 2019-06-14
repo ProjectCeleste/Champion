@@ -93,7 +93,8 @@ module.exports = {
 		'DamageBonusShip': {text: 'Bonus vs. Ships', icon: 'US_BonusDamagevsShip_ua.png'},
 		'GatherAbstractFish': {text: 'Fish Gather Rate', icon: 'US_FoodGatherRate_ua.png'},
 		'MaxRangeHeal': {text: 'Healing Range', icon: 'US_WeaponRange_ua.png'},
-		'RateHeal': {text: 'Healing Rate', icon: 'US_HealRate_ua.png'},
+		'RateHeal': {text: 'Healing Rate (OoC)', icon: 'US_HealRate_ua.png'},
+		'RateHealInCombat': {text: 'Healing Rate', icon: 'US_HealRate_ua.png'},
 		'RateConvertableCavalry': {text: 'Convert Cavalry Rate', icon: 'US_ConvertRate_ua.png'},
 		'MaxRangeConvertConvertableCavalry': {text: 'Convert Cavalry Range', icon: 'US_WeaponRange_ua.png'},
 		'RateConvertableInfantry': {text: 'Convert Infantry Rate', icon: 'US_ConvertRate_ua.png'},
@@ -125,7 +126,7 @@ module.exports = {
         Snare: 11, MaxRange: 12,
         RateStandardConvertable: 12, RateConvertableCavalry: 12, RateConvertableInfantry: 12, RateConvertableSiege: 12,
         MaxRangeConvert: 13,
-        RateHeal: 16, MaxRangeHeal: 17,
+        RateHeal: 16, RateHealInCombat: 16, MaxRangeHeal: 17,
         DamageArea: 18,
         ArmorHand: 19, ArmorRanged: 20, ArmorCavalry: 21, ArmorSiege: 22,
         LOS: 23, MaxVelocity: 24, TrainPoints: 25, BuildPoints: 26
