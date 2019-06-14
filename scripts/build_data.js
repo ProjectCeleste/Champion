@@ -243,32 +243,34 @@ function parseTech(e, tech, data) {
 
         }
 
+        const cost = {}
+
+        if(food)  { cost.f = food['#text']  }
+        if(wood)  { cost.w = wood['#text']  }
+        if(gold)  { cost.g = gold['#text']  }
+        if(stone) { cost.s = stone['#text'] }
+        if(pop)   { cost.p = pop            }
+        if(time)  { cost.t = time           }
+
         const entry = {
             tech: tech,
             title: helpers.findByAttributeValue(language, '_locid', description ? info.DisplayNameID : unit.DisplayNameID)['#text'].replace(/&apos;/g, '\''),
             type: type,
-            description: description ? helpers.parseDescription(description) : helpers.findByAttributeValue(language, '_locid', unit.RolloverTextID)['#text'],
-            icon: 'Art/' + e.icon.replace(/\\/g, '/') + '_Normal_ua.png',
-            iconHover: 'Art/' + (description ?
-                                    info.Icon.replace(/\\/g, '/').replace(/Techs/g, 'techs') :
-                                    unit.Icon.replace(/\\/g, '/')
-                                ) + '.png',
-            position: {
-                row: helpers.isFloat(e.uirow) ? helpers.convertFloat(e.uirow) : e.uirow,
-                col: helpers.isFloat(e.uicol) ? helpers.convertFloat(e.uicol) : e.uicol
+            desc: description ? helpers.parseDescription(description) : helpers.findByAttributeValue(language, '_locid', unit.RolloverTextID)['#text'],
+            icon: e.icon.replace(/\\/g, '/') + '_Normal_ua.png',
+            iconHover: (description ?
+                            info.Icon.replace(/\\/g, '/').replace(/Techs/g, 'techs') :
+                            unit.Icon.replace(/\\/g, '/')
+                        ) + '.png',
+            pos: {
+                r: helpers.isFloat(e.uirow) ? helpers.convertFloat(e.uirow) : e.uirow,
+                c: helpers.isFloat(e.uicol) ? helpers.convertFloat(e.uicol) : e.uicol
             },
-            cost: {
-                food:  food  ? food['#text']  | 0 : 0,
-                wood:  wood  ? wood['#text']  | 0 : 0,
-                gold:  gold  ? gold['#text']  | 0 : 0,
-                stone: stone ? stone['#text'] | 0 : 0,
-                pop:   pop ? pop | 0 : 0,
-                time:  time | 0
-            }
+            cost: cost
         }
 
         if(upgrades.length) {
-            entry.upgrades = upgrades
+            entry.up = upgrades
         }
 
         if(Object.entries(stats).length !== 0) {
@@ -344,6 +346,8 @@ for(let keyCiv in overrides) {
         }
     }
 }
+
+helpers.removeTechAttribute(data)
 
 console.log('\nSaving...')
 helpers.save(highlitWords, './src/highlight.json')

@@ -4,13 +4,13 @@
         "economy":  [
             [],
             [
-                {"tech": "TechTownWatch1", "position": {"row":2,"col":54}},
-                {"tech": "PVP_TechScoutHPRegen1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechScoutHP.png", "position": {"row":6,"col":54}}
+                {"tech": "TechTownWatch1", "pos": {"r":2,"c":54}},
+                {"tech": "PVP_TechScoutHPRegen1", "icon": "Celeste/UserInterface/Icons/techs/CapTechScoutHP.png", "pos": {"r":6,"c":54}}
             ],
             [],
             [
-                {"tech": "PVP_TechUtilityBoat_Upgrade1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechTradingContracts.png", "position": {"row":6,"col":20}},
-                {"tech": "PVP_TechFishingBoat3", "position": {"row":2,"col":20}}
+                {"tech": "PVP_TechUtilityBoat_Upgrade1", "icon": "Celeste/UserInterface/Icons/techs/CapTechTradingContracts.png", "pos": {"r":6,"c":20}},
+                {"tech": "PVP_TechFishingBoat3", "pos": {"r":2,"c":20}}
             ]
         ],
         "utility":  [ [], [], [], [] ]
@@ -21,20 +21,20 @@
             [],
             [],
             [
-                {"tech": "PVP_EgyptTechWarElephant_Upgrade1", "position": {"row":2,"col":35}},
-                {"tech": "PVP_EgpytTechPtolemysMight1", "icon": "Art/Celeste/UserInterface/Icons/techs/EgyptCapTechPtolemysMasonry.png", "position": {"row":6,"col":35}}
+                {"tech": "PVP_EgyptTechWarElephant_Upgrade1", "pos": {"r":2,"c":35}},
+                {"tech": "PVP_EgpytTechPtolemysMight1", "icon": "Celeste/UserInterface/Icons/techs/EgyptCapTechPtolemysMasonry.png", "pos": {"r":6,"c":35}}
             ]
         ],
         "economy":  [
             [],
             [
-                {"tech": "TechTownWatch1", "position": {"row":2,"col":54}},
-                {"tech": "PVP_TechScoutHPRegen1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechScoutHP.png", "position": {"row":6,"col":54}}
+                {"tech": "TechTownWatch1", "pos": {"r":2,"c":54}},
+                {"tech": "PVP_TechScoutHPRegen1", "icon": "Celeste/UserInterface/Icons/techs/CapTechScoutHP.png", "pos": {"r":6,"c":54}}
             ],
             [],
             [
-                {"tech": "PVP_TechUtilityBoat_Upgrade1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechTradingContracts.png", "position": {"row":6,"col":20}},
-                {"tech": "PVP_TechFishingBoat3", "position": {"row":2,"col":20}}
+                {"tech": "PVP_TechUtilityBoat_Upgrade1", "icon": "Celeste/UserInterface/Icons/techs/CapTechTradingContracts.png", "pos": {"r":6,"c":20}},
+                {"tech": "PVP_TechFishingBoat3", "pos": {"r":2,"c":20}}
             ]
         ],
         "utility":  [ [], [], [], [] ]
@@ -44,25 +44,25 @@
         "economy":  [
             [],
             [
-                {"tech": "TechTownWatch1", "position": {"row":2,"col":54}},
-                {"tech": "PVP_TechScoutHPRegen1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechScoutHP.png", "position": {"row":6,"col":54}}
+                {"tech": "TechTownWatch1", "pos": {"r":2,"c":54}},
+                {"tech": "PVP_TechScoutHPRegen1", "icon": "Celeste/UserInterface/Icons/techs/CapTechScoutHP.png", "pos": {"r":6,"c":54}}
             ],
             [
-                {"tech": "PVP_PersiaTechFishingBoat2", "icon": "Art/UserInterface/Icons/techs/civshared/c00_buildingtechnetweights_Normal_ua.png", "position": {"row":4,"col":20}}
+                {"tech": "PVP_PersiaTechFishingBoat2", "icon": "UserInterface/Icons/techs/civshared/c00_buildingtechnetweights_Normal_ua.png", "pos": {"r":4,"c":20}}
             ],
             [
-                {"tech": "PVP_TechUtilityBoat_Upgrade1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechTradingContracts.png", "position": {"row":4,"col":20}}
+                {"tech": "PVP_TechUtilityBoat_Upgrade1", "icon": "Celeste/UserInterface/Icons/techs/CapTechTradingContracts.png", "pos": {"r":4,"c":20}}
             ]
         ],
         "utility":  [
             [],
             [],
             [
-                {"tech": "PVP_Pe_Ct_BldgWarAcademy1", "position": {"row":1, "col":25}},
-                {"tech": "Pe_Ct_UnitMagus1", "position": {"row":7, "col":21}},
-                {"tech": "PersiaTechBarracksUnlock1", "position": {"row":"5-5", "col":25}},
-                {"tech": "PVP_PersiaTechSparabaraArmor1", "position": {"row":7, "col":29}},
-                {"tech": "PersiaTechVillagerUnlock1", "position": {"row":"8-5", "col":25}}
+                {"tech": "PVP_Pe_Ct_BldgWarAcademy1", "pos": {"r":1, "c":25}},
+                {"tech": "Pe_Ct_UnitMagus1", "pos": {"r":7, "c":21}},
+                {"tech": "PersiaTechBarracksUnlock1", "pos": {"r":"5-5", "c":25}},
+                {"tech": "PVP_PersiaTechSparabaraArmor1", "pos": {"r":7, "c":29}},
+                {"tech": "PersiaTechVillagerUnlock1", "pos": {"r":"8-5", "c":25}}
             ],
             []
         ]
@@ -77,32 +77,32 @@
         "economy":  [
             [],
             [
-                {"tech": "TechTownWatch1", "icon":"Art/UserInterface/Icons/techs/civshared/c00_buildingtechtownwatch_Normal_ua.png", "position": {"row":1,"col":50}},
-                {"tech": "PVP_TechScoutHPRegen1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechScoutHP.png", "position": {"row":4,"col":50}}
+                {"tech": "TechTownWatch1", "icon":"UserInterface/Icons/techs/civshared/c00_buildingtechtownwatch_Normal_ua.png", "pos": {"r":1,"c":50}},
+                {"tech": "PVP_TechScoutHPRegen1", "icon": "Celeste/UserInterface/Icons/techs/CapTechScoutHP.png", "pos": {"r":4,"c":50}}
             ],
             [
-                {"tech":"PVP_Ce_Ct_BldgGoldMine1", "position": {"row":1,"col":5}},
-                {"tech":"PVP_CeltTechGoldmine1", "icon": "Art/Celeste/UserInterface/Icons/techs/CeltCapTechGoldRush.png", "position": {"row":7,"col":5}}
+                {"tech":"PVP_Ce_Ct_BldgGoldMine1", "pos": {"r":1,"c":5}},
+                {"tech":"PVP_CeltTechGoldmine1", "icon": "Celeste/UserInterface/Icons/techs/CeltCapTechGoldRush.png", "pos": {"r":7,"c":5}}
             ],
             [
-                {"tech": "PVP_TechCargoUtilityBoat1", "position": {"row":6,"col":28}},
-                {"tech": "PVP_TechUtilityBoat_Upgrade1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechTradingContracts.png", "position": {"row":1,"col":28}}
+                {"tech": "PVP_TechCargoUtilityBoat1", "pos": {"r":6,"c":28}},
+                {"tech": "PVP_TechUtilityBoat_Upgrade1", "icon": "Celeste/UserInterface/Icons/techs/CapTechTradingContracts.png", "pos": {"r":1,"c":28}}
             ]
         ],
         "utility":  [
             [],
             [
-                {"tech": "PVP_CeltTechBardHallHP1", "icon": "Art/UserInterface/Icons/techs/c03/c03_utility_techtree/c03_buildingtechbrewing_Normal_ua.png", "position": {"row":7,"col":36}},
-                {"tech": "PVP_CeltTechBardHallSpeed1", "icon": "Art/UserInterface/Icons/techs/c03/c03_utility_techtree/c03_buildingstartechfurorceltica_Normal_ua.png", "position": {"row":7,"col":40}}
+                {"tech": "PVP_CeltTechBardHallHP1", "icon": "UserInterface/Icons/techs/c03/c03_utility_techtree/c03_buildingtechbrewing_Normal_ua.png", "pos": {"r":7,"c":36}},
+                {"tech": "PVP_CeltTechBardHallSpeed1", "icon": "UserInterface/Icons/techs/c03/c03_utility_techtree/c03_buildingstartechfurorceltica_Normal_ua.png", "pos": {"r":7,"c":40}}
             ],
             [
-                {"tech": "PVP_CeltTechRam_Upgrade2", "icon": "Art/Celeste/UserInterface/Icons/techs/CeltCapTechCallOfRatis.png", "position": {"row":7,"col":40}},
-                {"tech": "PVP_CeltTechBardHallDamage1", "icon": "Art/UserInterface/Icons/techs/c03/c03_utility_techtree/c03_buildingtechheadhunting_Normal_ua.png", "position": {"row":7,"col":36}},
-                {"tech": "PVP_CeltTechBardHallHP2", "icon": "Art/Celeste/UserInterface/Icons/techs/CeltCapTechCallOfTheBoar.png", "position": {"row":1,"col":36}},
-                {"tech": "PVP_CeltTechBardHallSpeed2", "icon": "Art/Celeste/UserInterface/Icons/techs/CeltCapTechCallOfTheStag.png", "position": {"row":1,"col":40}}
+                {"tech": "PVP_CeltTechRam_Upgrade2", "icon": "Celeste/UserInterface/Icons/techs/CeltCapTechCallOfRatis.png", "pos": {"r":7,"c":40}},
+                {"tech": "PVP_CeltTechBardHallDamage1", "icon": "UserInterface/Icons/techs/c03/c03_utility_techtree/c03_buildingtechheadhunting_Normal_ua.png", "pos": {"r":7,"c":36}},
+                {"tech": "PVP_CeltTechBardHallHP2", "icon": "Celeste/UserInterface/Icons/techs/CeltCapTechCallOfTheBoar.png", "pos": {"r":1,"c":36}},
+                {"tech": "PVP_CeltTechBardHallSpeed2", "icon": "Celeste/UserInterface/Icons/techs/CeltCapTechCallOfTheStag.png", "pos": {"r":1,"c":40}}
             ],
             [
-                {"tech": "PVP_CeltTechBardHallDamage2", "icon": "Art/Celeste/UserInterface/Icons/techs/CeltCapTechCallOfTheBull.png", "position": {"row":4,"col":36}}
+                {"tech": "PVP_CeltTechBardHallDamage2", "icon": "Celeste/UserInterface/Icons/techs/CeltCapTechCallOfTheBull.png", "pos": {"r":4,"c":36}}
             ]
         ]
     },
@@ -111,20 +111,20 @@
             [],
             [],
             [
-                {"tech": "BabylonTechShieldBearer_Upgrade1", "position": {"row":2,"col":6}},
-                {"tech": "PVP_Ba_Ct_UnitRoyalGuard1", "position": {"row":7,"col":6}}
+                {"tech": "BabylonTechShieldBearer_Upgrade1", "pos": {"r":2,"c":6}},
+                {"tech": "PVP_Ba_Ct_UnitRoyalGuard1", "pos": {"r":7,"c":6}}
             ],
             []
         ],
         "economy":  [
             [],
             [
-                {"tech": "TechTownWatch1", "position": {"row":2,"col":1}},
-                {"tech": "PVP_TechScoutHPRegen1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechScoutHP.png", "position": {"row":6,"col":1}}
+                {"tech": "TechTownWatch1", "pos": {"r":2,"c":1}},
+                {"tech": "PVP_TechScoutHPRegen1", "icon": "Celeste/UserInterface/Icons/techs/CapTechScoutHP.png", "pos": {"r":6,"c":1}}
             ],
             [],
             [
-                {"tech": "PVP_TechUtilityBoat_Upgrade1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechTradingContracts.png", "position": {"row":4,"col":31}}
+                {"tech": "PVP_TechUtilityBoat_Upgrade1", "icon": "Celeste/UserInterface/Icons/techs/CapTechTradingContracts.png", "pos": {"r":4,"c":31}}
             ]
         ],
         "utility":  [ [], [], [], [] ]
@@ -141,24 +141,24 @@
         "economy":  [
             [],
             [
-                {"tech": "TechTownWatch1", "position": {"row":2,"col":54}},
-                {"tech": "PVP_TechScoutHPRegen1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechScoutHP.png", "position": {"row":6,"col":54}}
+                {"tech": "TechTownWatch1", "pos": {"r":2,"c":54}},
+                {"tech": "PVP_TechScoutHPRegen1", "icon": "Celeste/UserInterface/Icons/techs/CapTechScoutHP.png", "pos": {"r":6,"c":54}}
             ],
             [],
             [
-                {"tech": "PVP_TechUtilityBoat_Upgrade1", "icon": "Art/Celeste/UserInterface/Icons/techs/CapTechTradingContracts.png", "position": {"row":4,"col":24}}
+                {"tech": "PVP_TechUtilityBoat_Upgrade1", "icon": "Celeste/UserInterface/Icons/techs/CapTechTradingContracts.png", "pos": {"r":4,"c":24}}
             ]
         ],
         "utility":  [
             [],
             [
-                {"tech": "PVP_No_Ct_BldgGuardTower1", "position": {"row":2,"col":45}},
-                {"tech": "PVP_NorseTechTowerFreyja1", "icon": "Art/Celeste/UserInterface/Icons/techs/NorseCapTechFreyjasBlessing.png", "position": {"row":7,"col":45}}
+                {"tech": "PVP_No_Ct_BldgGuardTower1", "pos": {"r":2,"c":45}},
+                {"tech": "PVP_NorseTechTowerFreyja1", "icon": "Celeste/UserInterface/Icons/techs/NorseCapTechFreyjasBlessing.png", "pos": {"r":7,"c":45}}
             ],
             [
-                {"tech": "PVP_NorseTechHammerOfThor1", "icon": "Art/Celeste/UserInterface/Icons/techs/NorseCapTechHammerOfThor.png", "position": {"row":7,"col":8}},
-                {"tech": "TechMeleeArmor2", "position": {"row":3,"col":10}},
-                {"tech": "TechMeleeAttack2", "position": {"row":3,"col":6}}
+                {"tech": "PVP_NorseTechHammerOfThor1", "icon": "Celeste/UserInterface/Icons/techs/NorseCapTechHammerOfThor.png", "pos": {"r":7,"c":8}},
+                {"tech": "TechMeleeArmor2", "pos": {"r":3,"c":10}},
+                {"tech": "TechMeleeAttack2", "pos": {"r":3,"c":6}}
             ],
             []
         ]

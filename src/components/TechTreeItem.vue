@@ -3,7 +3,7 @@
         @mouseleave="onMouseLeave"
         @mousemove="onMouseMove">
 
-        <img :src="require(`../assets/img/${item.icon}`)" :class="{'small-bldg-img': item.tech.indexOf('BldgFarm') != -1 || item.tech.indexOf('GoldMine') != -1 }">
+        <img :src="require(`../assets/img/Art/${item.icon}`)" :class="{'small-bldg-img': item.title.indexOf('Farm') != -1 || item.title.indexOf('Gold Mine') != -1 }">
     </div>
 </template>
 <script>

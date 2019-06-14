@@ -268,6 +268,21 @@ module.exports = {
         }
         return maps
     },
+    removeTechAttribute(data) {
+        for(let keyCiv in data) {
+            const civ = data[keyCiv]
+            for(let keyTab in civ) {
+                const tab = civ[keyTab]
+                for(let keyAge in tab) {
+                    const age = tab[keyAge]
+                    for(let i = age.length - 1 ; i >= 0 ; i--) {
+                        const tech = age[i]
+                        delete tech.tech
+                    }
+                }
+            }
+        }
+    },
     isFloat(n){
         return Number(n) === n && n % 1 !== 0;
     },

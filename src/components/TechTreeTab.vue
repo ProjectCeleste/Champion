@@ -6,7 +6,7 @@
                 <techtreeitem
                     v-for="item in C.data[civ][tab][i - 1]"
                     :key="item.tech"
-                    :class="['tt-col-' + item.position.col, 'tt-row-' + item.position.row]"
+                    :class="['tt-col-' + item.pos.c, 'tt-row-' + item.pos.r]"
                     :item="item"/>
             </div>
         </div>

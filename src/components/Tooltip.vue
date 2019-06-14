@@ -1,15 +1,15 @@
 <template>
     <div class="tooltip">
         <div class="tooltip-header">
-            <img :src="require(`../assets/img/${icon}`)" class="tooltip-icon">
+            <img :src="require(`../assets/img/Art/${icon}`)" class="tooltip-icon">
             <div class="tooltip-header-text no-wrap">
                 <span class="tooltip-title">{{ title }}</span>
                 <div class="tooltip-cost">
-                    <span class="tooltip-cost-item" v-if="cost.food"><img :src="require('../assets/img/Art/UserInterface/InGame/ResourceFood_ua.png')">{{ cost.food }}</span>
-                    <span class="tooltip-cost-item" v-if="cost.wood"><img :src="require('../assets/img/Art/UserInterface/InGame/ResourceWood_ua.png')">{{ cost.wood }}</span>
-                    <span class="tooltip-cost-item" v-if="cost.gold"><img :src="require('../assets/img/Art/UserInterface/InGame/ResourceGold_ua.png')">{{ cost.gold }}</span>
-                    <span class="tooltip-cost-item" v-if="cost.stone"><img :src="require('../assets/img/Art/UserInterface/InGame/ResourceStone_ua.png')">{{ cost.stone }}</span>
-                    <span class="tooltip-cost-item" v-if="cost.pop"><img :src="require('../assets/img/Art/UserInterface/InGame/ResourcePopulationHover_ua.png')">{{ cost.pop }}</span>
+                    <span class="tooltip-cost-item" v-if="cost.f"><img :src="require('../assets/img/Art/UserInterface/InGame/ResourceFood_ua.png')">{{ cost.f }}</span>
+                    <span class="tooltip-cost-item" v-if="cost.w"><img :src="require('../assets/img/Art/UserInterface/InGame/ResourceWood_ua.png')">{{ cost.w }}</span>
+                    <span class="tooltip-cost-item" v-if="cost.g"><img :src="require('../assets/img/Art/UserInterface/InGame/ResourceGold_ua.png')">{{ cost.g }}</span>
+                    <span class="tooltip-cost-item" v-if="cost.s"><img :src="require('../assets/img/Art/UserInterface/InGame/ResourceStone_ua.png')">{{ cost.s }}</span>
+                    <span class="tooltip-cost-item" v-if="cost.p"><img :src="require('../assets/img/Art/UserInterface/InGame/ResourcePopulationHover_ua.png')">{{ cost.p }}</span>
                 </div>
             </div>
         </div>
@@ -34,10 +34,10 @@
                 </div>
             </div>
         </div>
-        <div v-if="cost.time" class="stats-list research-time">
+        <div v-if="cost.t" class="stats-list research-time">
             <div class="stat-row">
                 <span class="stat-title">Research Time:</span>
-                <span class="stat-value">{{ cost.time }}</span>
+                <span class="stat-value">{{ cost.t }}</span>
                 <img :src="require('../assets/img/Art/UserInterface/Icons/UnitStats/US_BuildTime_ua.png')" class="stat-icon">
             </div>
         </div>
