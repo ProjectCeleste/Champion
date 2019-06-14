@@ -19,7 +19,12 @@
         methods: {
             close() {
                 this.open = false
-                document.cookie = "legal=true;path=/"
+
+                const d = new Date()
+                d.setTime(d.getTime() + (365*10*24*60*60*1000)) // 10 years from now
+                const expires = "expires="+ d.toUTCString()
+
+                document.cookie = 'legal=true;'+ expires + ';path=/'
             }
         },
         mounted() {
