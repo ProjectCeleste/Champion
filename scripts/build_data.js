@@ -222,10 +222,10 @@ function parseTech(e, tech, data) {
                 if(stoneTmp) {
                     stone = stoneTmp
                 }
+            }
 
-                if(override.PopulationCount) {
-                    pop = override.PopulationCount
-                }
+            if(override && override.PopulationCount) {
+                pop = override.PopulationCount
             }
 
             helpers.parseUnitStats(unit, stats)
