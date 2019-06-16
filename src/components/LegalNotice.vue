@@ -13,7 +13,7 @@
         name: 'LegalNotice',
         data() {
             return {
-                open: document.cookie != "legal=true"
+                open: false
             }
         },
         methods: {
@@ -28,7 +28,8 @@
             }
         },
         mounted() {
-            this.open = document.cookie != "legal=true"
+            const cookies = document.cookie.split(';').map(s => s.trim())
+            this.open = cookies.indexOf('legal=true') == -1
         }
     }
 </script>
