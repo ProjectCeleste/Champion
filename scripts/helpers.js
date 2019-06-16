@@ -152,7 +152,9 @@ module.exports = {
             stats['Damage' + action.DamageType] = action.Damage
         }
 
-        if(action.DamageArea) {
+        if(action.DamageArea == 0) {
+            delete stats['DamageArea']
+        } else if(action.DamageArea) {
             stats['DamageArea'] = action.DamageArea
         }
 

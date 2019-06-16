@@ -13,7 +13,14 @@
                 {"tech": "PVP_TechFishingBoat3", "pos": {"r":2,"c":20}}
             ]
         ],
-        "utility":  [ [], [], [], [] ]
+        "utility":  [
+            [],
+            [],
+            [
+                {"tech": "GrE_GreekUnitPriest1", "desc": "Converts enemy units, heals friendly units"}
+            ],
+            []
+        ]
     },
     "egypt": {
         "military": [
@@ -22,7 +29,8 @@
             [],
             [
                 {"tech": "PVP_EgyptTechWarElephant_Upgrade1", "pos": {"r":2,"c":35}},
-                {"tech": "PVP_EgpytTechPtolemysMight1", "icon": "Celeste/UserInterface/Icons/techs/EgyptCapTechPtolemysMasonry.png", "pos": {"r":6,"c":35}}
+                {"tech": "PVP_EgpytTechPtolemysMight1", "icon": "Celeste/UserInterface/Icons/techs/EgyptCapTechPtolemysMasonry.png", "pos": {"r":6,"c":35}},
+                {"tech": "PVP_Eg_Ct_UnitElephantArcher1", "desc": "Strong mounted Archer"}
             ]
         ],
         "economy":  [
