@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<tactics>
+	<action>
+		<name stringid="58250">RangedAttack</name>
+		<type>Attack</type>
+		<attackaction>1</attackaction>
+		<rangedlogic>1</rangedlogic>
+		<anim>RangedAttack</anim>
+		<maxheight>0</maxheight>
+		<trackrating>24</trackrating>
+		<projectile>Proj_Arrow</projectile>
+		<rate type="All">1.0 </rate>
+		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>
+		<hitpercent>1.0</hitpercent>
+		<hitpercenttype>CriticalAttack</hitpercenttype>
+		<perfectaccuracy>1</perfectaccuracy>
+		<activeifcontainsunits>1</activeifcontainsunits>
+		<damagefactorcap>10</damagefactorcap>
+		<scalebycontainedunits>1</scalebycontainedunits>
+		<active>0</active>
+	</action>
+	<tactic>
+		Normal
+		<attacktype>LogicalTypeRangedUnitsAttack</attacktype>
+		<autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype>
+		<attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype>
+		<action priority="100">RangedAttack</action>
+	</tactic>
+</tactics>

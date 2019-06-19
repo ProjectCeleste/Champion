@@ -1,0 +1,79 @@
+@import 'fonts';
+@import 'animations';
+
+* {
+    box-sizing: border-box;
+    font-family: $font-family;
+    color: $font-color;
+    font-weight: 700;
+    text-shadow: 1px 0 1px #192b33;
+
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+a {
+    color: $anchor-color;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+img {
+    pointer-events: none;
+}
+
+body {
+    margin: 0;
+
+    background-image: url('~@/assets/img/TechtreeBG5.jpg');
+    backround-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5 {
+    margin: 0;
+}
+
+.text-positive {
+    color: $color-positive;
+}
+
+.text-negative {
+    color: $color-negative;
+}
+
+.text-neutral {
+    color: $color-neutral;
+}
+
+.text-category {
+    color: $color-category;
+    font-size: 16px;
+    text-shadow: none;
+    font-family: 'Ashley Crawford MT';
+}
+
+.text-heading {
+    color: $font-color;
+    font-size: 24px;
+    text-shadow: 2px 0 2px #192b33;
+    font-family: 'Ashley Crawford MT';
+}
+
+.text-highlight {
+    color: $color-hightlight;
+    font-weight: 700;
+    text-shadow: 1px 0 1px #192b33;
+}
+
+.no-wrap {
+    white-space: nowrap;
+}

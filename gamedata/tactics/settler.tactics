@@ -1,0 +1,96 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<tactics>
+	<action>
+		<name>Discover</name>
+		<type>Discover</type>
+		<anim>Pickup</anim>
+		<maxrange>5.0</maxrange>
+		<rate type="AbstractNugget">1.0</rate>
+	</action>
+	<action>
+		<name stringid="24102">Build</name>
+		<type>Build</type>
+		<anim>Build</anim>
+		<maxrange>0.2</maxrange>
+		<rate type="Building">1.0</rate>
+	</action>
+	<action>
+		<name stringid="42178">Gather</name>
+		<type>Gather</type>
+		<maxrange>0.5</maxrange>
+		<rate type="Bldg_Farm">1.0</rate>
+		<rate type="BerryBush">1.0</rate>
+		<rate type="Tree">1.0</rate>
+		<rate type="Gold">1.0</rate>
+		<rate type="Stone">1.0</rate>
+		<rate type="Herdable">1.0</rate>
+		<rate type="Huntable">1.2</rate>
+		<rate type="AbstractFish">1.0</rate>
+		<dropsitegathering>1</dropsitegathering>
+	</action>
+	<action>
+		<name stringid="42178">FishGather</name>
+		<type>Gather</type>
+		<maxrange>3.0</maxrange>
+		<rate type="AbstractFish">1.0</rate>
+		<dropsitegathering>1</dropsitegathering>
+	</action>
+	<action>
+		<name>Hunting</name>
+		<type>Hunting</type>
+		<maxrange>10</maxrange>
+		<rate type="Herdable">1.0</rate>
+		<rate type="Huntable">1.0</rate>
+		<rate type="Tree">1.0</rate>
+		<typedmaxrange type="Herdable">0</typedmaxrange>
+		<typedmaxrange type="Huntable">0</typedmaxrange>
+		<typedmaxrange type="Tree">0</typedmaxrange>
+	</action>
+	<action>
+		<name stringid="38133">HuntAttack</name>
+		<type>Attack</type>
+		<attackaction>1</attackaction>
+		<handlogic>1</handlogic>
+		<anim>GatherChop</anim>
+		<maxrange>2</maxrange>
+		<rate type="Huntable">1.0 </rate>
+	</action>
+	<action>
+		<name stringid="38134">HandAttack</name>
+		<type>Attack</type>
+		<attackaction>1</attackaction>
+		<handlogic>1</handlogic>
+		<anim>HandAttack</anim>
+		<maxrange>2</maxrange>
+		<rate type="Military">1.0 </rate>
+		<rate type="Building">1.0 </rate>
+		<rate type="Herdable">1.0 </rate>
+		<impacteffect>effects\impacts\melee</impacteffect>
+	</action>
+	<action>
+		<name stringid="57825">ChopAttack</name>
+		<type>Attack</type>
+		<attackaction>1</attackaction>
+		<handlogic>1</handlogic>
+		<anim>GatherChop</anim>
+		<maxrange>2</maxrange>
+		<rate type="Tree">1.0 </rate>
+	</action>
+	<tactic>
+		Normal
+		<speedmodifier>1.0</speedmodifier>
+		<action>Build</action>
+		<action>Gather</action>
+		<action>Hunting</action>
+		<action>Discover</action>
+		<action>FishGather</action>
+		<action priority="90">ChopAttack</action>
+		<action priority="70">HuntAttack</action>
+		<action priority="25">HandAttack</action>
+		<attacktype>LogicalTypeVillagersAttack</attacktype>
+		<attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype>
+		<runaway>0</runaway>
+		<autoretarget>1</autoretarget>
+	</tactic>
+</tactics>

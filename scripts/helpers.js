@@ -1,0 +1,302 @@
+module.exports = {
+    // Returns the first object having the given value for the
+    // given attribute in the given array
+    findByAttributeValue(arr, attributeName, value) {
+        if(Array.isArray(arr)) {
+            for(let key in arr) {
+                const obj = arr[key]
+                for(let keyAttr in obj.attr) {
+                    if(keyAttr == attributeName && obj.attr[keyAttr] == value) {
+                        return obj
+                    }
+                }
+            }
+            return null;
+        }
+
+        if(arr) {
+            for(let keyAttr in arr.attr) {
+                if(keyAttr == attributeName && arr.attr[keyAttr] == value) {
+                    return arr
+                }
+            }
+        }
+        return null;
+    },
+    // Returns the value of the attribute of the first object having this
+    // attribute in the given array
+    findByAttribute(arr, attributeName) {
+        for(let key in arr) {
+            const obj = arr[key]
+            for(let keyAttr in obj.attr) {
+                if(keyAttr == attributeName) {
+                    return obj[attributeName]
+                }
+            }
+        }
+        return undefined
+    },
+    buildHighlitWords(language, progress) {
+        const highlightedWords = []
+        const regex = /&lt;color=0\.32 0\.65 1\.0&gt;(.*?)&lt;\/color&gt;/g
+        for(let key in language) {
+            const string = language[key]
+            if(string['#text']) {
+                const text = new String(string['#text']).valueOf()
+                while (words = regex.exec(text)) {
+                    if(highlightedWords.indexOf(words[1]) === -1) {
+                        highlightedWords.push(words[1])
+                    }
+                }
+            }
+        }
+        highlightedWords.push("Ship")
+        highlightedWords.push("Support")
+        highlightedWords.push("Storehouse")
+        highlightedWords.sort()
+
+        // Woad raiders conflict with raiders
+        // Swap them to solve this
+        const indexR  = highlightedWords.indexOf('Raider')
+        const indexWR = highlightedWords.indexOf('Woad Raider')
+
+        const tmp = highlightedWords[indexR]
+        highlightedWords[indexR]  = highlightedWords[indexWR]
+        highlightedWords[indexWR] = tmp
+        progress.update(language.length + 1)
+
+        return highlightedWords
+    },
+    parseUpgrade(string) {
+        string = string.replace(/&lt;color=0\.32 0\.65 1\.0&gt;(.*?)&lt;\/color&gt;/g, "$1")
+        const positive = string.match(/&lt;color=0\.0 1\.0 0\.0&gt;(.*?)&lt;\/color&gt;/)
+        if(positive) {
+            string = string.replace(positive[0], '')
+            return {text: positive[1] + string, positive: true}
+        }
+
+        const negative = string.match(/&lt;color=1\.0 0\.0 0\.0&gt;(.*?)&lt;\/color&gt;/)
+        if(negative) {
+            return {text: negative[1], positive: false}
+        }
+
+        const neutral = string.match(/&lt;color=1\.0 1\.0 0\.0&gt;(.*?)&lt;\/color&gt;/)
+        if(neutral) {
+            return {text: neutral[1], positive: null}
+        }
+
+        return string
+    },
+    parseDescription(string) {
+        return string.replace(/&lt;color=1\.0 0\.0 0\.0&gt;(.*?)&lt;\/color&gt;/g, '<span class="text-negative">$1</span>')
+                     .replace(/&lt;color=0\.0 1\.0 0\.0&gt;(.*?)&lt;\/color&gt;/g, '<span class="text-positive">$1</span>')
+    },
+    parseUnitStats(unit, stats) {
+        if(unit.MaxHitpoints) {
+            stats['MaxHitpoints'] = unit.MaxHitpoints
+        }
+
+        //Action effects and bonuses
+        if(Array.isArray(unit.ProtoAction)) {
+            for(let keyAction in unit.ProtoAction) {
+                const action = unit.ProtoAction[keyAction]
+                this.parseAction(action, stats)
+            }
+        } else if(unit.ProtoAction) {
+            this.parseAction(unit.ProtoAction, stats)
+        }
+
+        //Armor
+        if(Array.isArray(unit.Armor)) {
+            for(let keyArmor in unit.Armor) {
+                const armor = unit.Armor[keyArmor]
+                if(armor.attr.value == 0) {
+                    delete stats['Armor' + armor.attr.type]
+                } else {
+                    stats['Armor' + armor.attr.type] = armor.attr.value.toFixed(2)
+                }
+            }
+        } else if(unit.Armor) {
+            if(unit.Armor.attr.value == 0) {
+                delete stats['Armor' + unit.Armor.attr.type]
+            } else {
+                stats['Armor' + unit.Armor.attr.type] = unit.Armor.attr.value.toFixed(2)
+            }
+        }
+
+        if(unit.LOS) {
+            stats['LOS'] = unit.LOS
+        }
+
+        if(unit.MaxVelocity) {
+            stats['MaxVelocity'] = unit.MaxVelocity
+        }
+
+        if(unit.TrainPoints) {
+            stats.TrainPoints = unit.TrainPoints + 's'
+        } else if(unit.BuildPoints) {
+            stats.BuildPoints = unit.BuildPoints + 's'
+        }
+    },
+    // Parse the given ProtoAction object and puts the result in the
+    // given stats object
+    parseAction(action, stats) {
+        const ignoredEffects = [
+        'DamageBonusGr_Cav_Sarissophoroi', 'GatherEconomic', 'DamageBonusUnitTypeMobileStorehouse1',
+        'DamageBonusDeer', 'DamageBonusAntelope', 'DamageBonusDeerAlpine', 'DamageBonusCamel'
+        ]
+
+        const name = action.Name
+
+        if(action.DamageType) {
+            stats['Damage' + action.DamageType] = action.Damage
+        }
+
+        if(action.DamageArea == 0) {
+            delete stats['DamageArea']
+        } else if(action.DamageArea) {
+            stats['DamageArea'] = action.DamageArea
+        }
+
+        if(action.DamageBonus) {
+            if(Array.isArray(action.DamageBonus)) {
+                for(let keyDmgBonus in action.DamageBonus) {
+                    const bonus = action.DamageBonus[keyDmgBonus]
+                    if(ignoredEffects.indexOf('DamageBonus' + bonus.attr.type) == -1) {
+                       stats['DamageBonus' + bonus.attr.type] = 'x' + bonus['#text'].toFixed(1)
+                    }
+                }
+            } else if(ignoredEffects.indexOf('DamageBonus' + action.DamageBonus.attr.type) == -1) {
+                stats['DamageBonus' + action.DamageBonus.attr.type] = 'x' + action.DamageBonus['#text'].toFixed(1)
+            }
+        }
+
+        if(name == 'Convert') {
+            for(let i = 0 ; i < action.Rate.length ; i++) {
+                const rate = action.Rate[i]
+
+                if(rate.attr.type == 'StandardConvertable') {
+                    const range = action.MaxRange ? (Array.isArray(action.MaxRange) ? action.MaxRange[i] : action.MaxRange) : undefined
+
+                    stats['Rate' + rate.attr.type] = rate['#text']
+                    if(range) {
+                        stats['MaxRangeConvert'] = range
+                    }
+                }
+            }
+        } else if(action.MaxRange) {
+            if(name == 'Heal') {
+                stats['Rate' + name] = action.Rate['#text']
+                stats['MaxRange' + name] = action.MaxRange
+            } else {
+                stats.MaxRange = action.MaxRange
+            }
+        }
+
+        if(name == 'Gather') {
+            if(Array.isArray(action.Rate)) {
+                for(let keyGather in action.Rate) {
+                    const gather = action.Rate[keyGather]
+                    if(ignoredEffects.indexOf(name + gather.attr.type) == -1) {
+                        stats[name + gather.attr.type] = gather['#text'].toFixed(1)
+                    }
+                }
+            } else if(ignoredEffects.indexOf(name + action.Rate.attr.type) == -1) {
+                stats[name + action.Rate.attr.type] = action.Rate['#text'].toFixed(1)
+            }
+        } else if(name == 'FishGather') {
+            stats[name] = action.Rate['#text'].toFixed(1)
+        }
+    },
+    findType(unit) {
+        const typeMapping = {
+            AbstractInfantry: 'Infantry',
+            AbstractCavalry: 'Cavalry',
+            AbstractArcher: 'Ranged',
+            Building: 'Building',
+            Ship: 'Ship',
+            AbstractArtillery: 'Siege',
+            AbstractPriest: 'Priest'
+        }
+
+        for(let key in unit.UnitType) {
+            const type = typeMapping[unit.UnitType[key]]
+            if(type) {
+                return type
+            }
+        }
+        return null
+    },
+    getOverridesLength(overrides) {
+        let count = 0
+        for(let keyCiv in overrides) {
+            const civ = overrides[keyCiv]
+            for(let keyTab in civ) {
+                const tab = civ[keyTab]
+                for(let keyAge in tab) {
+                    count += tab[keyAge].length
+                }
+            }
+        }
+        return count
+    },
+    findTechInTab(tab, techName) {
+        for(let key in tab) {
+            const tech = this.findTech(tab[key], techName)
+            if(tech) {
+                return tech
+            }
+        }
+
+        return undefined
+    },
+    findTech(arr, techName) {
+        for(let key in arr) {
+            const tech = arr[key]
+            if(tech.tech == techName) {
+                return tech
+            }
+        }
+
+        return undefined
+    },
+    buildMaps(mapsSrc, progress) {
+        const maps = []
+        let index = 0
+        for(let key in mapsSrc) {
+            const map = mapsSrc[key]
+            maps.push(map['#text'].substring(map['#text'].lastIndexOf('\\') + 1))
+            progress.update(++index)
+        }
+        return maps
+    },
+    removeTechAttribute(data) {
+        for(let keyCiv in data) {
+            const civ = data[keyCiv]
+            for(let keyTab in civ) {
+                const tab = civ[keyTab]
+                for(let keyAge in tab) {
+                    const age = tab[keyAge]
+                    for(let i = age.length - 1 ; i >= 0 ; i--) {
+                        const tech = age[i]
+                        delete tech.tech
+                    }
+                }
+            }
+        }
+    },
+    isFloat(n){
+        return Number(n) === n && n % 1 !== 0;
+    },
+    convertFloat(n) {
+        return n.toString().replace(/\./, '-')
+    },
+    // Save a JSON element to a file
+    save(json, file) {
+        const fs = require('fs');
+        fs.writeFile(file, JSON.stringify(json), 'utf8', err => {
+            if(err) throw err
+            console.log('Saved ' + file)
+        });
+    }
+}

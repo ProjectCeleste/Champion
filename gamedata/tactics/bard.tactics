@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<tactics>
+	<action>
+		<name>Convert</name>
+		<type>Convert</type>
+		<maxrange>12</maxrange>
+		<rate type="StandardConvertable">16.0 </rate>
+		<rate type="ConvertableInfantry">16.0 </rate>
+		<rate type="ConvertableCavalry">16.0 </rate>
+		<rate type="ConvertableSiege">16.0 </rate>
+		<attackaction>1</attackaction>
+		<rangedlogic>1</rangedlogic>
+		<anim>Convert</anim>
+		<rof>1.000000</rof>
+	</action>
+	<action>
+		<name>Heal</name>
+		<type>Heal</type>
+		<maxrange>15</maxrange>
+		<rate type="LogicalTypeHealed">1.0 </rate>
+		<anim>Heal</anim>
+		<aoe/>
+		<aoehealradius>20.0</aoehealradius>
+	</action>
+	<action>
+		<name>Discover</name>
+		<type>Discover</type>
+		<anim>Idle</anim>
+		<maxrange>5.0</maxrange>
+		<rate type="AbstractNugget">0.1</rate>
+	</action>
+	<tactic>
+		Normal
+		<action priority="50">Heal</action>
+		<action priority="100">Convert</action>
+		<action>Discover</action>
+		<attacktype>LogicalTypeRangedUnitsAttack</attacktype>
+		<autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype>
+		<attackresponsetype>LogicalTypePriestUnitsAttack</attackresponsetype>
+		<runaway>0</runaway>
+		<autoretarget>1</autoretarget>
+	</tactic>
+</tactics>

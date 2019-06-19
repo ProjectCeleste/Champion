@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<tactics>
+	<action>
+		<name stringid="58251">MeleeAttack</name>
+		<type>Attack</type>
+		<maxrange>1.75</maxrange>
+		<rate type="All">1.0 </rate>
+		<attackaction>1</attackaction>
+		<handlogic>1</handlogic>
+		<anim>MeleeAttack</anim>
+		<impacteffect>effects\impacts\melee</impacteffect>
+	</action>
+	<action>
+		<name>Charge</name>
+		<type>Charge</type>
+		<active>0</active>
+		<maxrange>22.0</maxrange>
+		<rate type="All">1.0</rate>
+		<timer>10.0</timer>
+		<damagebonus type="All">1.1</damagebonus>
+		<targetspeedboost>1.75</targetspeedboost>
+	</action>
+	<tactic>
+		Normal
+		<action>MeleeAttack</action>
+		<action>Charge</action>
+		<attacktype>LogicalTypeHandUnitsAttack</attacktype>
+		<attackresponsetype>LogicalTypeHandUnitsAttack</attackresponsetype>
+		<autoattacktype>LogicalTypeAnimalsAttack</autoattacktype>
+		<runaway>1</runaway>
+		<autoretarget>1</autoretarget>
+	</tactic>
+</tactics>

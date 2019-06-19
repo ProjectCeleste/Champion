@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<tactics>
+	<action>
+		<name>Discover</name>
+		<type>Discover</type>
+		<anim>Idle</anim>
+		<maxrange>5.0</maxrange>
+		<rate type="AbstractNugget">0.1</rate>
+	</action>
+	<action>
+		<name>Gather</name>
+		<type>Gather</type>
+		<maxrange>1.75</maxrange>
+		<rate type="AbstractFruit">0.0001</rate>
+		<rate type="AbstractFish">0.0001</rate>
+		<rate type="Tree">0.0001</rate>
+		<rate type="Herdable">0.0001</rate>
+		<rate type="Huntable">0.0001</rate>
+		<rate type="Gold">0.0001</rate>
+		<rate type="Stone">0.0001</rate>
+	</action>
+	<tactic>
+		Normal
+		<action>Gather</action>
+		<action>Discover</action>
+		<autoretarget>1</autoretarget>
+	</tactic>
+</tactics>
