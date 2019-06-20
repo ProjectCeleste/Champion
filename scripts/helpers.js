@@ -145,7 +145,7 @@ module.exports = {
     parseAction(action, stats) {
         const ignoredEffects = [
         'DamageBonusGr_Cav_Sarissophoroi', 'GatherEconomic', 'DamageBonusUnitTypeMobileStorehouse1',
-        'DamageBonusDeer', 'DamageBonusAntelope', 'DamageBonusDeerAlpine', 'DamageBonusCamel'
+        'DamageBonusDeer', 'DamageBonusAntelope', 'DamageBonusDeerAlpine', 'DamageBonusCamel', 'DamageBonusEg_Cav_CamelRider'
         ]
 
         const name = action.Name
