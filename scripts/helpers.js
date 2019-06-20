@@ -63,7 +63,9 @@ module.exports = {
         const tmp = highlightedWords[indexR]
         highlightedWords[indexR]  = highlightedWords[indexWR]
         highlightedWords[indexWR] = tmp
-        progress.update(language.length + 1)
+        if(progress) {
+            progress.update(language.length + 1)
+        }
 
         return highlightedWords
     },
@@ -266,7 +268,9 @@ module.exports = {
         for(let key in mapsSrc) {
             const map = mapsSrc[key]
             maps.push(map['#text'].substring(map['#text'].lastIndexOf('\\') + 1))
-            progress.update(++index)
+            if(progress) {
+                progress.update(++index)
+            }
         }
         return maps
     },
@@ -296,7 +300,7 @@ module.exports = {
         const fs = require('fs');
         fs.writeFile(file, JSON.stringify(json), 'utf8', err => {
             if(err) throw err
-            console.log('Saved ' + file)
+            // console.log('Saved ' + file)
         });
     }
 }
