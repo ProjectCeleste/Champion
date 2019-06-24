@@ -50,9 +50,9 @@ module.exports = {
                 }
             }
         }
-        highlightedWords.push("Ship")
-        highlightedWords.push("Support")
-        highlightedWords.push("Storehouse")
+        highlightedWords.push('Ship')
+        highlightedWords.push('Support')
+        highlightedWords.push('Storehouse')
         highlightedWords.sort()
 
         // Woad raiders conflict with raiders
@@ -145,7 +145,7 @@ module.exports = {
     parseAction(action, stats) {
         const ignoredEffects = [
         'DamageBonusGr_Cav_Sarissophoroi', 'GatherEconomic', 'DamageBonusUnitTypeMobileStorehouse1',
-        'DamageBonusDeer', 'DamageBonusAntelope', 'DamageBonusDeerAlpine', 'DamageBonusCamel', 'DamageBonusEg_Cav_CamelRider'
+        'DamageBonusDeer', 'DamageBonusAntelope', 'DamageBonusDeerAlpine', 'DamageBonusCamel'
         ]
 
         const name = action.Name
