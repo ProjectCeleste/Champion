@@ -4,9 +4,9 @@
             <button class="control-button button-left" :disabled="index <= 0" @click="index--"></button>
             <div class="patch-notes-image-container">
                 <h4 class="text-heading">Patch Notes</h4>
-                <img :src="require(`../assets/img/patchnotes/${C.patches[index]}`)">
+                <img :src="require(`../assets/img/patchnotes/${this.patches[index]}`)">
             </div>
-            <button class="control-button button-right" :disabled="index >= C.patches.length - 1" @click="index++"></button>
+            <button class="control-button button-right" :disabled="index >= this.patches.length - 1" @click="index++"></button>
             <img class="patch-notes-overlay" :src="require(`../assets/img/Art/UserInterface/Core/PatchNotesViewerTopOverlay2.png`)">
         </div>
     </transition>
@@ -16,7 +16,14 @@
         name: 'PatchNotes',
         data() {
             return {
-                index: 0
+                index: 0,
+                patches: [
+                    'Patch15.png','Patch14-3.png','Patch14-2.png','Patch14-1.png','Patch13.png','Patch12.png',
+                    'Patch11-2.png','Patch11-1.png','Patch10-2.png','Patch10-1.png','Patch9-2.png','Patch9-1.png',
+                    'Patch8-2.png','Patch8-1.png','Patch7.1.png','Patch7.png','Patch6.2.png','Patch6.1.png',
+                    'Patch6.png','Patch5.2.png','Patch5.1.png','Patch5.png','Patch4.png','Patch3.2-20170717.png',
+                    'Patch3.1-20170712.png','Patch3-20170710.png','Patch2-20170705-2.png','Patch1-20170701.png'
+                ]
             }
         }
     }

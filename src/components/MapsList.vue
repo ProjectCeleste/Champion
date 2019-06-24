@@ -3,7 +3,7 @@
         <div class="maps-list-container" @click.stop="">
             <h4 class="text-heading">Maps</h4>
             <ul class="maps-list">
-                <li v-for="map in C.maps" :key="map">
+                <li v-for="map in this.maps" :key="map">
                     <img :src="require(`../assets/img/maps/MapPics${map}.png`)" class="maps-list-img">
                 </li>
             </ul>
@@ -12,7 +12,12 @@
 </template>
 <script>
     export default {
-        name: 'MapsList'
+        name: 'MapsList',
+        data() {
+            return {
+                maps: require('../maps.json')
+            }
+        }
     }
 </script>
 <style scoped lang="scss">
