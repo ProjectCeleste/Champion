@@ -53,8 +53,8 @@
     flex-direction: column;
 
     .text-heading {
-        padding: 11px 0px;
-        font-size: 25px;
+        padding: 13px 0px;
+        font-size: 22px;
     }
 
     .text-green-shadow {
