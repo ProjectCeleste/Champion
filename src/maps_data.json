@@ -1,0 +1,14 @@
+{
+    "Arabia": {
+        "name": "Arabia",
+        "size": 1,
+        "resources": {
+            "berries": 2,
+            "huntables": 2,
+            "wood": 1,
+            "gold": 1,
+            "stone": 2,
+            "fish": 0
+        }
+    }
+}
