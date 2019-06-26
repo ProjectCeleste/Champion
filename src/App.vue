@@ -70,7 +70,9 @@
         }
     }
 </script>
-<style scoped lang="scss">
+<style lang="scss">
+@import "./sass/app.scss";
+
 #app {
     font-family: 'Avenir', Helvetica, Arial, sans-serif;
     -webkit-font-smoothing: antialiased;

@@ -124,6 +124,5 @@ module.exports = {
         DamageArea: 18,
         ArmorHand: 19, ArmorRanged: 20, ArmorCavalry: 21, ArmorSiege: 22,
         LOS: 23, MaxVelocity: 24, TrainPoints: 25, BuildPoints: 26
-
     }
 }
