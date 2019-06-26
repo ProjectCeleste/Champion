@@ -3,7 +3,7 @@
         <div class="maps-list-container" @click.stop="">
             <h4 class="text-heading">Maps</h4>
             <ul class="maps-list">
-                <li v-for="map in this.maps" :key="map" @click="selectedMap = selectedMap ? null : map">
+                <li v-for="map in this.maps" :key="map" @click="selectedMap = selectedMap == map ? null : map">
                     <img :src="require(`../assets/img/maps/MapPics${map}.png`)" class="maps-list-img">
                 </li>
             </ul>

@@ -1,20 +1,21 @@
 <template>
     <transition name="fade">
         <div class="map-details-container" @click.stop="">
-            <h4 class="text-heading">{{ map.name }}</h4>
-            <img :src="require(`../assets/img/maps/MapDetails${identifier}.png`)" class="map-details-img">
+            <h4 class="text-heading">{{ map.n }}</h4>
+            <img :src="require(`../assets/img/maps/MapThumb_${identifier}.png`)" class="map-details-img">
             <div class="map-details-info-container">
-                <mapdetailsinfo type="size" :value="map.size"/>
+                <mapdetailsinfo type="size" :value="map.s"/>
             </div>
             <span class="text-green-shadow">Resource distribution:</span>
             <div class="map-details-info-container">
-                <mapdetailsinfo type="berries" :value="map.resources.berries"/>
-                <mapdetailsinfo type="huntables" :value="map.resources.huntables"/>
-                <mapdetailsinfo type="wood" :value="map.resources.wood"/>
-                <mapdetailsinfo type="gold" :value="map.resources.gold"/>
-                <mapdetailsinfo type="stone" :value="map.resources.stone"/>
-                <mapdetailsinfo type="fish" :value="map.resources.fish"/>
+                <mapdetailsinfo type="berries" :value="map.r.b"/>
+                <mapdetailsinfo type="huntables" :value="map.r.h"/>
+                <mapdetailsinfo type="wood" :value="map.r.w"/>
+                <mapdetailsinfo type="gold" :value="map.r.g"/>
+                <mapdetailsinfo type="stone" :value="map.r.s"/>
+                <mapdetailsinfo type="fish" :value="map.r.f"/>
             </div>
+            <div class="map-details-background"></div>
         </div>
     </transition>
 </template>
@@ -36,15 +37,12 @@
 <style scoped lang="scss">
 .map-details-container {
     position: absolute;
-    background-image: url('~@/assets/img/maps/MapDetailsBG.png');
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
-    width: 404px;
-    height: 460px;
-    min-width: 404px;
-    min-height: 460px;
-    margin-left: 5px;
+    width: (632px * 0.7);
+    height: (726px * 0.7);
+    min-width: (632px * 0.7);
+    min-height: (726px * 0.7);
+    padding-left: 11px;
+    padding-right: 5px;
     z-index: 0;
     top: 0;
     left: 100%;
@@ -53,8 +51,10 @@
     flex-direction: column;
 
     .text-heading {
-        padding: 13px 0px;
+        padding-top: 20px;
+        padding-bottom: 15px;
         font-size: 22px;
+        z-index: 2;
     }
 
     .text-green-shadow {
@@ -63,12 +63,14 @@
         text-align: center;
         text-shadow: 0 0 8px #00ff00;
         margin: 10px 0px;
+        z-index: 2;
     }
 
     .map-details-info-container {
         display: table;
+        z-index: 2;
         width: 100%;
-        padding: 0 22px;
+        padding: 0 18px;
 
         & > span {
             display: table-row;
@@ -76,11 +78,25 @@
     }
 
     .map-details-img {
-        width: 380px;
-        height: 187px;
+        width: 100%;
         margin: 0 auto;
-        margin-top: 6px;
         margin-bottom: 20px;
+        z-index: 0;
+    }
+
+    .map-details-background {
+        position: absolute;
+        width: (632px * 0.7);
+        height: (726px * 0.7);
+        min-width: (632px * 0.7);
+        min-height: (726px * 0.7);
+        margin-left: -11px;
+        margin-right: -5px;
+        background-image: url('~@/assets/img/maps/MapDetailsBG.png');
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        z-index: 1;
     }
 
 }

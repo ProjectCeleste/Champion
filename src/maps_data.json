@@ -1,14 +1,170 @@
 {
     "Arabia": {
-        "name": "Arabia",
-        "size": 1,
-        "resources": {
-            "berries": 2,
-            "huntables": 2,
-            "wood": 1,
-            "gold": 1,
-            "stone": 2,
-            "fish": 0
+        "n": "Arabia",
+        "s": 2,
+        "r": {
+            "b": 2,
+            "h": 1,
+            "w": 1,
+            "g": 1,
+            "s": 2,
+            "f": 0.5
+        }
+    },
+    "BabylonianBasin": {
+        "n": "Babylonian Basin",
+        "s": 1,
+        "r": {
+            "b": 2,
+            "h": 2,
+            "w": 3,
+            "g": 3,
+            "s": 3,
+            "f": 0
+        }
+    },
+    "BanditCanyon": {
+        "n": "Bandit Canyon",
+        "s": 0,
+        "r": {
+            "b": 1,
+            "h": 1,
+            "w": 2,
+            "g": 2,
+            "s": 2,
+            "f": 0.5
+        }
+    },
+    "BigIsland": {
+        "n": "Big Island",
+        "s": 2,
+        "r": {
+            "b": 2,
+            "h": 2,
+            "w": 2,
+            "g": 2,
+            "s": 2,
+            "f": 3
+        }
+    },
+    "Coastal": {
+        "n": "Coastal",
+        "s": 1,
+        "r": {
+            "b": 2,
+            "h": 2,
+            "w": 3,
+            "g": 2,
+            "s": 2,
+            "f": 3
+        }
+    },
+    "EqualFooting": {
+        "n": "Equal Footing",
+        "s": 1,
+        "r": {
+            "b": 2,
+            "h": 2,
+            "w": 2,
+            "g": 2,
+            "s": 2,
+            "f": 0
+        }
+    },
+    "GreatLake": {
+        "n": "Great Lake",
+        "s": 2,
+        "r": {
+            "b": 2,
+            "h": 2,
+            "w": 3,
+            "g": 2,
+            "s": 2,
+            "f": 2
+        }
+    },
+    "MountainCrossing": {
+        "n": "Mountain Crossing",
+        "s": 1,
+        "r": {
+            "b": 1,
+            "h": 1,
+            "w": 3,
+            "g": 2,
+            "s": 2,
+            "f": 2
+        }
+    },
+    "Oasis": {
+        "n": "Oasis",
+        "s": 0,
+        "r": {
+            "b": 2,
+            "h": 2,
+            "w": 2,
+            "g": 3,
+            "s": 3,
+            "f": 1
+        }
+    },
+    "PersianQuarries": {
+        "n": "Persian Quarries",
+        "s": 1,
+        "r": {
+            "b": 3,
+            "h": 2,
+            "w": 2,
+            "g": 3,
+            "s": 3,
+            "f": 0
+        }
+    },
+    "ShelteredPass": {
+        "n": "Sheltered Pass",
+        "s": 1,
+        "r": {
+            "b": 1,
+            "h": 1,
+            "w": 2,
+            "g": 1,
+            "s": 1,
+            "f": 0
+        }
+    },
+    "SwampPass": {
+        "n": "Swamp Pass",
+        "s": 1,
+        "r": {
+            "b": 3,
+            "h": 3,
+            "w": 2,
+            "g": 3,
+            "s": 2,
+            "f": 2
+        }
+    },
+    "TreasureIsland": {
+        "n": "Treasure Island",
+        "s": 1,
+        "r": {
+            "b": 3,
+            "h": 3,
+            "w": 2,
+            "g": 2,
+            "s": 2,
+            "f": 2
+        }
+    },
+    "Wildwoods": {
+        "n": "Wildwoods",
+        "s": 1,
+        "r": {
+            "b": 2,
+            "h": 2,
+            "w": 3,
+            "g": 3,
+            "s": 3,
+            "f": 0
         }
     }
 }

@@ -44,21 +44,23 @@
                 } else {
                     switch(this.value) {
                         case 0: return '<span class="text-negative">None</span>'
-                        case 1: return 'Normal'
-                        case 2: return '<span class="text-positive">High</span>'
+                        case 0.5: return '<span class="text-average">Low</span>/<span class="text-negative">None</span>'
+                        case 1: return '<span class="text-average">Low</span>'
+                        case 2: return 'Normal'
+                        case 3: return '<span class="text-positive">High</span>'
                         default: return 'DEFAULT'
                     }
                 }
             },
             icon() {
                 switch(this.type) {
-                    case 'size': return null
-                    case 'berries': return null
+                    case 'size': return require('../assets/img/Art/UserInterface/InGame/MapSize.png')
+                    case 'berries': return require('../assets/img/Art/UserInterface/InGame/Berry.png')
                     case 'huntables': return require('../assets/img/Art/UserInterface/InGame/ResourceFood_ua.png')
                     case 'wood': return require('../assets/img/Art/UserInterface/InGame/ResourceWood_ua.png')
                     case 'gold': return require('../assets/img/Art/UserInterface/InGame/ResourceGold_ua.png')
                     case 'stone': return require('../assets/img/Art/UserInterface/InGame/ResourceStone_ua.png')
-                    case 'fish': return null
+                    case 'fish': return require('../assets/img/Art/UserInterface/InGame/Fish.png')
                     default: return null
                 }
             }
