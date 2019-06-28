@@ -50,9 +50,9 @@ module.exports = {
                 }
             }
         }
-        highlightedWords.push("Ship")
-        highlightedWords.push("Support")
-        highlightedWords.push("Storehouse")
+        highlightedWords.push('Ship')
+        highlightedWords.push('Support')
+        highlightedWords.push('Storehouse')
         highlightedWords.sort()
 
         // Woad raiders conflict with raiders

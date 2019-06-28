@@ -1,6 +1,5 @@
 let data
 let highlight
-let maps
 
 try {
 	data = require('./data.json')
@@ -12,12 +11,6 @@ try {
 	highlight = require('./highlight.json')
 } catch(err) {
 	highlight = []
-}
-
-try {
-	maps = require('./maps.json')
-} catch(err) {
-	maps = []
 }
 
 module.exports = {
@@ -76,6 +69,7 @@ module.exports = {
 		'BuildPoints': {text: 'Build Time', icon: 'US_BuildTime_ua.png'},
 		'DamageHand': {text: 'Melee-Infantry DPS', icon: 'US_MeleeDPS_ua.png'},
 		'DamageBonusAbstractCavalry': {text: 'Bonus vs. Cavalry', icon: 'US_BonusDamagevsCavalry_ua.png'},
+		'DamageBonusEg_Cav_CamelRider': {text: 'Bonus vs. <span class="text-highlight">Camel Riders</span>', icon: 'US_BonusDamagevsCavalry_ua.png'},
 		'ArmorHand': {text: 'Melee-Inf. Armor', icon: 'US_InfArmor_ua.png'},
 		'ArmorCavalry': {text: 'Melee-Cav. Armor', icon: 'US_CavArmor_ua.png'},
 		'ArmorSiege': {text: 'Crush Armor', icon: 'US_SeigeArmor_ua.png'},
@@ -122,7 +116,7 @@ module.exports = {
         GatherAbstractFruit: 1, GatherCon_Res_BerryBush_C: 2, GatherHuntable: 3, GatherAbstractFarm: 4, GatherTree: 5, GatherGold: 6, GatherStone: 7, GatherAbstractFish: 8, FishGather: 8,
         DamageHand: 9, DamageRanged: 9, DamageCavalry: 9, DamageSiege: 9,
         DamageBonusAbstractCavalry: 10, DamageBonusAbstractInfantry: 10, DamageBonusAbstractArcher: 10, DamageBonusBuilding: 10, DamageBonusUnitTypeBldgStorehouse: 10,
-        DamageBonusAbstractArtillery: 10, DamageBonusHuntable: 10, DamageBonusUnitTypeVillager1: 10, DamageBonusAbstractPriest: 10, DamageBonusShip: 10,
+        DamageBonusAbstractArtillery: 10, DamageBonusHuntable: 10, DamageBonusUnitTypeVillager1: 10, DamageBonusAbstractPriest: 10, DamageBonusShip: 10, DamageBonusEg_Cav_CamelRider: 10,
         Snare: 11, MaxRange: 12,
         RateStandardConvertable: 12, RateConvertableCavalry: 12, RateConvertableInfantry: 12, RateConvertableSiege: 12,
         MaxRangeConvert: 13,
@@ -130,14 +124,5 @@ module.exports = {
         DamageArea: 18,
         ArmorHand: 19, ArmorRanged: 20, ArmorCavalry: 21, ArmorSiege: 22,
         LOS: 23, MaxVelocity: 24, TrainPoints: 25, BuildPoints: 26
-
-    },
-	maps: maps,
-	patches: [
-		'Patch15.png','Patch14-3.png','Patch14-2.png','Patch14-1.png','Patch13.png','Patch12.png',
-		'Patch11-2.png','Patch11-1.png','Patch10-2.png','Patch10-1.png','Patch9-2.png','Patch9-1.png',
-		'Patch8-2.png','Patch8-1.png','Patch7.1.png','Patch7.png','Patch6.2.png','Patch6.1.png',
-		'Patch6.png','Patch5.2.png','Patch5.1.png','Patch5.png','Patch4.png','Patch3.2-20170717.png',
-		'Patch3.1-20170712.png','Patch3-20170710.png','Patch2-20170705-2.png','Patch1-20170701.png'
-	]
+    }
 }
