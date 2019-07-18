@@ -1585,7 +1585,7 @@
 		<displaynameid>700183</displaynameid>
 		<uipanel>1</uipanel>
 		<uirow>2</uirow>
-		<uicol>6.5</uicol>
+		<uicol>7</uicol>
 		<agerequirement>1</agerequirement>
 		<grantedatlevel>false</grantedatlevel>
 		<grantinglevel>0</grantinglevel>
@@ -2698,7 +2698,7 @@
 		<suppresseffects>true</suppresseffects>
 		<displaynameid>700950</displaynameid>
 		<uipanel>3</uipanel>
-		<uirow>6</uirow>
+		<uirow>7</uirow>
 		<uicol>8</uicol>
 		<agerequirement>2</agerequirement>
 		<grantedatlevel>true</grantedatlevel>
@@ -2758,7 +2758,7 @@
 		<suppresseffects>true</suppresseffects>
 		<displaynameid>700938</displaynameid>
 		<uipanel>3</uipanel>
-		<uirow>6</uirow>
+		<uirow>7</uirow>
 		<uicol>4</uicol>
 		<agerequirement>2</agerequirement>
 		<grantedatlevel>false</grantedatlevel>
@@ -2817,7 +2817,7 @@
 		<suppresseffects>true</suppresseffects>
 		<displaynameid>700994</displaynameid>
 		<uipanel>3</uipanel>
-		<uirow>6</uirow>
+		<uirow>7</uirow>
 		<uicol>12</uicol>
 		<agerequirement>2</agerequirement>
 		<grantedatlevel>true</grantedatlevel>
