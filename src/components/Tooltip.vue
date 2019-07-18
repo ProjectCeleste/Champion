@@ -2,7 +2,7 @@
     <div class="tooltip">
         <div class="tooltip-header">
             <img :src="require(`../assets/img/Art/${icon}`)" class="tooltip-icon">
-            <div class="tooltip-header-text no-wrap">
+            <div class="tooltip-header-text">
                 <span class="tooltip-title">{{ title }}</span>
                 <div class="tooltip-cost">
                     <span class="tooltip-cost-item" v-if="cost.f"><img :src="require('../assets/img/Art/UserInterface/InGame/ResourceFood_ua.png')">{{ cost.f }}</span>
@@ -126,7 +126,6 @@
     .tooltip-title {
         font-size: $font-size-lg;
         font-weight: 700;
-        white-space: nowrap;
     }
 
     .tooltip-title, .tooltip-cost {
