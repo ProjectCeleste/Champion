@@ -166,5 +166,41 @@
             "s": 3,
             "f": 0
         }
+    },
+    "NewInland": {
+        "n": "Inland",
+        "s": 1,
+        "r": {
+            "b": 2,
+            "h": 2,
+            "w": 2,
+            "g": 2,
+            "s": 2,
+            "f": 2
+        }
+    },
+    "WateringHole": {
+        "n": "Watering Hole",
+        "s": 1,
+        "r": {
+            "b": 2,
+            "h": 3,
+            "w": 1,
+            "g": 2,
+            "s": 2,
+            "f": 3
+        }
+    },
+    "LowlandGroves": {
+        "n": "Lowland Groves",
+        "s": 1,
+        "r": {
+            "b": 2,
+            "h": 2,
+            "w": 3,
+            "g": 2,
+            "s": 2,
+            "f": 0
+        }
     }
 }
