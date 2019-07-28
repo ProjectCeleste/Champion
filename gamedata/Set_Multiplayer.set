@@ -1,13 +1,13 @@
 <?xml version = "1.0" encoding = "UTF-8"?>
 <randomMaps displayNameID="19836" imagepath = "ui\random_map\all_maps" helpTextID="18609" cannotReplace="true">
 	<map displayNameID="57838">Core\Skirmish\Arabia</map>
-	<map displayNameID="57839">Core\Skirmish\BigIsland</map>
-	<map displayNameID="57842">Core\Skirmish\Coastal</map>	
 	<map displayNameID="57845">Core\Skirmish\ShelteredPass</map>
 	<map displayNameID="62843">Core\Skirmish\EqualFooting</map>
+	<map displayNameID="62853">Core\Skirmish\BanditCanyon</map>
 	<map displayNameID="62845">Core\Skirmish\TreasureIsland</map>
-	<map displayNameID="62847">Core\Skirmish\SwampPass</map>
-	<map displayNameID="66652">Core\Skirmish\GreatLake</map>
 	<map displayNameID="62846">Core\Skirmish\MountainCrossing</map>
 	<map displayNameID="130004">Core\Skirmish\BabylonianBasin</map> <!--CELESTE-->
+	<map displayNameID="130006">Core\Skirmish\NewInland</map> <!--CELESTE - PVP ONLY-->
+	<map displayNameID="130008">Core\Skirmish\LowlandGroves</map> <!--CELESTE - PVP ONLY-->
+	<map displayNameID="130009">Core\Skirmish\WateringHole</map> <!--CELESTE - PVP ONLY-->
 </randomMaps>
