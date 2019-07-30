@@ -81,7 +81,9 @@ module.exports = {
 
         const negative = string.match(/&lt;color=1\.0 0\.0 0\.0&gt;(.*?)&lt;\/color&gt;/)
         if(negative) {
-            return {text: negative[1], positive: false}
+            string = string.replace(negative[0], '')
+                           .replace(/\\n/g, '<br>')
+            return {text: negative[1] + string, positive: false}
         }
 
         const neutral = string.match(/&lt;color=1\.0 1\.0 0\.0&gt;(.*?)&lt;\/color&gt;/)
