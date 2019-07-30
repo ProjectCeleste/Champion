@@ -167,7 +167,7 @@
         li:before {
             content: '';
             position: absolute;
-            top: 50%;
+            top: $line-height-ul * 0.5;
             transform: translateY(-50%);
             left: -0.75rem;
             background: $font-color;

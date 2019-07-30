@@ -74,6 +74,8 @@ module.exports = {
         const positive = string.match(/&lt;color=0\.0 1\.0 0\.0&gt;(.*?)&lt;\/color&gt;/)
         if(positive) {
             string = string.replace(positive[0], '')
+                           .replace(/&lt;color=0\.0 1\.0 0\.0&gt;(.*?)&lt;\/color&gt;/g, '$1')
+                           .replace(/\\n/g, '<br>')
             return {text: positive[1] + string, positive: true}
         }
 
