@@ -70,19 +70,17 @@ module.exports = {
         return highlightedWords
     },
     parseUpgrade(string) {
-        string = string.replace(/&lt;color=0\.32 0\.65 1\.0&gt;(.*?)&lt;\/color&gt;/g, "$1")
+        string = string.replace(/&lt;color=0\.32 0\.65 1\.0&gt;(.*?)&lt;\/color&gt;/g, "$1").replace(/\\n/g, '<br>')
         const positive = string.match(/&lt;color=0\.0 1\.0 0\.0&gt;(.*?)&lt;\/color&gt;/)
         if(positive) {
             string = string.replace(positive[0], '')
                            .replace(/&lt;color=0\.0 1\.0 0\.0&gt;(.*?)&lt;\/color&gt;/g, '$1')
-                           .replace(/\\n/g, '<br>')
             return {text: positive[1] + string, positive: true}
         }
 
         const negative = string.match(/&lt;color=1\.0 0\.0 0\.0&gt;(.*?)&lt;\/color&gt;/)
         if(negative) {
             string = string.replace(negative[0], '')
-                           .replace(/\\n/g, '<br>')
             return {text: negative[1] + string, positive: false}
         }
 
