@@ -75,6 +75,7 @@ module.exports = {
         if(positive) {
             string = string.replace(positive[0], '')
                            .replace(/&lt;color=0\.0 1\.0 0\.0&gt;(.*?)&lt;\/color&gt;/g, '$1')
+                           .replace(/&lt;\/color&gt;/g, "") // Fix for persian spearman champion
             return {text: positive[1] + string, positive: true}
         }
 
