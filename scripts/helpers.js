@@ -75,6 +75,7 @@ module.exports = {
         if(positive) {
             string = string.replace(positive[0], '')
                            .replace(/&lt;color=0\.0 1\.0 0\.0&gt;(.*?)&lt;\/color&gt;/g, '$1')
+                           .replace(/&lt;\/color&gt;/g, "") // Fix for persian spearman champion
             return {text: positive[1] + string, positive: true}
         }
 
@@ -147,7 +148,8 @@ module.exports = {
     parseAction(action, stats) {
         const ignoredEffects = [
         'GatherEconomic', 'DamageBonusUnitTypeMobileStorehouse1',
-        'DamageBonusDeer', 'DamageBonusAntelope', 'DamageBonusDeerAlpine', 'DamageBonusCamel'
+        'DamageBonusDeer', 'DamageBonusAntelope', 'DamageBonusDeerAlpine', 'DamageBonusCamel',
+        'GatherCon_Res_BerryBush_C'
         ]
 
         const name = action.Name
@@ -229,7 +231,7 @@ module.exports = {
                 return type
             }
         }
-        return null
+        return undefined
     },
     getOverridesLength(overrides) {
         let count = 0

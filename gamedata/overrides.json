@@ -2,7 +2,9 @@
     "greek": {
         "military": [ [], [], [], [] ],
         "economy":  [
-            [],
+            [
+                {"tech": "GrE_GreekUnitVillager1", "stats": {"GatherHerdable": 1.0}}
+            ],
             [
                 {"tech": "TechTownWatch1", "pos": {"r":2,"c":54}},
                 {"tech": "PVP_TechScoutHPRegen1", "icon": "Celeste/UserInterface/Icons/techs/CapTechScoutHP.png", "pos": {"r":6,"c":54}}
@@ -24,7 +26,9 @@
     },
     "egypt": {
         "military": [
-            [],
+            [
+                {"tech": "Eg_Ct_UnitVillager1", "stats": {"GatherHerdable": 1.0}}
+            ],
             [],
             [],
             [
@@ -50,7 +54,9 @@
     "persia": {
         "military": [ [], [], [], [] ],
         "economy":  [
-            [],
+            [
+                {"tech": "Pe_Ct_UnitVillager1", "stats": {"GatherHerdable": 1.0}}
+            ],
             [
                 {"tech": "TechTownWatch1", "pos": {"r":2,"c":54}},
                 {"tech": "PVP_TechScoutHPRegen1", "icon": "Celeste/UserInterface/Icons/techs/CapTechScoutHP.png", "pos": {"r":6,"c":54}}
@@ -83,7 +89,9 @@
             []
         ],
         "economy":  [
-            [],
+            [
+                {"tech": "Ce_Ct_UnitVillager1", "stats": {"GatherHerdable": 1.0}}
+            ],
             [
                 {"tech": "TechTownWatch1", "icon":"UserInterface/Icons/techs/civshared/c00_buildingtechtownwatch_Normal_ua.png", "pos": {"r":1,"c":50}},
                 {"tech": "PVP_TechScoutHPRegen1", "icon": "Celeste/UserInterface/Icons/techs/CapTechScoutHP.png", "pos": {"r":4,"c":50}}
@@ -125,7 +133,9 @@
             []
         ],
         "economy":  [
-            [],
+            [
+                {"tech": "Ba_Ct_UnitVillager1", "stats": {"GatherHerdable": 1.0}}
+            ],
             [
                 {"tech": "TechTownWatch1", "pos": {"r":2,"c":1}},
                 {"tech": "PVP_TechScoutHPRegen1", "icon": "Celeste/UserInterface/Icons/techs/CapTechScoutHP.png", "pos": {"r":6,"c":1}}
@@ -147,7 +157,9 @@
             ]
         ],
         "economy":  [
-            [],
+            [
+                {"tech": "No_Ct_UnitVillager1", "stats": {"GatherHerdable": 1.0}}
+            ],
             [
                 {"tech": "TechTownWatch1", "pos": {"r":2,"c":54}},
                 {"tech": "PVP_TechScoutHPRegen1", "icon": "Celeste/UserInterface/Icons/techs/CapTechScoutHP.png", "pos": {"r":6,"c":54}}
