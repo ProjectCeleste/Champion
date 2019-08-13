@@ -98,6 +98,7 @@ module.exports = {
 		'MaxRangeConvertConvertableSiege': {text: 'Convert Siege Range', icon: 'US_WeaponRange_ua.png'},
 		'GatherCon_Res_BerryBush_C': {text: 'Berry Gather Rate', icon: 'US_FoodGatherRate_ua.png'},
 		'GatherStone': {text: 'Stone Gather Rate', icon: 'US_StoneGatherRate_ua.png'},
+		'GatherHerdable': {text: 'Herdable Gather Rate', icon: 'US_FoodGatherRate_ua.png'},
 		'GatherAbstractFarm': {text: 'Farm Gather Rate', icon: 'US_FoodGatherRate_ua.png'},
 		'FishGather': {text: 'Fish Gather Rate', icon: 'US_FoodGatherRate_ua.png'},
 		'GatherTree': {text: 'Wood Gather Rate', icon: 'US_WoodGatherRate_ua.png'},
@@ -114,7 +115,7 @@ module.exports = {
 	},
 	statsOrder: {
         MaxHitpoints: 0,
-        GatherAbstractFruit: 1, GatherCon_Res_BerryBush_C: 2, GatherHuntable: 3, GatherAbstractFarm: 4, GatherTree: 5, GatherGold: 6, GatherStone: 7, GatherAbstractFish: 8, FishGather: 8,
+        GatherAbstractFruit: 1, GatherHuntable: 2, GatherHerdable: 3, GatherAbstractFarm: 4, GatherTree: 5, GatherGold: 6, GatherStone: 7, GatherAbstractFish: 8, FishGather: 8,
         DamageHand: 9, DamageRanged: 9, DamageCavalry: 9, DamageSiege: 9,
         DamageBonusAbstractCavalry: 10, DamageBonusAbstractInfantry: 10, DamageBonusAbstractArcher: 10, DamageBonusBuilding: 10, DamageBonusUnitTypeBldgStorehouse: 10,
         DamageBonusAbstractArtillery: 10, DamageBonusHuntable: 10, DamageBonusUnitTypeVillager1: 10, DamageBonusAbstractPriest: 10, DamageBonusShip: 10, DamageBonusEg_Cav_CamelRider: 10,

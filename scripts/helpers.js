@@ -230,7 +230,7 @@ module.exports = {
                 return type
             }
         }
-        return null
+        return undefined
     },
     getOverridesLength(overrides) {
         let count = 0
