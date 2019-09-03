@@ -201,7 +201,7 @@ function parseTech(e, tech, data) {
                     gold = goldTmp
                 }
 
-                const stoneTmp = helpers.findByAttributeValue(override.Cost, 'resourcetype', 'stone')
+                const stoneTmp = helpers.findByAttributeValue(override.Cost, 'resourcetype', 'Stone')
                 if(stoneTmp) {
                     stone = stoneTmp
                 }
