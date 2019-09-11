@@ -60,7 +60,7 @@
 		<Cost resourcetype="Food">1000.0000</Cost>
 		<Cost resourcetype="Wood">1000.0000</Cost>
 		<Cost resourcetype="Gold">1000.0000</Cost>
-		<Cost resourcetype="stone">600.0000</Cost>
+		<Cost resourcetype="Stone">600.0000</Cost>
 		<ResearchPoints>75.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
@@ -1127,7 +1127,7 @@
 		<DisplayNameID>49904</DisplayNameID>
 		<Cost resourcetype="Food">0.0000</Cost>
 		<Cost resourcetype="Wood">50.0000</Cost>
-		<Cost resourcetype="stone">50.0000</Cost>
+		<Cost resourcetype="Stone">50.0000</Cost>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechTower2_ua</Icon>
@@ -1243,7 +1243,7 @@
 		<DBID>3692</DBID>
 		<DisplayNameID>49909</DisplayNameID>
 		<Cost resourcetype="Gold">150.0000</Cost>
-		<Cost resourcetype="stone">50.0000</Cost>
+		<Cost resourcetype="Stone">50.0000</Cost>
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechArmorWall1_ua</Icon>
@@ -1263,7 +1263,7 @@
 		<DBID>3693</DBID>
 		<DisplayNameID>49910</DisplayNameID>
 		<Cost resourcetype="Gold">300.0000</Cost>
-		<Cost resourcetype="stone">100.0000</Cost>
+		<Cost resourcetype="Stone">100.0000</Cost>
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechArmorWall2_ua</Icon>
@@ -1284,7 +1284,7 @@
 		<DBID>3694</DBID>
 		<DisplayNameID>49911</DisplayNameID>
 		<Cost resourcetype="Gold">500.0000</Cost>
-		<Cost resourcetype="stone">150.0000</Cost>
+		<Cost resourcetype="Stone">150.0000</Cost>
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechArmorWall3_ua</Icon>
@@ -3017,7 +3017,7 @@
 		<DBID>3895</DBID>
 		<DisplayNameID>52278</DisplayNameID>
 		<Cost resourcetype="Wood">100.0000</Cost>
-		<Cost resourcetype="stone">100.0000</Cost>
+		<Cost resourcetype="Stone">100.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\GrE_TechBuildingHitpoints_ua</Icon>
@@ -5855,7 +5855,7 @@
 		<DBID>4112</DBID>
 		<DisplayNameID>52956</DisplayNameID>
 		<Cost resourcetype="Gold">900.0000</Cost>
-		<Cost resourcetype="stone">300.0000</Cost>
+		<Cost resourcetype="Stone">300.0000</Cost>
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechArmorWallS_ua</Icon>
@@ -13871,7 +13871,7 @@
 		<DisplayNameID>59090</DisplayNameID>
 		<Cost resourcetype="Food">1200.0000</Cost>
 		<Cost resourcetype="Gold">1200.0000</Cost>
-		<Cost resourcetype="stone">600.0000</Cost>
+		<Cost resourcetype="Stone">600.0000</Cost>
 		<ResearchPoints>65.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
@@ -14981,7 +14981,7 @@
 		<Cost resourcetype="Food">1000.0000</Cost>
 		<Cost resourcetype="Wood">1000.0000</Cost>
 		<Cost resourcetype="Gold">1000.0000</Cost>
-		<Cost resourcetype="stone">600.0000</Cost>
+		<Cost resourcetype="Stone">600.0000</Cost>
 		<ResearchPoints>75.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
@@ -15923,7 +15923,7 @@
 		<DBID>4788</DBID>
 		<DisplayNameID>61358</DisplayNameID>
 		<Cost resourcetype="Gold">0.0000</Cost>
-		<Cost resourcetype="stone">0.0000</Cost>
+		<Cost resourcetype="Stone">0.0000</Cost>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>0</Icon>
@@ -16069,7 +16069,7 @@
 		<DBID>4794</DBID>
 		<DisplayNameID>61370</DisplayNameID>
 		<Cost resourcetype="Gold">0.0000</Cost>
-		<Cost resourcetype="stone">0.0000</Cost>
+		<Cost resourcetype="Stone">0.0000</Cost>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>0</Icon>
@@ -16191,7 +16191,7 @@
 		<DBID>4799</DBID>
 		<DisplayNameID>61380</DisplayNameID>
 		<Cost resourcetype="Gold">0.0000</Cost>
-		<Cost resourcetype="stone">0.0000</Cost>
+		<Cost resourcetype="Stone">0.0000</Cost>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>0</Icon>
@@ -16213,7 +16213,7 @@
 		<DBID>4800</DBID>
 		<DisplayNameID>61382</DisplayNameID>
 		<Cost resourcetype="Gold">0.0000</Cost>
-		<Cost resourcetype="stone">0.0000</Cost>
+		<Cost resourcetype="Stone">0.0000</Cost>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>0</Icon>
@@ -16310,7 +16310,7 @@
 		<DBID>4804</DBID>
 		<DisplayNameID>61390</DisplayNameID>
 		<Cost resourcetype="Gold">0.0000</Cost>
-		<Cost resourcetype="stone">0.0000</Cost>
+		<Cost resourcetype="Stone">0.0000</Cost>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>0</Icon>
@@ -16332,7 +16332,7 @@
 		<DBID>4805</DBID>
 		<DisplayNameID>61392</DisplayNameID>
 		<Cost resourcetype="Gold">0.0000</Cost>
-		<Cost resourcetype="stone">0.0000</Cost>
+		<Cost resourcetype="Stone">0.0000</Cost>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>0</Icon>
@@ -16404,7 +16404,7 @@
 		<DBID>4808</DBID>
 		<DisplayNameID>61398</DisplayNameID>
 		<Cost resourcetype="Gold">0.0000</Cost>
-		<Cost resourcetype="stone">0.0000</Cost>
+		<Cost resourcetype="Stone">0.0000</Cost>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\sh_pickersgloves64_ua</Icon>
@@ -16501,7 +16501,7 @@
 		<DBID>4812</DBID>
 		<DisplayNameID>61406</DisplayNameID>
 		<Cost resourcetype="Gold">0.0000</Cost>
-		<Cost resourcetype="stone">0.0000</Cost>
+		<Cost resourcetype="Stone">0.0000</Cost>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>0</Icon>
@@ -16523,7 +16523,7 @@
 		<DBID>4813</DBID>
 		<DisplayNameID>61408</DisplayNameID>
 		<Cost resourcetype="Gold">0.0000</Cost>
-		<Cost resourcetype="stone">0.0000</Cost>
+		<Cost resourcetype="Stone">0.0000</Cost>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>0</Icon>
@@ -16545,7 +16545,7 @@
 		<DBID>4814</DBID>
 		<DisplayNameID>61410</DisplayNameID>
 		<Cost resourcetype="Gold">0.0000</Cost>
-		<Cost resourcetype="stone">0.0000</Cost>
+		<Cost resourcetype="Stone">0.0000</Cost>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>0</Icon>
@@ -16592,7 +16592,7 @@
 		<DBID>4816</DBID>
 		<DisplayNameID>61414</DisplayNameID>
 		<Cost resourcetype="Gold">0.0000</Cost>
-		<Cost resourcetype="stone">0.0000</Cost>
+		<Cost resourcetype="Stone">0.0000</Cost>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>0</Icon>
@@ -16614,7 +16614,7 @@
 		<DBID>4817</DBID>
 		<DisplayNameID>61416</DisplayNameID>
 		<Cost resourcetype="Gold">0.0000</Cost>
-		<Cost resourcetype="stone">0.0000</Cost>
+		<Cost resourcetype="Stone">0.0000</Cost>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>0</Icon>
@@ -16687,7 +16687,7 @@
 		<DisplayNameID>61422</DisplayNameID>
 		<Cost resourcetype="Wood">0.0000</Cost>
 		<Cost resourcetype="Gold">0.0000</Cost>
-		<Cost resourcetype="stone">0.0000</Cost>
+		<Cost resourcetype="Stone">0.0000</Cost>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>0</Icon>
@@ -16709,7 +16709,7 @@
 		<DBID>4821</DBID>
 		<DisplayNameID>61430</DisplayNameID>
 		<Cost resourcetype="Gold">0.0000</Cost>
-		<Cost resourcetype="stone">0.0000</Cost>
+		<Cost resourcetype="Stone">0.0000</Cost>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>0</Icon>
@@ -16781,7 +16781,7 @@
 		<DBID>4824</DBID>
 		<DisplayNameID>61436</DisplayNameID>
 		<Cost resourcetype="Gold">0.0000</Cost>
-		<Cost resourcetype="stone">0.0000</Cost>
+		<Cost resourcetype="Stone">0.0000</Cost>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>0</Icon>
@@ -16803,7 +16803,7 @@
 		<DBID>4825</DBID>
 		<DisplayNameID>61438</DisplayNameID>
 		<Cost resourcetype="Gold">0.0000</Cost>
-		<Cost resourcetype="stone">0.0000</Cost>
+		<Cost resourcetype="Stone">0.0000</Cost>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>0</Icon>
@@ -16825,7 +16825,7 @@
 		<DBID>4826</DBID>
 		<DisplayNameID>61440</DisplayNameID>
 		<Cost resourcetype="Gold">0.0000</Cost>
-		<Cost resourcetype="stone">0.0000</Cost>
+		<Cost resourcetype="Stone">0.0000</Cost>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>0</Icon>
@@ -16872,7 +16872,7 @@
 		<DBID>4828</DBID>
 		<DisplayNameID>61444</DisplayNameID>
 		<Cost resourcetype="Gold">0.0000</Cost>
-		<Cost resourcetype="stone">0.0000</Cost>
+		<Cost resourcetype="Stone">0.0000</Cost>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>0</Icon>
@@ -16894,7 +16894,7 @@
 		<DBID>4829</DBID>
 		<DisplayNameID>61446</DisplayNameID>
 		<Cost resourcetype="Gold">0.0000</Cost>
-		<Cost resourcetype="stone">0.0000</Cost>
+		<Cost resourcetype="Stone">0.0000</Cost>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>0</Icon>
@@ -16916,7 +16916,7 @@
 		<DBID>4830</DBID>
 		<DisplayNameID>61448</DisplayNameID>
 		<Cost resourcetype="Gold">0.0000</Cost>
-		<Cost resourcetype="stone">0.0000</Cost>
+		<Cost resourcetype="Stone">0.0000</Cost>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>0</Icon>
@@ -16963,7 +16963,7 @@
 		<DBID>4832</DBID>
 		<DisplayNameID>61452</DisplayNameID>
 		<Cost resourcetype="Gold">0.0000</Cost>
-		<Cost resourcetype="stone">0.0000</Cost>
+		<Cost resourcetype="Stone">0.0000</Cost>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>0</Icon>
@@ -18568,7 +18568,7 @@
 		<DisplayNameID>62901</DisplayNameID>
 		<Cost resourcetype="Wood">0.0000</Cost>
 		<Cost resourcetype="Gold">0.0000</Cost>
-		<Cost resourcetype="stone">0.0000</Cost>
+		<Cost resourcetype="Stone">0.0000</Cost>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>0</Icon>
@@ -19111,7 +19111,7 @@
 		<Cost resourcetype="Food">1000.0000</Cost>
 		<Cost resourcetype="Wood">1000.0000</Cost>
 		<Cost resourcetype="Gold">1000.0000</Cost>
-		<Cost resourcetype="stone">600.0000</Cost>
+		<Cost resourcetype="Stone">600.0000</Cost>
 		<ResearchPoints>75.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
@@ -19141,7 +19141,7 @@
 		<Cost resourcetype="Food">1000.0000</Cost>
 		<Cost resourcetype="Wood">1000.0000</Cost>
 		<Cost resourcetype="Gold">1000.0000</Cost>
-		<Cost resourcetype="stone">600.0000</Cost>
+		<Cost resourcetype="Stone">600.0000</Cost>
 		<ResearchPoints>75.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
@@ -19170,7 +19170,7 @@
 		<DisplayNameID>63886</DisplayNameID>
 		<Cost resourcetype="Food">1200.0000</Cost>
 		<Cost resourcetype="Gold">1200.0000</Cost>
-		<Cost resourcetype="stone">600.0000</Cost>
+		<Cost resourcetype="Stone">600.0000</Cost>
 		<ResearchPoints>70.0000</ResearchPoints>
 		<!--EDIT ORG 65-->
 		<Status>UNOBTAINABLE</Status>
@@ -20275,7 +20275,7 @@
 		<DisplayNameID>64493</DisplayNameID>
 		<Cost resourcetype="Wood">200.0000</Cost>
 		<Cost resourcetype="Gold">200.0000</Cost>
-		<Cost resourcetype="stone">100.0000</Cost>
+		<Cost resourcetype="Stone">100.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechCavalryArm1_ua</Icon>
@@ -20311,7 +20311,7 @@
 		<DisplayNameID>64495</DisplayNameID>
 		<Cost resourcetype="Wood">400.0000</Cost>
 		<Cost resourcetype="Gold">400.0000</Cost>
-		<Cost resourcetype="stone">200.0000</Cost>
+		<Cost resourcetype="Stone">200.0000</Cost>
 		<ResearchPoints>80.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechCavalryArm2_ua</Icon>
@@ -20348,7 +20348,7 @@
 		<DisplayNameID>64497</DisplayNameID>
 		<Cost resourcetype="Wood">800.0000</Cost>
 		<Cost resourcetype="Gold">800.0000</Cost>
-		<Cost resourcetype="stone">400.0000</Cost>
+		<Cost resourcetype="Stone">400.0000</Cost>
 		<ResearchPoints>100.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechCavalryArm3_ua</Icon>
@@ -20610,7 +20610,7 @@
 		<DisplayNameID>64515</DisplayNameID>
 		<Cost resourcetype="Wood">150.0000</Cost>
 		<Cost resourcetype="Gold">150.0000</Cost>
-		<Cost resourcetype="stone">75.0000</Cost>
+		<Cost resourcetype="Stone">75.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechInfantryArm1_ua</Icon>
@@ -20640,7 +20640,7 @@
 		<DisplayNameID>64517</DisplayNameID>
 		<Cost resourcetype="Wood">300.0000</Cost>
 		<Cost resourcetype="Gold">300.0000</Cost>
-		<Cost resourcetype="stone">150.0000</Cost>
+		<Cost resourcetype="Stone">150.0000</Cost>
 		<ResearchPoints>80.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechInfantryArm2_ua</Icon>
@@ -20671,7 +20671,7 @@
 		<DisplayNameID>64519</DisplayNameID>
 		<Cost resourcetype="Wood">600.0000</Cost>
 		<Cost resourcetype="Gold">600.0000</Cost>
-		<Cost resourcetype="stone">300.0000</Cost>
+		<Cost resourcetype="Stone">300.0000</Cost>
 		<ResearchPoints>100.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechInfantryArm3_ua</Icon>
@@ -20702,7 +20702,7 @@
 		<DisplayNameID>64521</DisplayNameID>
 		<Cost resourcetype="Wood">150.0000</Cost>
 		<Cost resourcetype="Gold">150.0000</Cost>
-		<Cost resourcetype="stone">75.0000</Cost>
+		<Cost resourcetype="Stone">75.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechArcherArm1_ua</Icon>
@@ -20726,7 +20726,7 @@
 		<DisplayNameID>64523</DisplayNameID>
 		<Cost resourcetype="Wood">300.0000</Cost>
 		<Cost resourcetype="Gold">300.0000</Cost>
-		<Cost resourcetype="stone">150.0000</Cost>
+		<Cost resourcetype="Stone">150.0000</Cost>
 		<ResearchPoints>80.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechArcherArm2_ua</Icon>
@@ -20751,7 +20751,7 @@
 		<DisplayNameID>64525</DisplayNameID>
 		<Cost resourcetype="Wood">600.0000</Cost>
 		<Cost resourcetype="Gold">600.0000</Cost>
-		<Cost resourcetype="stone">300.0000</Cost>
+		<Cost resourcetype="Stone">300.0000</Cost>
 		<ResearchPoints>100.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechArcherArm3_ua</Icon>
@@ -20776,7 +20776,7 @@
 		<DisplayNameID>64527</DisplayNameID>
 		<Cost resourcetype="Wood">150.0000</Cost>
 		<Cost resourcetype="Gold">150.0000</Cost>
-		<Cost resourcetype="stone">75.0000</Cost>
+		<Cost resourcetype="Stone">75.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechInfAttack1_ua</Icon>
@@ -20806,7 +20806,7 @@
 		<DisplayNameID>64529</DisplayNameID>
 		<Cost resourcetype="Wood">300.0000</Cost>
 		<Cost resourcetype="Gold">300.0000</Cost>
-		<Cost resourcetype="stone">150.0000</Cost>
+		<Cost resourcetype="Stone">150.0000</Cost>
 		<ResearchPoints>80.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechInfAttack2_ua</Icon>
@@ -20837,7 +20837,7 @@
 		<DisplayNameID>64531</DisplayNameID>
 		<Cost resourcetype="Wood">600.0000</Cost>
 		<Cost resourcetype="Gold">600.0000</Cost>
-		<Cost resourcetype="stone">300.0000</Cost>
+		<Cost resourcetype="Stone">300.0000</Cost>
 		<ResearchPoints>100.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechInfAttack3_ua</Icon>
@@ -20868,7 +20868,7 @@
 		<DisplayNameID>64533</DisplayNameID>
 		<Cost resourcetype="Wood">150.0000</Cost>
 		<Cost resourcetype="Gold">150.0000</Cost>
-		<Cost resourcetype="stone">75.0000</Cost>
+		<Cost resourcetype="Stone">75.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechArchAttack1_ua</Icon>
@@ -20913,7 +20913,7 @@
 		<DisplayNameID>64535</DisplayNameID>
 		<Cost resourcetype="Wood">300.0000</Cost>
 		<Cost resourcetype="Gold">300.0000</Cost>
-		<Cost resourcetype="stone">150.0000</Cost>
+		<Cost resourcetype="Stone">150.0000</Cost>
 		<ResearchPoints>80.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechArchAttack2_ua</Icon>
@@ -20959,7 +20959,7 @@
 		<DisplayNameID>64537</DisplayNameID>
 		<Cost resourcetype="Wood">600.0000</Cost>
 		<Cost resourcetype="Gold">600.0000</Cost>
-		<Cost resourcetype="stone">300.0000</Cost>
+		<Cost resourcetype="Stone">300.0000</Cost>
 		<ResearchPoints>100.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechArchAttack3_ua</Icon>
@@ -21005,7 +21005,7 @@
 		<DisplayNameID>64539</DisplayNameID>
 		<Cost resourcetype="Wood">100.0000</Cost>
 		<Cost resourcetype="Gold">100.0000</Cost>
-		<Cost resourcetype="stone">50.0000</Cost>
+		<Cost resourcetype="Stone">50.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechArchAttack1_ua</Icon>
@@ -21029,7 +21029,7 @@
 		<DisplayNameID>64541</DisplayNameID>
 		<Cost resourcetype="Wood">250.0000</Cost>
 		<Cost resourcetype="Gold">250.0000</Cost>
-		<Cost resourcetype="stone">100.0000</Cost>
+		<Cost resourcetype="Stone">100.0000</Cost>
 		<ResearchPoints>80.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechArchAttack2_ua</Icon>
@@ -21054,7 +21054,7 @@
 		<DisplayNameID>64543</DisplayNameID>
 		<Cost resourcetype="Wood">600.0000</Cost>
 		<Cost resourcetype="Gold">600.0000</Cost>
-		<Cost resourcetype="stone">250.0000</Cost>
+		<Cost resourcetype="Stone">250.0000</Cost>
 		<ResearchPoints>100.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechArchAttack3_ua</Icon>
@@ -24453,7 +24453,7 @@
 		<Cost resourcetype="Food">1000.0000</Cost>
 		<Cost resourcetype="Wood">1000.0000</Cost>
 		<Cost resourcetype="Gold">1000.0000</Cost>
-		<Cost resourcetype="stone">600.0000</Cost>
+		<Cost resourcetype="Stone">600.0000</Cost>
 		<ResearchPoints>75.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
@@ -25553,7 +25553,7 @@
 		<DBID>5412</DBID>
 		<DisplayNameID>66281</DisplayNameID>
 		<Cost resourcetype="Gold">300.0000</Cost>
-		<Cost resourcetype="stone">200.0000</Cost>
+		<Cost resourcetype="Stone">200.0000</Cost>
 		<ResearchPoints>1.0000</ResearchPoints>
 		<Status>OBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechInfantryArm3_ua</Icon>
@@ -25581,7 +25581,7 @@
 		<Cost resourcetype="Food">300.0000</Cost>
 		<Cost resourcetype="Wood">100.0000</Cost>
 		<Cost resourcetype="Gold">0.0000</Cost>
-		<Cost resourcetype="stone">100.0000</Cost>
+		<Cost resourcetype="Stone">100.0000</Cost>
 		<ResearchPoints>1.0000</ResearchPoints>
 		<Status>OBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechGatherBerry1_ua</Icon>
@@ -25685,7 +25685,7 @@
 		<Cost resourcetype="Food">200.0000</Cost>
 		<Cost resourcetype="Wood">0.0000</Cost>
 		<Cost resourcetype="Gold">200.0000</Cost>
-		<Cost resourcetype="stone">100.0000</Cost>
+		<Cost resourcetype="Stone">100.0000</Cost>
 		<ResearchPoints>1.0000</ResearchPoints>
 		<Status>OBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\GreekTechHypastpistS_ua</Icon>
@@ -25739,7 +25739,7 @@
 		<Cost resourcetype="Food">0.0000</Cost>
 		<Cost resourcetype="Wood">200.0000</Cost>
 		<Cost resourcetype="Gold">0.0000</Cost>
-		<Cost resourcetype="stone">300.0000</Cost>
+		<Cost resourcetype="Stone">300.0000</Cost>
 		<ResearchPoints>1.0000</ResearchPoints>
 		<Status>OBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C04TechPaidLabor_ua</Icon>
@@ -25773,7 +25773,7 @@
 		<Cost resourcetype="Food">0.0000</Cost>
 		<Cost resourcetype="Wood">100.0000</Cost>
 		<Cost resourcetype="Gold">200.0000</Cost>
-		<Cost resourcetype="stone">200.0000</Cost>
+		<Cost resourcetype="Stone">200.0000</Cost>
 		<ResearchPoints>1.0000</ResearchPoints>
 		<Status>OBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C03TechLongswordsmanVeteran_ua</Icon>
@@ -25815,7 +25815,7 @@
 		<Cost resourcetype="Food">0.0000</Cost>
 		<Cost resourcetype="Wood">200.0000</Cost>
 		<Cost resourcetype="Gold">0.0000</Cost>
-		<Cost resourcetype="stone">300.0000</Cost>
+		<Cost resourcetype="Stone">300.0000</Cost>
 		<ResearchPoints>1.0000</ResearchPoints>
 		<Status>OBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\EgyptTechPriestRange1_ua</Icon>
@@ -25843,7 +25843,7 @@
 		<Cost resourcetype="Food">200.0000</Cost>
 		<Cost resourcetype="Wood">0.0000</Cost>
 		<Cost resourcetype="Gold">200.0000</Cost>
-		<Cost resourcetype="stone">100.0000</Cost>
+		<Cost resourcetype="Stone">100.0000</Cost>
 		<ResearchPoints>1.0000</ResearchPoints>
 		<Status>OBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\EgyptTechPriestCost1_ua</Icon>
@@ -25860,7 +25860,7 @@
 		<Cost resourcetype="Food">0.0000</Cost>
 		<Cost resourcetype="Wood">0.0000</Cost>
 		<Cost resourcetype="Gold">200.0000</Cost>
-		<Cost resourcetype="stone">300.0000</Cost>
+		<Cost resourcetype="Stone">300.0000</Cost>
 		<ResearchPoints>1.0000</ResearchPoints>
 		<Status>OBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechMarketExchance1_ua</Icon>
@@ -25882,7 +25882,7 @@
 		<Cost resourcetype="Food">0.0000</Cost>
 		<Cost resourcetype="Wood">200.0000</Cost>
 		<Cost resourcetype="Gold">100.0000</Cost>
-		<Cost resourcetype="stone">200.0000</Cost>
+		<Cost resourcetype="Stone">200.0000</Cost>
 		<ResearchPoints>1.0000</ResearchPoints>
 		<Status>OBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\GrE_TechBuildingHitpoints_ua</Icon>
@@ -25904,7 +25904,7 @@
 		<Cost resourcetype="Food">0.0000</Cost>
 		<Cost resourcetype="Wood">100.0000</Cost>
 		<Cost resourcetype="Gold">0.0000</Cost>
-		<Cost resourcetype="stone">200.0000</Cost>
+		<Cost resourcetype="Stone">200.0000</Cost>
 		<ResearchPoints>1.0000</ResearchPoints>
 		<Status>OBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\GrE_GreekTechPriestRange1_ua</Icon>
@@ -26377,7 +26377,7 @@
 		<DBID>5469</DBID>
 		<DisplayNameID>66643</DisplayNameID>
 		<Cost resourcetype="Gold">50.0000</Cost>
-		<Cost resourcetype="stone">200.0000</Cost>
+		<Cost resourcetype="Stone">200.0000</Cost>
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechArmorWall1_ua</Icon>
@@ -26425,7 +26425,7 @@
 		<DBID>5470</DBID>
 		<DisplayNameID>66645</DisplayNameID>
 		<Cost resourcetype="Gold">300.0000</Cost>
-		<Cost resourcetype="stone">100.0000</Cost>
+		<Cost resourcetype="Stone">100.0000</Cost>
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechArmorWall2_ua</Icon>
@@ -26446,7 +26446,7 @@
 		<DBID>5471</DBID>
 		<DisplayNameID>66647</DisplayNameID>
 		<Cost resourcetype="Gold">500.0000</Cost>
-		<Cost resourcetype="stone">150.0000</Cost>
+		<Cost resourcetype="Stone">150.0000</Cost>
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechArmorWall3_ua</Icon>
@@ -26469,7 +26469,7 @@
 		<Cost resourcetype="Food">1000.0000</Cost>
 		<Cost resourcetype="Wood">1000.0000</Cost>
 		<Cost resourcetype="Gold">1000.0000</Cost>
-		<Cost resourcetype="stone">600.0000</Cost>
+		<Cost resourcetype="Stone">600.0000</Cost>
 		<ResearchPoints>75.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
@@ -27158,7 +27158,8 @@
 	</Tech>
 	<Tech name="PVP_CeltTechChampion_Upgrade1" type="Normal">
 		<DBID>5522</DBID>
-		<DisplayNameID>66953</DisplayNameID> EDIT ORG <Cost resourcetype="Gold">800.0000</Cost>
+		<DisplayNameID>66953</DisplayNameID>
+		<Cost resourcetype="Gold">800.0000</Cost>
 		<!--EDIT ORG 1000-->
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
@@ -27175,7 +27176,7 @@
 				<Target type="ProtoUnit">Ce_Inf_Champion</Target>
 			</Effect>
 			<!--EDIT ORG 1.5000-->
-			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Inf_Champion</Target>
 			</Effect>
 			<!--EDIT ORG 1.5000-->
@@ -27886,7 +27887,7 @@
 		<Cost resourcetype="Food">1000.0000</Cost>
 		<Cost resourcetype="Wood">1000.0000</Cost>
 		<Cost resourcetype="Gold">1000.0000</Cost>
-		<Cost resourcetype="stone">600.0000</Cost>
+		<Cost resourcetype="Stone">600.0000</Cost>
 		<ResearchPoints>75.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
@@ -29483,7 +29484,7 @@
 		<Cost resourcetype="Food">1000.0000</Cost>
 		<Cost resourcetype="Wood">1000.0000</Cost>
 		<Cost resourcetype="Gold">1000.0000</Cost>
-		<Cost resourcetype="stone">600.0000</Cost>
+		<Cost resourcetype="Stone">600.0000</Cost>
 		<ResearchPoints>75.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
@@ -30727,7 +30728,7 @@
 		<DBID>5698</DBID>
 		<DisplayNameID>68443</DisplayNameID>
 		<Cost resourcetype="Wood">300.0000</Cost>
-		<Cost resourcetype="stone">100.0000</Cost>
+		<Cost resourcetype="Stone">100.0000</Cost>
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechTower2_ua</Icon>
@@ -30750,7 +30751,7 @@
 		<DBID>5699</DBID>
 		<DisplayNameID>68445</DisplayNameID>
 		<Cost resourcetype="Wood">500.0000</Cost>
-		<Cost resourcetype="stone">150.0000</Cost>
+		<Cost resourcetype="Stone">150.0000</Cost>
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechTower3_ua</Icon>
@@ -30774,7 +30775,7 @@
 		<DBID>5700</DBID>
 		<DisplayNameID>68447</DisplayNameID>
 		<Cost resourcetype="Gold">150.0000</Cost>
-		<Cost resourcetype="stone">50.0000</Cost>
+		<Cost resourcetype="Stone">50.0000</Cost>
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechArmorWall1_ua</Icon>
@@ -30794,7 +30795,7 @@
 		<DBID>5701</DBID>
 		<DisplayNameID>68450</DisplayNameID>
 		<Cost resourcetype="Gold">300.0000</Cost>
-		<Cost resourcetype="stone">100.0000</Cost>
+		<Cost resourcetype="Stone">100.0000</Cost>
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechArmorWall2_ua</Icon>
@@ -30815,7 +30816,7 @@
 		<DBID>5702</DBID>
 		<DisplayNameID>68452</DisplayNameID>
 		<Cost resourcetype="Gold">500.0000</Cost>
-		<Cost resourcetype="stone">150.0000</Cost>
+		<Cost resourcetype="Stone">150.0000</Cost>
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechArmorWall3_ua</Icon>
@@ -30837,7 +30838,7 @@
 		<DBID>5703</DBID>
 		<DisplayNameID>68454</DisplayNameID>
 		<Cost resourcetype="Gold">50.0000</Cost>
-		<Cost resourcetype="stone">200.0000</Cost>
+		<Cost resourcetype="Stone">200.0000</Cost>
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechArmorWall1_ua</Icon>
@@ -30885,7 +30886,7 @@
 		<DBID>5704</DBID>
 		<DisplayNameID>68460</DisplayNameID>
 		<Cost resourcetype="Gold">300.0000</Cost>
-		<Cost resourcetype="stone">100.0000</Cost>
+		<Cost resourcetype="Stone">100.0000</Cost>
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechArmorWall2_ua</Icon>
@@ -30906,7 +30907,7 @@
 		<DBID>5705</DBID>
 		<DisplayNameID>68462</DisplayNameID>
 		<Cost resourcetype="Gold">500.0000</Cost>
-		<Cost resourcetype="stone">150.0000</Cost>
+		<Cost resourcetype="Stone">150.0000</Cost>
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechArmorWall3_ua</Icon>
@@ -31122,7 +31123,7 @@
 		<DBID>5730</DBID>
 		<DisplayNameID>110032</DisplayNameID>
 		<Cost resourcetype="Wood">100.0000</Cost>
-		<Cost resourcetype="stone">100.0000</Cost>
+		<Cost resourcetype="Stone">100.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\PVP_NorseTechTowerFreyja1_ua</Icon>
@@ -32749,9 +32750,10 @@
 	<Tech name="PVP_NorseTechHammerOfThor1" type="Normal">
 		<DBID>5800</DBID>
 		<DisplayNameID>110089</DisplayNameID>
-		<Cost resourcetype="stone">300.0000</Cost>
-		<Cost resourcetype="Gold">300.0000</Cost>
-		<ResearchPoints>80.0000</ResearchPoints>
+		<Cost resourcetype="Wood">200.0000</Cost>
+		<Cost resourcetype="Gold">200.0000</Cost>
+		<Cost resourcetype="Stone">100.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\PVP_NorseTechHammerOfThor1_ua</Icon>
 		<RolloverTextID>110088</RolloverTextID>
@@ -33153,7 +33155,8 @@
 		<RolloverTextID>191303</RolloverTextID>
 		<ContentPack>1</ContentPack>
 		<ResearchPoints>20.0000</ResearchPoints>
-		<Cost resourcetype="Food">1000.0000</Cost>--><Prereqs>
+		<Cost resourcetype="Food">1000.0000</Cost>
+		<Prereqs>
 			<TechStatus status="Active">B05_IncreaseWolf1</TechStatus>
 			<SpecificAge>Age2</SpecificAge>
 		</Prereqs>
@@ -34352,6 +34355,135 @@
 		<Effects>
 			<Effect type="Data" action="Trade" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="AbstractTownCenter" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeCaravan1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_NorseTechSpearman_Upgrade1" type="Normal">
+        <DBID>6651</DBID>
+        <DisplayNameID>67558</DisplayNameID>
+        <Cost resourcetype="Gold">250.0000</Cost>
+        <ResearchPoints>20.0000</ResearchPoints>
+        <Status>UNOBTAINABLE</Status>
+        <Icon>UserInterface\Icons\Techs\C07TechSpearmanChampion_ua</Icon>
+        <RolloverTextID>110097</RolloverTextID>
+        <ContentPack>24</ContentPack>
+        <Flag>IsAward</Flag>
+        <Prereqs>
+            <SpecificAge>Age1</SpecificAge>
+        </Prereqs>
+        <Effects>
+            <Effect type="SetName" proto="No_Inf_Spearman" culture="none" newName="67559"/>
+            <Effect type="Data" amount="1.1510" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+                <Target type="ProtoUnit">No_Inf_Spearman</Target>
+            </Effect>
+            <Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
+                <Target type="ProtoUnit">No_Inf_Spearman</Target>
+            </Effect>
+        </Effects>
+    </Tech>
+	<Tech name="PVP_CeltTechSacredDeer_Upgrade1" type="Normal">
+		<DBID>6652</DBID>
+		<DisplayNameID>110099</DisplayNameID>
+		<Cost resourcetype="Wood">300.0000</Cost>
+		<Cost resourcetype="Gold">450.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C03TechPVPGiftOfDruantia_ua</Icon>
+		<RolloverTextID>110098</RolloverTextID>
+		<ContentPack>5</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Deer</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="Herdable" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_Ce_Ct_BldgSacredGrove1" type="Normal">
+		<DBID>6653</DBID>
+		<DisplayNameID>58911</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>5</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ce_Bldg_SacredGrove</Target>
+			</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_CeltTechSacredDeer_Upgrade1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_EgyptTechAge1_Shadow" type="Normal">
+		<DBID>6654</DBID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>OBTAINABLE</Status>
+		<Icon>terrain\trees\berrybush_icon_64</Icon>
+		<ContentPack>2</ContentPack>
+		<Prereqs>
+			<TechStatus status="Active">EgyptCapStartCiv</TechStatus>
+			<TypeCount unit="Eg_Bldg_Temple1" count="1.0000" state="aliveState" operator="gte"/>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">EgyptCapAge2</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Eg_Bldg_Temple1</Target>
+			</Effect>
+			<Effect type="Data" amount="-200.0000" scaling="0.0000" subtype="Cost" resource="Food" relativity="Absolute">
+				<Target type="ProtoUnit">Eg_Bldg_Temple1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_EgyptTechAge2_Shadow" type="Normal">
+		<DBID>6655</DBID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>OBTAINABLE</Status>
+		<Icon>terrain\trees\berrybush_icon_64</Icon>
+		<ContentPack>2</ContentPack>
+		<Prereqs>
+			<TypeCount unit="Eg_Bldg_Temple2" count="1.0000" state="aliveState" operator="gte"/>
+			<TechStatus status="Active">EgyptTechAge1_Shadow</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">EgyptCapAge3</Effect>
+			<Effect type="Data" amount="-300.0000" scaling="0.0000" subtype="Cost" resource="Food" relativity="Absolute">
+				<Target type="ProtoUnit">Eg_Bldg_Temple2</Target>
+			</Effect>
+			<Effect type="Data" amount="-300.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">Eg_Bldg_Temple2</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_EgyptTechAge3_Shadow" type="Normal">
+		<DBID>6656</DBID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>OBTAINABLE</Status>
+		<Icon>terrain\trees\berrybush_icon_64</Icon>
+		<ContentPack>2</ContentPack>
+		<Prereqs>
+			<TypeCount unit="Eg_Bldg_Temple3" count="1.0000" state="aliveState" operator="gte"/>
+			<TechStatus status="Active">EgyptTechAge2_Shadow</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">EgyptCapAge4</Effect>
+			<Effect type="Data" amount="-1000.0000" scaling="0.0000" subtype="Cost" resource="Food" relativity="Absolute">
+				<Target type="ProtoUnit">Eg_Bldg_Temple3</Target>
+			</Effect>
+			<Effect type="Data" amount="-1000.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">Eg_Bldg_Temple3</Target>
+			</Effect>
+			<Effect type="Data" amount="-600.0000" scaling="0.0000" subtype="Cost" resource="Stone" relativity="Absolute">
+				<Target type="ProtoUnit">Eg_Bldg_Temple3</Target>
 			</Effect>
 		</Effects>
 	</Tech>

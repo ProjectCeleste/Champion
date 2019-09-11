@@ -42318,8 +42318,10 @@
 		<PlacementFile>QuestGiverBldg.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\WarCouncil_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarWarCouncil_ua</PortraitIcon>
-		<RolloverTextID>57670</RolloverTextID>
-		<ShortRolloverTextID>57669</ShortRolloverTextID>
+		<RolloverTextID>63966</RolloverTextID>
+		<ShortRolloverTextID>63966</ShortRolloverTextID>
+		<!--EDIT ORG <RolloverTextID>57670</RolloverTextID>
+		<ShortRolloverTextID>57669</ShortRolloverTextID>-->
 		<InitialHitpoints>10000.0000</InitialHitpoints>
 		<MaxHitpoints>10000.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
@@ -42367,8 +42369,8 @@
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
 		<Flag>FromBlueprint</Flag>
 		<Flag>TieAnimTimeToBuildPercent</Flag>
-		<Flag>BringsUpVendorDialog</Flag>
-		<Flag>BringsUpQuestProTip</Flag>
+		<!--<Flag>BringsUpVendorDialog</Flag>
+		<Flag>BringsUpQuestProTip</Flag> -->
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
 		<Command row ='0' page ='10' column ='2'>Eject</Command>
@@ -45692,6 +45694,8 @@
 		<Train row ='0' page ='0' column ='0'>Ce_Deer</Train>
 		<Tech row ='1' page ='0' column ='0'>CeltTechDruidHPDamage</Tech>
 		<Tech row ='1' page ='0' column ='1'>CeltTechDruidHeal</Tech>
+		<Tech row ='1' page ='0' column ='2'>PVP_CeltTechSacredDeer_Upgrade1</Tech>
+		<!-- EDIT ADDED -->
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
 		<Flag>HasGatherPoint</Flag>
@@ -106590,7 +106594,7 @@
 		<CorpseDecalTime>0.0000</CorpseDecalTime>
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
-		<Icon>UserInterface\Icons\Units\CAcichorios64_ua</Icon>
+		<Icon>Celeste\UserInterface\Icons\Units\WUTraveller64_ua</Icon>
 		<PortraitIcon>Celeste\UserInterface\Icons\Units\AvatarWUTraveller_ua</PortraitIcon>
 		<RolloverTextID>191206</RolloverTextID>
 		<ShortRolloverTextID>191207</ShortRolloverTextID>
@@ -107470,7 +107474,6 @@
 		<UnitType>RewardDelivery</UnitType>
 		<UnitType>CapitolBldgAll</UnitType>
 		<UnitType>AbstractGeneralStore</UnitType>
-		<UnitType>AbstractVanityStore</UnitType>
 		<Armor type ='Ranged' value ='0.7500'/>
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
@@ -107487,9 +107490,7 @@
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
 		<Flag>TieAnimTimeToBuildPercent</Flag>
-		<Flag>BringsUpVendorDialog</Flag>
-		<Flag>DisplayVanityVendorIcon</Flag>
-		<Flag>BringsUpQuestProTip</Flag>
+		<Flag>DisplayGeneralVendorIcon</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
 		<Command row ='0' page ='10' column ='2'>Eject</Command>
@@ -107584,8 +107585,8 @@
 	</Unit>
 	<Unit id ='1525' name ='NPC_QG_Bahram'>
 		<DBID>3322</DBID>
-		<DisplayNameID>60972</DisplayNameID>
-		<EditorNameID>60973</EditorNameID>
+		<DisplayNameID>140219</DisplayNameID>
+		<EditorNameID>140219</EditorNameID>
 		<UnitLevel>1</UnitLevel>
 		<PopulationCount>1</PopulationCount>
 		<ObstructionRadiusX>0.4900</ObstructionRadiusX>
@@ -107598,10 +107599,10 @@
 		<AnimFile>Celeste\CivGeneric\BahramsBulkBundles\BahramUnit\Npc_Bahram.xml</AnimFile>
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
-		<Icon>UserInterface\Icons\Units\Priest64_ua</Icon>
-		<PortraitIcon>UserInterface\Icons\Units\AvatarPriest_ua</PortraitIcon>
-		<RolloverTextID>59778</RolloverTextID>
-		<ShortRolloverTextID>59777</ShortRolloverTextID>
+		<Icon>Celeste\UserInterface\Icons\Units\PBahram64_ua</Icon>
+		<PortraitIcon>Celeste\UserInterface\Icons\Units\AvatarPBahram_ua</PortraitIcon>
+		<RolloverTextID>55840</RolloverTextID>
+		<ShortRolloverTextID>55840</ShortRolloverTextID>
 		<InitialHitpoints>140.0000</InitialHitpoints>
 		<MaxHitpoints>140.0000</MaxHitpoints>
 		<LOS>27.0000</LOS>
@@ -107610,8 +107611,8 @@
 		<Bounty>1.0000</Bounty>
 		<CarryCapacity resourcetype ='Food'>100.0000</CarryCapacity>
 		<AllowedAge>2</AllowedAge>
-		<VisualScale>1.0000</VisualScale>
-		<SoundFile>Gr_Spc_Priest</SoundFile>
+		<VisualScale>1.5000</VisualScale>
+		<SoundFile>Pe_Spc_Priest</SoundFile>
 		<UnitType>LogicalTypeAnimalsAttack</UnitType>
 		<UnitType>LogicalTypeFailQuest</UnitType>
 		<UnitType>LogicalTypeHealed</UnitType>
@@ -107807,5 +107808,1097 @@
 		<Command row ='0' page ='10' column ='4'>Delete</Command>
 		<Command row ='0' page ='10' column ='0'>SetGatherPointEconomy</Command>
 		<Command row ='0' page ='10' column ='1'>SetGatherPointMilitary</Command>
+	</Unit>
+	<!-- Rhakotis General Store -->
+	<Unit id ='1528' name ='Gn_Cap_VanityStore07'>
+		<DBID>3325</DBID>
+		<DisplayNameID>100166</DisplayNameID>
+		<EditorNameID>100167</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>7.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>7.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>CivEgyptian\Buildings\Capital\BasicStore\BasicStore.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>UserInterface\Icons\Buildings\VendorFactionBlue_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Buildings\AvatarVendorFactionBlue_ua</PortraitIcon>
+		<RolloverTextID>100164</RolloverTextID>
+		<ShortRolloverTextID>100165</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>10.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Gr_Cap_BasicStoreArgos01</SoundFile>
+		<BuilderLimit>14</BuilderLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>Economic</UnitType>
+		<UnitType>CountsTowardEconomicScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>RewardDelivery</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<UnitType>AbstractGeneralStore</UnitType>
+		<UnitType>AbstractVanityStore</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>StartsAtFullEfficiency</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>PaintTextureWhenPlacing</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>StartingColonyBuilding</Flag>
+		<Flag>ColonyPlacementCenter</Flag>
+		<Flag>TileAlignPlacement</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>BringsUpVendorDialog</Flag>
+		<Flag>DisplayVanityVendorIcon</Flag>
+		<Flag>BringsUpQuestProTip</Flag>
+		<Flag>Tracked</Flag>
+		<Contain>AbstractVillager</Contain>
+		<Command row ='0' page ='10' column ='2'>Eject</Command>
+		<Command row ='0' page ='10' column ='3'>TownBell</Command>
+		<Command row ='0' page ='10' column ='3'>ReturnToWork</Command>
+		<Command row ='0' page ='10' column ='4'>Delete</Command>
+		<Command row ='0' page ='10' column ='0'>SetGatherPointEconomy</Command>
+		<Command row ='0' page ='10' column ='1'>SetGatherPointMilitary</Command>
+	</Unit>	
+	<Unit id ='1529' name ='Nugget_Obj_TempleApophis'>
+		<DBID>3326</DBID>
+		<DisplayNameID>100170</DisplayNameID>
+		<EditorNameID>100171</EditorNameID>
+		<ObstructionRadiusX>4.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>4.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\SummerEvent\NuggetTemple\NuggetTemple.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<Icon>UserInterface\Icons\Treasure\Chest64_ua</Icon>
+		<MinimapIcon>UserInterface\Icons\MiniMap\NuggetMinimapIcon_ua</MinimapIcon>
+		<PortraitIcon>UserInterface\Icons\Treasure\AvatarChest_ua</PortraitIcon>
+		<InitialHitpoints>50.0000</InitialHitpoints>
+		<MaxHitpoints>50.0000</MaxHitpoints>
+		<LOS>16.0000</LOS>
+		<VisualScale>0.7000</VisualScale>
+		<SoundFile>Nugget_Obj_Campfire</SoundFile>
+		<MinimapColor red ='1.0000' blue ='1.0000' green ='1.0000'/>
+		<UnitType>LogicalTypeVillagersRespondToAttack</UnitType>
+		<UnitType>NatureClass</UnitType>
+		<UnitType>AbstractNugget</UnitType>
+		<Armor type ='Ranged' value ='0.0000'/>
+		<Flag>ObscuredByUnits</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>ForceToGaia</Flag>
+		<Flag>VisibleUnderFogIfGaia</Flag>
+		<Flag>OrientUnitWithGround</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>NotRotateable</Flag>
+		<Flag>Nugget</Flag>
+		<Flag>Invulnerable</Flag>
+		<Flag>Tracked</Flag>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>15.000000</Damage>
+			<ROF>1.000000</ROF>
+			<DamageType>Hand</DamageType>
+		</ProtoAction>
+	</Unit>
+	<Unit id ='1530' name ='Gn_Cap_SummerTempleApophis'>
+		<DBID>3327</DBID>
+		<DisplayNameID>100170</DisplayNameID>
+		<EditorNameID>100172</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>4.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>4.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\SummerEvent\NuggetTemple\NuggetTemple.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>Celeste\UserInterface\Icons\Vanity\TempleOfApophis_ua</Icon>
+		<PortraitIcon>Celeste\UserInterface\Icons\Vanity\AvatarTempleOfApophis_ua</PortraitIcon>
+		<RolloverTextID>100168</RolloverTextID>
+		<ShortRolloverTextID>100169</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>10.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Ce_Cap_DelphiTemple</SoundFile>
+		<VisualScale>1.1500</VisualScale>
+		<BuilderLimit>14</BuilderLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>Economic</UnitType>
+		<UnitType>CountsTowardEconomicScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>RewardDelivery</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>StartsAtFullEfficiency</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>PaintTextureWhenPlacing</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>StartingColonyBuilding</Flag>
+		<Flag>ColonyPlacementCenter</Flag>
+		<Flag>TileAlignPlacement</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>Tracked</Flag>
+		<Contain>AbstractVillager</Contain>
+		<Command row ='0' page ='10' column ='2'>Eject</Command>
+		<Command row ='0' page ='10' column ='3'>TownBell</Command>
+		<Command row ='0' page ='10' column ='3'>ReturnToWork</Command>
+		<Command row ='0' page ='10' column ='4'>Delete</Command>
+		<Command row ='0' page ='10' column ='0'>SetGatherPointEconomy</Command>
+		<Command row ='0' page ='10' column ='1'>SetGatherPointMilitary</Command>
+	</Unit>
+	<Unit id ='1531' name ='Nugget_Npc_SummerArmoredElephant_Legendary'>
+		<DBID>3328</DBID>
+		<DisplayNameID>100173</DisplayNameID>
+		<EditorNameID>100174</EditorNameID>
+		<Trait1>ConEpicCav</Trait1>
+		<ObstructionRadiusX>0.9900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.9900</ObstructionRadiusZ>
+		<IdleTimeout>5.0000</IdleTimeout>
+		<FormationCategory>Body</FormationCategory>
+		<MaxVelocity>9.0000</MaxVelocity>
+		<MaxRunVelocity>13.5000</MaxRunVelocity>
+		<MovementType>land</MovementType>
+		<TurnRate>10.0000</TurnRate>
+		<AnimFile>Celeste\CivGeneric\SummerEvent\SummerElephantElite.xml</AnimFile>
+		<ImpactType>Flesh</ImpactType>
+		<PhysicsInfo>dude</PhysicsInfo>
+		<Icon>UserInterface\Icons\Units\EEliteElephant64_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Units\AvatarEEliteElephant_ua</PortraitIcon>
+		<RolloverTextID>56742</RolloverTextID>
+		<ShortRolloverTextID>56741</ShortRolloverTextID>
+		<InitialHitpoints>9000.0000</InitialHitpoints>
+		<MaxHitpoints>9000.0000</MaxHitpoints>
+		<LOS>20.0000</LOS>
+		<UnitAIType>HandCombative</UnitAIType>
+		<Bounty>1.0000</Bounty>
+		<VisualScale>0.8000</VisualScale>
+		<SoundFile>Nugget_Npc_Hippikon</SoundFile>
+		<UnitType>LogicalTypeFailQuest</UnitType>
+		<UnitType>LogicalTypeHealed</UnitType>
+		<UnitType>LogicalTypeValidSharpshoot</UnitType>
+		<UnitType>LogicalTypeNeededForVictory</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeLandMilitary</UnitType>
+		<UnitType>LogicalTypeScout</UnitType>
+		<UnitType>LogicalTypeValidSPCUnitsDeadCondition</UnitType>
+		<UnitType>LogicalTypeGarrisonInShips</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeVillagersRespondToAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerChoice</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeExplorer</UnitType>
+		<UnitType>LogicalTypeMinimapFilterMilitary</UnitType>
+		<UnitType>Unit</UnitType>
+		<UnitType>NatureClass</UnitType>
+		<UnitType>Military</UnitType>
+		<UnitType>AbstractCavalry</UnitType>
+		<UnitType>CountsTowardMilitaryScore</UnitType>
+		<UnitType>AbstractHandCavalry</UnitType>
+		<UnitType>AbstractNuggetGuard</UnitType>
+		<Armor type ='Ranged' value ='0.5000'/>
+		<Armor type ='Siege' value ='0.5000'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>ObscuredByUnits</Flag>
+		<Flag>VisibleUnderFogIfGaia</Flag>
+		<Flag>DoNotShowOnMiniMap</Flag>
+		<Flag>ShowGarrisonButton</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>ApplyHandicapTraining</Flag>
+		<Flag>SelfHeal</Flag>
+		<Flag>Tracked</Flag>
+		<Command row ='0' page ='10' column ='0'>Stance1</Command>
+		<Command row ='0' page ='10' column ='2'>Stance3</Command>
+		<Command row ='0' page ='10' column ='1'>Delete</Command>
+		<Tactics>nugget_melee.tactics</Tactics>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>50.000000</Damage>
+			<ROF>0.000000</ROF>
+			<DamageArea>3.000000</DamageArea>
+			<DamageFlags>GaiaEnemy</DamageFlags>
+			<DamageType>Cavalry</DamageType>
+			<ImpactEffect>effects\impacts\sword</ImpactEffect>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<DamageBonus type ='AbstractArtillery'>3.000000</DamageBonus>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<DamageBonus type ='Building'>6.000000</DamageBonus>
+		</ProtoAction>
+		<Event name ='Halloween'>
+			<AnimFile>CivGeneric/Units/Vanity/Halloween/Mummy_Fighter.xml</AnimFile>
+		</Event>
+	</Unit>
+	<Unit id ='1532' name ='Nugget_Npc_SummerElephantArcher_Legendary'>
+		<DBID>3329</DBID>
+		<DisplayNameID>100175</DisplayNameID>
+		<EditorNameID>100176</EditorNameID>
+		<Trait1>ConEpicArc</Trait1>
+		<ObstructionRadiusX>0.5900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.5900</ObstructionRadiusZ>
+		<IdleTimeout>5.0000</IdleTimeout>
+		<FormationCategory>Ranged</FormationCategory>
+		<MaxVelocity>6.0000</MaxVelocity>
+		<MaxRunVelocity>9.0000</MaxRunVelocity>
+		<MovementType>land</MovementType>
+		<TurnRate>30.0000</TurnRate>
+		<AnimFile>Celeste\CivGeneric\SummerEvent\SummerElephantArcher.xml</AnimFile>
+		<ImpactType>Flesh</ImpactType>
+		<PhysicsInfo>dude</PhysicsInfo>
+		<Icon>UserInterface\Icons\Units\EElephantArcher64_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Units\AvatarEElephantArcher_ua</PortraitIcon>
+		<RolloverTextID>56752</RolloverTextID>
+		<ShortRolloverTextID>56751</ShortRolloverTextID>
+		<InitialHitpoints>3500.0000</InitialHitpoints>
+		<MaxHitpoints>3500.0000</MaxHitpoints>
+		<LOS>30.0000</LOS>
+		<ProjectileProtoUnit>Proj_SlingRock</ProjectileProtoUnit>
+		<UnitAIType>HandCombative</UnitAIType>
+		<Bounty>0.5000</Bounty>
+		<VisualScale>0.7500</VisualScale>
+		<SoundFile>Nugget_Npc_Toxotai</SoundFile>
+		<UnitType>LogicalTypeFailQuest</UnitType>
+		<UnitType>LogicalTypeHealed</UnitType>
+		<UnitType>LogicalTypeValidSharpshoot</UnitType>
+		<UnitType>LogicalTypeNeededForVictory</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeLandMilitary</UnitType>
+		<UnitType>LogicalTypeScout</UnitType>
+		<UnitType>LogicalTypeValidSPCUnitsDeadCondition</UnitType>
+		<UnitType>LogicalTypeGarrisonInShips</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeVillagersRespondToAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerChoice</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeExplorer</UnitType>
+		<UnitType>LogicalTypeMinimapFilterMilitary</UnitType>
+		<UnitType>Unit</UnitType>
+		<UnitType>NatureClass</UnitType>
+		<UnitType>Military</UnitType>
+		<UnitType>AbstractArcher</UnitType>
+		<UnitType>CountsTowardMilitaryScore</UnitType>
+		<UnitType>AbstractNuggetGuard</UnitType>
+		<Armor type ='Hand' value ='0.0000'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>ObscuredByUnits</Flag>
+		<Flag>VisibleUnderFogIfGaia</Flag>
+		<Flag>DoNotShowOnMiniMap</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>ApplyHandicapTraining</Flag>
+		<Flag>SelfHeal</Flag>
+		<Flag>Tracked</Flag>
+		<Command row ='0' page ='10' column ='0'>Stance1</Command>
+		<Command row ='0' page ='10' column ='2'>Stance3</Command>
+		<Command row ='0' page ='10' column ='1'>Delete</Command>
+		<Tactics>nugget_ranged.tactics</Tactics>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<Damage>100.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MaxRange>27.000000</MaxRange>
+			<DamageArea>1.000000</DamageArea>
+			<DamageFlags>GaiaEnemy</DamageFlags>
+			<DamageType>Ranged</DamageType>
+			<ImpactEffect>effects\impacts\arrow</ImpactEffect>
+		</ProtoAction>
+		<Event name ='Halloween'>
+			<AnimFile>CivGeneric/Units/Vanity/Halloween/Mummy_Fighter.xml</AnimFile>
+		</Event>
+	</Unit>
+	<!-- Summer Vanity ShowCase -->
+	<Unit id ='1533' name ='Gn_VanityShowCase_Summer'>
+		<DBID>3330</DBID>
+		<DisplayNameID>100178</DisplayNameID>
+		<EditorNameID>100179</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>4.2000</ObstructionRadiusX>
+		<ObstructionRadiusZ>4.5000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<AnimFile>Celeste/Equipment/Vanity/VanityShowCase_Summer.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>UserInterface\Icons\Buildings\VendorFactionBlue_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Buildings\AvatarVendorFactionBlue_ua</PortraitIcon>
+		<RolloverTextID>100180</RolloverTextID>
+		<ShortRolloverTextID>100181</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>10.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>A01_VanityShowCase</SoundFile>
+		<BuilderLimit>14</BuilderLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>Economic</UnitType>
+		<UnitType>CountsTowardEconomicScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>RewardDelivery</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>StartsAtFullEfficiency</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>PaintTextureWhenPlacing</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>StartingColonyBuilding</Flag>
+		<Flag>ColonyPlacementCenter</Flag>
+		<Flag>TileAlignPlacement</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>BringsUpQuestProTip</Flag>
+		<Flag>Tracked</Flag>
+		<Contain>AbstractVillager</Contain>
+		<Command row ='0' page ='10' column ='2'>Eject</Command>
+		<Command row ='0' page ='10' column ='3'>TownBell</Command>
+		<Command row ='0' page ='10' column ='3'>ReturnToWork</Command>
+		<Command row ='0' page ='10' column ='4'>Delete</Command>
+		<Command row ='0' page ='10' column ='0'>SetGatherPointEconomy</Command>
+		<Command row ='0' page ='10' column ='1'>SetGatherPointMilitary</Command>
+	</Unit>
+	<!-- Summer Guardian Lower Rarities -->
+	<Unit id ='1534' name ='Nugget_Npc_SummerArmoredElephant_Epic'>
+		<DBID>3331</DBID>
+		<DisplayNameID>100173</DisplayNameID>
+		<EditorNameID>100182</EditorNameID>
+		<Trait1>ConEpicCav</Trait1>
+		<ObstructionRadiusX>0.9900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.9900</ObstructionRadiusZ>
+		<IdleTimeout>5.0000</IdleTimeout>
+		<FormationCategory>Body</FormationCategory>
+		<MaxVelocity>9.0000</MaxVelocity>
+		<MaxRunVelocity>13.5000</MaxRunVelocity>
+		<MovementType>land</MovementType>
+		<TurnRate>10.0000</TurnRate>
+		<AnimFile>Celeste\CivGeneric\SummerEvent\SummerElephantElite.xml</AnimFile>
+		<ImpactType>Flesh</ImpactType>
+		<PhysicsInfo>dude</PhysicsInfo>
+		<Icon>UserInterface\Icons\Units\EEliteElephant64_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Units\AvatarEEliteElephant_ua</PortraitIcon>
+		<RolloverTextID>56742</RolloverTextID>
+		<ShortRolloverTextID>56741</ShortRolloverTextID>
+		<InitialHitpoints>6000.0000</InitialHitpoints>
+		<MaxHitpoints>6000.0000</MaxHitpoints>
+		<LOS>20.0000</LOS>
+		<UnitAIType>HandCombative</UnitAIType>
+		<Bounty>1.0000</Bounty>
+		<VisualScale>0.8000</VisualScale>
+		<SoundFile>Nugget_Npc_Hippikon</SoundFile>
+		<UnitType>LogicalTypeFailQuest</UnitType>
+		<UnitType>LogicalTypeHealed</UnitType>
+		<UnitType>LogicalTypeValidSharpshoot</UnitType>
+		<UnitType>LogicalTypeNeededForVictory</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeLandMilitary</UnitType>
+		<UnitType>LogicalTypeScout</UnitType>
+		<UnitType>LogicalTypeValidSPCUnitsDeadCondition</UnitType>
+		<UnitType>LogicalTypeGarrisonInShips</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeVillagersRespondToAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerChoice</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeExplorer</UnitType>
+		<UnitType>LogicalTypeMinimapFilterMilitary</UnitType>
+		<UnitType>Unit</UnitType>
+		<UnitType>NatureClass</UnitType>
+		<UnitType>Military</UnitType>
+		<UnitType>AbstractCavalry</UnitType>
+		<UnitType>CountsTowardMilitaryScore</UnitType>
+		<UnitType>AbstractHandCavalry</UnitType>
+		<UnitType>AbstractNuggetGuard</UnitType>
+		<Armor type ='Ranged' value ='0.5000'/>
+		<Armor type ='Siege' value ='0.5000'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>ObscuredByUnits</Flag>
+		<Flag>VisibleUnderFogIfGaia</Flag>
+		<Flag>DoNotShowOnMiniMap</Flag>
+		<Flag>ShowGarrisonButton</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>ApplyHandicapTraining</Flag>
+		<Flag>SelfHeal</Flag>
+		<Flag>Tracked</Flag>
+		<Command row ='0' page ='10' column ='0'>Stance1</Command>
+		<Command row ='0' page ='10' column ='2'>Stance3</Command>
+		<Command row ='0' page ='10' column ='1'>Delete</Command>
+		<Tactics>nugget_melee.tactics</Tactics>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>45.000000</Damage>
+			<ROF>0.000000</ROF>
+			<DamageArea>3.000000</DamageArea>
+			<DamageFlags>GaiaEnemy</DamageFlags>
+			<DamageType>Cavalry</DamageType>
+			<ImpactEffect>effects\impacts\sword</ImpactEffect>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<DamageBonus type ='AbstractArtillery'>3.000000</DamageBonus>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<DamageBonus type ='Building'>6.000000</DamageBonus>
+		</ProtoAction>
+		<Event name ='Halloween'>
+			<AnimFile>CivGeneric/Units/Vanity/Halloween/Mummy_Fighter.xml</AnimFile>
+		</Event>
+	</Unit>
+	<Unit id ='1535' name ='Nugget_Npc_SummerElephantArcher_Epic'>
+		<DBID>3332</DBID>
+		<DisplayNameID>100175</DisplayNameID>
+		<EditorNameID>100183</EditorNameID>
+		<Trait1>ConEpicArc</Trait1>
+		<ObstructionRadiusX>0.5900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.5900</ObstructionRadiusZ>
+		<IdleTimeout>5.0000</IdleTimeout>
+		<FormationCategory>Ranged</FormationCategory>
+		<MaxVelocity>6.0000</MaxVelocity>
+		<MaxRunVelocity>9.0000</MaxRunVelocity>
+		<MovementType>land</MovementType>
+		<TurnRate>30.0000</TurnRate>
+		<AnimFile>Celeste\CivGeneric\SummerEvent\SummerElephantArcher.xml</AnimFile>
+		<ImpactType>Flesh</ImpactType>
+		<PhysicsInfo>dude</PhysicsInfo>
+		<Icon>UserInterface\Icons\Units\EElephantArcher64_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Units\AvatarEElephantArcher_ua</PortraitIcon>
+		<RolloverTextID>56752</RolloverTextID>
+		<ShortRolloverTextID>56751</ShortRolloverTextID>
+		<InitialHitpoints>2800.0000</InitialHitpoints>
+		<MaxHitpoints>2800.0000</MaxHitpoints>
+		<LOS>30.0000</LOS>
+		<ProjectileProtoUnit>Proj_SlingRock</ProjectileProtoUnit>
+		<UnitAIType>HandCombative</UnitAIType>
+		<Bounty>0.5000</Bounty>
+		<VisualScale>0.7500</VisualScale>
+		<SoundFile>Nugget_Npc_Toxotai</SoundFile>
+		<UnitType>LogicalTypeFailQuest</UnitType>
+		<UnitType>LogicalTypeHealed</UnitType>
+		<UnitType>LogicalTypeValidSharpshoot</UnitType>
+		<UnitType>LogicalTypeNeededForVictory</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeLandMilitary</UnitType>
+		<UnitType>LogicalTypeScout</UnitType>
+		<UnitType>LogicalTypeValidSPCUnitsDeadCondition</UnitType>
+		<UnitType>LogicalTypeGarrisonInShips</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeVillagersRespondToAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerChoice</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeExplorer</UnitType>
+		<UnitType>LogicalTypeMinimapFilterMilitary</UnitType>
+		<UnitType>Unit</UnitType>
+		<UnitType>NatureClass</UnitType>
+		<UnitType>Military</UnitType>
+		<UnitType>AbstractArcher</UnitType>
+		<UnitType>CountsTowardMilitaryScore</UnitType>
+		<UnitType>AbstractNuggetGuard</UnitType>
+		<Armor type ='Hand' value ='0.0000'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>ObscuredByUnits</Flag>
+		<Flag>VisibleUnderFogIfGaia</Flag>
+		<Flag>DoNotShowOnMiniMap</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>ApplyHandicapTraining</Flag>
+		<Flag>SelfHeal</Flag>
+		<Flag>Tracked</Flag>
+		<Command row ='0' page ='10' column ='0'>Stance1</Command>
+		<Command row ='0' page ='10' column ='2'>Stance3</Command>
+		<Command row ='0' page ='10' column ='1'>Delete</Command>
+		<Tactics>nugget_ranged.tactics</Tactics>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<Damage>70.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MaxRange>27.000000</MaxRange>
+			<DamageArea>1.000000</DamageArea>
+			<DamageFlags>GaiaEnemy</DamageFlags>
+			<DamageType>Ranged</DamageType>
+			<ImpactEffect>effects\impacts\arrow</ImpactEffect>
+		</ProtoAction>
+		<Event name ='Halloween'>
+			<AnimFile>CivGeneric/Units/Vanity/Halloween/Mummy_Fighter.xml</AnimFile>
+		</Event>
+	</Unit>
+	<Unit id ='1536' name ='Nugget_Npc_SummerArmoredElephant_Rare'>
+		<DBID>3333</DBID>
+		<DisplayNameID>100173</DisplayNameID>
+		<EditorNameID>100184</EditorNameID>
+		<Trait1>ConRareCav</Trait1>
+		<ObstructionRadiusX>0.9900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.9900</ObstructionRadiusZ>
+		<IdleTimeout>5.0000</IdleTimeout>
+		<FormationCategory>Body</FormationCategory>
+		<MaxVelocity>9.0000</MaxVelocity>
+		<MaxRunVelocity>13.5000</MaxRunVelocity>
+		<MovementType>land</MovementType>
+		<TurnRate>10.0000</TurnRate>
+		<AnimFile>Celeste\CivGeneric\SummerEvent\SummerElephantElite.xml</AnimFile>
+		<ImpactType>Flesh</ImpactType>
+		<PhysicsInfo>dude</PhysicsInfo>
+		<Icon>UserInterface\Icons\Units\EEliteElephant64_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Units\AvatarEEliteElephant_ua</PortraitIcon>
+		<RolloverTextID>56742</RolloverTextID>
+		<ShortRolloverTextID>56741</ShortRolloverTextID>
+		<InitialHitpoints>4500.0000</InitialHitpoints>
+		<MaxHitpoints>4500.0000</MaxHitpoints>
+		<LOS>20.0000</LOS>
+		<UnitAIType>HandCombative</UnitAIType>
+		<Bounty>1.0000</Bounty>
+		<VisualScale>0.8000</VisualScale>
+		<SoundFile>Nugget_Npc_Hippikon</SoundFile>
+		<UnitType>LogicalTypeFailQuest</UnitType>
+		<UnitType>LogicalTypeHealed</UnitType>
+		<UnitType>LogicalTypeValidSharpshoot</UnitType>
+		<UnitType>LogicalTypeNeededForVictory</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeLandMilitary</UnitType>
+		<UnitType>LogicalTypeScout</UnitType>
+		<UnitType>LogicalTypeValidSPCUnitsDeadCondition</UnitType>
+		<UnitType>LogicalTypeGarrisonInShips</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeVillagersRespondToAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerChoice</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeExplorer</UnitType>
+		<UnitType>LogicalTypeMinimapFilterMilitary</UnitType>
+		<UnitType>Unit</UnitType>
+		<UnitType>NatureClass</UnitType>
+		<UnitType>Military</UnitType>
+		<UnitType>AbstractCavalry</UnitType>
+		<UnitType>CountsTowardMilitaryScore</UnitType>
+		<UnitType>AbstractHandCavalry</UnitType>
+		<UnitType>AbstractNuggetGuard</UnitType>
+		<Armor type ='Ranged' value ='0.5000'/>
+		<Armor type ='Siege' value ='0.5000'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>ObscuredByUnits</Flag>
+		<Flag>VisibleUnderFogIfGaia</Flag>
+		<Flag>DoNotShowOnMiniMap</Flag>
+		<Flag>ShowGarrisonButton</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>ApplyHandicapTraining</Flag>
+		<Flag>SelfHeal</Flag>
+		<Flag>Tracked</Flag>
+		<Command row ='0' page ='10' column ='0'>Stance1</Command>
+		<Command row ='0' page ='10' column ='2'>Stance3</Command>
+		<Command row ='0' page ='10' column ='1'>Delete</Command>
+		<Tactics>nugget_melee.tactics</Tactics>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>40.000000</Damage>
+			<ROF>0.000000</ROF>
+			<DamageArea>3.000000</DamageArea>
+			<DamageFlags>GaiaEnemy</DamageFlags>
+			<DamageType>Cavalry</DamageType>
+			<ImpactEffect>effects\impacts\sword</ImpactEffect>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<DamageBonus type ='AbstractArtillery'>3.000000</DamageBonus>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<DamageBonus type ='Building'>6.000000</DamageBonus>
+		</ProtoAction>
+		<Event name ='Halloween'>
+			<AnimFile>CivGeneric/Units/Vanity/Halloween/Mummy_Fighter.xml</AnimFile>
+		</Event>
+	</Unit>
+	<Unit id ='1537' name ='Nugget_Npc_SummerElephantArcher_Rare'>
+		<DBID>3334</DBID>
+		<DisplayNameID>100175</DisplayNameID>
+		<EditorNameID>100185</EditorNameID>
+		<Trait1>ConRareArc</Trait1>
+		<ObstructionRadiusX>0.5900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.5900</ObstructionRadiusZ>
+		<IdleTimeout>5.0000</IdleTimeout>
+		<FormationCategory>Ranged</FormationCategory>
+		<MaxVelocity>6.0000</MaxVelocity>
+		<MaxRunVelocity>9.0000</MaxRunVelocity>
+		<MovementType>land</MovementType>
+		<TurnRate>30.0000</TurnRate>
+		<AnimFile>Celeste\CivGeneric\SummerEvent\SummerElephantArcher.xml</AnimFile>
+		<ImpactType>Flesh</ImpactType>
+		<PhysicsInfo>dude</PhysicsInfo>
+		<Icon>UserInterface\Icons\Units\EElephantArcher64_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Units\AvatarEElephantArcher_ua</PortraitIcon>
+		<RolloverTextID>56752</RolloverTextID>
+		<ShortRolloverTextID>56751</ShortRolloverTextID>
+		<InitialHitpoints>2500.0000</InitialHitpoints>
+		<MaxHitpoints>2500.0000</MaxHitpoints>
+		<LOS>30.0000</LOS>
+		<ProjectileProtoUnit>Proj_SlingRock</ProjectileProtoUnit>
+		<UnitAIType>HandCombative</UnitAIType>
+		<Bounty>0.5000</Bounty>
+		<VisualScale>0.7500</VisualScale>
+		<SoundFile>Nugget_Npc_Toxotai</SoundFile>
+		<UnitType>LogicalTypeFailQuest</UnitType>
+		<UnitType>LogicalTypeHealed</UnitType>
+		<UnitType>LogicalTypeValidSharpshoot</UnitType>
+		<UnitType>LogicalTypeNeededForVictory</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeLandMilitary</UnitType>
+		<UnitType>LogicalTypeScout</UnitType>
+		<UnitType>LogicalTypeValidSPCUnitsDeadCondition</UnitType>
+		<UnitType>LogicalTypeGarrisonInShips</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeVillagersRespondToAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerChoice</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeExplorer</UnitType>
+		<UnitType>LogicalTypeMinimapFilterMilitary</UnitType>
+		<UnitType>Unit</UnitType>
+		<UnitType>NatureClass</UnitType>
+		<UnitType>Military</UnitType>
+		<UnitType>AbstractArcher</UnitType>
+		<UnitType>CountsTowardMilitaryScore</UnitType>
+		<UnitType>AbstractNuggetGuard</UnitType>
+		<Armor type ='Hand' value ='0.0000'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>ObscuredByUnits</Flag>
+		<Flag>VisibleUnderFogIfGaia</Flag>
+		<Flag>DoNotShowOnMiniMap</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>ApplyHandicapTraining</Flag>
+		<Flag>SelfHeal</Flag>
+		<Flag>Tracked</Flag>
+		<Command row ='0' page ='10' column ='0'>Stance1</Command>
+		<Command row ='0' page ='10' column ='2'>Stance3</Command>
+		<Command row ='0' page ='10' column ='1'>Delete</Command>
+		<Tactics>nugget_ranged.tactics</Tactics>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<Damage>65.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MaxRange>27.000000</MaxRange>
+			<DamageArea>1.000000</DamageArea>
+			<DamageFlags>GaiaEnemy</DamageFlags>
+			<DamageType>Ranged</DamageType>
+			<ImpactEffect>effects\impacts\arrow</ImpactEffect>
+		</ProtoAction>
+		<Event name ='Halloween'>
+			<AnimFile>CivGeneric/Units/Vanity/Halloween/Mummy_Fighter.xml</AnimFile>
+		</Event>
+	</Unit>
+	<Unit id ='1538' name ='Nugget_Npc_SummerArmoredElephant_Uncommon'>
+		<DBID>3335</DBID>
+		<DisplayNameID>100173</DisplayNameID>
+		<EditorNameID>100186</EditorNameID>
+		<Trait1>ConUncommonCav</Trait1>
+		<ObstructionRadiusX>0.9900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.9900</ObstructionRadiusZ>
+		<IdleTimeout>5.0000</IdleTimeout>
+		<FormationCategory>Body</FormationCategory>
+		<MaxVelocity>9.0000</MaxVelocity>
+		<MaxRunVelocity>13.5000</MaxRunVelocity>
+		<MovementType>land</MovementType>
+		<TurnRate>10.0000</TurnRate>
+		<AnimFile>Celeste\CivGeneric\SummerEvent\SummerElephantElite.xml</AnimFile>
+		<ImpactType>Flesh</ImpactType>
+		<PhysicsInfo>dude</PhysicsInfo>
+		<Icon>UserInterface\Icons\Units\EEliteElephant64_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Units\AvatarEEliteElephant_ua</PortraitIcon>
+		<RolloverTextID>56742</RolloverTextID>
+		<ShortRolloverTextID>56741</ShortRolloverTextID>
+		<InitialHitpoints>4000.0000</InitialHitpoints>
+		<MaxHitpoints>4000.0000</MaxHitpoints>
+		<LOS>20.0000</LOS>
+		<UnitAIType>HandCombative</UnitAIType>
+		<Bounty>1.0000</Bounty>
+		<VisualScale>0.8000</VisualScale>
+		<SoundFile>Nugget_Npc_Hippikon</SoundFile>
+		<UnitType>LogicalTypeFailQuest</UnitType>
+		<UnitType>LogicalTypeHealed</UnitType>
+		<UnitType>LogicalTypeValidSharpshoot</UnitType>
+		<UnitType>LogicalTypeNeededForVictory</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeLandMilitary</UnitType>
+		<UnitType>LogicalTypeScout</UnitType>
+		<UnitType>LogicalTypeValidSPCUnitsDeadCondition</UnitType>
+		<UnitType>LogicalTypeGarrisonInShips</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeVillagersRespondToAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerChoice</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeExplorer</UnitType>
+		<UnitType>LogicalTypeMinimapFilterMilitary</UnitType>
+		<UnitType>Unit</UnitType>
+		<UnitType>NatureClass</UnitType>
+		<UnitType>Military</UnitType>
+		<UnitType>AbstractCavalry</UnitType>
+		<UnitType>CountsTowardMilitaryScore</UnitType>
+		<UnitType>AbstractHandCavalry</UnitType>
+		<UnitType>AbstractNuggetGuard</UnitType>
+		<Armor type ='Ranged' value ='0.5000'/>
+		<Armor type ='Siege' value ='0.5000'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>ObscuredByUnits</Flag>
+		<Flag>VisibleUnderFogIfGaia</Flag>
+		<Flag>DoNotShowOnMiniMap</Flag>
+		<Flag>ShowGarrisonButton</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>ApplyHandicapTraining</Flag>
+		<Flag>SelfHeal</Flag>
+		<Flag>Tracked</Flag>
+		<Command row ='0' page ='10' column ='0'>Stance1</Command>
+		<Command row ='0' page ='10' column ='2'>Stance3</Command>
+		<Command row ='0' page ='10' column ='1'>Delete</Command>
+		<Tactics>nugget_melee.tactics</Tactics>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>35.000000</Damage>
+			<ROF>0.000000</ROF>
+			<DamageArea>3.000000</DamageArea>
+			<DamageFlags>GaiaEnemy</DamageFlags>
+			<DamageType>Cavalry</DamageType>
+			<ImpactEffect>effects\impacts\sword</ImpactEffect>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<DamageBonus type ='AbstractArtillery'>3.000000</DamageBonus>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<DamageBonus type ='Building'>6.000000</DamageBonus>
+		</ProtoAction>
+		<Event name ='Halloween'>
+			<AnimFile>CivGeneric/Units/Vanity/Halloween/Mummy_Fighter.xml</AnimFile>
+		</Event>
+	</Unit>
+	<Unit id ='1539' name ='Nugget_Npc_SummerElephantArcher_Uncommon'>
+		<DBID>3336</DBID>
+		<DisplayNameID>100175</DisplayNameID>
+		<EditorNameID>100187</EditorNameID>
+		<Trait1>ConUncommonArc</Trait1>
+		<ObstructionRadiusX>0.5900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.5900</ObstructionRadiusZ>
+		<IdleTimeout>5.0000</IdleTimeout>
+		<FormationCategory>Ranged</FormationCategory>
+		<MaxVelocity>6.0000</MaxVelocity>
+		<MaxRunVelocity>9.0000</MaxRunVelocity>
+		<MovementType>land</MovementType>
+		<TurnRate>30.0000</TurnRate>
+		<AnimFile>Celeste\CivGeneric\SummerEvent\SummerElephantArcher.xml</AnimFile>
+		<ImpactType>Flesh</ImpactType>
+		<PhysicsInfo>dude</PhysicsInfo>
+		<Icon>UserInterface\Icons\Units\EElephantArcher64_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Units\AvatarEElephantArcher_ua</PortraitIcon>
+		<RolloverTextID>56752</RolloverTextID>
+		<ShortRolloverTextID>56751</ShortRolloverTextID>
+		<InitialHitpoints>2000.0000</InitialHitpoints>
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<LOS>30.0000</LOS>
+		<ProjectileProtoUnit>Proj_SlingRock</ProjectileProtoUnit>
+		<UnitAIType>HandCombative</UnitAIType>
+		<Bounty>0.5000</Bounty>
+		<VisualScale>0.7500</VisualScale>
+		<SoundFile>Nugget_Npc_Toxotai</SoundFile>
+		<UnitType>LogicalTypeFailQuest</UnitType>
+		<UnitType>LogicalTypeHealed</UnitType>
+		<UnitType>LogicalTypeValidSharpshoot</UnitType>
+		<UnitType>LogicalTypeNeededForVictory</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeLandMilitary</UnitType>
+		<UnitType>LogicalTypeScout</UnitType>
+		<UnitType>LogicalTypeValidSPCUnitsDeadCondition</UnitType>
+		<UnitType>LogicalTypeGarrisonInShips</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeVillagersRespondToAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerChoice</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeExplorer</UnitType>
+		<UnitType>LogicalTypeMinimapFilterMilitary</UnitType>
+		<UnitType>Unit</UnitType>
+		<UnitType>NatureClass</UnitType>
+		<UnitType>Military</UnitType>
+		<UnitType>AbstractArcher</UnitType>
+		<UnitType>CountsTowardMilitaryScore</UnitType>
+		<UnitType>AbstractNuggetGuard</UnitType>
+		<Armor type ='Hand' value ='0.0000'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>ObscuredByUnits</Flag>
+		<Flag>VisibleUnderFogIfGaia</Flag>
+		<Flag>DoNotShowOnMiniMap</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>ApplyHandicapTraining</Flag>
+		<Flag>SelfHeal</Flag>
+		<Flag>Tracked</Flag>
+		<Command row ='0' page ='10' column ='0'>Stance1</Command>
+		<Command row ='0' page ='10' column ='2'>Stance3</Command>
+		<Command row ='0' page ='10' column ='1'>Delete</Command>
+		<Tactics>nugget_ranged.tactics</Tactics>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<Damage>60.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MaxRange>27.000000</MaxRange>
+			<DamageArea>1.000000</DamageArea>
+			<DamageFlags>GaiaEnemy</DamageFlags>
+			<DamageType>Ranged</DamageType>
+			<ImpactEffect>effects\impacts\arrow</ImpactEffect>
+		</ProtoAction>
+		<Event name ='Halloween'>
+			<AnimFile>CivGeneric/Units/Vanity/Halloween/Mummy_Fighter.xml</AnimFile>
+		</Event>
+	</Unit>
+	<Unit id ='1540' name ='Nugget_Npc_SummerArmoredElephant_Common'>
+		<DBID>3337</DBID>
+		<DisplayNameID>100173</DisplayNameID>
+		<EditorNameID>100188</EditorNameID>
+		<Trait1>ConCommonCav</Trait1>
+		<ObstructionRadiusX>0.9900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.9900</ObstructionRadiusZ>
+		<IdleTimeout>5.0000</IdleTimeout>
+		<FormationCategory>Body</FormationCategory>
+		<MaxVelocity>9.0000</MaxVelocity>
+		<MaxRunVelocity>13.5000</MaxRunVelocity>
+		<MovementType>land</MovementType>
+		<TurnRate>10.0000</TurnRate>
+		<AnimFile>Celeste\CivGeneric\SummerEvent\SummerElephantElite.xml</AnimFile>
+		<ImpactType>Flesh</ImpactType>
+		<PhysicsInfo>dude</PhysicsInfo>
+		<Icon>UserInterface\Icons\Units\EEliteElephant64_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Units\AvatarEEliteElephant_ua</PortraitIcon>
+		<RolloverTextID>56742</RolloverTextID>
+		<ShortRolloverTextID>56741</ShortRolloverTextID>
+		<InitialHitpoints>3800.0000</InitialHitpoints>
+		<MaxHitpoints>3800.0000</MaxHitpoints>
+		<LOS>20.0000</LOS>
+		<UnitAIType>HandCombative</UnitAIType>
+		<Bounty>1.0000</Bounty>
+		<VisualScale>0.8000</VisualScale>
+		<SoundFile>Nugget_Npc_Hippikon</SoundFile>
+		<UnitType>LogicalTypeFailQuest</UnitType>
+		<UnitType>LogicalTypeHealed</UnitType>
+		<UnitType>LogicalTypeValidSharpshoot</UnitType>
+		<UnitType>LogicalTypeNeededForVictory</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeLandMilitary</UnitType>
+		<UnitType>LogicalTypeScout</UnitType>
+		<UnitType>LogicalTypeValidSPCUnitsDeadCondition</UnitType>
+		<UnitType>LogicalTypeGarrisonInShips</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeVillagersRespondToAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerChoice</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeExplorer</UnitType>
+		<UnitType>LogicalTypeMinimapFilterMilitary</UnitType>
+		<UnitType>Unit</UnitType>
+		<UnitType>NatureClass</UnitType>
+		<UnitType>Military</UnitType>
+		<UnitType>AbstractCavalry</UnitType>
+		<UnitType>CountsTowardMilitaryScore</UnitType>
+		<UnitType>AbstractHandCavalry</UnitType>
+		<UnitType>AbstractNuggetGuard</UnitType>
+		<Armor type ='Ranged' value ='0.5000'/>
+		<Armor type ='Siege' value ='0.5000'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>ObscuredByUnits</Flag>
+		<Flag>VisibleUnderFogIfGaia</Flag>
+		<Flag>DoNotShowOnMiniMap</Flag>
+		<Flag>ShowGarrisonButton</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>ApplyHandicapTraining</Flag>
+		<Flag>SelfHeal</Flag>
+		<Flag>Tracked</Flag>
+		<Command row ='0' page ='10' column ='0'>Stance1</Command>
+		<Command row ='0' page ='10' column ='2'>Stance3</Command>
+		<Command row ='0' page ='10' column ='1'>Delete</Command>
+		<Tactics>nugget_melee.tactics</Tactics>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>30.000000</Damage>
+			<ROF>0.000000</ROF>
+			<DamageArea>3.000000</DamageArea>
+			<DamageFlags>GaiaEnemy</DamageFlags>
+			<DamageType>Cavalry</DamageType>
+			<ImpactEffect>effects\impacts\sword</ImpactEffect>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<DamageBonus type ='AbstractArtillery'>3.000000</DamageBonus>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<DamageBonus type ='Building'>6.000000</DamageBonus>
+		</ProtoAction>
+		<Event name ='Halloween'>
+			<AnimFile>CivGeneric/Units/Vanity/Halloween/Mummy_Fighter.xml</AnimFile>
+		</Event>
+	</Unit>
+	<Unit id ='1541' name ='Nugget_Npc_SummerElephantArcher_Common'>
+		<DBID>3338</DBID>
+		<DisplayNameID>100175</DisplayNameID>
+		<EditorNameID>100189</EditorNameID>
+		<Trait1>ConCommonArc</Trait1>
+		<ObstructionRadiusX>0.5900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.5900</ObstructionRadiusZ>
+		<IdleTimeout>5.0000</IdleTimeout>
+		<FormationCategory>Ranged</FormationCategory>
+		<MaxVelocity>6.0000</MaxVelocity>
+		<MaxRunVelocity>9.0000</MaxRunVelocity>
+		<MovementType>land</MovementType>
+		<TurnRate>30.0000</TurnRate>
+		<AnimFile>Celeste\CivGeneric\SummerEvent\SummerElephantArcher.xml</AnimFile>
+		<ImpactType>Flesh</ImpactType>
+		<PhysicsInfo>dude</PhysicsInfo>
+		<Icon>UserInterface\Icons\Units\EElephantArcher64_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Units\AvatarEElephantArcher_ua</PortraitIcon>
+		<RolloverTextID>56752</RolloverTextID>
+		<ShortRolloverTextID>56751</ShortRolloverTextID>
+		<InitialHitpoints>1500.0000</InitialHitpoints>
+		<MaxHitpoints>1500.0000</MaxHitpoints>
+		<LOS>30.0000</LOS>
+		<ProjectileProtoUnit>Proj_SlingRock</ProjectileProtoUnit>
+		<UnitAIType>HandCombative</UnitAIType>
+		<Bounty>0.5000</Bounty>
+		<VisualScale>0.7500</VisualScale>
+		<SoundFile>Nugget_Npc_Toxotai</SoundFile>
+		<UnitType>LogicalTypeFailQuest</UnitType>
+		<UnitType>LogicalTypeHealed</UnitType>
+		<UnitType>LogicalTypeValidSharpshoot</UnitType>
+		<UnitType>LogicalTypeNeededForVictory</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeLandMilitary</UnitType>
+		<UnitType>LogicalTypeScout</UnitType>
+		<UnitType>LogicalTypeValidSPCUnitsDeadCondition</UnitType>
+		<UnitType>LogicalTypeGarrisonInShips</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeVillagersRespondToAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerChoice</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeExplorer</UnitType>
+		<UnitType>LogicalTypeMinimapFilterMilitary</UnitType>
+		<UnitType>Unit</UnitType>
+		<UnitType>NatureClass</UnitType>
+		<UnitType>Military</UnitType>
+		<UnitType>AbstractArcher</UnitType>
+		<UnitType>CountsTowardMilitaryScore</UnitType>
+		<UnitType>AbstractNuggetGuard</UnitType>
+		<Armor type ='Hand' value ='0.0000'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>ObscuredByUnits</Flag>
+		<Flag>VisibleUnderFogIfGaia</Flag>
+		<Flag>DoNotShowOnMiniMap</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>ApplyHandicapTraining</Flag>
+		<Flag>SelfHeal</Flag>
+		<Flag>Tracked</Flag>
+		<Command row ='0' page ='10' column ='0'>Stance1</Command>
+		<Command row ='0' page ='10' column ='2'>Stance3</Command>
+		<Command row ='0' page ='10' column ='1'>Delete</Command>
+		<Tactics>nugget_ranged.tactics</Tactics>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<Damage>50.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MaxRange>27.000000</MaxRange>
+			<DamageArea>1.000000</DamageArea>
+			<DamageFlags>GaiaEnemy</DamageFlags>
+			<DamageType>Ranged</DamageType>
+			<ImpactEffect>effects\impacts\arrow</ImpactEffect>
+		</ProtoAction>
+		<Event name ='Halloween'>
+			<AnimFile>CivGeneric/Units/Vanity/Halloween/Mummy_Fighter.xml</AnimFile>
+		</Event>
 	</Unit>
 </Proto>
