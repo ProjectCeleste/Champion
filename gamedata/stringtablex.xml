@@ -5355,7 +5355,8 @@
 		<!-- EDIT -->
 		<string _locid="55398" symbol="cStringCapitalResourceFactionPoints2">Winter Points</string>
 		<!-- EDIT -->
-		<string _locid="55399" symbol="cStringCapitalResourceFactionPoints3">Nubia Points</string>
+		<string _locid="55399" symbol="cStringCapitalResourceFactionPoints3">Summer Points</string>
+		<!-- EDIT -->
 		<string _locid="55400" symbol="cStringCapitalResourceFactionPoints4">Sparta Points</string>
 		<string _locid="55401" symbol="cStringCapitalResourceFactionPoints5">Crete Points</string>
 		<string _locid="55402" symbol="cStringCapitalResourceFactionPoints6">Massalia Points</string>
@@ -7493,7 +7494,8 @@
 		<string _locid="57685" symbol="cStringQuestRewardFactionPoints1Desc">Earn Mycenae Points to buy powerful items in Mycenae.</string>
 		<string _locid="57686" symbol="cStringQuestRewardFactionPoints2Desc">You earn Winter Points during the Winter Event.</string>
 		<!--EDIT ORG <string _locid="57686" symbol="cStringQuestRewardFactionPoints2Desc">Earn Argos Points to buy powerful items in Argos.</string> -->
-		<string _locid="57687" symbol="cStringQuestRewardFactionPoints3Desc">Earn Nubia Points to buy powerful items in Nubia.</string>
+		<string _locid="57687" symbol="cStringQuestRewardFactionPoints3Desc">You earn Summer Points during the Summer Event.</string>
+		<!-- EDIT ORG <string _locid="57687" symbol="cStringQuestRewardFactionPoints3Desc">Earn Nubia Points to buy powerful items in Nubia.</string> -->
 		<string _locid="57688" symbol="cStringQuestRewardEmpirePointsDesc">Earn Empire Points to buy powerful items.</string>
 		<string _locid="57689" symbol="cStringLearnCraftSchoolButton">Learn</string>
 		<string _locid="57690" symbol="cStringUnlearnCraftSchoolButton">Unlearn</string>
@@ -10128,7 +10130,8 @@
 		<string _locid="60877" symbol="cStringEarnEmpirePoints">You earn Empire Points by playing Age of Empires Online. They can be spent on powerful items at Empire Point Stores.</string>
 		<string _locid="60878" symbol="cStringEarnMycenaePoints">You earn Halloween Points during Halloween Event.</string>
 		<!-- EDIT -->
-		<string _locid="60879" symbol="cStringEarnNubiaPoints">You earn Nubia Points by completing quests in the Nubian Expedition region. They can be spent on unique items at special stores in the Nubian Expedition.</string>
+		<string _locid="60879" symbol="cStringEarnNubiaPoints">You earn Summer Points during Summer Event.</string>
+		<!-- EDIT -->
 		<string _locid="60880" symbol="cStringEarnArgosPoints">You earn Winter Points during Winter Event.</string>
 		<!-- EDIT -->
 		<string _locid="60881" symbol="cStringEarnSpartaPoints">You earn Sparta Points by competing in PvP matches in the Sparta PvP region. They can be spent on unique items at special stores in Sparta.</string>
@@ -15002,7 +15005,8 @@
 		<string _locid="66921">Slots</string>
 		<string _locid="66922">Milestones</string>
 		<string _locid="66923">Choose Your Milestone Tech</string>
-		<string _locid="66924">Whoa, you sure about this?\n \nThis choice is permanent and can&apos;t be undone.</string>
+		<string _locid="66924">Whoa, you sure about this?\n \nThis choice is permanent and can&apos;t be undone unless you reset all of your milestones.</string>
+		<!-- ORG <string _locid="66924">Whoa, you sure about this?\n \nThis choice is permanent and can&apos;t be undone.</string> -->
 		<string _locid="66925" symbol="cStringMilestoneChoice">Are you sure you want to choose %s?</string>
 		<string _locid="66926">Enter the new name for your Capital City.</string>
 		<string _locid="66927">Travel to Carthage.</string>
@@ -16695,11 +16699,65 @@
 		<string _locid="100135">Tyr&apos;s Mithril Breastplate</string>
 		<string _locid="100136">Great Walls of Kronos</string>
 		<!-- ====================================================-->
+		<!-- Summer Event 2019-->
+		<string _locid="100140">Set&apos;s Light Spear of the Solstice</string>
+		<string _locid="100141">Set&apos;s Sandals of the Solstice</string>
+		<string _locid="100142">Set&apos;s Shield of the Solstice</string>
+		<string _locid="100143">Ra&apos;s Scepter of the Solstice</string>
+		<string _locid="100144">Ra&apos;s Armor of the Solstice</string>
+		<string _locid="100145">Summer Shield</string>
+		<string _locid="100146">Summer Helm</string>
+        <string _locid="100147">Summer Weapon</string>
+		<!-- REGION -->
+		<string _locid="100148">City of Rhakotis</string>
+		<string _locid="100149">Rhakotis is an ancient city along the Egyptian coast. For generations, Egyptian Pharoahs fortified Rhakotis with armored Sentinels, who would patrol the Mediterranean to protect the lavish Egyptian treasures from foreign sailors, especially the plundering Greeks. The Sentinels set guard over Rhakotis, and even its citizens and neighboring herdsmen prevented the approach of outsiders. </string>
+		<!-- Quest Character Name Overrides -->
+		<string _locid="100150">Sitra</string>
+		<string _locid="100151">Siptah</string>
+		<string _locid="100152">Apophis</string>
+		<string _locid="100153">Apophis&apos; House</string>
+		<string _locid="100154">Baufra</string>
+		<string _locid="100155">General Setredet</string>
+		<string _locid="100156">Lost Caravan</string>
+		<string _locid="100157">Summer</string>
+		<!-- Summer Chests and Vendor -->
+		<string _locid="100160">Summer Chest</string>
+		<string _locid="100161">An unknown item waits for you inside this chest!\n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="100162">Summer Large Chest</string>
+		<string _locid="100163">An unknown item waits for you inside this chest!\n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="100164">Sells items for coin and Summer Points</string>
+		<string _locid="100165">Sells items for coin and Summer Points</string>
+		<string _locid="100166">Rhakotis General Store</string>
+		<string _locid="100167">Gn_Cap_VanityStore07</string>
+		<!-- Nugget and Decoration Building -->
+		<string _locid="100168">Why did it have to be snakes?\n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="100169">Why did it have to be snakes?\n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="100170">Temple of Apophis</string>
+		<string _locid="100171">Nugget_Obj_TempleApophis</string>
+		<string _locid="100172">Gn_Cap_SummerTempleApophis</string>
+		<string _locid="100173">Armored Elephant</string>
+		<string _locid="100174">Nugget_Npc_SummerArmoredElephant_L_</string>
+		<string _locid="100175">Elephant Archer</string>
+		<string _locid="100176">Nugget_Npc_SummerElephantArcher_L_</string>
+		<string _locid="100177">Ra&apos;s Wall Joints of the Solstice</string>
+		<string _locid="100178">Summer Vanity Showcase</string>
+		<string _locid="100179">Gn_VanityShowCase_Summer__</string>
+		<string _locid="100180">Displays Available Vanity</string>
+		<string _locid="100181">Displays Available Vanity</string>
+		<string _locid="100182">Nugget_Npc_SummerArmoredElephant_E_</string>
+		<string _locid="100183">Nugget_Npc_SummerElephantArcher_E_</string>
+		<string _locid="100184">Nugget_Npc_SummerArmoredElephant_R_</string>
+		<string _locid="100185">Nugget_Npc_SummerElephantArcher_R_</string>
+		<string _locid="100186">Nugget_Npc_SummerArmoredElephant_U_</string>
+		<string _locid="100187">Nugget_Npc_SummerElephantArcher_U_</string>
+		<string _locid="100188">Nugget_Npc_SummerArmoredElephant_C_</string>
+		<string _locid="100189">Nugget_Npc_SummerElephantArcher_C_</string>
+		<!-- ====================================================-->
 		<!-- Celeste PVP Balance Changes -->
 		<string _locid="110028">Improves &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110029">Improves &lt;color=0.32 0.65 1.0&gt;Lancer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Charge Attack\n(x2.75 Bonus Damage)&lt;/color&gt;</string>
 		<string _locid="110030">Improves &lt;color=0.32 0.65 1.0&gt;Siege Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Snare Immunity&lt;/color&gt;</string>
-		<string _locid="110031">Improves &lt;color=0.32 0.65 1.0&gt;Champion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;</string>
+		<string _locid="110031">Improves &lt;color=0.32 0.65 1.0&gt;Champion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;</string>
 		<string _locid="110032">Freyja&apos;s Blessing</string>
 		<string _locid="110033">Improves &lt;color=0.32 0.65 1.0&gt;Guard Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;</string>
 		<string _locid="110034">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Snare&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+8.5% Health&lt;/color&gt;</string>
@@ -16765,12 +16823,20 @@
 		<string _locid="110094">Healing Ointment</string>
 		<string _locid="110095">Improves &lt;color=0.32 0.65 1.0&gt;Sparabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Snare&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Pierce Armor&lt;/color&gt;</string>
 		<string _locid="110096">Improves &lt;color=0.32 0.65 1.0&gt;Caravan&lt;/color&gt; trading.*&lt;color=0.0 1.0 0.0&gt;+10% Gold Trade&lt;/color&gt;</string>
+		<string _locid="110097">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;</string>
+		<string _locid="110098">Decreases &lt;color=0.32 0.65 1.0&gt;Sacred Deer&lt;/color&gt; Training Time and Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; Food gathering from &lt;color=0.32 0.65 1.0&gt;Herdable&lt;/color&gt; animals.*&lt;color=0.0 1.0 0.0&gt;-25% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Gathering Rate&lt;/color&gt;</string>
+		<string _locid="110099">Gift of Druantia</string>
 		<!-- ====================================================-->
 		<!-- Celeste New PvP Maps -->
 		<string _locid="130001" symbol="cStringMarshlands">Marshlands</string>
 		<string _locid="130002" symbol="cStringPersianQuarries">Persian Quarries</string>
 		<string _locid="130003" symbol="cStringWildwoods">Wildwoods</string>
 		<string _locid="130004" symbol="cStringBabylonianBasin">Babylonian Basin</string>
+		<string _locid="130005" symbol="cStringSavannah">Savannah</string>
+		<string _locid="130006" symbol="cStringNewInland">Inland</string>
+		<string _locid="130007" symbol="cStringTwizzletopMountain">Twizzletop Mountain</string>
+		<string _locid="130008" symbol="cStringLowlandGroves">Lowland Groves</string>
+		<string _locid="130009" symbol="cStringWateringHole">Watering Hole</string>
 		<!-- ====================================================-->
 		<!-- Heroic Spartan Vanity -->
 		<string _locid="140001">Vanity Shield</string>
@@ -16819,9 +16885,9 @@
 		<string _locid="140214">Gn_Cap_VanityStore06__GodsAndFountains</string>
 		<!-- ====================================================-->
 		<!-- Bahram's Bulk Bundles -->
-		<string _locid="140215">Sells materials in bulk</string>
-		<string _locid="140216">Sells materials in bulk</string>
-		<string _locid="140217">Bahram&apos;s Bulk Bundles</string>
+		<string _locid="140215">Runs the weekly Lottery</string>
+		<string _locid="140216">Runs the weekly Lottery</string>
+		<string _locid="140217">Bahram&apos;s Bulk Bargains</string>
 		<string _locid="140218">Gn_Cap_LootStore09_BahramsBulkBundles</string>
 		<string _locid="140219">Bahram</string>
 		<!-- ====================================================-->
@@ -16843,6 +16909,43 @@
 		<string _locid="140242">Play PvP</string>
 		<string _locid="140243">Custom</string>
 		<string _locid="140244">Ranked</string>
+		<!-- ====================================================-->
+		<!-- Bahram's Lottery -->
+		<string _locid="140280">Bahram&apos;s Lottery</string>
+		<string _locid="140281">Welcome to Bahram&apos;s Lottery! Every week, one lucky ticket will win the Jackpot! \n\n\n The more tickets I sell, the more money you win! Soon you may be as rich as me! \n\n\n\n As a good friend once told me, we are the architects of our own fortune. If you do not play with Bahram, then you cannot win from Bahram!</string>
+		<string _locid="140282">Last 5 Winners</string>
+		<string _locid="140283">Player1Name</string>
+		<string _locid="140284">Player1Amount</string>
+		<string _locid="140285">Player2Name</string>
+		<string _locid="140286">Player2Amount</string>
+		<string _locid="140287">Player3Name</string>
+		<string _locid="140288">Player3Amount</string>
+		<string _locid="140289">Player4Name</string>
+		<string _locid="140290">Player4Amount</string>
+		<string _locid="140291">Player5Name</string>
+		<string _locid="140292">Player5Amount</string>
+		<string _locid="140293">TimeLeft</string>
+		<string _locid="140294">Purchase Tickets</string>
+		<string _locid="140295">Enter the number of Tickets you&apos;d like to purchase, up to a maximum of 100 at a time.</string>
+		<string _locid="140296">TicketPrice</string>
+		<string _locid="140297">Purchase</string>
+		<string _locid="140298">You have %d tickets</string>
+		<string _locid="140299">WeeklyPrizeAmount</string>
+		<string _locid="140300">Bahram Ticket</string>
+		<string _locid="140301">Purchase Tickets to increase your chances of winning the weekly prize!</string>
+		<string _locid="140302">This week&apos;s jackpot</string>
+		<string _locid="140303">You do not have enough Coin to make this purchase.</string>
+		<string _locid="140304">Time left for this week</string>
+		<string _locid="140305">Lottery Exclusive Item - Bahram&apos;s Brisk Boots</string>
+		<!-- ====================================================-->
+		<!-- Milestones Reset Button -->
+		<string _locid="140400">Reset your milestones.</string>
+		<string _locid="140401">You do not have enough Empire Points to reset your milestones.</string>
+		<string _locid="140402">Are you sure you want to reset your milestones?</string>
+		<string _locid="140403">You have reached your reset limit for this week. Try later.</string>
+		<string _locid="140404">10000</string>
+		<string _locid="140405">Reset was successful. Please login again to see the changes.</string>
+		<string _locid="140406">You need to wait %d days %d hours %d minutes %d seconds before you can reset your milestones again.</string>	
 		<!-- ====================================================-->
 		<!-- Celeste New Advisors -->
 		<string _locid="150001">Alexander The Great</string>
@@ -16961,6 +17064,18 @@
 		<string _locid="151013">Ice King&apos;s Heart</string>
 		<string _locid="151014">So cold it burns</string>
 		<string _locid="151015">Ice King&apos;s Heart Shard</string>
+		<string _locid="151016">Dye from the finest weaveries of Egypt</string>
+		<string _locid="151017">Egyptian Dye</string>
+		<string _locid="151018">Burning hot Iron</string>
+		<string _locid="151019">Melting Iron</string>
+		<string _locid="151020">Don&apos;t stare directly</string>
+		<string _locid="151021">Sun Shard</string>
+		<string _locid="151022">One drop from this poison can send anyone to their demise</string>
+		<string _locid="151023">King Cobra Venom</string>
+		<string _locid="151024">A stone blessed by the Sun God himself</string>		
+		<string _locid="151025">Essence of Ra</string>
+		<string _locid="151026">Purchase these tickets for a chance to win the weekly Lottery</string>		
+		<string _locid="151027">Bahram&apos;s Ticket</string>
 		<!-- ====================================================-->
 		<!-- Celeste Chat Channel -->
 		<string _locid="160121">PVP</string>
@@ -17281,6 +17396,11 @@
 		<!-- Pro Civ Notification -->
 		<string _locid="200000">This civilization starts at level 20 and is recommended for experienced players.</string>
 		<!-- ====================================================-->
+		<!-- New Region Shortcuts -->
+		<string _locid="200100">Travel to the Tarsos region, where you can access Bahram&apos;s Lottery, plus high-level and Legendary quests.</string>
+		<string _locid="200101">City of Rome - Coming soon!</string>
+		<string _locid="200102">Italy</string>
+		<!-- ====================================================-->
 		<!-- New Hotkeys (201000-202000) -->
 		<string _locid="201000">Build Wonder</string>
 		<string _locid="201001">Find Norse Chief</string>
@@ -17329,5 +17449,15 @@
         <string _locid="202027">Project Celeste Proudly Presents</string>
         <string _locid="202028">The Romans!</string>
         <string _locid="202029">Coming 2019 \nRoma Invicta!</string>
+		<!-- Summer Event 2019 -->
+		<string _locid="202030">Summer Event 2019!</string>
+		<string _locid="202031">City of the Sun God</string>
+		<string _locid="202032">New Region and Quests Available</string>
+		<string _locid="202033">This summer, the City of Rhakotis sends out for help. The servants of the evil god Set have stolen relics from the temples of the Sun God and they need your help taking them back!</string>
+		<string _locid="202034">New Event Exclusive Gear and Vanity!</string>
+		<string _locid="202035">Visit the City of Rhakotis!</string>
+		<string _locid="202036">Available for a limited time. \nGet them now. Hurry!</string>
+		<string _locid="202037">Visit Rhakotis</string>
+		<string _locid="202038">Are you sure you want to travel to the City of Rhakotis?</string>
 	</language>
 </stringtable>

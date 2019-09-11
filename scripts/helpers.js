@@ -36,7 +36,7 @@ module.exports = {
         }
         return undefined
     },
-    buildHighlitWords(language, progress) {
+    buildHighlightedWords(language, progress) {
         const highlightedWords = []
         const regex = /&lt;color=0\.32 0\.65 1\.0&gt;(.*?)&lt;\/color&gt;/g
         for(let key in language) {
@@ -56,18 +56,24 @@ module.exports = {
         highlightedWords.sort()
 
         // Woad raiders conflict with raiders
+        // Siege Tower conflict with Siege
         // Swap them to solve this
-        const indexR  = highlightedWords.indexOf('Raider')
-        const indexWR = highlightedWords.indexOf('Woad Raider')
+        this.swap(highlightedWords, 'Raider', 'Woad Raider')
+        this.swap(highlightedWords, 'Siege', 'Siege Tower')
 
-        const tmp = highlightedWords[indexR]
-        highlightedWords[indexR]  = highlightedWords[indexWR]
-        highlightedWords[indexWR] = tmp
         if(progress) {
             progress.update(language.length + 1)
         }
 
         return highlightedWords
+    },
+    swap(array, word1, word2) {
+        const indexR  = array.indexOf(word1)
+        const indexWR = array.indexOf(word2)
+
+        const tmp = array[indexR]
+        array[indexR]  = array[indexWR]
+        array[indexWR] = tmp
     },
     parseUpgrade(string) {
         string = string.replace(/&lt;color=0\.32 0\.65 1\.0&gt;(.*?)&lt;\/color&gt;/g, "$1").replace(/\\n/g, '<br>')

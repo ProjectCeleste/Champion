@@ -118,6 +118,7 @@
                 {"tech": "PVP_CeltTechBardHallSpeed2", "icon": "Celeste/UserInterface/Icons/techs/CeltCapTechCallOfTheStag.png", "pos": {"r":1,"c":40}}
             ],
             [
+                {"tech": "PVP_CeltTechSacredDeer_Upgrade1", "icon": "Celeste/UserInterface/Icons/techs/PVP_CeltTechSacredDeer_Upgrade1.png", "pos": {"r":4,"c":21}},
                 {"tech": "PVP_CeltTechBardHallDamage2", "icon": "Celeste/UserInterface/Icons/techs/CeltCapTechCallOfTheBull.png", "pos": {"r":4,"c":36}}
             ]
         ]

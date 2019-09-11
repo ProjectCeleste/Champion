@@ -55,7 +55,7 @@ const protoOverrides = parser.parse(protoOverridesXML, options).ProtoUnitOverrid
 
 // progress = new ProgressBar()
 // progress.init('Generating highlighted words', language.length + 1)
-const highlitWords = helpers.buildHighlitWords(language/*, progress */)
+const highlightedWords = helpers.buildHighlightedWords(language/*, progress */)
 
 // progress = new ProgressBar()
 // progress.init('Importing maps', mapsSrc.length)
@@ -166,7 +166,7 @@ function parseTech(e, tech, data) {
             food  = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'Food')
             wood  = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'Wood')
             gold  = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'Gold')
-            stone = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'stone')
+            stone = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'Stone')
             time  = info.ResearchPoints
             const split = description['#text'].split('*')
             description = split[0].replace(/&lt;color=0\.32 0\.65 1\.0&gt;(.*?)&lt;\/color&gt;/g, "$1")
@@ -350,6 +350,6 @@ for(let keyCiv in overrides) {
 helpers.removeTechAttribute(data)
 
 // console.log('\nSaving...')
-helpers.save(highlitWords, './src/highlight.json')
+helpers.save(highlightedWords, './src/highlight.json')
 helpers.save(data, './src/data.json')
 helpers.save(maps, './src/maps.json')
