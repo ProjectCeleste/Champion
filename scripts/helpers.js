@@ -192,16 +192,25 @@ module.exports = {
         }
 
         if(name == 'Convert') {
-            for(let i = 0 ; i < action.Rate.length ; i++) {
-                const rate = action.Rate[i]
+            if(Array.isArray(action.Rate)) {
+                for(let i = 0 ; i < action.Rate.length ; i++) {
+                    const rate = action.Rate[i]
 
-                if(rate.attr.type == 'StandardConvertable') {
-                    const range = action.MaxRange ? (Array.isArray(action.MaxRange) ? action.MaxRange[i] : action.MaxRange) : undefined
+                    if(rate.attr.type == 'StandardConvertable') {
+                        const range = action.MaxRange ? (Array.isArray(action.MaxRange) ? action.MaxRange[i] : action.MaxRange) : undefined
 
-                    stats['Rate' + rate.attr.type] = rate['#text']
-                    if(range) {
-                        stats['MaxRangeConvert'] = range
+                        stats['Rate' + rate.attr.type] = rate['#text']
+                        if(range) {
+                            stats['MaxRangeConvert'] = range
+                        }
                     }
+                }
+            } else if(action.Rate.attr.type == 'StandardConvertable') {
+                const range = action.MaxRange
+
+                stats['Rate' + action.Rate.attr.type] = action.Rate['#text']
+                if(range) {
+                    stats['MaxRangeConvert'] = range
                 }
             }
         } else if(action.MaxRange) {
