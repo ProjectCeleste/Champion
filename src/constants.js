@@ -121,9 +121,9 @@ module.exports = {
         DamageBonusAbstractArtillery: 10, DamageBonusHuntable: 10, DamageBonusUnitTypeVillager1: 10, DamageBonusAbstractPriest: 10, DamageBonusShip: 10, DamageBonusEg_Cav_CamelRider: 10,
         DamageBonusGr_Cav_Sarissophoroi: 10,
         Snare: 11, MaxRange: 12,
-        RateStandardConvertable: 12, RateConvertableCavalry: 12, RateConvertableInfantry: 12, RateConvertableSiege: 12,
-        MaxRangeConvert: 13,
-        RateHeal: 16, RateHealInCombat: 16, MaxRangeHeal: 17,
+        RateStandardConvertable: 16, RateConvertableCavalry: 16, RateConvertableInfantry: 16, RateConvertableSiege: 16,
+        MaxRangeConvert: 17,
+        RateHeal: 12, RateHealInCombat: 12, MaxRangeHeal: 13,
         DamageArea: 18,
         ArmorHand: 19, ArmorRanged: 20, ArmorCavalry: 21, ArmorSiege: 22,
         LOS: 23, MaxVelocity: 24, TrainPoints: 25, BuildPoints: 26
