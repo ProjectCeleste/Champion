@@ -162,6 +162,14 @@ module.exports = {
 
         if(action.DamageType) {
             stats['Damage' + action.DamageType] = action.Damage
+        } else if(action.Damage) {
+            // Overrides not telling damage type
+            switch(action.Name) {
+                case 'RangedAttack':
+                    stats['DamageRanged'] = action.Damage
+                    break
+                // Other?
+            }
         }
 
         if(action.DamageArea == 0) {
