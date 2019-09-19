@@ -217,6 +217,15 @@ function parseTech(e, tech, data) {
                 helpers.parseUnitStats(override, stats)
             }
 
+            // Priest of Set exception
+            // Replace convert with chaos
+            if(unitName == 'Eg_Spc_PriestSet') {
+                stats['RateChaos'] = stats['RateStandardConvertable']
+                delete stats['RateStandardConvertable']
+                stats['MaxRangeChaos'] = stats['MaxRangeConvert']
+                delete stats['MaxRangeConvert']
+            }
+
             if(type == 'Building') {
                 unit.Icon = unit.Icon.replace(/\\/g, '/').replace(/Buildings/g, 'buildings').replace(/\/[^\/]*$/, function(v) { return v.toLowerCase() })
             }

@@ -129,6 +129,7 @@
             [],
             [
                 {"tech": "BabylonTechShieldBearer_Upgrade1", "pos": {"r":2,"c":6}},
+                {"tech": "Ba_Ct_UnitSiegeTower1", "stats": {"DamageArea": 2.0}},
                 {"tech": "PVP_Ba_Ct_UnitRoyalGuard1", "pos": {"r":7,"c":6}}
             ],
             []
