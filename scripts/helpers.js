@@ -164,11 +164,14 @@ module.exports = {
             stats['Damage' + action.DamageType] = action.Damage
         } else if(action.Damage) {
             // Overrides not telling damage type
-            switch(action.Name) {
-                case 'RangedAttack':
-                    stats['DamageRanged'] = action.Damage
-                    break
-                // Other?
+            const damageType = this.findDamageType(stats)
+            if(damageType) {
+                switch(action.Name) {
+                    case 'RangedAttack':
+                        stats[damageType] = action.Damage
+                        break
+                    // Other?
+                }
             }
         }
 
@@ -236,6 +239,15 @@ module.exports = {
         } else if(name == 'FishGather') {
             stats[name] = action.Rate['#text'].toFixed(1)
         }
+    },
+    // Find the first damage stat and return its name
+    findDamageType(stats) {
+        for(let key in stats) {
+            if(key.indexOf('Damage') == 0 && key.indexOf('DamageBonus') != 0 && key != 'DamageArea') {
+                return key
+            }
+        }
+        return undefined
     },
     findType(unit) {
         const typeMapping = {
