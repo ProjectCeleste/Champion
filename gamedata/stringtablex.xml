@@ -16707,9 +16707,9 @@
 		<string _locid="100144">Ra&apos;s Armor of the Solstice</string>
 		<string _locid="100145">Summer Shield</string>
 		<string _locid="100146">Summer Helm</string>
-        <string _locid="100147">Summer Weapon</string>
+		<string _locid="100147">Summer Weapon</string>
 		<!-- REGION -->
-		<string _locid="100148">City of Rhakotis</string>
+		<string _locid="100148">Rhakotis</string>
 		<string _locid="100149">Rhakotis is an ancient city along the Egyptian coast. For generations, Egyptian Pharoahs fortified Rhakotis with armored Sentinels, who would patrol the Mediterranean to protect the lavish Egyptian treasures from foreign sailors, especially the plundering Greeks. The Sentinels set guard over Rhakotis, and even its citizens and neighboring herdsmen prevented the approach of outsiders. </string>
 		<!-- Quest Character Name Overrides -->
 		<string _locid="100150">Sitra</string>
@@ -17445,10 +17445,10 @@
 		<string _locid="202024">Are you sure you want to travel to the Northern Hold?</string>
 		<string _locid="202025">Of the World</string>
 		<!-- Caesar Teaser -->
-        <string _locid="202026">New Civilization Announced!</string>
-        <string _locid="202027">Project Celeste Proudly Presents</string>
-        <string _locid="202028">The Romans!</string>
-        <string _locid="202029">Coming 2019 \nRoma Invicta!</string>
+		<string _locid="202026">New Civilization Announced!</string>
+		<string _locid="202027">Project Celeste Proudly Presents</string>
+		<string _locid="202028">The Romans!</string>
+		<string _locid="202029">Coming 2019 \nRoma Invicta!</string>
 		<!-- Summer Event 2019 -->
 		<string _locid="202030">Summer Event 2019!</string>
 		<string _locid="202031">City of the Sun God</string>
@@ -17459,5 +17459,31 @@
 		<string _locid="202036">Available for a limited time. \nGet them now. Hurry!</string>
 		<string _locid="202037">Visit Rhakotis</string>
 		<string _locid="202038">Are you sure you want to travel to the City of Rhakotis?</string>
+		<!-- ====================================================-->
+		<!-- Treasures of the Nile Quest Pack -->
+		<string _locid="202039">Pirate Captain</string>
+		<string _locid="202040">Ahmose</string>
+		<string _locid="202041">Hamut</string>
+		<string _locid="202042">Nebkanra</string>
+		<string _locid="202043">Henku</string>
+		<!-- TotN Gears -->
+		<string _locid="202044">Setredet&apos;s Sacrificial Arrows</string>
+		<string _locid="202045">Arrows of Apophis</string>
+		<string _locid="202046">Merchant Log of the Nile</string>
+		<string _locid="202047">Hull of Khufu</string>
+		<string _locid="202048">Seth&apos;s Siege Arm</string>
+		<string _locid="202049">Bow of Menes</string>
+		<string _locid="202050">Robes of Thebes</string>
+		<string _locid="202051">Sesostris&apos; Curved Khopesh</string>
+		<!-- Treasures of the Nile Quest Pack -->
+		<string _locid="202052">New Quests Available!</string>
+		<string _locid="202053">Treasures of</string>
+		<string _locid="202054">\n \nHelp drive the Valley Kings away from the ancient lands of Egypt!</string>
+		<string _locid="202055">Fight epic battles on all-new battlegrounds!</string>
+		<string _locid="202056">Battle the mighty Egyptians</string>
+		<string _locid="202057">Available in the Rhakotis region for level 40 players. Adventure awaits!</string>
+		<string _locid="202058">Visit Rhakotis</string>
+		<string _locid="202059">Are you sure you want to travel to Rhakotis?</string>
+		<string _locid="202060">The Nile</string>
 	</language>
 </stringtable>
