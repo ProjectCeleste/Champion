@@ -32991,6 +32991,12 @@
 				<Target type="ProtoUnit">Eg_Bldg_TownCenter</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechScoutHPRegen1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_EgyptTechAge1_Shadow</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_EgyptTechAge2_Shadow</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_EgyptTechAge3_Shadow</Effect>
+			<Effect type="TechStatus" status="unobtainable">EgyptTechAge1_Shadow</Effect>
+			<Effect type="TechStatus" status="unobtainable">EgyptTechAge2_Shadow</Effect>
+			<Effect type="TechStatus" status="unobtainable">EgyptTechAge3_Shadow</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="PVP_Pe_Ct_BldgTownCenter1" type="Normal">
@@ -34427,7 +34433,7 @@
 	<Tech name="PVP_EgyptTechAge1_Shadow" type="Normal">
 		<DBID>6654</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
-		<Status>OBTAINABLE</Status>
+		<Status>UNOBTAINABLE</Status>
 		<Icon>terrain\trees\berrybush_icon_64</Icon>
 		<ContentPack>2</ContentPack>
 		<Prereqs>
@@ -34447,7 +34453,7 @@
 	<Tech name="PVP_EgyptTechAge2_Shadow" type="Normal">
 		<DBID>6655</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
-		<Status>OBTAINABLE</Status>
+		<Status>UNOBTAINABLE</Status>
 		<Icon>terrain\trees\berrybush_icon_64</Icon>
 		<ContentPack>2</ContentPack>
 		<Prereqs>
@@ -34467,7 +34473,7 @@
 	<Tech name="PVP_EgyptTechAge3_Shadow" type="Normal">
 		<DBID>6656</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
-		<Status>OBTAINABLE</Status>
+		<Status>UNOBTAINABLE</Status>
 		<Icon>terrain\trees\berrybush_icon_64</Icon>
 		<ContentPack>2</ContentPack>
 		<Prereqs>

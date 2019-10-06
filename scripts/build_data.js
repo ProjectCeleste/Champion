@@ -175,7 +175,12 @@ function parseTech(e, tech, data) {
                 upgrades.push(helpers.parseUpgrade(split[i]))
             }
         } else {
-            const unitName = Array.isArray(effect) ? effect[0].Target['#text'] : effect.Target['#text']
+            const e = Array.isArray(effect) ? effect[0] : effect 
+            if(e.attr.subtype != "Enable") {
+                console.log(info)
+                return
+            }
+            const unitName = e.Target['#text']
             unit = helpers.findByAttributeValue(proto, 'name', unitName)
             type = helpers.findType(unit)
             const override = helpers.findByAttributeValue(protoOverrides, 'name', unitName)

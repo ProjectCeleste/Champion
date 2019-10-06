@@ -998,7 +998,7 @@
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Arc_ElephantArcher">
-		<MaxHitpoints>600.0000</MaxHitpoints>
+		<MaxHitpoints>770.0000</MaxHitpoints>
 		<PopulationCount>4</PopulationCount>
 		<Tactics>pvp_eleArcher.tactics</Tactics>
 		<ProtoAction>
