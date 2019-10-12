@@ -177,7 +177,6 @@ function parseTech(e, tech, data) {
         } else {
             const e = Array.isArray(effect) ? effect[0] : effect 
             if(e.attr.subtype != "Enable") {
-                console.log(info)
                 return
             }
             const unitName = e.Target['#text']
