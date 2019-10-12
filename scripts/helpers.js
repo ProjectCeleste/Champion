@@ -257,7 +257,9 @@ module.exports = {
             Building: 'Building',
             Ship: 'Ship',
             AbstractArtillery: 'Siege',
-            AbstractPriest: 'Priest'
+            AbstractPriest: 'Priest',
+            Huntable: 'Huntable',
+            Herdable: 'Herdable'
         }
 
         for(let key in unit.UnitType) {
