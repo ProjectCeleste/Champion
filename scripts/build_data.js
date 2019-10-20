@@ -146,8 +146,6 @@ function parseTech(e, tech, data) {
         return
     }
 
-
-
     if(info) {
         const upgrades = []
         const stats    = {}
