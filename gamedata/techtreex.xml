@@ -30807,8 +30807,9 @@
 			<TechStatus status="Active">PVP_TechArmorWall1</TechStatus>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+			<Effect type="Data" amount="1.7000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">AbstractWall</Target>
+				<!-- EDIT ORG 2.0000 -->
 			</Effect>
 		</Effects>
 	</Tech>
@@ -30890,7 +30891,8 @@
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechArmorWall2_ua</Icon>
-		<RolloverTextID>68459</RolloverTextID>
+		<RolloverTextID>68449</RolloverTextID>
+		<!-- EDIT ORG 68459 -->
 		<ContentPack>22</ContentPack>
 		<Flag>IsAward</Flag>
 		<Prereqs>
@@ -30898,8 +30900,9 @@
 			<TechStatus status="Active">PVP_BabylonTechArmorWall1</TechStatus>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+			<Effect type="Data" amount="1.7000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">AbstractWall</Target>
+				<!-- EDIT ORG 2.0000 -->
 			</Effect>
 		</Effects>
 	</Tech>
@@ -31065,6 +31068,9 @@
 			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Sie_SiegeTower</Target>
 			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.2500" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Sie_SiegeTower</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechSpearman_Upgrade1" type="Normal">
@@ -31192,23 +31198,23 @@
 	<Tech name="PVP_BabylonTechTotalWar1" type="Normal">
 		<DBID>5734</DBID>
 		<DisplayNameID>66244</DisplayNameID>
-		<Cost resourcetype="Food">400.0000</Cost>
-		<Cost resourcetype="Wood">400.0000</Cost>
-		<Cost resourcetype="Gold">400.0000</Cost>
+		<Cost resourcetype="Food">500.0000</Cost>
+		<Cost resourcetype="Wood">500.0000</Cost>
+		<Cost resourcetype="Gold">500.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C06TechTotalWar_ua</Icon>
-		<RolloverTextID>66243</RolloverTextID>
+		<RolloverTextID>110103</RolloverTextID>
 		<ContentPack>22</ContentPack>
 		<Flag>IsAward</Flag>
 		<Prereqs>
 			<SpecificAge>Age3</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeVillager1" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeVillager1" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
 			</Effect>
-			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeVillager1" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeVillager1" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Military</Target>
 			</Effect>
 			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
@@ -31217,7 +31223,7 @@
 			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Military</Target>
 			</Effect>
-			<Effect type="Data" action="MeleeAttack" amount="0.6667" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeVillager1" relativity="Percent">
+			<Effect type="Data" action="MeleeAttack" amount="0.7500" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeVillager1" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeSiegeRam1</Target>
 			</Effect>
 		</Effects>
@@ -31795,11 +31801,13 @@
 	<Tech name="PVP_BabylonTechChariotArcher_Upgrade1" type="Normal">
 		<DBID>5758</DBID>
 		<DisplayNameID>66219</DisplayNameID>
-		<Cost resourcetype="Gold">600.0000</Cost>
+		<Cost resourcetype="Gold">800.0000</Cost>
+		<!-- EDIT ORG 600 -->
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C06TechArcherChariotChampion_ua</Icon>
-		<RolloverTextID>110058</RolloverTextID>
+		<RolloverTextID>110104</RolloverTextID>
+		<!-- EDIT ORG 110058 -->
 		<ContentPack>22</ContentPack>
 		<Flag>IsAward</Flag>
 		<Prereqs>
@@ -31807,13 +31815,22 @@
 		</Prereqs>
 		<Effects>
 			<Effect type="SetName" proto="Ba_Arc_ChariotArcher" culture="none" newName="66225"/>
-			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<!-- <Effect type="Data" amount="0.7500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Arc_ChariotArcher</Target>
 			</Effect>
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="ConvertResist" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Arc_ChariotArcher</Target>
 			</Effect>
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_ChariotArcher</Target>
+			</Effect> -->
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_ChariotArcher</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_ChariotArcher</Target>
+			</Effect>
+			<Effect type="Data" amount="-1.0000" scaling="0.0000" subtype="PopulationCount" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Arc_ChariotArcher</Target>
 			</Effect>
 		</Effects>
@@ -33037,6 +33054,7 @@
 				<Target type="ProtoUnit">Ce_Bldg_TownCenter</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechScoutHPRegen1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_CeltTechArmorWall2</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="PVP_Ba_Ct_BldgTownCenter2" type="Normal">
@@ -34458,7 +34476,7 @@
 		<ContentPack>2</ContentPack>
 		<Prereqs>
 			<TypeCount unit="Eg_Bldg_Temple2" count="1.0000" state="aliveState" operator="gte"/>
-			<TechStatus status="Active">EgyptTechAge1_Shadow</TechStatus>
+			<TechStatus status="Active">PVP_EgyptTechAge1_Shadow</TechStatus>
 		</Prereqs>
 		<Effects>
 			<Effect type="TechStatus" status="active">EgyptCapAge3</Effect>
@@ -34478,7 +34496,7 @@
 		<ContentPack>2</ContentPack>
 		<Prereqs>
 			<TypeCount unit="Eg_Bldg_Temple3" count="1.0000" state="aliveState" operator="gte"/>
-			<TechStatus status="Active">EgyptTechAge2_Shadow</TechStatus>
+			<TechStatus status="Active">PVP_EgyptTechAge2_Shadow</TechStatus>
 		</Prereqs>
 		<Effects>
 			<Effect type="TechStatus" status="active">EgyptCapAge4</Effect>
@@ -34491,6 +34509,77 @@
 			<Effect type="Data" amount="-600.0000" scaling="0.0000" subtype="Cost" resource="Stone" relativity="Absolute">
 				<Target type="ProtoUnit">Eg_Bldg_Temple3</Target>
 			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_GreekTechPodromos_Upgrade1" type="Normal">
+		<DBID>6657</DBID>
+		<DisplayNameID>64467</DisplayNameID>
+		<Cost resourcetype="Gold">800.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTechPodromosS_ua</Icon>
+		<RolloverTextID>110100</RolloverTextID>
+		<ContentPack>1</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Cav_Podromos</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArtillery" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Cav_Podromos</Target>
+			</Effect>
+			<Effect type="SetName" proto="Gr_Cav_Podromos" culture="none" newName="64468"/>
+			<Effect type="Data" action="MeleeAttack" amount="0.5000" scaling="0.0000" subtype="TargetSpeedBoost" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Cav_Podromos</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_CeltTechArmorWall2" type="Normal">
+		<DBID>6658</DBID>
+		<DisplayNameID>68450</DisplayNameID>
+		<Cost resourcetype="Gold">200.0000</Cost>
+		<Cost resourcetype="Stone">75.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechArmorWall2_ua</Icon>
+		<RolloverTextID>110101</RolloverTextID>
+		<ContentPack>1</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">PVP_TechArmorWall1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">PVP_TechArmorWall2</Effect>
+			<Effect type="Data" amount="0.7647" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractWall</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_GreekTechGastrophes_Upgrade1" type="Normal">
+		<DBID>6659</DBID>
+		<DisplayNameID>64449</DisplayNameID>
+		<Cost resourcetype="Gold">1000.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTechGastrophesS_ua</Icon>
+		<RolloverTextID>110102</RolloverTextID>
+		<ContentPack>1</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Arc_Gastrophes</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Arc_Gastrophes</Target>
+			</Effect>
+			<Effect type="SetName" proto="Gr_Arc_Gastrophes" culture="none" newName="64450"/>
 		</Effects>
 	</Tech>
 </TechTree>

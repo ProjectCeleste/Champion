@@ -115,7 +115,8 @@
                 {"tech": "PVP_CeltTechRam_Upgrade2", "icon": "Celeste/UserInterface/Icons/techs/CeltCapTechCallOfRatis.png", "pos": {"r":7,"c":40}},
                 {"tech": "PVP_CeltTechBardHallDamage1", "icon": "UserInterface/Icons/techs/c03/c03_utility_techtree/c03_buildingtechheadhunting_Normal_ua.png", "pos": {"r":7,"c":36}},
                 {"tech": "PVP_CeltTechBardHallHP2", "icon": "Celeste/UserInterface/Icons/techs/CeltCapTechCallOfTheBoar.png", "pos": {"r":1,"c":36}},
-                {"tech": "PVP_CeltTechBardHallSpeed2", "icon": "Celeste/UserInterface/Icons/techs/CeltCapTechCallOfTheStag.png", "pos": {"r":1,"c":40}}
+                {"tech": "PVP_CeltTechBardHallSpeed2", "icon": "Celeste/UserInterface/Icons/techs/CeltCapTechCallOfTheStag.png", "pos": {"r":1,"c":40}},
+                {"tech": "PVP_CeltTechArmorWall2", "icon": "UserInterface/Icons/techs/civshared/c00_buildingtechreinforcedwall_Normal_ua.png","iconHover":"UserInterface/Icons/techs/TechArmorWall2_ua.png", "pos": {"r":4,"c":54}}
             ],
             [
                 {"tech": "PVP_CeltTechSacredDeer_Upgrade1", "icon": "Celeste/UserInterface/Icons/techs/PVP_CeltTechSacredDeer_Upgrade1.png", "pos": {"r":4,"c":21}},

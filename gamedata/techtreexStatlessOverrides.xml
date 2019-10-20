@@ -52,7 +52,7 @@
 	<Tech name="CeltTechVillager1">PVP_CeltTechVillager1</Tech>
 	<Tech name="BabylonTechWarChariot_Upgrade1">PVP_BabylonTechWarChariot_Upgrade1</Tech>
 	<!-- Celeste Balance Changes New Techs  -->
-	<!-- UNIT - GE -->
+	<!-- UNIT - GR -->
 	<Tech name="GreekTechRam_Upgrade1">PVP_GreekTechRam_Upgrade1</Tech>
 	<Tech name="GreekTechPriestRange1">PVP_GreekTechPriestRange1</Tech>
 	<Tech name="GreekTechHoplite_Upgrade1">PVP_GreekTechHoplite_Upgrade1</Tech>
@@ -62,6 +62,8 @@
 	<Tech name="GreekTechBallista_Upgrade1">PVP_GreekTechBallista_Upgrade1</Tech>
 	<Tech name="GrE_GreekBldgDock1">PVP_GrE_GreekBldgDock1</Tech>
 	<Tech name="GrE_GreekBldgTownCenter1">PVP_GrE_GreekBldgTownCenter1</Tech>
+	<Tech name="GreekTechPodromos_Upgrade1">PVP_GreekTechPodromos_Upgrade1</Tech>
+	<Tech name="GreekTechGastrophes_Upgrade1">PVP_GreekTechGastrophes_Upgrade1</Tech>
 	<!-- UNIT - EG -->
 	<Tech name="EgyptTechElephantArcher_Upgrade1">PVP_EgyptTechElephantArcher_Upgrade1</Tech>
 	<Tech name="EgyptTechSiegeTower_Upgrade1">PVP_EgyptTechSiegeTower_Upgrade1</Tech>

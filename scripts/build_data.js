@@ -63,6 +63,7 @@ const maps = helpers.buildMaps(mapsSrc/*, progress*/)
 
 const overrides = require('../gamedata/overrides.json')
 const ageOverrides = require('../gamedata/ageOverrides.json')
+const tabOverrides = require('../gamedata/tabOverrides.json')
 let index = 1
 // progress = new ProgressBar()
 // progress.init('Importing tech', equipment.length + helpers.getOverridesLength(overrides))
@@ -119,6 +120,10 @@ function parseTech(e, tech, data) {
             break
     }
 
+    if(tabOverrides[tech]) {
+        tab = tabOverrides[tech]
+    }
+
     // Exceptions (different name)
     let civ
     switch(e.civ) {
@@ -140,6 +145,8 @@ function parseTech(e, tech, data) {
     if(helpers.findTech(data[civ.toLowerCase()][tab][age - 1], tech)) {
         return
     }
+
+
 
     if(info) {
         const upgrades = []
