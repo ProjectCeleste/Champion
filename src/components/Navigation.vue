@@ -8,6 +8,7 @@
         <div title="Civilizations" class="nav-button civ-drawer-button" @click="openCivs = !openCivs" @click.stop="openMaps = openPatchnotes = false"></div>
         <div title="Current Ranked Maps" class="nav-button maps-button" @click="openMaps = !openMaps" @click.stop="openCivs = openPatchnotes = false"></div>
         <div title="PvP Balance Patches" class="nav-button patchnotes-button" @click="openPatchnotes = !openPatchnotes" @click.stop="openCivs = openMaps = false"></div>
+        <a title="Join the PvP Discord!" href="https://discord.gg/ecMmsTE" target="_blank" rel="noopener"><div class="nav-button discord-button"></div></a>
     </div>
 </template>
 <script>
@@ -78,6 +79,15 @@
             &:hover {
                 cursor: pointer;
                 background-image: url('~@/assets/img/Patch_Notes-Hover.png');
+            }
+        }
+
+        &.discord-button {
+            background-image: url('~@/assets/img/DiscordV2-Normal.png');
+
+            &:hover {
+                cursor: pointer;
+                background-image: url('~@/assets/img/DiscordV2-Hover.png');
             }
         }
     }
