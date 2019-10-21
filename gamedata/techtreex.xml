@@ -31806,8 +31806,7 @@
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C06TechArcherChariotChampion_ua</Icon>
-		<RolloverTextID>110104</RolloverTextID>
-		<!-- EDIT ORG 110058 -->
+		<RolloverTextID>110058</RolloverTextID>
 		<ContentPack>22</ContentPack>
 		<Flag>IsAward</Flag>
 		<Prereqs>
@@ -31815,22 +31814,13 @@
 		</Prereqs>
 		<Effects>
 			<Effect type="SetName" proto="Ba_Arc_ChariotArcher" culture="none" newName="66225"/>
-			<!-- <Effect type="Data" amount="0.7500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Arc_ChariotArcher</Target>
 			</Effect>
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="ConvertResist" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Arc_ChariotArcher</Target>
 			</Effect>
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
-				<Target type="ProtoUnit">Ba_Arc_ChariotArcher</Target>
-			</Effect> -->
-			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
-				<Target type="ProtoUnit">Ba_Arc_ChariotArcher</Target>
-			</Effect>
-			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
-				<Target type="ProtoUnit">Ba_Arc_ChariotArcher</Target>
-			</Effect>
-			<Effect type="Data" amount="-1.0000" scaling="0.0000" subtype="PopulationCount" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Arc_ChariotArcher</Target>
 			</Effect>
 		</Effects>

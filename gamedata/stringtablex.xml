@@ -17447,6 +17447,7 @@
 		<!-- ====================================================-->
 		<!-- Pro Civ Notification -->
 		<string _locid="200000">This civilization starts at level 20 and is recommended for experienced players.</string>
+		<string _locid="200001">Play Offline</string>
 		<!-- ====================================================-->
 		<!-- New Region Shortcuts -->
 		<string _locid="200100">Travel to the Tarsos region, where you can access Bahram&apos;s Lottery, plus high-level and Legendary quests.</string>
@@ -17561,5 +17562,9 @@
 		<string _locid="205008">TreeAutumnPine__</string>
 		<string _locid="205009">TreeAutumnMaple__</string>
 		<string _locid="205010">TreeAutumnPine2x2__</string>
+		<string _locid="205011">TreePersianSycamore__</string>
+		<string _locid="205012">TreePersianSycamore2x2__</string>
+		<string _locid="205013">TreePersianUlmaceae__</string>
+		<string _locid="205014">TreePersianUlmaceae2x2__</string>
 	</language>
 </stringtable>

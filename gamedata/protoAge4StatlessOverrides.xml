@@ -607,9 +607,9 @@
 	<ProtoUnitOverride name="Gr_Cav_Hippikon">
 		<MaxVelocity>9.0000</MaxVelocity>
 		<MaxRunVelocity>13.50000</MaxRunVelocity>
-		<Cost resourcetype="Gold">80.0000</Cost>
+		<Cost resourcetype="Gold">70.0000</Cost>
 		<!-- EDIT ADDED -->
-		<Cost resourcetype="Food">100.0000</Cost>
+		<Cost resourcetype="Food">110.0000</Cost>
 		<!-- EDIT ADDED -->
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Bldg_Temple2">
@@ -637,8 +637,13 @@
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Arc_ChariotArcher">
-		<MaxVelocity>9.0000</MaxVelocity>
-		<MaxRunVelocity>13.50000</MaxRunVelocity>
+		<MaxVelocity>8.5000</MaxVelocity>
+		<!-- EDIT ORG 9.0000 -->
+		<MaxRunVelocity>12.75000</MaxRunVelocity>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<Damage>34.000000</Damage>
+		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Spc_PriestSet">
 		<Cost resourcetype="Gold">80.0000</Cost>
@@ -965,6 +970,9 @@
 	<ProtoUnitOverride name="Bear">
 		<MaxHitpoints>100.0000</MaxHitpoints>
 	</ProtoUnitOverride>
+	<ProtoUnitOverride name="BearPolar">
+		<MaxHitpoints>100.0000</MaxHitpoints>
+	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Lion">
 		<MaxHitpoints>100.0000</MaxHitpoints>
 	</ProtoUnitOverride>
@@ -1019,7 +1027,7 @@
 		<Tactics>pvp_berserker.tactics</Tactics>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Inf_Ulfhednar">
-		<MaxHitpoints>300.0000</MaxHitpoints>
+		<MaxHitpoints>290.0000</MaxHitpoints>
 		<Armor type="Ranged" value="0.4000"/>
 		<MaxVelocity>9.0000</MaxVelocity>
 		<MaxRunVelocity>13.5000</MaxRunVelocity>
