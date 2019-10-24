@@ -16521,7 +16521,8 @@
 		<string _locid="68446">Improves &lt;color=0.32 0.65 1.0&gt;Wall&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;</string>
 		<string _locid="68447">Stone Wall</string>
 		<string _locid="68448">Find Hero</string>
-		<string _locid="68449">Greatly improves &lt;color=0.32 0.65 1.0&gt;Wall&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Health&lt;/color&gt;</string>
+		<string _locid="68449">Greatly improves &lt;color=0.32 0.65 1.0&gt;Wall&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+70% Health&lt;/color&gt;</string>
+		<!-- EDIT ORG <string _locid="68449">Greatly improves &lt;color=0.32 0.65 1.0&gt;Wall&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Health&lt;/color&gt;</string> -->
 		<string _locid="68450">Reinforced Wall</string>
 		<string _locid="68451">Greatly improves &lt;color=0.32 0.65 1.0&gt;Wall&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Health&lt;/color&gt;</string>
 		<string _locid="68452">Rampart Wall</string>
@@ -16756,7 +16757,7 @@
 		<!-- Celeste PVP Balance Changes -->
 		<string _locid="110028">Improves &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110029">Improves &lt;color=0.32 0.65 1.0&gt;Lancer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Charge Attack\n(x2.75 Bonus Damage)&lt;/color&gt;</string>
-		<string _locid="110030">Improves &lt;color=0.32 0.65 1.0&gt;Siege Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Snare Immunity&lt;/color&gt;</string>
+		<string _locid="110030">Improves &lt;color=0.32 0.65 1.0&gt;Siege Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Maxiumum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Snare Immunity&lt;/color&gt;</string>
 		<string _locid="110031">Improves &lt;color=0.32 0.65 1.0&gt;Champion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;</string>
 		<string _locid="110032">Freyja&apos;s Blessing</string>
 		<string _locid="110033">Improves &lt;color=0.32 0.65 1.0&gt;Guard Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;</string>
@@ -16826,6 +16827,11 @@
 		<string _locid="110097">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;</string>
 		<string _locid="110098">Decreases &lt;color=0.32 0.65 1.0&gt;Sacred Deer&lt;/color&gt; Training Time and Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; Food gathering from &lt;color=0.32 0.65 1.0&gt;Herdable&lt;/color&gt; animals.*&lt;color=0.0 1.0 0.0&gt;-25% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Gathering Rate&lt;/color&gt;</string>
 		<string _locid="110099">Gift of Druantia</string>
+		<string _locid="110100">Improves &lt;color=0.32 0.65 1.0&gt;Prodromos&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Siege&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Snare&lt;/color&gt;</string>
+		<string _locid="110101">Improves &lt;color=0.32 0.65 1.0&gt;Wall&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Health&lt;/color&gt;</string>
+		<string _locid="110102">Improves &lt;color=0.32 0.65 1.0&gt;Gastraphetes&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Attack Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110103">Improves &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; units.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;</string>
+		<string _locid="110104">Improves &lt;color=0.32 0.65 1.0&gt;Chariot Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-1 Population Count&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-30% Health&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-30% Damage&lt;/color&gt;</string>
 		<!-- ====================================================-->
 		<!-- Celeste New PvP Maps -->
 		<string _locid="130001" symbol="cStringMarshlands">Marshlands</string>
@@ -16909,6 +16915,7 @@
 		<string _locid="140242">Play PvP</string>
 		<string _locid="140243">Custom</string>
 		<string _locid="140244">Ranked</string>
+		<string _locid="140245">View information about Champion Mode, including Tech Trees, Unit Stats and active Ranked maps.</string>
 		<!-- ====================================================-->
 		<!-- Bahram's Lottery -->
 		<string _locid="140280">Bahram&apos;s Lottery</string>
@@ -16937,6 +16944,12 @@
 		<string _locid="140303">You do not have enough Coin to make this purchase.</string>
 		<string _locid="140304">Time left for this week</string>
 		<string _locid="140305">Lottery Exclusive Item - Bahram&apos;s Brisk Boots</string>
+		<!-- ====================================================-->
+		<!-- Bahram's Bulk Bundles Store -->
+		<string _locid="140390">Sells materials in bulk for coin</string>
+		<string _locid="140391">Sells materials in bulk for coin</string>
+		<string _locid="140392">Bahram&apos;s Bulk Bundles</string>
+		<string _locid="140393">Gn_Cap_VanityStore09__BahramsMaterials</string>
 		<!-- ====================================================-->
 		<!-- Milestones Reset Button -->
 		<string _locid="140400">Reset your milestones.</string>
@@ -17085,6 +17098,7 @@
 		<string _locid="160125">IT</string>
 		<string _locid="160127">NL</string>
 		<string _locid="160126">PT</string>
+		<string _locid="160130">MULTI</string>
 		<!-- ====================================================-->
 		<!-- Celeste Vendor Stuff -->
 		<string _locid="170001">Epic Treasure Chest</string>
@@ -17211,6 +17225,44 @@
 		<!-- Celeste Halloween Event QuestGiver -->
 		<string _locid="171190">Mummy</string>
 		<string _locid="171191">Hey, the work has been piling up around here! Can you help me out?</string>
+		<!-- Halloween 2019 Stuff -->
+		<string _locid="171192">Headless Horseman</string>
+		<string _locid="171193">NPC_Halloween_HeadlessHorseman_</string>
+		<string _locid="171194">Be scareful where you keep your treasure! It may end up in the deep boo sea. 24-slot warehouse\n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="171195">Be scareful where you keep your treasure! It may end up in the deep boo sea. 24-slot warehouse\n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="171196">Floating Scarehouse</string>
+		<string _locid="171197">Gn_Cap_HalloweenFloatingWarehouse_</string>
+		<string _locid="171198">Look, mom! No head!</string>
+		<string _locid="171199">Mummy</string>
+		<string _locid="171200">NPC_Halloween_Unit_MummyFighter_</string>
+		<string _locid="171201">Undead Warrior</string>
+		<string _locid="171202">Soul Guardian</string>
+		<string _locid="171203">NPC_Halloween_Unit_SoulGuardian_</string>
+		<string _locid="171204">Guardian of Souls</string>
+		<string _locid="171205">Emerald Guardian</string>
+		<string _locid="171206">NPC_Halloween_Unit_EmeraldGuardian</string>
+		<string _locid="171207">Guardian of Emeralds</string>
+		<string _locid="171208">Black Tiger</string>
+		<string _locid="171209">NPC_Halloween_Unit_BlackTiger_</string>
+		<string _locid="171210">Black Cat's Older Cousin</string>
+		<string _locid="171211">Sells items for coin and Halloween Points</string>
+		<string _locid="171212">Sells items for coin and Halloween Points</string>
+		<string _locid="171213">Malevolent Merchandise</string>
+		<string _locid="171214">Gn_Cap_VanityStore08_Halloween_</string>
+		<string _locid="171215">Source of Meteoric Iron</string>
+		<string _locid="171216">Meteoric Iron Mine</string>
+		<string _locid="171217">Halloween_MeteoricIronMine_</string>
+		<!-- Haunted Isle Region -->
+		<string _locid="171218">Haunted Isle</string>
+		<string _locid="171219">Rising from the deep boo sea every fall, the Haunted Isle is home to a spooktacular array of ghosts, goblins, witches, and zombies.\n \nPut on a grave face and climb ashore. Confront the dreaded Emerald Guardian, Soul Guardian, and Headless Horseman to seek your fortune. Or just hang out with your ghoul-friends.\n \n \n Let’s have some skele-fun!</string>
+		<!-- Haunted Isle Region End -->
+		<string _locid="171220">Halloween Pumpkin</string>
+		<string _locid="171221">Env_HalloweenPumpkin</string>
+		<string _locid="171222">Halloween Tombstone</string>
+		<string _locid="171223">Env_HalloweenTombstone</string>
+		<string _locid="171224">Zahhak&apos;s Heavy Spear of the Undying</string>
+		<string _locid="171225">Zahhak&apos;s Amulet of the Undying</string>
+		<string _locid="171226">Zahhak&apos;s Light Spear of the Undying</string>
 		<!-- ====================================================-->
 		<!-- Celeste Winter Event Tree -->
 		<string _locid="171401">Winter Pine Tree</string>
@@ -17395,6 +17447,7 @@
 		<!-- ====================================================-->
 		<!-- Pro Civ Notification -->
 		<string _locid="200000">This civilization starts at level 20 and is recommended for experienced players.</string>
+		<string _locid="200001">Play Offline</string>
 		<!-- ====================================================-->
 		<!-- New Region Shortcuts -->
 		<string _locid="200100">Travel to the Tarsos region, where you can access Bahram&apos;s Lottery, plus high-level and Legendary quests.</string>
@@ -17485,5 +17538,33 @@
 		<string _locid="202058">Visit Rhakotis</string>
 		<string _locid="202059">Are you sure you want to travel to Rhakotis?</string>
 		<string _locid="202060">The Nile</string>
+		<!-- Halloween Event 2019 -->
+		<string _locid="202061">Halloween Event 2019!</string>
+		<string _locid="202062">The Haunted Isle</string>
+		<string _locid="202063">New Region and Quests Available</string>
+		<string _locid="202064">Bahram has found his way to Haunted Isle. Go to him and see what he&apos;s up to!</string>
+		<string _locid="202065">New Event Exclusive Gear and Vanity!</string>
+		<string _locid="202066">Visit Haunted Isle!</string>
+		<string _locid="202067">Available for a limited time. \nGet them now. Hurry!</string>
+		<string _locid="202068">Haunted Isle</string>
+		<string _locid="202069">Are you sure you want to travel to Haunted Isle?</string>
+		<string _locid="202070">Visit Haunted Isle, where you can find event-exclusive quests and new vanity.</string>
+		<!-- ====================================================-->
+		<!-- New Gaia (205001-207000) -->
+		<!-- ====================================================-->
+		<string _locid="205001">Polar Bear</string>
+		<string _locid="205002">BearPolar_</string>
+		<string _locid="205003">WolfBlack_</string>
+		<string _locid="205004">WolfBrown_</string>
+		<string _locid="205005">SheepBrown_</string>
+		<string _locid="205006">DeerRed_</string>
+		<string _locid="205007">TreeAutumnMaple2x2__</string>
+		<string _locid="205008">TreeAutumnPine__</string>
+		<string _locid="205009">TreeAutumnMaple__</string>
+		<string _locid="205010">TreeAutumnPine2x2__</string>
+		<string _locid="205011">TreePersianSycamore__</string>
+		<string _locid="205012">TreePersianSycamore2x2__</string>
+		<string _locid="205013">TreePersianUlmaceae__</string>
+		<string _locid="205014">TreePersianUlmaceae2x2__</string>
 	</language>
 </stringtable>

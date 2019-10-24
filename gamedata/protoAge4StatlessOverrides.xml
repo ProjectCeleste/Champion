@@ -150,7 +150,8 @@
 		<!-- edit add-->
 		<ProtoAction>
 			<Name>Convert</Name>
-			<MaxRange>22.000000</MaxRange>&gt;<Rate type="StandardConvertable">15.000000</Rate>
+			<MaxRange>22.000000</MaxRange>
+			<Rate type="StandardConvertable">15.000000</Rate>
 			<!--edit org 16-->
 			<Rate type="ConvertableCavalry">15.000000</Rate>
 			<!--edit org 16-->
@@ -162,14 +163,22 @@
 		<ProtoAction>
 			<!--edit add-->
 			<Name>Heal</Name>
-			<Rate type="LogicalTypeHealed">40.000000</Rate>
+			<Rate type="LogicalTypeHealed">25.000000</Rate>
 			<MaxRange>16.000000</MaxRange>
 		</ProtoAction>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>30.000000</Damage>
+			<Rate type="Huntable">9.000000</Rate>
+			<ROF>0.000000</ROF>
+		</ProtoAction>
+		<Tactics>pvp_priest.tactics</Tactics>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Spc_DruidAugur">
 		<ProtoAction>
 			<Name>Convert</Name>
-			<MaxRange>22.000000</MaxRange>&gt;<Rate type="StandardConvertable">15.000000</Rate>
+			<MaxRange>22.000000</MaxRange>
+			<Rate type="StandardConvertable">15.000000</Rate>
 			<!--edit org 16-->
 			<Rate type="ConvertableCavalry">15.000000</Rate>
 			<!--edit org 16-->
@@ -181,14 +190,22 @@
 		<ProtoAction>
 			<!--edit add-->
 			<Name>Heal</Name>
-			<Rate type="LogicalTypeHealed">40.000000</Rate>
+			<Rate type="LogicalTypeHealed">25.000000</Rate>
 			<MaxRange>16.000000</MaxRange>
 		</ProtoAction>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>30.000000</Damage>
+			<Rate type="Huntable">9.000000</Rate>
+			<ROF>0.000000</ROF>
+		</ProtoAction>
+		<Tactics>pvp_priest.tactics</Tactics>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Spc_Priest">
 		<ProtoAction>
 			<Name>Convert</Name>
-			<MaxRange>22.000000</MaxRange>&gt;<Rate type="StandardConvertable">15.000000</Rate>
+			<MaxRange>22.000000</MaxRange>
+			<Rate type="StandardConvertable">15.000000</Rate>
 			<!--edit org 16-->
 			<Rate type="ConvertableCavalry">15.000000</Rate>
 			<!--edit org 16-->
@@ -200,9 +217,16 @@
 		<ProtoAction>
 			<!--edit add-->
 			<Name>Heal</Name>
-			<Rate type="LogicalTypeHealed">40.000000</Rate>
+			<Rate type="LogicalTypeHealed">25.000000</Rate>
 			<MaxRange>16.000000</MaxRange>
 		</ProtoAction>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>30.000000</Damage>
+			<Rate type="Huntable">9.000000</Rate>
+			<ROF>0.000000</ROF>
+		</ProtoAction>
+		<Tactics>pvp_priest.tactics</Tactics>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Spc_Seer">
 		<LOS>34.0000</LOS>
@@ -249,7 +273,7 @@
 		<Cost resourcetype="Gold">60.0000</Cost>
 		<!-- EDIT ORG 30 -->
 		<Armor type="Cavalry" value="0.0000"/>
-		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Hand" value="0.0000"/>
 		<!--EDIT ADD-->
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
@@ -260,7 +284,7 @@
 		<Cost resourcetype="Wood">200.0000</Cost>
 		<Cost resourcetype="Gold">80.0000</Cost>
 		<Armor type="Cavalry" value="0.0000"/>
-		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Hand" value="0.0000"/>
 		<!--EDIT ADD-->
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
@@ -272,7 +296,7 @@
 		<Cost resourcetype="Gold">60.0000</Cost>
 		<!-- EDIT ORG 30 -->
 		<Armor type="Cavalry" value="0.0000"/>
-		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Hand" value="0.0000"/>
 		<!--EDIT ADD-->
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
@@ -286,7 +310,7 @@
 		<Armor type="Cavalry" value="0.0000"/>
 		<Armor type="Ranged" value="0.8500"/>
 		<!--EDIT ADD-->
-		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Hand" value="0.0000"/>
 		<!--EDIT ADD-->
 		<MaxHitpoints>330.0000</MaxHitpoints>
 		<!--EDIT ADD-->
@@ -297,11 +321,15 @@
 		<!--EDIT ADD-->
 		<Cost resourcetype="Wood">250.0000</Cost>
 		<!-- EDIT ADD-->
-		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Hand" value="0.0000"/>
 		<!--EDIT ADD-->
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<DamageBonus type="Building">6.000000</DamageBonus>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<MaxRange>18.000000</MaxRange>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Sie_Ram">
@@ -310,7 +338,7 @@
 		<Armor type="Cavalry" value="0.0000"/>
 		<Armor type="Ranged" value="0.8500"/>
 		<!--EDIT ADD-->
-		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Hand" value="0.0000"/>
 		<!--EDIT ADD-->
 		<MaxHitpoints>285.0000</MaxHitpoints>
 		<!--EDIT ADD-->
@@ -555,14 +583,34 @@
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Cav_Podromos">
+		<MaxHitpoints>400.0000</MaxHitpoints>
+		<!-- EDIT ADD -->
 		<Armor type="Ranged" value="0.2000"/>
 		<!--EDIT ADD-->
 		<MaxVelocity>11.0000</MaxVelocity>
 		<MaxRunVelocity>16.50000</MaxRunVelocity>
+		<Tactics>melee.tactics</Tactics>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>20.000000</Damage>
+			<ROF>0.000000</ROF>
+			<DamageType>Cavalry</DamageType>
+			<ImpactEffect>effects\impacts\meleelite</ImpactEffect>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<DamageBonus type ='AbstractCavalry'>2.500000</DamageBonus>
+			<DamageBonus type ='AbstractArtillery'>1.250000</DamageBonus>
+		</ProtoAction>
+		<!-- EDIT ADD-->
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Cav_Hippikon">
 		<MaxVelocity>9.0000</MaxVelocity>
 		<MaxRunVelocity>13.50000</MaxRunVelocity>
+		<Cost resourcetype="Gold">70.0000</Cost>
+		<!-- EDIT ADDED -->
+		<Cost resourcetype="Food">110.0000</Cost>
+		<!-- EDIT ADDED -->
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Bldg_Temple2">
 		<Cost resourcetype="Wood">300.0000</Cost>
@@ -589,14 +637,12 @@
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Arc_ChariotArcher">
-		<MaxVelocity>8.0000</MaxVelocity>
-		<!--edit org 9-->
-		<MaxRunVelocity>12.00000</MaxRunVelocity>
-		<!-- edit org 13.5-->
+		<MaxVelocity>8.5000</MaxVelocity>
+		<!-- EDIT ORG 9.0000 -->
+		<MaxRunVelocity>12.75000</MaxRunVelocity>
 		<ProtoAction>
-			<!-- EDIT ADD-->
 			<Name>RangedAttack</Name>
-			<Damage>35.000000</Damage>
+			<Damage>34.000000</Damage>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Spc_PriestSet">
@@ -761,10 +807,11 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Arc_WarChariot">
 		<MaxHitpoints>700.0000</MaxHitpoints>
-		<!--EDIT ADD HP OVERRIDE FROM 800 to 700 AND MULTIPLIER OVERRIDE FROM 4x to 3x-->
+		<!--EDIT ADD HP OVERRIDE FROM 800 to 700 AND MULTIPLIER TO 3x FROM 4x-->
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>20.000000</Damage>
+			<Damage>25.000000</Damage>
+			<!-- EDIT ORG 20 -->
 			<DamageBonus type="AbstractArcher">3.00000</DamageBonus>
 		</ProtoAction>
 		<MaxVelocity>7.0000</MaxVelocity>
@@ -873,6 +920,14 @@
 			<Name>Build</Name>
 			<Rate type="Building">1.200000</Rate>
 		</ProtoAction>
+		<Tactics>pvp_norsechief.tactics</Tactics>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>40.000000</Damage>
+			<ROF>0.000000</ROF>
+			<DamageType>Hand</DamageType>
+			<ImpactEffect>effects\impacts\sword</ImpactEffect>
+		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Bldg_Temple">
 		<Cost resourcetype="Wood">150.0000</Cost>
@@ -913,6 +968,9 @@
 		<Cost resourcetype="Gold">90.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Bear">
+		<MaxHitpoints>100.0000</MaxHitpoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="BearPolar">
 		<MaxHitpoints>100.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Lion">
@@ -969,6 +1027,7 @@
 		<Tactics>pvp_berserker.tactics</Tactics>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Inf_Ulfhednar">
+		<MaxHitpoints>290.0000</MaxHitpoints>
 		<Armor type="Ranged" value="0.4000"/>
 		<MaxVelocity>9.0000</MaxVelocity>
 		<MaxRunVelocity>13.5000</MaxRunVelocity>
@@ -1144,5 +1203,17 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Deer">
 		<TrainPoints>20.0000</TrainPoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Gr_Arc_Gastrophes">
+		<MaxVelocity>5.5000</MaxVelocity>
+		<MaxRunVelocity>8.2500</MaxRunVelocity>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ce_Arc_Slinger">
+		<Armor type="Ranged" value="0.4000"/>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<Damage>7.000000</Damage>
+			<DamageBonus type ='AbstractArcher'>4.000000</DamageBonus>
+		</ProtoAction>
 	</ProtoUnitOverride>
 </ProtoUnitOverrides>

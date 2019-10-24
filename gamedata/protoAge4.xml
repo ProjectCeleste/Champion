@@ -45566,8 +45566,10 @@
 		<PlacementFile>buildinglarge.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Stable64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarStables_ua</PortraitIcon>
-		<RolloverTextID>58536</RolloverTextID>
-		<ShortRolloverTextID>58535</ShortRolloverTextID>
+		<RolloverTextID>66023</RolloverTextID>
+		<ShortRolloverTextID>66022</ShortRolloverTextID>
+		<!-- EDIT ORG <RolloverTextID>58536</RolloverTextID>
+		<ShortRolloverTextID>58535</ShortRolloverTextID> -->
 		<InitialHitpoints>2250.0000</InitialHitpoints>
 		<MaxHitpoints>2250.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
@@ -45947,6 +45949,8 @@
 		<Tech row ='1' page ='0' column ='0'>TechArmorWall1</Tech>
 		<Tech row ='1' page ='0' column ='0'>TechArmorWall2</Tech>
 		<Tech row ='1' page ='0' column ='0'>TechArmorWall3</Tech>
+		<Tech row ='1' page ='0' column ='0'>PVP_CeltTechArmorWall2</Tech>
+		<!-- EDIT ADDED -->
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
 		<Flag>Immoveable</Flag>
@@ -46009,6 +46013,8 @@
 		<Tech row ='0' page ='0' column ='0'>TechArmorWall1</Tech>
 		<Tech row ='0' page ='0' column ='0'>TechArmorWall2</Tech>
 		<Tech row ='0' page ='0' column ='0'>TechArmorWall3</Tech>
+		<Tech row ='0' page ='0' column ='0'>PVP_CeltTechArmorWall2</Tech>
+		<!-- EDIT ADDED -->
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
 		<Flag>Immoveable</Flag>
@@ -46071,6 +46077,8 @@
 		<Tech row ='0' page ='0' column ='0'>TechArmorWall1</Tech>
 		<Tech row ='0' page ='0' column ='0'>TechArmorWall2</Tech>
 		<Tech row ='0' page ='0' column ='0'>TechArmorWall3</Tech>
+		<Tech row ='0' page ='0' column ='0'>PVP_CeltTechArmorWall2</Tech>
+		<!-- EDIT ADDED -->
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
 		<Flag>Immoveable</Flag>
@@ -48647,7 +48655,8 @@
 		<MaxHitpoints>500.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
 		<BuildPoints>5.0000</BuildPoints>
-		<BuildLimit>25</BuildLimit>
+		<!-- EDIT REMOVED
+		<BuildLimit>25</BuildLimit> -->
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>Ce_Cap_Resident01</SoundFile>
@@ -48709,7 +48718,8 @@
 		<MaxHitpoints>500.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
 		<BuildPoints>5.0000</BuildPoints>
-		<BuildLimit>25</BuildLimit>
+		<!-- EDIT REMOVED 
+		<BuildLimit>25</BuildLimit> -->
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>Ce_Cap_Resident02</SoundFile>
@@ -48771,7 +48781,8 @@
 		<MaxHitpoints>500.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
 		<BuildPoints>5.0000</BuildPoints>
-		<BuildLimit>25</BuildLimit>
+		<!-- EDIT REMOVED 
+		<BuildLimit>25</BuildLimit> -->
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>Ce_Cap_Resident03</SoundFile>
@@ -49510,6 +49521,8 @@
 		<Tech row ='0' page ='0' column ='0'>TechArmorWall1</Tech>
 		<Tech row ='0' page ='0' column ='0'>TechArmorWall2</Tech>
 		<Tech row ='0' page ='0' column ='0'>TechArmorWall3</Tech>
+		<Tech row ='0' page ='0' column ='0'>PVP_CeltTechArmorWall2</Tech>
+		<!-- EDIT ADDED -->
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
 		<Flag>Immoveable</Flag>
@@ -49569,6 +49582,8 @@
 		<Tech row ='0' page ='0' column ='0'>TechArmorWall1</Tech>
 		<Tech row ='0' page ='0' column ='0'>TechArmorWall2</Tech>
 		<Tech row ='0' page ='0' column ='0'>TechArmorWall3</Tech>
+		<Tech row ='0' page ='0' column ='0'>PVP_CeltTechArmorWall2</Tech>
+		<!-- EDIT ADDED -->
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
 		<Flag>Immoveable</Flag>
@@ -57712,8 +57727,10 @@
 		<PlacementFile>buildinglarge.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Stable64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarStables_ua</PortraitIcon>
-		<RolloverTextID>61037</RolloverTextID>
-		<ShortRolloverTextID>61036</ShortRolloverTextID>
+		<RolloverTextID>66023</RolloverTextID>
+		<ShortRolloverTextID>66022</ShortRolloverTextID>
+		<!-- EDIT ORG <RolloverTextID>61037</RolloverTextID>
+		<ShortRolloverTextID>61036</ShortRolloverTextID> -->
 		<InitialHitpoints>2250.0000</InitialHitpoints>
 		<MaxHitpoints>2250.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
@@ -105146,7 +105163,7 @@
 		<UnitAIType>HandCombative</UnitAIType>
 		<Bounty>1.0000</Bounty>
 		<VisualScale>1.6600</VisualScale>
-		<SoundFile>Nugget_Npc_RaiderChief</SoundFile>
+		<SoundFile>Pe_Inf_Immortal</SoundFile>
 		<UnitType>LogicalTypeFailQuest</UnitType>
 		<UnitType>LogicalTypeHealed</UnitType>
 		<UnitType>LogicalTypeValidSharpshoot</UnitType>
@@ -105220,7 +105237,7 @@
 		<UnitAIType>HandCombative</UnitAIType>
 		<Bounty>1.0000</Bounty>
 		<VisualScale>1.6600</VisualScale>
-		<SoundFile>Nugget_Npc_RaiderChief</SoundFile>
+		<SoundFile>Ce_Inf_Champion</SoundFile>
 		<UnitType>LogicalTypeFailQuest</UnitType>
 		<UnitType>LogicalTypeHealed</UnitType>
 		<UnitType>LogicalTypeValidSharpshoot</UnitType>
@@ -106527,7 +106544,7 @@
 		<Flag>Tracked</Flag>
 	</Unit>
 	<!-- NORSE PACK -->
-	<Unit id ='1512' name ='WU_TreeCeltMapleRed'>
+	<Unit id ='1512' name ='WU_TreeredMaple'>
 		<DBID>3309</DBID>
 		<DisplayNameID>191200</DisplayNameID>
 		<EditorNameID>191201</EditorNameID>
@@ -106577,7 +106594,7 @@
 		<Flag>DoppleOnlyWhenDead</Flag>
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
-	</Unit>
+	</Unit>	
 	<Unit id ='1513' name ='SPC_WU_Unit_NorseTraveller'>
 		<DBID>3310</DBID>
 		<DisplayNameID>191204</DisplayNameID>
@@ -108900,5 +108917,1300 @@
 		<Event name ='Halloween'>
 			<AnimFile>CivGeneric/Units/Vanity/Halloween/Mummy_Fighter.xml</AnimFile>
 		</Event>
+	</Unit>
+	<!-- Halloween Event 2019 -->
+	<Unit id ='1542' name ='NPC_Halloween_HeadlessHorseman'>
+		<DBID>3339</DBID>
+		<DisplayNameID>171192</DisplayNameID>
+		<EditorNameID>171193</EditorNameID>
+		<Trait1>ConEpicCav</Trait1>
+		<ObstructionRadiusX>0.9000</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.9000</ObstructionRadiusZ>
+		<IdleTimeout>5.0000</IdleTimeout>
+		<FormationCategory>Body</FormationCategory>
+		<MaxVelocity>11.0000</MaxVelocity>
+		<MaxRunVelocity>16.5000</MaxRunVelocity>
+		<MovementType>land</MovementType>
+		<TurnRate>25.0000</TurnRate>
+		<AnimFile>Celeste\HalloweenEvent\HeadlessHorseman\HeadlessHorseman.xml</AnimFile>
+		<ImpactType>Flesh</ImpactType>
+		<PhysicsInfo>dude</PhysicsInfo>
+		<Icon>Celeste\HalloweenEvent\HeadlessHorseman\HeadlessHorseman64_ua</Icon>
+		<PortraitIcon>Celeste\HalloweenEvent\HeadlessHorseman\AvatarHeadlessHorseman_ua</PortraitIcon>
+		<RolloverTextID>171198</RolloverTextID>
+		<ShortRolloverTextID>171198</ShortRolloverTextID>
+		<InitialHitpoints>1600.0000</InitialHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<LOS>30.0000</LOS>
+		<UnitAIType>HandCombative</UnitAIType>
+		<Bounty>1.0000</Bounty>
+		<VisualScale>1.6600</VisualScale>
+		<SoundFile>Pe_Inf_RoyalGuard</SoundFile>
+		<UnitType>LogicalTypeAnimalsAttack</UnitType>
+		<UnitType>LogicalTypeFailQuest</UnitType>
+		<UnitType>LogicalTypeHealed</UnitType>
+		<UnitType>LogicalTypeValidSharpshoot</UnitType>
+		<UnitType>LogicalTypeNeededForVictory</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeLandMilitary</UnitType>
+		<UnitType>LogicalTypeScout</UnitType>
+		<UnitType>LogicalTypeValidSPCUnitsDeadCondition</UnitType>
+		<UnitType>LogicalTypeGarrisonInShips</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerChoice</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeExplorer</UnitType>
+		<UnitType>LogicalTypeMinimapFilterMilitary</UnitType>
+		<UnitType>Unit</UnitType>
+		<UnitType>UnitClass</UnitType>
+		<UnitType>Military</UnitType>
+		<UnitType>AbstractCavalry</UnitType>
+		<UnitType>CountsTowardMilitaryScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>AbstractHandCavalry</UnitType>
+		<UnitType>AbstractTransportable</UnitType>
+		<UnitType>UnitTypeCavalryBasic1</UnitType>
+		<UnitType>UnitTypeCounter</UnitType>
+		<UnitType>EquipmentFilterMilitary</UnitType>
+		<Armor type ='Hand' value ='0.7000'/>
+		<Armor type ='Ranged' value ='0.5000'/>
+		<Armor type ='Cavalry' value ='0.7000'/>
+		<Armor type ='Siege' value ='0.5000'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>ObscuredByUnits</Flag>
+		<Flag>VisibleUnderFogIfGaia</Flag>
+		<Flag>DoNotShowOnMiniMap</Flag>
+		<Flag>ShowGarrisonButton</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>Tracked</Flag>
+		<Command row ='0' page ='10' column ='0'>Stance1</Command>
+		<Command row ='0' page ='10' column ='2'>Stance3</Command>
+		<Command row ='0' page ='10' column ='1'>Delete</Command>
+		<Tactics>meleeHalloweenBoss.tactics</Tactics>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>50.000000</Damage>
+			<ROF>0.000000</ROF>
+			<DamageType>Cavalry</DamageType>
+		</ProtoAction>
+	</Unit>
+    <Unit id ='1543' name ='Gn_Cap_HalloweenFloatingWarehouse'>
+		<DBID>3340</DBID>
+		<DisplayNameID>171196</DisplayNameID>
+		<EditorNameID>171197</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>6.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>6.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>water</MovementType>
+		<AnimFile>Celeste\HalloweenEvent\WarehouseGhostShip\WarehouseGhostShip.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<Icon>Celeste\UserInterface\Icons\Vanity\FloatingScarehouse_ua</Icon>
+		<PortraitIcon>Celeste\UserInterface\Icons\Vanity\AvatarFloatingScarehouse_ua</PortraitIcon>
+		<RolloverTextID>171194</RolloverTextID>
+		<ShortRolloverTextID>171195</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>10.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Gn_Cap_HalloweenWarehouse05</SoundFile>
+		<BuilderLimit>14</BuilderLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>Economic</UnitType>
+		<UnitType>CountsTowardEconomicScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>RewardDelivery</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<UnitType>AbstractWarehouse</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>StartsAtFullEfficiency</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>TieToWaterSurface</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>DecalStickToWaterSurface</Flag>
+		<Flag>PaintTextureWhenPlacing</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>TileAlignPlacement</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>BringsUpWarehouseDialog</Flag>
+		<Flag>Tracked</Flag>
+		<Contain>AbstractVillager</Contain>
+	</Unit>
+	<Unit id ='1544' name ='NPC_Halloween_Unit_MummyFighter'>
+		<DBID>3341</DBID>
+		<DisplayNameID>171199</DisplayNameID>
+		<EditorNameID>171200</EditorNameID>
+		<UnitLevel>1</UnitLevel>
+		<PopulationCount>1</PopulationCount>
+		<Trait1>ConEpicInf</Trait1>
+		<ObstructionRadiusX>0.6250</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.6250</ObstructionRadiusZ>
+		<FormationCategory>Body</FormationCategory>
+		<MaxVelocity>9.0000</MaxVelocity>
+		<MaxRunVelocity>13.5000</MaxRunVelocity>
+		<MovementType>land</MovementType>
+		<TurnRate>30.0000</TurnRate>
+		<AnimFile>CivGeneric/Units/Vanity/Halloween/Mummy_Fighter.xml</AnimFile>
+		<CorpseDecalTime>0.0000</CorpseDecalTime>
+		<ImpactType>Flesh</ImpactType>
+		<PhysicsInfo>dude</PhysicsInfo>
+		<Icon>Celeste\HalloweenEvent\Mummy\Mummy64_ua</Icon>
+		<PortraitIcon>Celeste\HalloweenEvent\Mummy\AvatarMummy_ua</PortraitIcon>
+		<RolloverTextID>171201</RolloverTextID>
+		<ShortRolloverTextID>171201</ShortRolloverTextID>
+		<InitialHitpoints>270.0000</InitialHitpoints>
+		<MaxHitpoints>270.0000</MaxHitpoints>
+		<LOS>20.0000</LOS>
+		<UnitAIType>HandCombative</UnitAIType>
+		<TrainPoints>15.0000</TrainPoints>
+		<Bounty>1.0000</Bounty>
+		<CarryCapacity resourcetype ='Food'>100.0000</CarryCapacity>
+		<AllowedAge>2</AllowedAge>
+		<VisualScale>1.500</VisualScale>
+		<SoundFile>Pe_Inf_Kardaka</SoundFile>
+		<Decay delay ='0.2500' duration ='0.1500'/>
+		<UnitType>LogicalTypeAnimalsAttack</UnitType>
+		<UnitType>LogicalTypeFailQuest</UnitType>
+		<UnitType>LogicalTypeHealed</UnitType>
+		<UnitType>LogicalTypeValidSharpshoot</UnitType>
+		<UnitType>LogicalTypeNeededForVictory</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeLandMilitary</UnitType>
+		<UnitType>LogicalTypeScout</UnitType>
+		<UnitType>LogicalTypeValidSPCUnitsDeadCondition</UnitType>
+		<UnitType>LogicalTypeGarrisonInShips</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerChoice</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeExplorer</UnitType>
+		<UnitType>LogicalTypeMinimapFilterMilitary</UnitType>
+		<UnitType>Unit</UnitType>
+		<UnitType>UnitClass</UnitType>
+		<UnitType>Military</UnitType>
+		<UnitType>AbstractInfantry</UnitType>
+		<UnitType>CountsTowardMilitaryScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>AbstractTransportable</UnitType>
+		<UnitType>UnitTypeInfantryBasic1</UnitType>
+		<UnitType>ConvertableInfantry</UnitType>
+		<UnitType>EquipmentFilterMilitary</UnitType>
+		<Armor type ='Ranged' value ='0.3000'/>
+		<Armor type ='Siege' value ='0.5000'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>ObscuredByUnits</Flag>
+		<Flag>VisibleUnderFogIfGaia</Flag>
+		<Flag>ShowGarrisonButton</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>ApplyHandicapTraining</Flag>
+		<Flag>Tracked</Flag>
+		<Command row ='0' page ='10' column ='0'>Stance1</Command>
+		<Command row ='0' page ='10' column ='2'>Stance3</Command>
+		<Command row ='0' page ='10' column ='1'>Delete</Command>
+		<Tactics>melee.tactics</Tactics>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>16.000000</Damage>
+			<ROF>0.000000</ROF>
+			<DamageFlags>Gaia Enemy</DamageFlags>
+			<DamageType>Hand</DamageType>
+			<ImpactEffect>effects\impacts\meleelite</ImpactEffect>
+		</ProtoAction>
+	</Unit>
+	<Unit id ='1545' name ='NPC_Halloween_Unit_SoulGuardian'>
+		<DBID>3342</DBID>
+		<DisplayNameID>171202</DisplayNameID>
+		<EditorNameID>171203</EditorNameID>
+		<UnitLevel>1</UnitLevel>
+		<PopulationCount>1</PopulationCount>
+		<Trait1>ConEpicInf</Trait1>
+		<ObstructionRadiusX>0.6250</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.6250</ObstructionRadiusZ>
+		<FormationCategory>Body</FormationCategory>
+		<MaxVelocity>9.0000</MaxVelocity>
+		<MaxRunVelocity>13.5000</MaxRunVelocity>
+		<MovementType>land</MovementType>
+		<TurnRate>30.0000</TurnRate>
+		<AnimFile>Celeste\HalloweenEvent\Boss2SoulGuardian\SoulGuardianNPC.xml</AnimFile>
+		<CorpseDecalTime>0.0000</CorpseDecalTime>
+		<ImpactType>Flesh</ImpactType>
+		<PhysicsInfo>dude</PhysicsInfo>
+		<Icon>Celeste\HalloweenEvent\Boss2SoulGuardian\SoulGuardian64_ua</Icon>
+		<PortraitIcon>Celeste\HalloweenEvent\Boss2SoulGuardian\AvatarSoulGuardian_ua</PortraitIcon>
+		<RolloverTextID>171204</RolloverTextID>
+		<ShortRolloverTextID>171204</ShortRolloverTextID>
+		<InitialHitpoints>1600.0000</InitialHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<LOS>30.0000</LOS>
+		<UnitAIType>HandCombative</UnitAIType>
+		<TrainPoints>15.0000</TrainPoints>
+		<Bounty>1.0000</Bounty>
+		<CarryCapacity resourcetype ='Food'>100.0000</CarryCapacity>
+		<AllowedAge>2</AllowedAge>
+		<VisualScale>1.6600</VisualScale>
+		<SoundFile>Pe_Inf_Immortal</SoundFile>
+		<Decay delay ='0.2500' duration ='0.1500'/>
+		<UnitType>LogicalTypeAnimalsAttack</UnitType>
+		<UnitType>LogicalTypeFailQuest</UnitType>
+		<UnitType>LogicalTypeHealed</UnitType>
+		<UnitType>LogicalTypeValidSharpshoot</UnitType>
+		<UnitType>LogicalTypeNeededForVictory</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeLandMilitary</UnitType>
+		<UnitType>LogicalTypeScout</UnitType>
+		<UnitType>LogicalTypeValidSPCUnitsDeadCondition</UnitType>
+		<UnitType>LogicalTypeGarrisonInShips</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerChoice</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeExplorer</UnitType>
+		<UnitType>LogicalTypeMinimapFilterMilitary</UnitType>
+		<UnitType>Unit</UnitType>
+		<UnitType>UnitClass</UnitType>
+		<UnitType>Military</UnitType>
+		<UnitType>AbstractInfantry</UnitType>
+		<UnitType>CountsTowardMilitaryScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>AbstractTransportable</UnitType>
+		<UnitType>UnitTypeInfantryBasic1</UnitType>
+		<UnitType>EquipmentFilterMilitary</UnitType>
+		<Armor type ='Hand' value ='0.7000'/>
+		<Armor type ='Ranged' value ='0.5000'/>
+		<Armor type ='Cavalry' value ='0.7000'/>
+		<Armor type ='Siege' value ='0.5000'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>ObscuredByUnits</Flag>
+		<Flag>VisibleUnderFogIfGaia</Flag>
+		<Flag>ShowGarrisonButton</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>ApplyHandicapTraining</Flag>
+		<Flag>Tracked</Flag>
+		<Command row ='0' page ='10' column ='0'>Stance1</Command>
+		<Command row ='0' page ='10' column ='2'>Stance3</Command>
+		<Command row ='0' page ='10' column ='1'>Delete</Command>
+		<Tactics>meleeHalloweenBoss.tactics</Tactics>
+		<ProtoAction>
+			<Name>SelfHeal</Name>
+			<Rate type ='LogicalTypeHealed'>4.000000</Rate>
+			<Active>1</Active>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>16.000000</Damage>
+			<ROF>0.000000</ROF>
+			<DamageFlags>Gaia Enemy</DamageFlags>
+			<DamageType>Hand</DamageType>
+			<ImpactEffect>effects\impacts\meleelite</ImpactEffect>
+		</ProtoAction>
+	</Unit>
+	<Unit id ='1546' name ='NPC_Halloween_Unit_EmeraldGuardian'>
+		<DBID>3343</DBID>
+		<DisplayNameID>171205</DisplayNameID>
+		<EditorNameID>171206</EditorNameID>
+		<UnitLevel>1</UnitLevel>
+		<PopulationCount>1</PopulationCount>
+		<Trait1>ConEpicInf</Trait1>
+		<ObstructionRadiusX>0.6250</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.6250</ObstructionRadiusZ>
+		<FormationCategory>Body</FormationCategory>
+		<MaxVelocity>9.0000</MaxVelocity>
+		<MaxRunVelocity>13.5000</MaxRunVelocity>
+		<MovementType>land</MovementType>
+		<TurnRate>30.0000</TurnRate>
+		<AnimFile>Celeste\HalloweenEvent\Boss1EmeraldGuardian\EmeraldGuardianNPC.xml</AnimFile>
+		<CorpseDecalTime>0.0000</CorpseDecalTime>
+		<ImpactType>Flesh</ImpactType>
+		<PhysicsInfo>dude</PhysicsInfo>
+		<Icon>Celeste\HalloweenEvent\Boss1EmeraldGuardian\EmeraldGuardian64_ua</Icon>
+		<PortraitIcon>Celeste\HalloweenEvent\Boss1EmeraldGuardian\AvatarEmeraldGuardian_ua</PortraitIcon>
+		<RolloverTextID>171207</RolloverTextID>
+		<ShortRolloverTextID>171207</ShortRolloverTextID>
+		<InitialHitpoints>1600.0000</InitialHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<LOS>20.0000</LOS>
+		<UnitAIType>HandCombative</UnitAIType>
+		<TrainPoints>15.0000</TrainPoints>
+		<Bounty>1.0000</Bounty>
+		<CarryCapacity resourcetype ='Food'>100.0000</CarryCapacity>
+		<AllowedAge>2</AllowedAge>
+		<VisualScale>1.6600</VisualScale>
+		<SoundFile>Ce_Inf_Champion</SoundFile>
+		<Decay delay ='0.2500' duration ='0.1500'/>
+		<UnitType>LogicalTypeAnimalsAttack</UnitType>
+		<UnitType>LogicalTypeFailQuest</UnitType>
+		<UnitType>LogicalTypeHealed</UnitType>
+		<UnitType>LogicalTypeValidSharpshoot</UnitType>
+		<UnitType>LogicalTypeNeededForVictory</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeLandMilitary</UnitType>
+		<UnitType>LogicalTypeScout</UnitType>
+		<UnitType>LogicalTypeValidSPCUnitsDeadCondition</UnitType>
+		<UnitType>LogicalTypeGarrisonInShips</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerChoice</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeExplorer</UnitType>
+		<UnitType>LogicalTypeMinimapFilterMilitary</UnitType>
+		<UnitType>Unit</UnitType>
+		<UnitType>UnitClass</UnitType>
+		<UnitType>Military</UnitType>
+		<UnitType>AbstractInfantry</UnitType>
+		<UnitType>CountsTowardMilitaryScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>AbstractTransportable</UnitType>
+		<UnitType>UnitTypeInfantryBasic1</UnitType>
+		<UnitType>EquipmentFilterMilitary</UnitType>
+		<Armor type ='Hand' value ='0.7000'/>
+		<Armor type ='Ranged' value ='0.5000'/>
+		<Armor type ='Cavalry' value ='0.7000'/>
+		<Armor type ='Siege' value ='0.5000'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>ObscuredByUnits</Flag>
+		<Flag>VisibleUnderFogIfGaia</Flag>
+		<Flag>ShowGarrisonButton</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>ApplyHandicapTraining</Flag>
+		<Flag>Tracked</Flag>
+		<Command row ='0' page ='10' column ='0'>Stance1</Command>
+		<Command row ='0' page ='10' column ='2'>Stance3</Command>
+		<Command row ='0' page ='10' column ='1'>Delete</Command>
+		<Tactics>meleeHalloweenBoss.tactics</Tactics>
+		<ProtoAction>
+			<Name>SelfHeal</Name>
+			<Rate type ='LogicalTypeHealed'>4.000000</Rate>
+			<Active>1</Active>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>16.000000</Damage>
+			<ROF>0.000000</ROF>
+			<DamageFlags>Gaia Enemy</DamageFlags>
+			<DamageType>Hand</DamageType>
+			<ImpactEffect>effects\impacts\meleelite</ImpactEffect>
+		</ProtoAction>
+	</Unit>
+	<Unit id ='1547' name ='NPC_Halloween_Unit_BlackTiger'>
+		<DBID>3344</DBID>
+		<DisplayNameID>171208</DisplayNameID>
+		<EditorNameID>171209</EditorNameID>
+		<UnitLevel>1</UnitLevel>
+		<PopulationCount>1</PopulationCount>
+		<Trait1>ConEpicInf</Trait1>
+		<ObstructionRadiusX>0.6250</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.6250</ObstructionRadiusZ>
+		<FormationCategory>Body</FormationCategory>
+		<MaxVelocity>9.0000</MaxVelocity>
+		<MaxRunVelocity>13.5000</MaxRunVelocity>
+		<MovementType>land</MovementType>
+		<TurnRate>30.0000</TurnRate>
+		<AnimFile>Celeste\HalloweenEvent\BlackTiger\BlackTiger.xml</AnimFile>
+		<CorpseDecalTime>0.0000</CorpseDecalTime>
+		<ImpactType>Flesh</ImpactType>
+		<PhysicsInfo>dude</PhysicsInfo>
+		<Icon>Celeste\HalloweenEvent\BlackTiger/BlackTiger64_ua</Icon>
+		<PortraitIcon>Celeste\HalloweenEvent\BlackTiger/AvatarBlackTiger_ua</PortraitIcon>
+		<RolloverTextID>171210</RolloverTextID>
+		<ShortRolloverTextID>171210</ShortRolloverTextID>
+		<InitialHitpoints>270.0000</InitialHitpoints>
+		<MaxHitpoints>270.0000</MaxHitpoints>
+		<LOS>20.0000</LOS>
+		<UnitAIType>HandCombative</UnitAIType>
+		<TrainPoints>15.0000</TrainPoints>
+		<Bounty>1.0000</Bounty>
+		<CarryCapacity resourcetype ='Food'>100.0000</CarryCapacity>
+		<AllowedAge>2</AllowedAge>
+		<VisualScale>1.500</VisualScale>
+		<SoundFile>Lion</SoundFile>
+		<Decay delay ='0.2500' duration ='0.1500'/>
+		<UnitType>LogicalTypeAnimalsAttack</UnitType>
+		<UnitType>LogicalTypeFailQuest</UnitType>
+		<UnitType>LogicalTypeHealed</UnitType>
+		<UnitType>LogicalTypeValidSharpshoot</UnitType>
+		<UnitType>LogicalTypeNeededForVictory</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeLandMilitary</UnitType>
+		<UnitType>LogicalTypeScout</UnitType>
+		<UnitType>LogicalTypeValidSPCUnitsDeadCondition</UnitType>
+		<UnitType>LogicalTypeGarrisonInShips</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerChoice</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeExplorer</UnitType>
+		<UnitType>LogicalTypeMinimapFilterMilitary</UnitType>
+		<UnitType>Unit</UnitType>
+		<UnitType>UnitClass</UnitType>
+		<UnitType>Military</UnitType>
+		<UnitType>AbstractInfantry</UnitType>
+		<UnitType>CountsTowardMilitaryScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>AbstractTransportable</UnitType>
+		<UnitType>UnitTypeInfantryBasic1</UnitType>
+		<UnitType>ConvertableInfantry</UnitType>
+		<UnitType>EquipmentFilterMilitary</UnitType>
+		<Armor type ='Ranged' value ='0.3000'/>
+		<Armor type ='Siege' value ='0.5000'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>ObscuredByUnits</Flag>
+		<Flag>VisibleUnderFogIfGaia</Flag>
+		<Flag>ShowGarrisonButton</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>ApplyHandicapTraining</Flag>
+		<Flag>Tracked</Flag>
+		<Command row ='0' page ='10' column ='0'>Stance1</Command>
+		<Command row ='0' page ='10' column ='2'>Stance3</Command>
+		<Command row ='0' page ='10' column ='1'>Delete</Command>
+		<Tactics>heroHeimdal.tactics</Tactics>
+		<ProtoAction>
+			<Name>SelfHeal</Name>
+			<Rate type ='LogicalTypeHealed'>4.000000</Rate>
+			<Active>1</Active>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>16.000000</Damage>
+			<ROF>0.000000</ROF>
+			<DamageFlags>Gaia Enemy</DamageFlags>
+			<DamageType>Hand</DamageType>
+			<ImpactEffect>effects\impacts\meleelite</ImpactEffect>
+		</ProtoAction>
+	</Unit>
+	<!-- Haunted Isle General Store -->
+	<Unit id ='1548' name ='Gn_Cap_VanityStore08'>
+		<DBID>3345</DBID>
+		<DisplayNameID>171213</DisplayNameID>
+		<EditorNameID>171214</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>7.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>7.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\HalloweenEvent\HalloweenStore\HalloweenStore.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>UserInterface\Icons\Buildings\VendorFactionBlue_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Buildings\AvatarVendorFactionBlue_ua</PortraitIcon>
+		<RolloverTextID>171211</RolloverTextID>
+		<ShortRolloverTextID>171212</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>10.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Gr_Cap_BasicStoreArgos01</SoundFile>
+		<BuilderLimit>14</BuilderLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>Economic</UnitType>
+		<UnitType>CountsTowardEconomicScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>RewardDelivery</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<UnitType>AbstractGeneralStore</UnitType>
+		<UnitType>AbstractVanityStore</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>StartsAtFullEfficiency</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>PaintTextureWhenPlacing</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>StartingColonyBuilding</Flag>
+		<Flag>ColonyPlacementCenter</Flag>
+		<Flag>TileAlignPlacement</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>BringsUpVendorDialog</Flag>
+		<Flag>DisplayVanityVendorIcon</Flag>
+		<Flag>BringsUpQuestProTip</Flag>
+		<Flag>Tracked</Flag>
+		<Contain>AbstractVillager</Contain>
+		<Command row ='0' page ='10' column ='2'>Eject</Command>
+		<Command row ='0' page ='10' column ='3'>TownBell</Command>
+		<Command row ='0' page ='10' column ='3'>ReturnToWork</Command>
+		<Command row ='0' page ='10' column ='4'>Delete</Command>
+		<Command row ='0' page ='10' column ='0'>SetGatherPointEconomy</Command>
+		<Command row ='0' page ='10' column ='1'>SetGatherPointMilitary</Command>
+	</Unit>
+	<Unit id ='1549' name ='Halloween_MeteoricIronMine'>
+		<DBID>3346</DBID>
+		<DisplayNameID>171216</DisplayNameID>
+		<EditorNameID>171217</EditorNameID>
+		<ObstructionRadiusX>3.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>3.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\HalloweenEvent\MeteoricIronMine\MeteoricIronMine.xml</AnimFile>
+		<ImpactType>Stone</ImpactType>
+		<Icon>UserInterface\Icons\Units\Gaia\GoldPile64_ua</Icon>
+		<MinimapIcon>UserInterface\Icons\MiniMap\GoldMinimapIcon_ua</MinimapIcon>
+		<PortraitIcon>UserInterface\Icons\Units\Gaia\AvatarGold_ua</PortraitIcon>
+		<RolloverTextID>171215</RolloverTextID>
+		<ShortRolloverTextID>171215</ShortRolloverTextID>
+		<LOS>18.0000</LOS>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<SoundFile>MineGold</SoundFile>
+		<Decay delay ='0.2500' duration ='0.1500'/>
+		<MinimapColor red ='1.0000' blue ='1.0000' green ='1.0000'/>
+		<GathererLimit>20</GathererLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>Gold</UnitType>
+		<UnitType>Resource</UnitType>
+		<UnitType>NatureClass</UnitType>
+		<UnitType>MinedResource</UnitType>
+		<UnitType>AbstractMine</UnitType>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>ObscuredByUnits</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>StartsAtFullEfficiency</Flag>
+		<Flag>DieAtZeroResources</Flag>
+		<Flag>DoNotValidateResourceInventory</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>DoNotDieAtZeroHitpoints</Flag>
+		<Flag>DoNotCreateUnitGroupAutomatically</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>ForceToGaia</Flag>
+		<Flag>StartOnNoUpdate</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>Invulnerable</Flag>
+		<Flag>Tracked</Flag>
+		<Command row ='0' page ='10' column ='2'>Delete</Command>
+	</Unit>
+	<Unit id ='1550' name ='Halloween_Pumpkins'>
+		<DBID>3347</DBID>
+		<DisplayNameID>171220</DisplayNameID>
+		<EditorNameID>171221</EditorNameID>
+		<ObstructionRadiusX>0.5000</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.5000</ObstructionRadiusZ>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\HalloweenEvent\HalloweenPumpkins/HalloweenPumpkins.xml</AnimFile>
+		<Icon>ui\Buildings\house_icon</Icon>
+		<PortraitIcon>ui\Buildings\house_portrait</PortraitIcon>
+		<SoundFile>Env_GreekGrassBlades</SoundFile>
+		<UnitType>EmbellishmentClass</UnitType>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>DoNotCreateUnitGroupAutomatically</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>VisibleUnderFog</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>ForceToGaia</Flag>
+		<Flag>DoNotShowOnMiniMap</Flag>
+		<Flag>NotSelectable</Flag>
+		<Flag>NonCollideable</Flag>
+		<Flag>NotCommandable</Flag>
+		<Flag>NoUnitAI</Flag>
+		<Flag>PlaceAnywhere</Flag>
+		<Flag>StartOnNoUpdate</Flag>
+		<Flag>DestroyUnderBuilding</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>Invulnerable</Flag>
+	</Unit>
+	<Unit id ='1551' name ='Halloween_Tombstone'>
+		<DBID>3348</DBID>
+		<DisplayNameID>171222</DisplayNameID>
+		<EditorNameID>171223</EditorNameID>
+		<ObstructionRadiusX>0.5000</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.5000</ObstructionRadiusZ>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\HalloweenEvent\HalloweenTombstones/HalloweenTombstones.xml</AnimFile>
+		<Icon>ui\Buildings\house_icon</Icon>
+		<PortraitIcon>ui\Buildings\house_portrait</PortraitIcon>
+		<SoundFile>Env_GreekGrassBlades</SoundFile>
+		<UnitType>EmbellishmentClass</UnitType>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>DoNotCreateUnitGroupAutomatically</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>VisibleUnderFog</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>ForceToGaia</Flag>
+		<Flag>DoNotShowOnMiniMap</Flag>
+		<Flag>NotSelectable</Flag>
+		<Flag>NonCollideable</Flag>
+		<Flag>NotCommandable</Flag>
+		<Flag>NoUnitAI</Flag>
+		<Flag>PlaceAnywhere</Flag>
+		<Flag>StartOnNoUpdate</Flag>
+		<Flag>DestroyUnderBuilding</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>Invulnerable</Flag>
+	</Unit>
+	<!-- Bahram's Material Store -->
+	<Unit id ='1552' name ='Gn_Cap_VanityStore09'>
+		<DBID>3349</DBID>
+		<DisplayNameID>140392</DisplayNameID>
+		<EditorNameID>140393</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>7.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>7.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>CivPersian\Buildings\Capital\CraftStore\CavalryDesigns.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>UserInterface\Icons\Buildings\VendorFactionBlue_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Buildings\AvatarVendorFactionBlue_ua</PortraitIcon>
+		<RolloverTextID>140390</RolloverTextID>
+		<ShortRolloverTextID>140391</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>10.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Gr_Cap_BasicStoreArgos01</SoundFile>
+		<BuilderLimit>14</BuilderLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>Economic</UnitType>
+		<UnitType>CountsTowardEconomicScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>RewardDelivery</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<UnitType>AbstractGeneralStore</UnitType>
+		<UnitType>AbstractVanityStore</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>StartsAtFullEfficiency</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>PaintTextureWhenPlacing</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>StartingColonyBuilding</Flag>
+		<Flag>ColonyPlacementCenter</Flag>
+		<Flag>TileAlignPlacement</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>BringsUpVendorDialog</Flag>
+		<Flag>DisplayVanityVendorIcon</Flag>
+		<Flag>BringsUpQuestProTip</Flag>
+		<Flag>Tracked</Flag>
+		<Contain>AbstractVillager</Contain>
+		<Command row ='0' page ='10' column ='2'>Eject</Command>
+		<Command row ='0' page ='10' column ='3'>TownBell</Command>
+		<Command row ='0' page ='10' column ='3'>ReturnToWork</Command>
+		<Command row ='0' page ='10' column ='4'>Delete</Command>
+		<Command row ='0' page ='10' column ='0'>SetGatherPointEconomy</Command>
+		<Command row ='0' page ='10' column ='1'>SetGatherPointMilitary</Command>
+	</Unit>
+	<!-- NEW GAIA -->
+	<Unit id ='1553' name ='WolfBlack'>
+		<DBID>3350</DBID>
+		<DisplayNameID>49706</DisplayNameID>
+		<EditorNameID>205003</EditorNameID>
+		<ObstructionRadiusX>0.7900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.7900</ObstructionRadiusZ>
+		<IdleTimeout>5.0000</IdleTimeout>
+		<FormationCategory>Body</FormationCategory>
+		<MaxVelocity>7.0000</MaxVelocity>
+		<MaxRunVelocity>9.0000</MaxRunVelocity>
+		<MovementType>land</MovementType>
+		<TurnRate>30.0000</TurnRate>
+		<WanderDistance>8</WanderDistance>
+		<AnimFile>Celeste\World\Animals\WolfBlack\WolfBlack.xml</AnimFile>
+		<ImpactType>Animal</ImpactType>
+		<PortraitIcon>Celeste\UserInterface\Icons\Units\Gaia\WolfBlack64_ua</PortraitIcon>
+		<PortraitIcon>Celeste\UserInterface\Icons\Units\Gaia\AvatarWolfBlack_ua</PortraitIcon>
+		<RolloverTextID>49705</RolloverTextID>
+		<ShortRolloverTextID>49704</ShortRolloverTextID>
+		<InitialHitpoints>75.0000</InitialHitpoints>
+		<MaxHitpoints>75.0000</MaxHitpoints>
+		<LOS>16.0000</LOS>
+		<AutoAttackRange>16.0000</AutoAttackRange>
+		<UnitAIType>Predator</UnitAIType>
+		<InitialUnitAIStance>Defensive</InitialUnitAIStance>
+		<InitialResource resourcetype ='Food'>75.0000</InitialResource>
+		<ResourceSubType>meat</ResourceSubType>
+		<VisualScale>1.2000</VisualScale>
+		<SoundFile>Wolf</SoundFile>
+		<MinimapColor red ='0.5000' blue ='0.2500' green ='0.2000'/>
+		<UnitType>LogicalTypePriestUnitsAttack</UnitType>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeFailQuest</UnitType>
+		<UnitType>LogicalTypeHealed</UnitType>
+		<UnitType>LogicalTypeValidSharpshoot</UnitType>
+		<UnitType>LogicalTypeNeededForVictory</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeValidSPCUnitsDeadCondition</UnitType>
+		<UnitType>LogicalTypeGarrisonInShips</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeMinimapFilterMilitary</UnitType>
+		<UnitType>Huntable</UnitType>
+		<UnitType>Unit</UnitType>
+		<UnitType>Resource</UnitType>
+		<UnitType>HuntedResource</UnitType>
+		<UnitType>Food</UnitType>
+		<UnitType>NatureClass</UnitType>
+		<UnitType>Military</UnitType>
+		<UnitType>AbstractWolf</UnitType>
+		<Armor type ='Ranged' value ='0.0000'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>ObscuredByUnits</Flag>
+		<Flag>DieAtZeroResources</Flag>
+		<Flag>DoNotValidateResourceInventory</Flag>
+		<Flag>DoNotDieAtZeroHitpoints</Flag>
+		<Flag>ForceToGaia</Flag>
+		<Flag>Wanders</Flag>
+		<Flag>OrientUnitWithGround</Flag>
+		<Flag>ConstrainOrientation</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>VisibleUnderFogOnlyAfterSeen</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>Tracked</Flag>
+		<Tactics>predator.tactics</Tactics>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>10.000000</Damage>
+			<ROF>0.000000</ROF>
+			<DamageType>Hand</DamageType>
+		</ProtoAction>
+	</Unit>
+	<Unit id ='1554' name ='WolfBrown'>
+		<DBID>3351</DBID>
+		<DisplayNameID>49706</DisplayNameID>
+		<EditorNameID>205004</EditorNameID>
+		<ObstructionRadiusX>0.7900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.7900</ObstructionRadiusZ>
+		<IdleTimeout>5.0000</IdleTimeout>
+		<FormationCategory>Body</FormationCategory>
+		<MaxVelocity>7.0000</MaxVelocity>
+		<MaxRunVelocity>9.0000</MaxRunVelocity>
+		<MovementType>land</MovementType>
+		<TurnRate>30.0000</TurnRate>
+		<WanderDistance>8</WanderDistance>
+		<AnimFile>Celeste\World\Animals\WolfBrown\WolfBrown.xml</AnimFile>
+		<ImpactType>Animal</ImpactType>
+		<PortraitIcon>Celeste\UserInterface\Icons\Units\Gaia\WolfBrown64_ua</PortraitIcon>
+		<PortraitIcon>Celeste\UserInterface\Icons\Units\Gaia\AvatarWolfBrown_ua</PortraitIcon>
+		<RolloverTextID>49705</RolloverTextID>
+		<ShortRolloverTextID>49704</ShortRolloverTextID>
+		<InitialHitpoints>75.0000</InitialHitpoints>
+		<MaxHitpoints>75.0000</MaxHitpoints>
+		<LOS>16.0000</LOS>
+		<AutoAttackRange>16.0000</AutoAttackRange>
+		<UnitAIType>Predator</UnitAIType>
+		<InitialUnitAIStance>Defensive</InitialUnitAIStance>
+		<InitialResource resourcetype ='Food'>75.0000</InitialResource>
+		<ResourceSubType>meat</ResourceSubType>
+		<VisualScale>1.2000</VisualScale>
+		<SoundFile>Wolf</SoundFile>
+		<MinimapColor red ='0.5000' blue ='0.2500' green ='0.2000'/>
+		<UnitType>LogicalTypePriestUnitsAttack</UnitType>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeFailQuest</UnitType>
+		<UnitType>LogicalTypeHealed</UnitType>
+		<UnitType>LogicalTypeValidSharpshoot</UnitType>
+		<UnitType>LogicalTypeNeededForVictory</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeValidSPCUnitsDeadCondition</UnitType>
+		<UnitType>LogicalTypeGarrisonInShips</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeMinimapFilterMilitary</UnitType>
+		<UnitType>Huntable</UnitType>
+		<UnitType>Unit</UnitType>
+		<UnitType>Resource</UnitType>
+		<UnitType>HuntedResource</UnitType>
+		<UnitType>Food</UnitType>
+		<UnitType>NatureClass</UnitType>
+		<UnitType>Military</UnitType>
+		<UnitType>AbstractWolf</UnitType>
+		<Armor type ='Ranged' value ='0.0000'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>ObscuredByUnits</Flag>
+		<Flag>DieAtZeroResources</Flag>
+		<Flag>DoNotValidateResourceInventory</Flag>
+		<Flag>DoNotDieAtZeroHitpoints</Flag>
+		<Flag>ForceToGaia</Flag>
+		<Flag>Wanders</Flag>
+		<Flag>OrientUnitWithGround</Flag>
+		<Flag>ConstrainOrientation</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>VisibleUnderFogOnlyAfterSeen</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>Tracked</Flag>
+		<Tactics>predator.tactics</Tactics>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>10.000000</Damage>
+			<ROF>0.000000</ROF>
+			<DamageType>Hand</DamageType>
+		</ProtoAction>
+	</Unit>
+	<Unit id ='1555' name ='SheepBrown'>
+		<DBID>3352</DBID>
+		<DisplayNameID>60151</DisplayNameID>
+		<EditorNameID>205005</EditorNameID>
+		<ObstructionRadiusX>0.4900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.4900</ObstructionRadiusZ>
+		<FormationCategory>Protected</FormationCategory>
+		<MaxVelocity>4.0000</MaxVelocity>
+		<MaxRunVelocity>6.0000</MaxRunVelocity>
+		<MovementType>land</MovementType>
+		<TurnRate>10.0000</TurnRate>
+		<WanderDistance>4</WanderDistance>
+		<AnimFile>Celeste\World\Animals\SheepBrown\SheepBrown.xml</AnimFile>
+		<ImpactType>Flesh</ImpactType>
+		<PhysicsInfo>dude</PhysicsInfo>
+		<PortraitIcon>Celeste\UserInterface\Icons\Units\Gaia\SheepBrown64_ua</PortraitIcon>
+		<PortraitIcon>Celeste\UserInterface\Icons\Units\Gaia\AvatarSheepBrown_ua</PortraitIcon>
+		<SelectionPriority>10</SelectionPriority>
+		<RolloverTextID>60150</RolloverTextID>
+		<ShortRolloverTextID>60149</ShortRolloverTextID>
+		<InitialHitpoints>10.0000</InitialHitpoints>
+		<MaxHitpoints>10.0000</MaxHitpoints>
+		<LOS>8.0000</LOS>
+		<UnitAIType>HerdAnimal</UnitAIType>
+		<InitialResource resourcetype ='Food'>100.0000</InitialResource>
+		<ResourceSubType>meat</ResourceSubType>
+		<SoundFile>Goat</SoundFile>
+		<GathererLimit>8</GathererLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeHealed</UnitType>
+		<UnitType>LogicalTypeGarrisonInShips</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>Unit</UnitType>
+		<UnitType>Resource</UnitType>
+		<UnitType>HuntedResource</UnitType>
+		<UnitType>Food</UnitType>
+		<UnitType>NatureClass</UnitType>
+		<UnitType>Herdable</UnitType>
+		<UnitType>StandardConvertable</UnitType>
+		<UnitType>AbstractTransportable</UnitType>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>ObscuredByUnits</Flag>
+		<Flag>DieAtZeroResources</Flag>
+		<Flag>DoNotValidateResourceInventory</Flag>
+		<Flag>DoNotDieAtZeroHitpoints</Flag>
+		<Flag>NotDeleteable</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>OrientUnitWithGround</Flag>
+		<Flag>ConstrainOrientation</Flag>
+		<Flag>ShowGarrisonButton</Flag>
+		<Flag>DeadReplacementWhenDestroyed</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>Tracked</Flag>
+		<Tactics>questConvert.tactics</Tactics>
+	</Unit>
+	<Unit id ='1556' name ='BearPolar'>
+		<DBID>3353</DBID>
+		<DisplayNameID>205001</DisplayNameID>
+		<EditorNameID>205002</EditorNameID>
+		<ObstructionRadiusX>0.9900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.9900</ObstructionRadiusZ>
+		<IdleTimeout>5.0000</IdleTimeout>
+		<FormationCategory>Body</FormationCategory>
+		<MaxVelocity>7.0000</MaxVelocity>
+		<MaxRunVelocity>9.0000</MaxRunVelocity>
+		<MovementType>land</MovementType>
+		<TurnRate>30.0000</TurnRate>
+		<WanderDistance>12</WanderDistance>
+		<AnimFile>Celeste\World\Animals\BearPolar\BearPolar.xml</AnimFile>
+		<ImpactType>Animal</ImpactType>
+		<PortraitIcon>Celeste\UserInterface\Icons\Units\Gaia\BearPolar64_ua</PortraitIcon>
+		<PortraitIcon>Celeste\UserInterface\Icons\Units\Gaia\AvatarBearPolar_ua</PortraitIcon>
+		<RolloverTextID>60159</RolloverTextID>
+		<ShortRolloverTextID>60158</ShortRolloverTextID>
+		<InitialHitpoints>150.0000</InitialHitpoints>
+		<MaxHitpoints>150.0000</MaxHitpoints>
+		<LOS>16.0000</LOS>
+		<AutoAttackRange>16.0000</AutoAttackRange>
+		<UnitAIType>Predator</UnitAIType>
+		<InitialUnitAIStance>Defensive</InitialUnitAIStance>
+		<InitialResource resourcetype ='Food'>125.0000</InitialResource>
+		<ResourceSubType>meat</ResourceSubType>
+		<VisualScale>1.0000</VisualScale>
+		<SoundFile>Bear</SoundFile>
+		<MinimapColor red ='0.5000' blue ='0.2500' green ='0.2000'/>
+		<UnitType>LogicalTypePriestUnitsAttack</UnitType>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeFailQuest</UnitType>
+		<UnitType>LogicalTypeHealed</UnitType>
+		<UnitType>LogicalTypeValidSharpshoot</UnitType>
+		<UnitType>LogicalTypeNeededForVictory</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeValidSPCUnitsDeadCondition</UnitType>
+		<UnitType>LogicalTypeGarrisonInShips</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeMinimapFilterMilitary</UnitType>
+		<UnitType>Huntable</UnitType>
+		<UnitType>Unit</UnitType>
+		<UnitType>Resource</UnitType>
+		<UnitType>HuntedResource</UnitType>
+		<UnitType>Food</UnitType>
+		<UnitType>NatureClass</UnitType>
+		<UnitType>Military</UnitType>
+		<UnitType>AbstractBear</UnitType>
+		<Armor type ='Ranged' value ='0.0000'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>ObscuredByUnits</Flag>
+		<Flag>DieAtZeroResources</Flag>
+		<Flag>DoNotValidateResourceInventory</Flag>
+		<Flag>DoNotDieAtZeroHitpoints</Flag>
+		<Flag>ForceToGaia</Flag>
+		<Flag>Wanders</Flag>
+		<Flag>OrientUnitWithGround</Flag>
+		<Flag>ConstrainOrientation</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>VisibleUnderFogOnlyAfterSeen</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>Tracked</Flag>
+		<Tactics>predator.tactics</Tactics>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>12.000000</Damage>
+			<ROF>0.000000</ROF>
+			<DamageType>Hand</DamageType>
+		</ProtoAction>
+	</Unit>
+	<Unit id ='1557' name ='DeerRed'>
+		<DBID>3354</DBID>
+		<DisplayNameID>26178</DisplayNameID>
+		<EditorNameID>205006</EditorNameID>
+		<ObstructionRadiusX>0.4900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.4900</ObstructionRadiusZ>
+		<IdleTimeout>5.0000</IdleTimeout>
+		<MaxVelocity>4.0000</MaxVelocity>
+		<MaxRunVelocity>6.0000</MaxRunVelocity>
+		<MovementType>land</MovementType>
+		<TurnRate>18.0000</TurnRate>
+		<WanderDistance>4</WanderDistance>
+		<AnimFile>Celeste\World\Animals\DeerRed\DeerRed.xml</AnimFile>
+		<ImpactType>Animal</ImpactType>
+		<PortraitIcon>Celeste\UserInterface\Icons\Units\Gaia\DeerRed64_ua</PortraitIcon>
+		<PortraitIcon>Celeste\UserInterface\Icons\Units\Gaia\AvatarDeerRed_ua</PortraitIcon>
+		<RolloverTextID>26177</RolloverTextID>
+		<ShortRolloverTextID>26176</ShortRolloverTextID>
+		<InitialHitpoints>10.0000</InitialHitpoints>
+		<MaxHitpoints>10.0000</MaxHitpoints>
+		<LOS>18.0000</LOS>
+		<UnitAIType>Passive</UnitAIType>
+		<Bounty>0.0000</Bounty>
+		<InitialResource resourcetype ='Food'>150.0000</InitialResource>
+		<ResourceSubType>meat</ResourceSubType>
+		<VisualScale>1.0000</VisualScale>
+		<SoundFile>Deer</SoundFile>
+		<MinimapColor red ='0.5000' blue ='0.2500' green ='0.2000'/>
+		<GathererLimit>8</GathererLimit>
+		<UnitType>LogicalTypePriestUnitsAttack</UnitType>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeHealed</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeGarrisonInShips</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>Huntable</UnitType>
+		<UnitType>Unit</UnitType>
+		<UnitType>Resource</UnitType>
+		<UnitType>HuntedResource</UnitType>
+		<UnitType>AnimalPrey</UnitType>
+		<UnitType>Food</UnitType>
+		<UnitType>NatureClass</UnitType>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>ObscuredByUnits</Flag>
+		<Flag>DieAtZeroResources</Flag>
+		<Flag>DoNotValidateResourceInventory</Flag>
+		<Flag>DoNotDieAtZeroHitpoints</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>ForceToGaia</Flag>
+		<Flag>Wanders</Flag>
+		<Flag>OrientUnitWithGround</Flag>
+		<Flag>ConstrainOrientation</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>Tracked</Flag>
+	</Unit>
+	<!-- NEW Tree Autumn set -->
+	<Unit id ='1558' name ='TreeAutumnMaple2x2'>
+		<DBID>3355</DBID>
+		<DisplayNameID>59962</DisplayNameID>
+		<EditorNameID>205007</EditorNameID>
+		<ObstructionRadiusX>1.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\World\Autumn\Maple\AutumnMaple2x2.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<Icon>UserInterface\Icons\Units\Gaia\Tree64_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Units\Gaia\AvatarTrees_ua</PortraitIcon>
+		<RolloverTextID>59961</RolloverTextID>
+		<ShortRolloverTextID>59960</ShortRolloverTextID>
+		<InitialHitpoints>6.0000</InitialHitpoints>
+		<MaxHitpoints>6.0000</MaxHitpoints>
+		<Bounty>0.0000</Bounty>
+		<InitialResource resourcetype ='Wood'>200.0000</InitialResource>
+		<ResourceSubType>Wood</ResourceSubType>
+		<SoundFile>TreeGreekPine</SoundFile>
+		<MinimapColor red ='0.2300' blue ='0.1000' green ='0.3500'/>
+		<GathererLimit>8</GathererLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>Resource</UnitType>
+		<UnitType>HuntedResource</UnitType>
+		<UnitType>Wood</UnitType>
+		<UnitType>NatureClass</UnitType>
+		<UnitType>Nature</UnitType>
+		<UnitType>Tree</UnitType>
+		<Armor type ='Ranged' value ='1.0000'/>
+		<Armor type ='Cavalry' value ='1.0000'/>
+		<Armor type ='Hand' value ='1.0000'/>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>DieAtZeroResources</Flag>
+		<Flag>DoNotValidateResourceInventory</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>DoNotDieAtZeroHitpoints</Flag>
+		<Flag>DoNotCreateUnitGroupAutomatically</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>ForceToGaia</Flag>
+		<Flag>StartOnNoUpdate</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>DoppleOnlyWhenDead</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>Tracked</Flag>
+	</Unit>
+	<Unit id ='1549' name ='TreeAutumnPine'>
+		<DBID>3356</DBID>
+		<DisplayNameID>60331</DisplayNameID>
+		<EditorNameID>205008</EditorNameID>
+		<ObstructionRadiusX>1.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\World\Autumn\Pine\AutumnPine.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<Icon>UserInterface\Icons\Units\Gaia\Tree64_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Units\Gaia\AvatarTrees_ua</PortraitIcon>
+		<RolloverTextID>60330</RolloverTextID>
+		<ShortRolloverTextID>60329</ShortRolloverTextID>
+		<InitialHitpoints>6.0000</InitialHitpoints>
+		<MaxHitpoints>6.0000</MaxHitpoints>
+		<Bounty>0.0000</Bounty>
+		<InitialResource resourcetype ='Wood'>100.0000</InitialResource>
+		<ResourceSubType>Wood</ResourceSubType>
+		<SoundFile>TreeGreekPine</SoundFile>
+		<MinimapColor red ='0.2300' blue ='0.1000' green ='0.3500'/>
+		<GathererLimit>8</GathererLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>Resource</UnitType>
+		<UnitType>HuntedResource</UnitType>
+		<UnitType>Wood</UnitType>
+		<UnitType>NatureClass</UnitType>
+		<UnitType>Nature</UnitType>
+		<UnitType>Tree</UnitType>
+		<Armor type ='Ranged' value ='1.0000'/>
+		<Armor type ='Cavalry' value ='1.0000'/>
+		<Armor type ='Hand' value ='1.0000'/>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>DieAtZeroResources</Flag>
+		<Flag>DoNotValidateResourceInventory</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>DoNotDieAtZeroHitpoints</Flag>
+		<Flag>DoNotCreateUnitGroupAutomatically</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>ForceToGaia</Flag>
+		<Flag>StartOnNoUpdate</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>DoppleOnlyWhenDead</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>Tracked</Flag>
+	</Unit>
+	<Unit id ='1550' name ='TreeAutumnMaple'>
+		<DBID>3357</DBID>
+		<DisplayNameID>59974</DisplayNameID>
+		<EditorNameID>205009</EditorNameID>
+		<ObstructionRadiusX>1.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\World\Autumn\Maple\AutumnMaple.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<Icon>UserInterface\Icons\Units\Gaia\Tree64_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Units\Gaia\AvatarTrees_ua</PortraitIcon>
+		<RolloverTextID>59973</RolloverTextID>
+		<ShortRolloverTextID>59972</ShortRolloverTextID>
+		<InitialHitpoints>6.0000</InitialHitpoints>
+		<MaxHitpoints>6.0000</MaxHitpoints>
+		<Bounty>0.0000</Bounty>
+		<InitialResource resourcetype ='Wood'>100.0000</InitialResource>
+		<ResourceSubType>Wood</ResourceSubType>
+		<SoundFile>TreeGreekPine</SoundFile>
+		<MinimapColor red ='0.3300' blue ='0.1000' green ='0.3500'/>
+		<GathererLimit>8</GathererLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>Resource</UnitType>
+		<UnitType>HuntedResource</UnitType>
+		<UnitType>Wood</UnitType>
+		<UnitType>NatureClass</UnitType>
+		<UnitType>Nature</UnitType>
+		<UnitType>Tree</UnitType>
+		<Armor type ='Ranged' value ='1.0000'/>
+		<Armor type ='Cavalry' value ='1.0000'/>
+		<Armor type ='Hand' value ='1.0000'/>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>DieAtZeroResources</Flag>
+		<Flag>DoNotValidateResourceInventory</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>DoNotDieAtZeroHitpoints</Flag>
+		<Flag>DoNotCreateUnitGroupAutomatically</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>ForceToGaia</Flag>
+		<Flag>StartOnNoUpdate</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>DoppleOnlyWhenDead</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>Tracked</Flag>
+	</Unit>
+	<Unit id ='1551' name ='TreeAutumnPine2x2'>
+		<DBID>3358</DBID>
+		<DisplayNameID>60335</DisplayNameID>
+		<EditorNameID>205010</EditorNameID>
+		<ObstructionRadiusX>1.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\World\Autumn\Pine\AutumnPine2x2.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<Icon>UserInterface\Icons\Units\Gaia\Tree64_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Units\Gaia\AvatarTrees_ua</PortraitIcon>
+		<RolloverTextID>51145</RolloverTextID>
+		<ShortRolloverTextID>51144</ShortRolloverTextID>
+		<InitialHitpoints>6.0000</InitialHitpoints>
+		<MaxHitpoints>6.0000</MaxHitpoints>
+		<Bounty>0.0000</Bounty>
+		<InitialResource resourcetype ='Wood'>200.0000</InitialResource>
+		<ResourceSubType>Wood</ResourceSubType>
+		<SoundFile>TreeGreekPine</SoundFile>
+		<MinimapColor red ='0.3300' blue ='0.1000' green ='0.3500'/>
+		<GathererLimit>8</GathererLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>Resource</UnitType>
+		<UnitType>HuntedResource</UnitType>
+		<UnitType>Wood</UnitType>
+		<UnitType>NatureClass</UnitType>
+		<UnitType>Nature</UnitType>
+		<UnitType>Tree</UnitType>
+		<Armor type ='Ranged' value ='1.0000'/>
+		<Armor type ='Cavalry' value ='1.0000'/>
+		<Armor type ='Hand' value ='1.0000'/>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>DieAtZeroResources</Flag>
+		<Flag>DoNotValidateResourceInventory</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>DoNotDieAtZeroHitpoints</Flag>
+		<Flag>DoNotCreateUnitGroupAutomatically</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>ForceToGaia</Flag>
+		<Flag>StartOnNoUpdate</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>DoppleOnlyWhenDead</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>Tracked</Flag>
 	</Unit>
 </Proto>
