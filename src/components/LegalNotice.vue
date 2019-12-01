@@ -42,6 +42,7 @@
     background-color: $background-color-legal-notice;
     display: flex;
     flex-direction: row;
+    z-index: 999;
 
     & > p {
         padding: 0 2rem;

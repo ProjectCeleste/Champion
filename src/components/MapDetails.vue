@@ -90,13 +90,13 @@
         height: (726px * 0.7);
         min-width: (632px * 0.7);
         min-height: (726px * 0.7);
-        margin-left: -11px;
-        margin-right: -5px;
         background-image: url('~@/assets/img/maps/MapDetailsBG.png');
         background-repeat: no-repeat;
         background-position: center;
         background-size: cover;
         z-index: 1;
+        left: 0;
+        top: 0;
     }
 
 }

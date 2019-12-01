@@ -62,6 +62,8 @@
         width: 1024px;
         height: 602px;
         z-index: 2;
+        left: 0;
+        top: 0;
     }
 
     .control-button {
