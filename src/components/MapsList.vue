@@ -40,7 +40,7 @@
     z-index: 0;
 
     .maps-list {
-        margin-top: 23px;
+        margin-top: 21px;
         margin-bottom: 23px;
         list-style: none;
         text-align: left;
@@ -52,15 +52,15 @@
         }
 
         li:not(:first-child) {
+            margin-top: -4px;
+        }
+
+        li:nth-child(5) {
             margin-top: -2px;
         }
 
-        li:nth-child(2), li:nth-child(6) {
-            margin-top: -3px;
-        }
-
         li:nth-child(8) {
-            margin-top: 0px;
+            margin-top: -1px;
         }
 
         .maps-list-img {
