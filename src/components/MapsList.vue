@@ -55,12 +55,8 @@
             margin-top: -4px;
         }
 
-        li:nth-child(5) {
-            margin-top: -2px;
-        }
-
         li:nth-child(8) {
-            margin-top: -1px;
+            margin-top: -2px;
         }
 
         .maps-list-img {
