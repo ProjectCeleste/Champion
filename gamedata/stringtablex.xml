@@ -7590,7 +7590,8 @@
 		<string _locid="57821">Agathon</string>
 		<string _locid="57822" symbol="cStringMailExpirationWarning1">(EXPIRES SOON)</string>
 		<string _locid="57823" symbol="cStringMailExpirationWarning2">(ABOUT TO EXPIRE)</string>
-		<string _locid="57824">Self-Heal</string>
+		<string _locid="57824">Regeneration</string>
+		<!-- <string _locid="57824">Self-Heal</string> -->
 		<string _locid="57825">Chop Attack</string>
 		<string _locid="57826" symbol="cStringAbstractNameFruit">Berries</string>
 		<string _locid="57828" symbol="cStringRegion">Region</string>
@@ -10633,7 +10634,8 @@
 		<string _locid="61460"/>
 		<string _locid="61463">Scout upgrade 1</string>
 		<string _locid="61465">House upgrade 1</string>
-		<string _locid="61466" symbol="cStringUnableFindCity">Unable to find requested city.</string>
+		<string _locid="61466" symbol="cStringUnableFindCity">This feature is currently disabled and will be restored later.</string>
+		<!-- <string _locid="61466" symbol="cStringUnableFindCity">Unable to find requested city.</string> -->
 		<string _locid="61468">Star Tech: Strategic Defenses upgrade 1</string>
 		<string _locid="61469">Star Tech: Critical Strike 1</string>
 		<string _locid="61470">Star Tech: Tending Wounds upgrade 1</string>
@@ -12051,10 +12053,14 @@
 		<string _locid="63842">Bonus</string>
 		<string _locid="63843">Points</string>
 		<string _locid="63844">Total</string>
-		<string _locid="63845">Empire Points are used to purchase many things within the world of Age of Empires Online. They can be purchased from the Empire Point store or earned in-game by completing certain quests and reaching certain milestones.</string>
+		<string _locid="63845">Empire Points are used to purchase many things within the world of Age of Empires Online. They can be earned in-game by playing Quests. You also receive Empire Points by logging into the game daily. You can find your daily login rewards in your in-game mail.</string>
+        <string _locid="63846">Empire Points are associated with your account, so they can be used with any civilization.</string>
+        <string _locid="63847">Additionally, you can   earn Empire points by participating on the Sparta PvP or Crete competitive seasons.</string>
+        <string _locid="63848">Empire Points can also be earned by participating in Community Events. Visit the Forums and Discord for more info!</string>
+		<!-- <string _locid="63845">Empire Points are used to purchase many things within the world of Age of Empires Online. They can be purchased from the Empire Point store or earned in-game by completing certain quests and reaching certain milestones.</string>
 		<string _locid="63846">Empire Points are associated with your Live ID, so they can be used with any civilization on any realm.</string>
 		<string _locid="63847">Some Empire Point items or features can only be used by your current civilization.</string>
-		<string _locid="63848">Most Empire Point items can&apos;t be traded or sold to other players.</string>
+		<string _locid="63848">Most Empire Point items can&apos;t be traded or sold to other players.</string> -->
 		<string _locid="63849" symbol="cStringChatNoReply">There is no message to reply to.</string>
 		<string _locid="63850">Open the materials panel.</string>
 		<string _locid="63851">Close the materials panel.</string>
@@ -15947,7 +15953,7 @@
 		<string _locid="67871">Holiday Of Horrors!</string>
 		<string _locid="67872">Boo!</string>
 		<string _locid="67873">Are you scared yet? You should be.</string>
-		<string _locid="67874">Terrorize your opponents with frightening Vanity Gear and disfigure your city with horrific buildings. Available now for a limited time in your Empire Store and on Vanity Island.</string>
+		<string _locid="67874">Terrorize your opponents with frightening Vanity Gear and disfigure your city with horrific buildings. Available now for a limited time on Haunted Isle and on Vanity Island.</string>
 		<string _locid="67875">Wicked Weapons, Hair-raising Helms, and Spine-chilling Shields!</string>
 		<string _locid="67876">Bloodcurdling Buildings, Weird Warehouses!</string>
 		<string _locid="67877">Buy them all now. Or die.</string>
@@ -16784,7 +16790,7 @@
 		<string _locid="110054">War Hound</string>
 		<string _locid="110055">Farseer</string>
 		<string _locid="110056">Noble Rhapsode</string>
-		<string _locid="110057">Improves &lt;color=0.32 0.65 1.0&gt;Camel Rider&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs.&lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;</string>
+		<string _locid="110057">Improves &lt;color=0.32 0.65 1.0&gt;Camel Rider&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;</string>
 		<string _locid="110058">Improves &lt;color=0.32 0.65 1.0&gt;Chariot Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-25% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Conversion Resistance&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;</string>
 		<string _locid="110059">Improves &lt;color=0.32 0.65 1.0&gt;War Elephant&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Conversion Resistance&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110060">Improves &lt;color=0.32 0.65 1.0&gt;Throwing Axeman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Ignore Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Snare&lt;/color&gt;</string>
@@ -16906,16 +16912,20 @@
 		<string _locid="140225">Do you want to reforge this item? It will no longer be tradeable.</string>
 		<string _locid="140226">You have insufficient Empire Points to reforge this item.</string>
 		<string _locid="140227">You have insufficient Sparta Points to reforge this item.</string>
-		<string _locid="140228">Reforge any Legendary Item of your choice to give it new statistics. All new statistics shall be within the ranges shown below. \n\n \n\nThe cost for reforging goes up every time you do it, so spend wisely!</string>
+		<string _locid="140228">Reforge any Legendary Item of your choice to give it new statistics. All new statistics shall be within the ranges shown below. Once you reforge your item, it cannot be traded anymore.\n \n\nThe cost for reforging goes up every time you do it, so spend wisely!</string>
 		<string _locid="140229">Power Level</string>
 		<!-- ====================================================-->
-		<!-- New PvP UI + New Empire Points Icon -->
+		<!-- New PvP UI + New Empire Points Icon + Other UI replacements -->
 		<string _locid="140240">Empire Points</string>
 		<string _locid="140241">Select PvP Game Mode</string>
 		<string _locid="140242">Play PvP</string>
 		<string _locid="140243">Custom</string>
 		<string _locid="140244">Ranked</string>
-		<string _locid="140245">View information about Champion Mode, including Tech Trees, Unit Stats and active Ranked maps.</string>
+		<string _locid="140245">View information about Champion Mode, including Tech Trees, Unit Stats and active Ranked maps. (Opens a new tab in your browser.)</string>
+		<string _locid="140246">Visit our website for more information. (Opens a new tab in your browser.)</string>
+		<string _locid="140247">Community</string>
+		<string _locid="140248">Visit our website for more information.</string>
+		<string _locid="140249">Ranked PvP matches are not allowed in LAN mode or with Hamachi.</string>
 		<!-- ====================================================-->
 		<!-- Bahram's Lottery -->
 		<string _locid="140280">Bahram&apos;s Lottery</string>
@@ -16952,7 +16962,7 @@
 		<string _locid="140393">Gn_Cap_VanityStore09__BahramsMaterials</string>
 		<!-- ====================================================-->
 		<!-- Milestones Reset Button -->
-		<string _locid="140400">Reset your milestones.</string>
+		<string _locid="140400">Reset your milestones. (only for this civilization)</string>
 		<string _locid="140401">You do not have enough Empire Points to reset your milestones.</string>
 		<string _locid="140402">Are you sure you want to reset your milestones?</string>
 		<string _locid="140403">You have reached your reset limit for this week. Try later.</string>
@@ -17245,8 +17255,8 @@
 		<string _locid="171208">Black Tiger</string>
 		<string _locid="171209">NPC_Halloween_Unit_BlackTiger_</string>
 		<string _locid="171210">Black Cat's Older Cousin</string>
-		<string _locid="171211">Sells items for coin and Halloween Points</string>
-		<string _locid="171212">Sells items for coin and Halloween Points</string>
+		<string _locid="171211">Sells items for Halloween Points</string>
+		<string _locid="171212">Sells items for Halloween Points</string>
 		<string _locid="171213">Malevolent Merchandise</string>
 		<string _locid="171214">Gn_Cap_VanityStore08_Halloween_</string>
 		<string _locid="171215">Source of Meteoric Iron</string>
@@ -17466,6 +17476,10 @@
 		<string _locid="201008">Spawn Raven</string>
 		<string _locid="201009">Norse Seer Hotkeys</string>
 		<string _locid="201010">Find Gold Mine</string>
+		<string _locid="201011">Find Food Gatherers (in group)</string>
+		<string _locid="201012">Find Wood Gatherers (in group)</string>
+		<string _locid="201013">Find Gold Gatherers (in group)</string>
+		<string _locid="201014">Find Stone Gatherers (in group)</string>
 		<!-- ====================================================-->
 		<!-- New Server Tooltips (202001-205000) -->
 		<!-- ====================================================-->
@@ -17549,6 +17563,56 @@
 		<string _locid="202068">Haunted Isle</string>
 		<string _locid="202069">Are you sure you want to travel to Haunted Isle?</string>
 		<string _locid="202070">Visit Haunted Isle, where you can find event-exclusive quests and new vanity.</string>
+		<!-- Winter Event 2019 -->
+		<string _locid="202100">Defensive boundary</string>
+		<string _locid="202101">Used to create boundaries and strengthen defenses</string>
+		<string _locid="202102">Wall</string>
+		<string _locid="202103">Gn_WinterWallConnector__</string>
+		<string _locid="202104">Gn_WinterWallStraight1__</string>
+		<string _locid="202105">Gn_WinterWallStraight2__</string>
+		<string _locid="202106">Gn_WinterWallStraight5__</string>
+		<string _locid="202107">Wall segment that allows allied units to move through it</string>
+		<string _locid="202108">Gate</string>
+		<string _locid="202109">Gn_WinterWallGate__</string>
+		<string _locid="202110">Small Igloo</string>
+		<string _locid="202111">Gn_Cap_WinterIgloo01_Small</string>
+		<string _locid="202112">Medium Igloo</string>
+		<string _locid="202113">Gn_Cap_WinterIgloo01_Medium</string>
+		<string _locid="202114">Large Igloo</string>
+		<string _locid="202115">Gn_Cap_WinterIgloo01_Large</string>
+		<string _locid="202116">Ice Tower</string>
+		<string _locid="202117">Gn_Bldg_WinterGuardTower__</string>
+		<string _locid="202118">Snowman</string>
+		<string _locid="202119">Winter_Snowmen__</string>
+		<string _locid="202120">Sells items for Winter Points</string>
+		<string _locid="202121">Sells items for Winter Points</string>
+		<string _locid="202122">Gingerbread Goodies</string>
+		<string _locid="202123">Gn_Cap_VanityStore11_Winter_</string>
+		<string _locid="202124">The snuggle is real.\n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="202125">The Ice King</string>
+		<string _locid="202126">NPC_Winter_Unit_IceKing_</string>
+		<string _locid="202127">He&apos;s always trying to break the ice.</string>
+		<string _locid="202128">King in the North.</string>
+		<string _locid="202129">Abominable Snowman</string>
+		<string _locid="202130">NPC_Winter_Unit_AbominableSnowmanFighter_</string>
+		<string _locid="202131">Frosty Warrior</string>
+		<!-- Fortress of the Ice King Region -->
+		<string _locid="202132">Fortress of the Ice King</string>
+		<string _locid="202133">Deep in the wintry mountains stands the frigid Fortress of the Ice King. But the weather up here is frightful.\n \n Really, it&apos;s snow joke.\n \n Though he remains coldly ice-olated during the year, the Ice King throws open his gates for all for the Winter Solstice.\n \n \n So hike into the woods and join us this yuletide here for the Winter Event!</string>
+		<string _locid="202134">Rudolph</string>
+		<string _locid="202135">NPC_Winter_Rudolph__</string>
+		<string _locid="202136">Oh deer.</string>
+		<!-- Winter Vanity Stands -->
+		<string _locid="202137">Winter Vanity Showcase</string>
+		<string _locid="202138">Gn_VanityShowCase_Winter__</string>
+		<string _locid="202139">Ice Vanity Showcase</string>
+		<string _locid="202140">Gn_VanityShowCase_Ice__</string>
+		<!-- Ice Palintonon -->
+		<string _locid="202141">Ice Palintonon</string>
+		<string _locid="202142">NPC_Winter_Unit_IcePalintonon_</string>
+		<string _locid="202143">Throws snowballs to slow down enemies</string>
+		<string _locid="202144">Snowball</string>
+		<string _locid="202145">Greaves of the Ice King</string>
 		<!-- ====================================================-->
 		<!-- New Gaia (205001-207000) -->
 		<!-- ====================================================-->
@@ -17566,5 +17630,29 @@
 		<string _locid="205012">TreePersianSycamore2x2__</string>
 		<string _locid="205013">TreePersianUlmaceae__</string>
 		<string _locid="205014">TreePersianUlmaceae2x2__</string>
+		<string _locid="205015">A willow tree. Source of Wood</string>
+		<string _locid="205016">TreeTundraBirch__</string>
+		<string _locid="205017">TreeTundraBirch2x2__</string>
+		<string _locid="205018">TreeTundraWillow__</string>
+		<string _locid="205019">TreeTundraWillow2x2__</string>
+		<!-- Unit Blueprints Vanity Store -->
+		<string _locid="207001">Sells decoration blueprints</string>
+		<string _locid="207002">Sells decoration blueprints</string>
+		<string _locid="207003">Unit Blueprints</string>
+		<string _locid="207004">Gn_Cap_VanityStore10__Units</string>
+		<!-- ====================================================-->
+		<!-- New cStrings (300001-400000) -->
+		<!-- ====================================================-->
+		<string _locid="300001" symbol="cStringSelfHealEffectNoAction">Regen. Rate: %s%.1f Health Per Second</string>
+        <string _locid="300002" symbol="cStringHasteEffectNoAction">Attack Speed: %s%.1f%%</string> 
+        <string _locid="300003" symbol="cStringAbstractNameFarm">Farm</string>
+        <string _locid="300004" symbol="cStringAbstractNameWall">Wall</string>
+        <string _locid="300005" symbol="cStringAbstractNameTownCenter">Town Center</string>
+        <string _locid="300006" symbol="cStringAbstractNameDock">Dock</string>
+        <string _locid="300007" symbol="cStringAbstractNameHouse">House</string>
+        <string _locid="300008" symbol="cStringAbstractNameMarket">Market</string>
+        <string _locid="300009" symbol="cStringAbstractNameStorehouse">Storehouse</string>
+        <string _locid="300010" symbol="cStringAbstractNameTower">Guard Tower</string>
+        <string _locid="300011" symbol="cStringAbstractNameFortress">Fortress</string>
 	</language>
 </stringtable>
