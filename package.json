@@ -1,6 +1,6 @@
 {
   "name": "champion-mode-tech-tree",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "description": "AoEO's Champion Mode techs and unit stats, similar to how the in-game tech tree works, but for Champion Mode PvP.",
   "scripts": {
@@ -27,7 +27,7 @@
   "devDependencies": {
     "@vue/cli-plugin-babel": "^3.12.1",
     "@vue/cli-plugin-eslint": "^3.12.1",
-    "@vue/cli-service": "^3.12.1",
+    "@vue/cli-service": "^4.1.1",
     "babel-eslint": "^10.0.3",
     "eslint": "^5.16.0",
     "eslint-plugin-vue": "^5.2.3",

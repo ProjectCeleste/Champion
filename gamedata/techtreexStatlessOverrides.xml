@@ -92,6 +92,7 @@
 	<Tech name="Pe_Ct_BldgWarAcademy1">PVP_Pe_Ct_BldgWarAcademy1</Tech>
 	<Tech name="Pe_Ct_BldgTownCenter1">PVP_Pe_Ct_BldgTownCenter1</Tech>
 	<Tech name="PersiaTechSparabara_Upgrade1">PVP_PersiaTechSparabara_Upgrade1</Tech>
+	<Tech name="Pe_Ct_BldgGuardTower1">PVP_Pe_Ct_BldgGuardTower1</Tech>
 	<!-- UNIT - CE -->
 	<Tech name="CeltTechDruidHeal">PVP_CeltTechDruidHeal</Tech>
 	<Tech name="CeltTechHorseman_Upgrade1">PVP_CeltTechHorseman_Upgrade1</Tech>
@@ -106,6 +107,7 @@
 	<Tech name="Ce_Ct_BldgDock1">PVP_Ce_Ct_BldgDock1</Tech>
 	<Tech name="Ce_Ct_BldgTownCenter1">PVP_Ce_Ct_BldgTownCenter1</Tech>
 	<Tech name="Ce_Ct_BldgSacredGrove1">PVP_Ce_Ct_BldgSacredGrove1</Tech>
+	<Tech name="CeltTechCarpentom_Upgrade1">PVP_CeltTechCarpentom_Upgrade1</Tech>
 	<!-- UNIT - BA -->
 	<Tech name="BabylonTechSapper_Upgrade1">PVP_BabylonTechSapper_Upgrade1</Tech>
 	<Tech name="BabylonTechLancer_Upgrade1">PVP_BabylonTechLancer_Upgrade1</Tech>
