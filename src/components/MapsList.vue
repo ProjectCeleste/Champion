@@ -2,11 +2,11 @@
     <transition name="fade" @after-leave="selectedMap = null">
         <div class="maps-list-container" @click.stop="">
             <h4 class="text-heading">Maps</h4>
-            <ul class="maps-list">
-                <li v-for="map in this.maps" :key="map" @click="selectedMap = selectedMap == map ? null : map">
+            <div class="maps-list">
+                <div v-for="map in this.maps" :key="map" @click="selectedMap = selectedMap == map ? null : map" class="maps-list-item">
                     <img :src="require(`../assets/img/maps/MapPics${map}.png`)" class="maps-list-img">
-                </li>
-            </ul>
+                </div>
+            </div>
             <keep-alive>
                 <mapdetails v-if="selectedMap" :map="mapsData[selectedMap]" :identifier="selectedMap"/>
             </keep-alive>
@@ -40,28 +40,31 @@
     z-index: 0;
 
     .maps-list {
-        margin-top: 21px;
-        margin-bottom: 23px;
-        list-style: none;
+        display: flex;
+        flex-direction: column;
+        line-height: 0;
+        margin-top: 28px;
+        margin-bottom: 27px;
         text-align: left;
-        padding-left: 26px;
+        padding-left: 29px;
         padding-right: 32px;
 
-        li:hover {
-            cursor: pointer;
-        }
+        height: 855px - 46px - 18px - 28px - 27px;
+        justify-content: space-between;
 
-        li:not(:first-child) {
-            margin-top: -4px;
-        }
+        .maps-list-item {
+            width: 290px;
+            height: 63px;
 
-        li:nth-child(8) {
-            margin-top: -3px;
-        }
 
-        .maps-list-img {
-            width: 298px;
-            height: 72px;
+            &:hover {
+                cursor: pointer;
+            }
+
+            .maps-list-img {
+                width: 290px;
+                height: 63px;
+            }
         }
     }
 

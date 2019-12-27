@@ -5,9 +5,9 @@
 	<map displayNameID="62843">Core\Skirmish\EqualFooting</map>
 	<map displayNameID="62845">Core\Skirmish\TreasureIsland</map>
 	<map displayNameID="62846">Core\Skirmish\MountainCrossing</map>
-	<map displayNameID="66652">Core\Skirmish\GreatLake</map>
 	<map displayNameID="130001">Core\Skirmish\Marshlands</map> <!--CELESTE-->
 	<map displayNameID="130006">Core\Skirmish\NewInland</map> <!--CELESTE - PVP ONLY-->
-	<map displayNameID="130009">Core\Skirmish\WateringHole</map> <!--CELESTE - PVP ONLY-->
 	<map displayNameID="130003">Core\Skirmish\Wildwoods</map> <!--CELESTE-->
+	<map displayNameID="130010">Core\Skirmish\GhostLake</map> <!--CELESTE-->
+	<map displayNameID="130011">Core\Skirmish\Tundra</map> <!--CELESTE-->
 </randomMaps>
