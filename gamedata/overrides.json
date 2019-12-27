@@ -78,7 +78,9 @@
                 {"tech": "PVP_PersiaTechSparabaraArmor1", "pos": {"r":7, "c":29}},
                 {"tech": "PersiaTechVillagerUnlock1", "pos": {"r":"8-5", "c":25}}
             ],
-            []
+            [
+                {"tech": "PVP_PersiaTechTower3", "icon": "UserInterface/Icons/techs/civshared/c00_buildingtechstrongholdtower_Normal_ua.png", "pos": {"r":4,"c":45}}
+            ]
         ]
     },
     "celt": {

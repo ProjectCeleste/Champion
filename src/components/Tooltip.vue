@@ -37,7 +37,7 @@
         <div v-if="cost.t" class="stats-list research-time">
             <div class="stat-row">
                 <span class="stat-title">Research Time:</span>
-                <span class="stat-value">{{ cost.t }}</span>
+                <span class="stat-value">{{ cost.t }}s</span>
                 <img :src="require('../assets/img/Art/UserInterface/Icons/UnitStats/US_BuildTime_ua.png')" class="stat-icon">
             </div>
         </div>
