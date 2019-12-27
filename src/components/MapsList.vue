@@ -52,19 +52,11 @@
         }
 
         li:not(:first-child) {
-            margin-top: -2px;
-        }
-
-        li:nth-child(2), li:nth-child(6) {
-            margin-top: -3px;
-        }
-
-        li:nth-child(5) {
-            margin-top: 0px;
+            margin-top: -4px;
         }
 
         li:nth-child(8) {
-            margin-top: 1px;;
+            margin-top: -3px;
         }
 
         .maps-list-img {
