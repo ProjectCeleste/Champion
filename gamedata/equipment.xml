@@ -8962,7 +8962,7 @@
 		<displaynameid>700393</displaynameid>
 		<uipanel>1</uipanel>
 		<uirow>4</uirow>
-		<uicol>38</uicol>
+		<uicol>42</uicol>
 		<agerequirement>3</agerequirement>
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>7</grantinglevel>
@@ -8981,7 +8981,7 @@
 		<displaynameid>700396</displaynameid>
 		<uipanel>1</uipanel>
 		<uirow>4</uirow>
-		<uicol>38</uicol>
+		<uicol>42</uicol>
 		<agerequirement>4</agerequirement>
 		<grantedatlevel>false</grantedatlevel>
 		<grantinglevel>0</grantinglevel>
@@ -9001,7 +9001,7 @@
 		<displaynameid>700680</displaynameid>
 		<uipanel>1</uipanel>
 		<uirow>4</uirow>
-		<uicol>42</uicol>
+		<uicol>38</uicol>
 		<agerequirement>3</agerequirement>
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>7</grantinglevel>
@@ -9020,7 +9020,7 @@
 		<displaynameid>700682</displaynameid>
 		<uipanel>1</uipanel>
 		<uirow>4</uirow>
-		<uicol>42</uicol>
+		<uicol>38</uicol>
 		<agerequirement>4</agerequirement>
 		<offertype>eOfferCivBabylonian</offertype>
 		<grantedatlevel>false</grantedatlevel>
