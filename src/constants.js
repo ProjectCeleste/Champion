@@ -109,7 +109,7 @@ module.exports = {
 		'DamageBonusHuntable': {text: 'Bonus vs. Huntable', icon: 'US_BonusDamagevsHuntable_ua.png'},
 		'DamageBonusUnitTypeVillager1': {text: 'Bonus vs. Villager', icon: 'US_BonusDamagevsVillager_ua.png'},
 		'DamageBonusAbstractPriest': {text: 'Bonus vs. Priests', icon: 'US_BonusDamagevsPriests_ua.png'},
-		'RateStandardConvertable': {text: 'Convertion Rate', icon: 'US_ConvertRate_ua.png'},
+		'RateStandardConvertable': {text: 'Conversion Rate', icon: 'US_ConvertRate_ua.png'},
 		'MaxRangeConvertStandardConvertable': {text: 'Conversion Range', icon: 'US_WeaponRange_ua.png'},
 		'MaxRangeConvert': {text: 'Conversion Range', icon: 'US_WeaponRange_ua.png'},
 		'MaxRangeChaos': {text: 'Chaos Range', icon: 'US_WeaponRange_ua.png'},
