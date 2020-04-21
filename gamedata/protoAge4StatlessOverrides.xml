@@ -39,7 +39,7 @@
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Cav_Podromos">
-		<MaxHitpoints>400.0000</MaxHitpoints>
+		<MaxHitpoints>420.0000</MaxHitpoints>
 		<!-- EDIT ADD -->
 		<Armor type="Ranged" value="0.2000"/>
 		<!--EDIT ADD-->
@@ -194,8 +194,10 @@
 	<ProtoUnitOverride name="Pe_Cav_Asabara">
 		<MaxVelocity>10.0000</MaxVelocity>
 		<MaxRunVelocity>15.00000</MaxRunVelocity>
-		<TrainPoints>17.5000</TrainPoints>
+		<TrainPoints>17.0000</TrainPoints>
 		<!-- edit add -->
+		<MaxHitpoints>470.0000</MaxHitpoints>
+		<!-- EDIT ADDED -->
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Arc_MountedArcher">
 		<Cost resourcetype="Wood">70.0000</Cost>
@@ -249,6 +251,11 @@
 	<!-- ===============================-->
 	<ProtoUnitOverride name="Ce_Inf_WoadRaider">
 		<MaxHitpoints>270.0000</MaxHitpoints>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>15.000000</Damage>
+		</ProtoAction>
+		<!-- EDIT ADDED -->
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Arc_Carpentom">
 		<ProtoAction>
@@ -516,7 +523,7 @@
 	<!-- ===============================-->
 	<!-- Non-shared Romans - RO -->
 	<!-- ===============================-->
-	
+
 	<!-- ===============================-->
 	<!-- Shared UNITS -->
 	<!-- ===============================-->
@@ -879,6 +886,7 @@
 			<Rate type="ConvertableSiege">15.000000</Rate>
 			<!--edit org 16-->
 		</ProtoAction>
+		<Tactics>pvp_bard.tactics</Tactics>
 	</ProtoUnitOverride>
 	<!-- ================-->
 	<!-- Rams -->
@@ -965,42 +973,56 @@
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<DamageBonus type="UnitTypeBldgStorehouse">0.500000</DamageBonus>
+			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
+			<!-- EDIT ADDED -->
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Cav_Scout">
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<DamageBonus type="UnitTypeBldgStorehouse">0.500000</DamageBonus>
+			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
+			<!-- EDIT ADDED -->
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Cav_Scout">
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<DamageBonus type="UnitTypeBldgStorehouse">0.500000</DamageBonus>
+			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
+			<!-- EDIT ADDED -->
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Cav_Scout">
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<DamageBonus type="UnitTypeBldgStorehouse">0.500000</DamageBonus>
+			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
+			<!-- EDIT ADDED -->
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Cav_Scout">
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<DamageBonus type="UnitTypeBldgStorehouse">0.500000</DamageBonus>
+			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
+			<!-- EDIT ADDED -->
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Inf_Scout1">
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<DamageBonus type="UnitTypeBldgStorehouse">0.500000</DamageBonus>
+			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
+			<!-- EDIT ADDED -->
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Inf_Scout2">
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<DamageBonus type="UnitTypeBldgStorehouse">0.500000</DamageBonus>
+			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
+			<!-- EDIT ADDED -->
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<!-- ================-->

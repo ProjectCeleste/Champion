@@ -2866,10 +2866,10 @@
 				<Target type="ProtoUnit">Gr_Bldg_Academy</Target>
 			</Effect> -->			
 			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="ResearchPoints" relativity="Percent">
-				<Target type="TechAll"></Target>
+				<Target type="TechAll"/>
 			</Effect>
 			<Effect type="Data" amount="0.9200" scaling="0.0000" subtype="CostAll" relativity="Percent">
-				<Target type="TechAll"></Target>
+				<Target type="TechAll"/>
 			</Effect>
 			<!-- EDIT ADDED -->
 		</Effects>
@@ -6589,10 +6589,10 @@
 				<Target type="ProtoUnit">Building</Target>
 			</Effect> -->
 			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="ResearchPoints" relativity="Percent">
-				<Target type="TechAll"></Target>
+				<Target type="TechAll"/>
 			</Effect>
 			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
-				<Target type="TechAll"></Target>
+				<Target type="TechAll"/>
 			</Effect>
 			<!-- EDIT ADDED -->
 		</Effects>
@@ -6616,10 +6616,10 @@
 				<Target type="ProtoUnit">Gr_Bldg_Academy</Target>
 			</Effect> -->
 			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="ResearchPoints" relativity="Percent">
-				<Target type="TechAll"></Target>
+				<Target type="TechAll"/>
 			</Effect>
 			<Effect type="Data" amount="0.8400" scaling="0.0000" subtype="CostAll" relativity="Percent">
-				<Target type="TechAll"></Target>
+				<Target type="TechAll"/>
 			</Effect>
 			<!-- EDIT ADDED -->
 		</Effects>
@@ -6643,10 +6643,10 @@
 				<Target type="ProtoUnit">Gr_Bldg_Academy</Target>
 			</Effect> -->
 			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="ResearchPoints" relativity="Percent">
-				<Target type="TechAll"></Target>
+				<Target type="TechAll"/>
 			</Effect>
 			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="CostAll" relativity="Percent">
-				<Target type="TechAll"></Target>
+				<Target type="TechAll"/>
 			</Effect>
 			<!-- EDIT ADDED -->
 		</Effects>
@@ -9092,7 +9092,7 @@
 				<Target type="ProtoUnit">Eg_Bldg_Temple3</Target>
 			</Effect> -->
 			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
-				<Target type="TechAll"></Target>
+				<Target type="TechAll"/>
 			</Effect>
 			<!-- EDIT ADDED -->
 		</Effects>
@@ -9140,7 +9140,7 @@
 				<Target type="ProtoUnit">Eg_Bldg_Temple3</Target>
 			</Effect> -->
 			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
-				<Target type="TechAll"></Target>
+				<Target type="TechAll"/>
 			</Effect>
 			<!-- EDIT ADDED -->
 		</Effects>
@@ -9188,7 +9188,7 @@
 				<Target type="ProtoUnit">Eg_Bldg_Temple3</Target>
 			</Effect> -->
 			<Effect type="Data" amount="0.6000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
-				<Target type="TechAll"></Target>
+				<Target type="TechAll"/>
 			</Effect>
 			<!-- EDIT ADDED -->
 		</Effects>
@@ -9236,7 +9236,7 @@
 				<Target type="ProtoUnit">Eg_Bldg_Temple3</Target>
 			</Effect> -->
 			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
-				<Target type="TechAll"></Target>
+				<Target type="TechAll"/>
 			</Effect>
 			<!-- EDIT ADDED -->
 		</Effects>
@@ -11187,9 +11187,17 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>5</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<!-- <Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgBarracks</Target>
+			</Effect> -->
+			<Effect type="Data" amount="0.9400" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
+				<Target type="ProtoUnit">Building</Target>
 			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="1.0400" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Building</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Epchaid_C" type="Normal">
@@ -11228,7 +11236,8 @@
 			</Effect>
 			<Effect type="Data" amount="0.9400" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
-			</Effect> <!-- EDIT ADDED -->
+			</Effect>
+			<!-- EDIT ADDED -->
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Cartimandua_C" type="Normal">
@@ -12264,9 +12273,17 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>5</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<!-- <Effect type="Data" amount="0.7500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgBarracks</Target>
+			</Effect> -->
+			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
+				<Target type="ProtoUnit">Building</Target>
 			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Building</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Combutis_R" type="Normal">
@@ -12275,9 +12292,17 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>5</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<!-- <Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgBarracks</Target>
+			</Effect> -->
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
+				<Target type="ProtoUnit">Building</Target>
 			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="1.0800" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Building</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Combutis_U" type="Normal">
@@ -12286,9 +12311,17 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>5</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<!-- <Effect type="Data" amount="0.8500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgBarracks</Target>
+			</Effect> -->
+			<Effect type="Data" amount="0.9200" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
+				<Target type="ProtoUnit">Building</Target>
 			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="1.0600" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Building</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Epchaid_E" type="Normal">
@@ -12377,7 +12410,8 @@
 			</Effect>
 			<Effect type="Data" amount="0.9100" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
-			</Effect> <!-- EDIT ADDED -->
+			</Effect>
+			<!-- EDIT ADDED -->
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Bolgios_R" type="Normal">
@@ -12391,7 +12425,8 @@
 			</Effect>
 			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
-			</Effect> <!-- EDIT ADDED -->
+			</Effect>
+			<!-- EDIT ADDED -->
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Bolgios_E" type="Normal">
@@ -12405,7 +12440,8 @@
 			</Effect>
 			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
-			</Effect> <!-- EDIT ADDED -->
+			</Effect>
+			<!-- EDIT ADDED -->
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Cartimandua_U" type="Normal">
@@ -14704,7 +14740,8 @@
 		<Effects>
 			<Effect type="Data" amount="0.5500" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgHouse</Target>
-			</Effect> <!-- EDIT ORG 0.9400 -->
+			</Effect>
+			<!-- EDIT ORG 0.9400 -->
 			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgHouse</Target>
 			</Effect>
@@ -14719,7 +14756,8 @@
 		<Effects>
 			<Effect type="Data" amount="0.2500" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgHouse</Target>
-			</Effect> <!-- EDIT ORG 0.8500 -->
+			</Effect>
+			<!-- EDIT ORG 0.8500 -->
 			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgHouse</Target>
 			</Effect>
@@ -14734,7 +14772,8 @@
 		<Effects>
 			<Effect type="Data" amount="0.3500" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgHouse</Target>
-			</Effect> <!-- EDIT ORG 0.8800 -->
+			</Effect>
+			<!-- EDIT ORG 0.8800 -->
 			<Effect type="Data" amount="0.6000" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgHouse</Target>
 			</Effect>
@@ -14749,7 +14788,8 @@
 		<Effects>
 			<Effect type="Data" amount="0.4500" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgHouse</Target>
-			</Effect> <!-- EDIT ORG 0.9100 -->
+			</Effect>
+			<!-- EDIT ORG 0.9100 -->
 			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgHouse</Target>
 			</Effect>
@@ -26716,8 +26756,8 @@
 			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_TownCenter</Target>
 			</Effect>
-			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
-				<!--EDIT REDUCED +4 to +2-->
+			<Effect type="Data" amount="3.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<!--EDIT REDUCED +4 to +3-->
 				<Target type="ProtoUnit">Ba_Bldg_Garden</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_BabylonRMAge4</Effect>
@@ -26847,8 +26887,8 @@
 				<Target type="ProtoUnit">Ba_Bldg_TownCenter</Target>
 			</Effect>
 			<Effect type="TechStatus" status="active">PVP_BabylonRMAge4</Effect>
-			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
-				<!--EDIT REDUCED +4 to +2-->
+			<Effect type="Data" amount="3.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<!--EDIT REDUCED +4 to +3-->
 				<Target type="ProtoUnit">Ba_Bldg_Garden</Target>
 			</Effect>
 		</Effects>
@@ -33028,24 +33068,30 @@
 	</Tech>
 	<Tech name="PVP_EgpytTechPtolemysMight1" type="Normal">
 		<DBID>5796</DBID>
-		<DisplayNameID>110087</DisplayNameID>
-		<Cost resourcetype="Wood">250.0000</Cost>
-		<Cost resourcetype="Gold">250.0000</Cost>
-		<ResearchPoints>60.0000</ResearchPoints>
+		<DisplayNameID>110107</DisplayNameID>
+		<Cost resourcetype="Wood">200.0000</Cost>
+		<Cost resourcetype="Gold">200.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\PVP_EgyptTechPtolemysMight1_ua</Icon>
-		<RolloverTextID>110086</RolloverTextID>
+		<RolloverTextID>110106</RolloverTextID>
 		<ContentPack>2</ContentPack>
 		<Flag>IsAward</Flag>
 		<Prereqs>
 			<SpecificAge>Age3</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
+			<!-- <Effect type="Data" amount="0.7000" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Bldg_Fortress</Target>
 			</Effect>
 			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Bldg_Fortress</Target>
+			</Effect> -->
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Cav_WarElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Arc_ElephantArcher</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -33687,7 +33733,7 @@
 			<Effect type="Data" amount="0.0000" scaling="0.0000" subtype="Cost" resource="Food" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Cav_WarElephant</Target>
 			</Effect>
-			<Effect type="Data" amount="300.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Absolute">
+			<Effect type="Data" amount="5.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Cav_WarElephant</Target>
 			</Effect>
 			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
@@ -34758,28 +34804,28 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_NorseTechSpearman_Upgrade1" type="Normal">
-        <DBID>6651</DBID>
-        <DisplayNameID>67558</DisplayNameID>
-        <Cost resourcetype="Gold">250.0000</Cost>
-        <ResearchPoints>20.0000</ResearchPoints>
-        <Status>UNOBTAINABLE</Status>
-        <Icon>UserInterface\Icons\Techs\C07TechSpearmanChampion_ua</Icon>
-        <RolloverTextID>110097</RolloverTextID>
-        <ContentPack>24</ContentPack>
-        <Flag>IsAward</Flag>
-        <Prereqs>
-            <SpecificAge>Age1</SpecificAge>
-        </Prereqs>
-        <Effects>
-            <Effect type="SetName" proto="No_Inf_Spearman" culture="none" newName="67559"/>
-            <Effect type="Data" amount="1.1510" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
-                <Target type="ProtoUnit">No_Inf_Spearman</Target>
-            </Effect>
-            <Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
-                <Target type="ProtoUnit">No_Inf_Spearman</Target>
-            </Effect>
-        </Effects>
-    </Tech>
+		<DBID>6651</DBID>
+		<DisplayNameID>67558</DisplayNameID>
+		<Cost resourcetype="Gold">250.0000</Cost>
+		<ResearchPoints>20.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\C07TechSpearmanChampion_ua</Icon>
+		<RolloverTextID>110097</RolloverTextID>
+		<ContentPack>24</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="No_Inf_Spearman" culture="none" newName="67559"/>
+			<Effect type="Data" amount="1.1510" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Spearman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
 	<Tech name="PVP_CeltTechSacredDeer_Upgrade1" type="Normal">
 		<DBID>6652</DBID>
 		<DisplayNameID>110099</DisplayNameID>
@@ -34973,9 +35019,10 @@
 			<Effect type="Data" action="RangedAttack" amount="1.5000" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">Gr_Sie_Ballista</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="0.5000" scaling="0.0000" subtype="Damage" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="0.7500" scaling="0.0000" subtype="Damage" relativity="Percent">
 				<Target type="ProtoUnit">Gr_Sie_Ballista</Target>
 			</Effect>
+			<!-- EDIT ORG 0.50 -->
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Sobek_L" type="Normal">
@@ -35108,7 +35155,7 @@
 			<Effect type="TechStatus" status="unobtainable">PersiaTechAdvisorEsfandiyar_Upgrade3</Effect>
 		</Effects>
 	</Tech>
-		<Tech name="PersiaTechAdvisorEsfandiyar_Upgrade2" type="Normal">
+	<Tech name="PersiaTechAdvisorEsfandiyar_Upgrade2" type="Normal">
 		<DBID>6667</DBID>
 		<DisplayNameID>150114</DisplayNameID>
 		<Cost resourcetype="Gold">3000.0000</Cost>
@@ -35129,7 +35176,7 @@
 			<Effect type="TechStatus" status="unobtainable">PersiaTechAdvisorEsfandiyar_Upgrade3</Effect>
 		</Effects>
 	</Tech>
-		<Tech name="PersiaTechAdvisorEsfandiyar_Upgrade3" type="Normal">
+	<Tech name="PersiaTechAdvisorEsfandiyar_Upgrade3" type="Normal">
 		<DBID>6668</DBID>
 		<DisplayNameID>150116</DisplayNameID>
 		<Cost resourcetype="Gold">3000.0000</Cost>
