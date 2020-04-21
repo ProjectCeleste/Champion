@@ -601,6 +601,7 @@
 		<string _locid="20397">Clear AI</string>
 		<string _locid="20473" symbol="cStringCantOpenLogFile">A log file cannot be created. Make sure that you have read-write permission to the folder where Age of Empires Online resides and that you have enough disk space available.\n Error: </string>
 		<string _locid="20478">Editor Paused</string>
+		<string _locid="20479">Forbidden Units</string>
 		<string _locid="20481">Create an army with selected units.</string>
 		<string _locid="20482">Create Army</string>
 		<string _locid="20483">Delete the selected army.</string>
@@ -1071,6 +1072,9 @@
 		<string _locid="32593" symbol="cStringWhisperErrorResult" comment="1 - player, 2 - reason">An error occurred sending a whisper to &apos;%1s&apos; for this reason: &apos;%2s&apos;</string>
 		<string _locid="32604" symbol="cStringExpert">Expert</string>
 		<string _locid="32605" symbol="cStringSandbox">Sandbox</string>
+		<string _locid="32607">Allowed Units</string>
+		<string _locid="32608">Allowed Techs</string>
+		<string _locid="32609">Forbidden Techs</string>
 		<string _locid="32610">Display Units</string>
 		<string _locid="32611">Display Techs</string>
 		<string _locid="32706" symbol="cStringPGATotalAwardXP">Award Experience (from above)</string>
@@ -3080,7 +3084,7 @@
 		<string _locid="52761">Trireme Master</string>
 		<string _locid="52762">Increases Trireme health and damage by 25%</string>
 		<string _locid="52763">Trireme Champion</string>
-		<string _locid="52764" symbol="cStringHasteEffect">%1s %s Haste by %3.0f</string>
+		<string _locid="52764" symbol="cStringHasteEffect">%2s Haste by %3.0f</string>
 		<string _locid="52766" symbol="cStringSetHaste">Sets %2s Haste to %3.0f</string>
 		<string _locid="52768">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; Food gathering from &lt;color=0.32 0.65 1.0&gt;Farms&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Gathering Rate&lt;/color&gt;</string>
 		<string _locid="52769">Crop Rotation</string>
@@ -8414,10 +8418,14 @@
 		<string _locid="58814">Storehouses cost 30% less</string>
 		<string _locid="58815">Storehouses cost 40% less</string>
 		<string _locid="58816">Storehouses cost 50% less</string> -->
-		<string _locid="58817">Barracks cost 10% less</string>
+		<string _locid="58817">Buildings cost 6% less Wood and have 4% more health</string>
+		<string _locid="58818">Buildings cost 8% less Wood and have 6% more health</string>
+		<string _locid="58819">Buildings cost 10% less Wood and have 8% more health</string>
+		<string _locid="58820">Buildings cost 12% less Wood and have 10% more health</string>
+		<!-- <string _locid="58817">Barracks cost 10% less</string>
 		<string _locid="58818">Barracks cost 15% less</string>
 		<string _locid="58819">Barracks cost 20% less</string>
-		<string _locid="58820">Barracks cost 25% less</string>
+		<string _locid="58820">Barracks cost 25% less</string> -->
 		<string _locid="58821">All units cost 4% less Gold</string>
 		<string _locid="58822">All units cost 6% less Gold</string>
 		<string _locid="58823">All units cost 8% less Gold</string>
@@ -9768,13 +9776,16 @@
 		<string _locid="60417">Finally, you can type /invite [gamertag], where [gamertag] is another online player&apos;s LIVE handle.</string>
 		<string _locid="60418">Special Unit: Somatophylax</string>
 		<string _locid="60419">You have a special unit at your command on this quest, the Somatophylax.</string>
-		<string _locid="60420">To train this unit yourself, acquire Commander Matius for your Advisor Hall. Advisors require a premium civilization.</string>
+		<string _locid="60420">To train this unit yourself, acquire Commander Matius for your Advisor Hall.</string>
+		<!-- <string _locid="60420">To train this unit yourself, acquire Commander Matius for your Advisor Hall. Advisors require a premium civilization.</string> -->
 		<string _locid="60422">Special Unit: Phalanx</string>
 		<string _locid="60423">You have a special unit at your command on this quest, the Phalanx.</string>
-		<string _locid="60424">To train this unit yourself, acquire Commander Herculos for your Advisor Hall. Advisors require a premium civilization.</string>
+		<string _locid="60424">To train this unit yourself, acquire Commander Herculos for your Advisor Hall.</string>
+		<!-- <string _locid="60424">To train this unit yourself, acquire Commander Herculos for your Advisor Hall. Advisors require a premium civilization.</string> -->
 		<string _locid="60425">Special Unit: Hetairoi</string>
 		<string _locid="60426">You have a special unit at your command on this quest, the Hetairoi.</string>
-		<string _locid="60427">To train this unit yourself, acquire Commander Jason for your Advisor Hall. Advisors require a premium civilization.</string>
+		<string _locid="60427">To train this unit yourself, acquire Commander Jason for your Advisor Hall.</string>
+		<!-- <string _locid="60427">To train this unit yourself, acquire Commander Jason for your Advisor Hall. Advisors require a premium civilization.</string> -->
 		<string _locid="60428">1v1</string>
 		<string _locid="60432">Welcome to Sparta, where we separate the weak from the strong. March upon your enemy and deliver victory. Prepare for glory!</string>
 		<string _locid="60433">Sparta PvP</string>
@@ -9854,16 +9865,16 @@
 		<string _locid="60521" symbol="cStringStatusOffline">Offline</string>
 		<string _locid="60522" symbol="cStringStatusComingSoon">Coming Soon</string>
 		<string _locid="60523" symbol="cStringStatusNew">New</string>
-		<string _locid="60525">16-slot warehouse</string>
-		<string _locid="60526">16-slot Capital City warehouse</string>
+		<string _locid="60525">16-slot warehouse \n(&lt;color=1.0 1.0 0.0&gt;Starting warehouse - cannot be repacked&lt;/color&gt;)</string>
+		<string _locid="60526">16-slot Capital City warehouse \n(&lt;color=1.0 1.0 0.0&gt;Starting warehouse - cannot be repacked&lt;/color&gt;)</string>
 		<string _locid="60527">Vercingestorage</string>
 		<string _locid="60528">Ce_Cap_Warehouse03Starting__</string>
-		<string _locid="60529">16-slot warehouse</string>
-		<string _locid="60530">16-slot Capital City warehouse</string>
+		<string _locid="60529">16-slot warehouse \n(&lt;color=1.0 1.0 0.0&gt;Starting warehouse - cannot be repacked&lt;/color&gt;)</string>
+		<string _locid="60530">16-slot Capital City warehouse \n(&lt;color=1.0 1.0 0.0&gt;Starting warehouse - cannot be repacked&lt;/color&gt;)</string>
 		<string _locid="60531">Mostoragorium</string>
 		<string _locid="60532">Gr_Cap_Warehouse03Starting__</string>
-		<string _locid="60533">16-slot warehouse</string>
-		<string _locid="60534">16-slot Capital City warehouse</string>
+		<string _locid="60533">16-slot warehouse \n(&lt;color=1.0 1.0 0.0&gt;Starting warehouse - cannot be repacked&lt;/color&gt;)</string>
+		<string _locid="60534">16-slot Capital City warehouse \n(&lt;color=1.0 1.0 0.0&gt;Starting warehouse - cannot be repacked&lt;/color&gt;)</string>
 		<string _locid="60535">Ma&apos; Terial&apos;s Tomb</string>
 		<string _locid="60536">Eg_Cap_Warehouse03Starting__</string>
 		<string _locid="60537">Arrows</string>
@@ -9893,19 +9904,23 @@
 		<string _locid="60563">Special Unit: Desert Archers</string>
 		<string _locid="60564">Nynetjer trains his Desert Archers in the art and skill of taking out other ranged guys. They target vital organs. It&apos;s messy, messy stuff.</string>
 		<string _locid="60565">You have a special unit at your command on this quest, the Desert Archer.</string>
-		<string _locid="60566">To train this unit yourself, acquire Nynetjer, Lord of the Hunt, for your Advisor Hall. Advisors require a premium civilization.</string>
+		<string _locid="60566">To train this unit yourself, acquire Nynetjer, Lord of the Hunt, for your Advisor Hall.</string>
+		<!-- <string _locid="60566">To train this unit yourself, acquire Nynetjer, Lord of the Hunt, for your Advisor Hall. Advisors require a premium civilization.</string> -->
 		<string _locid="60567">Special Unit: Desert Cavalry</string>
 		<string _locid="60568">I once ran into the Roamer Djer at his house in Alexandria. It was weird; why would he need a permanent residence? It was a nice place, though, let me tell you.</string>
 		<string _locid="60569">You have a special unit at your command on this quest, the Desert Cavalry.</string>
-		<string _locid="60570">To train this unit yourself, acquire the Roamer Djer for your Advisor Hall. Advisors require a premium civilization.</string>
+		<string _locid="60570">To train this unit yourself, acquire the Roamer Djer for your Advisor Hall.</string>
+		<!-- <string _locid="60570">To train this unit yourself, acquire the Roamer Djer for your Advisor Hall. Advisors require a premium civilization.</string> -->
 		<string _locid="60571">Special Unit: Desert Swordsman</string>
 		<string _locid="60572">Nekbet shrugs off stones, arrows, and even javelins. Weird, right? If there are archers that need to be defeated, you want to call for her boys.</string>
 		<string _locid="60573">You have a special unit at your command on this quest, the Desert Swordsman.</string>
-		<string _locid="60574">To train this unit yourself, acquire Nekbet, Protector of the Lost, for your Advisor Hall. Advisors require a premium civilization.</string>
+		<string _locid="60574">To train this unit yourself, acquire Nekbet, Protector of the Lost, for your Advisor Hall.</string>
+		<!-- <string _locid="60574">To train this unit yourself, acquire Nekbet, Protector of the Lost, for your Advisor Hall. Advisors require a premium civilization.</string> -->
 		<string _locid="60575">Special Unit: Khopesh Swordsman</string>
 		<string _locid="60576">What an ego that Khaba has, calling himself elite! But truth be told, he can back up his bravado with these guys.</string>
 		<string _locid="60577">You have a special unit at your command on this quest, the Khopesh Swordsman.</string>
-		<string _locid="60578">To train this unit yourself, acquire Blademaster Khaba for your Advisor Hall. Advisors require a premium civilization.</string>
+		<string _locid="60578">To train this unit yourself, acquire Blademaster Khaba for your Advisor Hall.</string>
+		<!-- <string _locid="60578">To train this unit yourself, acquire Blademaster Khaba for your Advisor Hall. Advisors require a premium civilization.</string> -->
 		<string _locid="60579" symbol="cStringInsufficientHDSpaceToLaunchQuest">You have insufficient hard drive space to launch a quest. Please free at least 100 MB of hard drive space.</string>
 		<string _locid="60580">Can only be sold to a store.</string>
 		<string _locid="60581">Villagers gather 8% more Wood from Trees.</string>
@@ -10990,8 +11005,8 @@
 		<string _locid="61926">16-slot Capital City warehouse</string>
 		<string _locid="61927">Vercingestorage</string>
 		<string _locid="61928">Ce_Cap_Warehouse03CivReward__</string>
-		<string _locid="61929">16-slot warehouse</string>
-		<string _locid="61930">16-slot Capital City warehouse</string>
+		<string _locid="61929">16-slot warehouse \n(&lt;color=1.0 1.0 0.0&gt;Starting warehouse - cannot be repacked&lt;/color&gt;)</string>
+		<string _locid="61930">16-slot Capital City warehouse \n(&lt;color=1.0 1.0 0.0&gt;Starting warehouse - cannot be repacked&lt;/color&gt;)</string>
 		<string _locid="61931">Perstockolis</string>
 		<string _locid="61932">Pe_Cap_Warehouse03Starting__</string>
 		<string _locid="61933">16-slot warehouse</string>
@@ -11299,8 +11314,8 @@
 		<string _locid="62264">Gn_Cap_PawnShop_02__Joes</string>
 		<string _locid="62265">Work Tools</string>
 		<string _locid="62266">Hero&apos;s Hammer</string>
-		<string _locid="62267">20-slot warehouse</string>
-		<string _locid="62268">20-slot Capital City warehouse</string>
+		<string _locid="62267">20-slot warehouse \n(&lt;color=1.0 1.0 0.0&gt;Starting warehouse - cannot be repacked&lt;/color&gt;)</string>
+		<string _locid="62268">20-slot Capital City warehouse \n(&lt;color=1.0 1.0 0.0&gt;Starting warehouse - cannot be repacked&lt;/color&gt;)</string>
 		<string _locid="62269">Repersiatory</string>
 		<string _locid="62270">Pe_Cap_Warehouse04Starting__</string>
 		<string _locid="62271">Improves &lt;color=0.32 0.65 1.0&gt;Caravan&lt;/color&gt; trading.*&lt;color=0.0 1.0 0.0&gt;+20% Gold Trade&lt;/color&gt;</string>
@@ -11911,15 +11926,18 @@
 		<string _locid="62945">Special Unit: Gaesatae</string>
 		<string _locid="62946">These guys are foul. Not only do they throw pointy sticks at you, they coat the tips with some vile liquid that does all sorts of horrible things to you. Ouch.</string>
 		<string _locid="62947">You have a special unit at your command on this quest, the Gaesatae.</string>
-		<string _locid="62948">To train this unit yourself, acquire Poison Crafter Orestorius and add him to your Advisor Hall. Advisors require a premium civilization.</string>
+		<string _locid="62948">To train this unit yourself, acquire Poison Crafter Orestorius and add him to your Advisor Hall.</string>
+		<!-- <string _locid="62948">To train this unit yourself, acquire Poison Crafter Orestorius and add him to your Advisor Hall. Advisors require a premium civilization.</string> -->
 		<string _locid="62949">Special Unit: Headhunter</string>
 		<string _locid="62950">These gals are special, riding around on their mighty steeds exploring the lands and hunting people&apos;s heads and all. The scourge of Infantry and Villagers, they call &apos;em. I call them whatever they want me to call them.</string>
 		<string _locid="62951">You have a special unit at your command on this quest, the Headhunter.</string>
-		<string _locid="62952">To train this unit yourself, acquire Headhunter Etain and add her to your Advisor Hall. Advisors require a premium civilization.</string>
+		<string _locid="62952">To train this unit yourself, acquire Headhunter Etain and add her to your Advisor Hall.</string>
+		<!-- <string _locid="62952">To train this unit yourself, acquire Headhunter Etain and add her to your Advisor Hall. Advisors require a premium civilization.</string> -->
 		<string _locid="62953">Special Unit: Longbowman</string>
 		<string _locid="62954">I&apos;m not a face-to-face person. I keep people as far away as possible. That&apos;s why I&apos;m a fan of these guys. They&apos;re all about keeping a distance... and shooting sharp and pointy arrows.</string>
 		<string _locid="62955">You have a special unit at your command on this quest, the Longbowman.</string>
-		<string _locid="62956">To train this unit yourself, acquire Grand Master Deverell and add him to your Advisor Hall. Advisors require a premium civilization.</string>
+		<string _locid="62956">To train this unit yourself, acquire Grand Master Deverell and add him to your Advisor Hall.</string>
+		<!-- <string _locid="62956">To train this unit yourself, acquire Grand Master Deverell and add him to your Advisor Hall. Advisors require a premium civilization.</string> -->
 		<string _locid="62957">Tylis</string>
 		<string _locid="62958">Vindelicia</string>
 		<string _locid="62959">The Village of Sens</string>
@@ -12109,9 +12127,9 @@
 		<string _locid="63843">Points</string>
 		<string _locid="63844">Total</string>
 		<string _locid="63845">Empire Points are used to purchase many things within the world of Age of Empires Online. They can be earned in-game by playing Quests. You also receive Empire Points by logging into the game daily. You can find your daily login rewards in your in-game mail.</string>
-        <string _locid="63846">Empire Points are associated with your account, so they can be used with any civilization.</string>
-        <string _locid="63847">Additionally, you can   earn Empire points by participating on the Sparta PvP or Crete competitive seasons.</string>
-        <string _locid="63848">Empire Points can also be earned by participating in Community Events. Visit the Forums and Discord for more info!</string>
+		<string _locid="63846">Empire Points are associated with your account, so they can be used with any civilization.</string>
+		<string _locid="63847">Additionally, you can earn Empire points by participating on the Sparta PvP or Crete competitive seasons.</string>
+		<string _locid="63848">Empire Points can also be earned by participating in Community Events. Visit the Forums and Discord for more info!</string>
 		<!-- <string _locid="63845">Empire Points are used to purchase many things within the world of Age of Empires Online. They can be purchased from the Empire Point store or earned in-game by completing certain quests and reaching certain milestones.</string>
 		<string _locid="63846">Empire Points are associated with your Live ID, so they can be used with any civilization on any realm.</string>
 		<string _locid="63847">Some Empire Point items or features can only be used by your current civilization.</string>
@@ -14648,16 +14666,16 @@
 		<string _locid="66493">16-slot Capital City warehouse</string>
 		<string _locid="66494">Repositamia</string>
 		<string _locid="66495">Ba_Cap_Warehouse03CivReward__</string>
-		<string _locid="66496">16-slot warehouse</string>
-		<string _locid="66497">16-slot Capital City warehouse</string>
+		<string _locid="66496">16-slot warehouse \n(&lt;color=1.0 1.0 0.0&gt;Starting warehouse - cannot be repacked&lt;/color&gt;)</string>
+		<string _locid="66497">16-slot Capital City warehouse \n(&lt;color=1.0 1.0 0.0&gt;Starting warehouse - cannot be repacked&lt;/color&gt;)</string>
 		<string _locid="66498">Repositamia</string>
 		<string _locid="66499">Ba_Cap_Warehouse03Starting__</string>
 		<string _locid="66500">20-slot warehouse</string>
 		<string _locid="66501">20-slot Capital City warehouse</string>
 		<string _locid="66502">Stashur</string>
 		<string _locid="66503">Ba_Cap_Warehouse04__</string>
-		<string _locid="66504">20-slot warehouse</string>
-		<string _locid="66505">20-slot Capital City warehouse</string>
+		<string _locid="66504">20-slot warehouse \n(&lt;color=1.0 1.0 0.0&gt;Starting warehouse - cannot be repacked&lt;/color&gt;)</string>
+		<string _locid="66505">20-slot Capital City warehouse \n(&lt;color=1.0 1.0 0.0&gt;Starting warehouse - cannot be repacked&lt;/color&gt;)</string>
 		<string _locid="66506">Stashur</string>
 		<string _locid="66507">Ba_Cap_Warehouse04Starting__</string>
 		<string _locid="66508">Choose Crafting Schools at the Crafting Hall</string>
@@ -15381,7 +15399,7 @@
 		<string _locid="67235">Food of the Gods</string>
 		<string _locid="67236">Median Blitz</string>
 		<string _locid="67237">Milestone Unlocked! Click to view the available Milestone techs.</string>
-		<string _locid="67238">You&apos;ve unlocked a Milestone for this civilization but haven&apos;t chosen a tech yet. You need to log into that that civilization to make that choice.</string>
+		<string _locid="67238">You&apos;ve unlocked a Milestone for this civilization but haven&apos;t chosen a tech yet. You need to log into that civilization to make that choice.</string>
 		<string _locid="67239">Silver Age advancement located at &lt;color=0.32 0.65 1.0&gt;Ziggurat&lt;/color&gt;.</string>
 		<string _locid="67240">Silver Age</string>
 		<string _locid="67241">Golden Age advancement located at &lt;color=0.32 0.65 1.0&gt;Ziggurat&lt;/color&gt;.</string>
@@ -15490,16 +15508,16 @@
 		<string _locid="67344">16-slot Capital City warehouse</string>
 		<string _locid="67345">Vaulthalla</string>
 		<string _locid="67346">No_Cap_Warehouse03CivReward__</string>
-		<string _locid="67347">16-slot warehouse</string>
-		<string _locid="67348">16-slot Capital City warehouse</string>
+		<string _locid="67347">16-slot warehouse \n(&lt;color=1.0 1.0 0.0&gt;Starting warehouse - cannot be repacked&lt;/color&gt;)</string>
+		<string _locid="67348">16-slot Capital City warehouse \n(&lt;color=1.0 1.0 0.0&gt;Starting warehouse - cannot be repacked&lt;/color&gt;)</string>
 		<string _locid="67349">Vaulthalla</string>
 		<string _locid="67350">No_Cap_Warehouse03Starting__</string>
 		<string _locid="67351">20-slot warehouse</string>
 		<string _locid="67352">20-slot Capital City warehouse</string>
 		<string _locid="67353">Storagnarok</string>
 		<string _locid="67354">No_Cap_Warehouse04__</string>
-		<string _locid="67355">20-slot warehouse</string>
-		<string _locid="67356">20-slot Capital City warehouse</string>
+		<string _locid="67355">20-slot warehouse \n(&lt;color=1.0 1.0 0.0&gt;Starting warehouse - cannot be repacked&lt;/color&gt;)</string>
+		<string _locid="67356">20-slot Capital City warehouse \n(&lt;color=1.0 1.0 0.0&gt;Starting warehouse - cannot be repacked&lt;/color&gt;)</string>
 		<string _locid="67357">Storagnarok</string>
 		<string _locid="67358">No_Cap_Warehouse04Starting__</string>
 		<string _locid="67359">Milestone Techs Unlocked!</string>
@@ -16772,7 +16790,7 @@
 		<string _locid="100147">Summer Weapon</string>
 		<!-- REGION -->
 		<string _locid="100148">Rhakotis</string>
-		<string _locid="100149">Rhakotis is an ancient city along the Egyptian coast. For generations, Egyptian Pharoahs fortified Rhakotis with armored Sentinels, who would patrol the Mediterranean to protect the lavish Egyptian treasures from foreign sailors, especially the plundering Greeks. The Sentinels set guard over Rhakotis, and even its citizens and neighboring herdsmen prevented the approach of outsiders. </string>
+		<string _locid="100149">Rhakotis is an ancient city along the Egyptian coast. For generations, Egyptian Pharaohs fortified Rhakotis with armored Sentinels, who would patrol the Mediterranean to protect the lavish Egyptian treasures from foreign sailors, especially the plundering Greeks. The Sentinels set guard over Rhakotis, and even its citizens and neighboring herdsmen prevented the approach of outsiders. </string>
 		<!-- Quest Character Name Overrides -->
 		<string _locid="100150">Sitra</string>
 		<string _locid="100151">Siptah</string>
@@ -16823,8 +16841,8 @@
 		<string _locid="110032">Freyja&apos;s Blessing</string>
 		<string _locid="110033">Improves &lt;color=0.32 0.65 1.0&gt;Guard Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;</string>
 		<string _locid="110034">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Snare&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+8.5% Health&lt;/color&gt;</string>
-		<string _locid="110035">Advances civilization to Golden Age and improves &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Advance to Golden Age&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+2&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;</string>
-		<string _locid="110036">Advances civilization to Silver Age and improves &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Advance to Silver Age&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+2&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;</string>
+		<string _locid="110035">Advances civilization to Golden Age and improves &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Advance to Golden Age&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+3&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;</string>
+		<string _locid="110036">Advances civilization to Silver Age and improves &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Advance to Silver Age&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+3&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;</string>
 		<string _locid="110037">Improves &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+2 Build Limit&lt;/color&gt;</string>
 		<string _locid="110038">Agriculture</string>
 		<string _locid="110039">Royal Agriculture</string>
@@ -16894,6 +16912,8 @@
 		<string _locid="110103">Improves &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; units.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;</string>
 		<string _locid="110104">Improves &lt;color=0.32 0.65 1.0&gt;Chariot Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-1 Population Count&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-30% Health&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-30% Damage&lt;/color&gt;</string>
 		<string _locid="110105">Improves &lt;color=0.32 0.65 1.0&gt;Carpentom&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Area Damage&lt;/color&gt;</string>
+		<string _locid="110106">Improves &lt;color=0.32 0.65 1.0&gt;War Elephant&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Elephant Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-25% Training Time&lt;/color&gt;</string>
+		<string _locid="110107">Ptolemy&apos;s Might</string>
 		<!-- ====================================================-->
 		<!-- Celeste New PvP Maps -->
 		<string _locid="130001" symbol="cStringMarshlands">Marshlands</string>
@@ -17028,6 +17048,21 @@
 		<string _locid="140405">Reset was successful. Please login again to see the changes.</string>
 		<string _locid="140406">You need to wait %d days %d hours %d minutes %d seconds before you can reset your milestones again.</string>	
 		<!-- ====================================================-->
+		<!-- Hades Vanity Set -->
+		<string _locid="140420">Hades Shield</string>
+		<string _locid="140421">Hades Helm</string>
+		<string _locid="140422">Hades Weapon</string>
+		<string _locid="140423">Hades</string>
+		<string _locid="140424">Hades Showcase</string>
+		<string _locid="140425">Gn_VanityShowCase_Hades__</string>
+		<!-- Hades Vanity Set -->
+		<string _locid="140426">Heroic Gallic Shield</string>
+		<string _locid="140427">Heroic Gallic Helm</string>
+		<string _locid="140428">Heroic Gallic Weapon</string>
+		<string _locid="140429">Heroic Gallic</string>
+		<string _locid="140430">Heroic Gallic Showcase</string>
+		<string _locid="140431">Gn_VanityShowCase_HeroicGallic__</string>
+		<!-- ====================================================-->
 		<!-- Celeste New Advisors -->
 		<string _locid="150001">Alexander The Great</string>
 		<string _locid="150002">Toxotai and Peltasts attack 30% faster and can attack and see 20% farther</string>
@@ -17130,7 +17165,7 @@
 		<string _locid="150099">Ulfheðinns have 30% more health and attack 20% faster. War Dogs have 300% more health and 36 additional can be created</string>
 		<!-- Legendary Advisors Set 3 -->
 		<string _locid="150100">Grand Engineer Themistokles</string>
-		<string _locid="150101">Ballistas cost one less population, attack 50% faster and have +1 Area Damage, but deal 50% less damage per hit</string>
+		<string _locid="150101">Ballistas cost one less population, attack 50% faster and have +1 Area Damage, but deal 25% less damage per hit</string>
 		<string _locid="150102">Sobek&apos;s Spear Sharpener</string>
 		<string _locid="150103">Spearmen and Axemen have 50% more Health, train in 25% less time and move 25% faster</string>
 		<string _locid="150104">War Chief Comontorios</string>
@@ -17456,6 +17491,7 @@
 		<string _locid="191017">You need a score of at least %d to qualify for these rewards</string>
 		<string _locid="191018">(Not available in co-op) Enable and disable Skirmish Champion mode, which disables advisors, milestones and stats for gear. Enable this mode if you want to have a classic Age of Empires experience.</string>
 		<string _locid="191019">Do you want to travel to Sparta now?</string>
+		<string _locid="191020">Low/None</string>
 		<!-- ====================================================-->
 		<!-- NORSE PACK -->
 		<!-- REGION -->
@@ -17522,7 +17558,7 @@
 		<!-- Well of Urd Store + Gear -->
 		<string _locid="191400">Sells equipment and Advisors for coin</string>
 		<string _locid="191401">Sells equipment and Advisors for coin</string>
-		<string _locid="191402">Well of Urd Supplies</string>
+		<string _locid="191402">Well of Urd Store</string>
 		<string _locid="191403">Wu_Cap_BasicStore01</string>
 		<string _locid="191404">Working Tools of the North Winds</string>
 		<string _locid="191405">Vemundr&apos;s Woolen Tunic</string>
@@ -17540,6 +17576,20 @@
 		<string _locid="200100">Travel to the Tarsos region, where you can access Bahram&apos;s Lottery, plus high-level and Legendary quests.</string>
 		<string _locid="200101">City of Rome - Coming soon!</string>
 		<string _locid="200102">Italy</string>
+		<!-- ====================================================-->
+		<!-- Skip Quest Button (200201-200300) -->
+		<string _locid="200201">Skip</string>
+		<string _locid="200202">Skip the quest. \n(&lt;color=0.32 0.65 1.0&gt;Level 40&lt;/color&gt; civilizations only) \n \nWhen you skip a quest, you will still receive its rewards from its quest giver, but you will be unable to play it again.\n \nOnly &lt;icon=&quot;(32)(UserInterface/Map/BattleQuestIcon_ua)&quot;&gt;&lt;color=0.32 0.65 1.0&gt;non-repeatable&lt;/color&gt; quests can be skipped. \n \n&lt;icon=&quot;(32)(UserInterface/Map/BattleQuestIconGlobal_ua)&quot;&gt;&lt;color=0.32 0.65 1.0&gt;Global&lt;/color&gt; and &lt;icon=&quot;(32)(UserInterface/Map/BattleQuestIconRepeatable_ua)&quot;&gt;&lt;color=0.32 0.65 1.0&gt;Repeatable&lt;/color&gt; quests cannot be skipped.</string>
+		<string _locid="200203">Are you sure you want to skip this quest? You will still receive all of the quest&apos;s rewards from its quest giver, but you will not be able to play it again.</string>
+		<string _locid="200204">Empire Points needed to skip this quest.</string>
+		<string _locid="200205">Skipping is only available for &lt;icon=&quot;(32)(UserInterface/Map/BattleQuestIcon_ua)&quot;&gt;&lt;color=0.32 0.65 1.0&gt;non-repeatable&lt;/color&gt; quests.</string>
+		<string _locid="200206">800</string>
+		<string _locid="200207" symbol="cStringSkipQuestNotEnoughEmpirePoints">You do not have enough Empire Points to skip this quest.</string>
+		<string _locid="200208" symbol="cStringSkipQuestAlreadyCompletedQuest">You have already completed this quest.</string>
+		<string _locid="200209" symbol="cStringSkipQuestNotSupportedQuest">This quest cannot be skipped. Only non-repeatable and non-global quests can be skipped.</string>
+		<string _locid="200210" symbol="cStringSkipQuestCompletedWithSuccess">Quest skipped successfully. Speak to the quest giver to receive your rewards.</string>
+		<string _locid="200211" symbol="cStringSkipQuestError">An unknown error occurred when processing your request.</string>
+		<string _locid="200212" symbol="cStringSkipQuestRequireLvl40">You need to be level 40 to be able to skip quests.</string>
 		<!-- ====================================================-->
 		<!-- New Hotkeys (201000-202000) -->
 		<string _locid="201000">Build Wonder</string>
@@ -17592,7 +17642,7 @@
 		<string _locid="202026">New Civilization Announced!</string>
 		<string _locid="202027">Project Celeste Proudly Presents</string>
 		<string _locid="202028">The Romans!</string>
-		<string _locid="202029">Coming 2019 \nRoma Invicta!</string>
+		<string _locid="202029">Coming 2020 \nRoma Invicta!</string>
 		<!-- Summer Event 2019 -->
 		<string _locid="202030">Summer Event 2019!</string>
 		<string _locid="202031">City of the Sun God</string>
@@ -17715,6 +17765,39 @@
 		<string _locid="202164">Are you sure you want to travel to your Capital City?</string>
 		<string _locid="202165">NPC_PVP_Barbarian_WarLeader_</string>
 		<!-- ====================================================-->
+		<!-- Adventures of Brennos and Comontorios Quest Pack -->
+		<!-- Tooltip -->
+		<string _locid="202166">New Quests Available!</string>
+		<string _locid="202167">The Adventures of Brennos</string>
+		<string _locid="202168">\n \nBattle the Helvetii and Oxubii in an all new Region!</string>
+		<string _locid="202169">Fight epic battles on all-new battlegrounds!</string>
+		<string _locid="202170">New Region and exclusive Gear!</string>
+		<string _locid="202171">Available in the Lodi region for level 40 players. Adventure awaits!</string>
+		<string _locid="202173">Visit Lodi</string>
+		<string _locid="202174">Are you sure you want to travel to Lodi?</string>
+		<!-- Region -->
+		<string _locid="202175">Lodi</string>
+		<string _locid="202176">Lodi is a Celtic village of the Insubri tribe of Cisalpine Gaul. Allies with many neighboring tribes such as the Senones and Ligurians, Lodi occupies a strategic position south of the Alps near the Po River. From there, it keeps a watchful eye on the shifting powers to the south and could even serve one day as a base camp for a Celtic invasion of Italy.</string>
+		<!-- Character and Faction Names -->
+		<string _locid="202177">Helvetii</string>
+		<string _locid="202178">Divico</string>
+		<string _locid="202179">Tougebad</string>
+		<string _locid="202180">Orgetorix</string>
+		<string _locid="202181">Donnotaurus</string>
+		<string _locid="202182">Lugh&apos;s Fragarach</string>
+		<string _locid="202183">Conran</string>
+		<!-- Quest Pack Store + Gear -->
+		<string _locid="202184">Lodi Store</string>
+		<string _locid="202185">Gn_Cap_VanityStore12_Lodi_</string>
+		<string _locid="202186">Finnbar&apos;s Forgotten Bow</string>
+		<string _locid="202187">Comontorios&apos; Burning Arrows</string>
+		<string _locid="202188">Etain&apos;s Burning Arrows</string>
+		<string _locid="202189">And Comontorios</string>
+		<string _locid="202190">Large Celtic Bush</string>
+		<string _locid="202191">Van_Cap_EP_CE_Bush1__</string>
+		<string _locid="202192">Small Celtic Bush</string>
+		<string _locid="202193">Van_Cap_EP_CE_Bush2__</string>
+		<!-- ====================================================-->
 		<!-- New Gaia (205001-207000) -->
 		<!-- ====================================================-->
 		<string _locid="205001">Polar Bear</string>
@@ -17742,18 +17825,197 @@
 		<string _locid="207003">Unit Blueprints</string>
 		<string _locid="207004">Gn_Cap_VanityStore10__Units</string>
 		<!-- ====================================================-->
+		<!-- Quickplay UI Elements (208001-208050) -->
+		<string _locid="208001">Maximum number of Players in the Party for this mode</string>
+		<string _locid="208002">The Arena supports up to &lt;color=0.32 0.65 1.0&gt;4 Players&lt;/color&gt; in the match, but a 5th Party member can be added as a &lt;color=0.32 0.65 1.0&gt;Spectator&lt;/color&gt;</string>
+		<!-- Sparta -->
+		<string _locid="208003">Play Ranked PvP Matches in &lt;color=0.32 0.65 1.0&gt;Champion Mode&lt;/color&gt;, where your level doesn&apos;t matter and gear is &lt;color=0.32 0.65 1.0&gt;only for visuals&lt;/color&gt; and everyone has access to the same technologies, units and stats. \n \n - Earn &lt;color=0.32 0.65 1.0&gt;Sparta Points&lt;/color&gt; for Exclusive Vanity Items and more! \n - Climb the Ranked Leaderboards! \n - Fight for honor and glory! \n - Receive &lt;color=0.32 0.65 1.0&gt;End of Season rewards&lt;/color&gt;! \n \n - Available modes: &lt;color=0.32 0.65 1.0&gt;1v1&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;2v2&lt;/color&gt; (&lt;color=0.32 0.65 1.0&gt;Random Teams&lt;/color&gt;)</string>
+		<!-- Arena -->
+		<string _locid="208004">Play custom PvP Matches in &lt;color=0.32 0.65 1.0&gt;Champion Mode&lt;/color&gt;, where your level doesn&apos;t matter and gear is &lt;color=0.32 0.65 1.0&gt;only for visuals&lt;/color&gt; and everyone has access to the same technologies, units and stats. \n \nAlternatively you can disable &lt;color=0.32 0.65 1.0&gt;Champion Mode&lt;/color&gt; and play with all gear, milestones and Advisors enabled. \n \n - Play with your friends! \n - Play on the map of your choice \n - &lt;color=0.32 0.65 1.0&gt;Spectator Mode&lt;/color&gt; enabled! \n \n - Up to &lt;color=0.32 0.65 1.0&gt;2 Teams&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;4 Players&lt;/color&gt; and up to &lt;color=0.32 0.65 1.0&gt;3 Spectators&lt;/color&gt; (up to &lt;color=0.32 0.65 1.0&gt;5 Party Members&lt;/color&gt;)</string>
+		<!-- Crete -->
+		<string _locid="208005">Pack up your army and head to &lt;color=0.32 0.65 1.0&gt;Crete&lt;/color&gt;! \n \n - Beat back waves of relentless invaders \n - Team up with friends to play in &lt;color=0.32 0.65 1.0&gt;co-op&lt;/color&gt; mode! \n - Earn new gear and awesome rewards \n - Protect the Minoan Wonders from being destroyed! \n - Receive &lt;color=0.32 0.65 1.0&gt;End of Season rewards&lt;/color&gt;! \n \n -Available modes: &lt;color=0.32 0.65 1.0&gt;Solo&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;co-op&lt;/color&gt;</string>
+		<!-- Skirmish Hall -->
+		<string _locid="208006">Create your own battle in a &lt;color=0.32 0.65 1.0&gt;Classic Age of Empires Experience&lt;/color&gt;! \n \n - Play with up to &lt;color=0.32 0.65 1.0&gt;3&lt;/color&gt; other friends against &lt;color=0.32 0.65 1.0&gt;computer-controlled opponents&lt;/color&gt;. \n - Play on more than &lt;color=0.32 0.65 1.0&gt;20&lt;/color&gt; unique battlegrounds! \n - &lt;color=0.32 0.65 1.0&gt;Customize&lt;/color&gt; your opponent&apos;s startegy! \n - Receive &lt;color=0.32 0.65 1.0&gt;exclusive Advisors&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;vanity trophies&lt;/color&gt;! \n \n - Available modes: &lt;color=0.32 0.65 1.0&gt;Solo&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;co-op&lt;/color&gt; (up to &lt;color=0.32 0.65 1.0&gt;4 Players&lt;/color&gt;)</string>
+		<!-- Game Mode 5 -->
+		<string _locid="208007">Play custom PvP Matches in &lt;color=0.32 0.65 1.0&gt;Champion Mode&lt;/color&gt;, where your level doesn&apos;t matter and gear is &lt;color=0.32 0.65 1.0&gt;only for visuals&lt;/color&gt; and everyone has access to the same technologies, units and stats. \nAlternatively you can disable &lt;color=0.32 0.65 1.0&gt;Champion Mode&lt;/color&gt; and play with all gear, milestones and Advisors enabled. \n \n -Play with your friends! \n -Play on the map of your choice \n \n -Up to &lt;color=0.32 0.65 1.0&gt;2 Teams&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;4 Players&lt;/color&gt; and up to &lt;color=0.32 0.65 1.0&gt;3 Spectators&lt;/color&gt; (maximum of &lt;color=0.32 0.65 1.0&gt;5 Party Members&lt;/color&gt;)</string>
+		<!-- Game Mode 6 -->
+		<string _locid="208008">Play custom PvP Matches in &lt;color=0.32 0.65 1.0&gt;Champion Mode&lt;/color&gt;, where your level doesn&apos;t matter and gear is &lt;color=0.32 0.65 1.0&gt;only for visuals&lt;/color&gt; and everyone has access to the same technologies, units and stats. \nAlternatively you can disable &lt;color=0.32 0.65 1.0&gt;Champion Mode&lt;/color&gt; and play with all gear, milestones and Advisors enabled. \n \n -Play with your friends! \n -Play on the map of your choice \n \n -Up to &lt;color=0.32 0.65 1.0&gt;2 Teams&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;4 Players&lt;/color&gt; and up to &lt;color=0.32 0.65 1.0&gt;3 Spectators&lt;/color&gt; (maximum of &lt;color=0.32 0.65 1.0&gt;5 Party Members&lt;/color&gt;)</string>
+		<string _locid="208009">Ranked PvP Matches</string>
+		<string _locid="208010">Custom PvP Matches</string>
+		<string _locid="208011">Wonder Defense Mode</string>
+		<string _locid="208012">Play vs. the AI</string>
+		<string _locid="208013">Game Mode 5 Desc</string>
+		<string _locid="208014">Game Mode 6 Desc</string>
+		<string _locid="208015">Select Game Mode</string>
+		<string _locid="208016">Click to play this mode.</string>
+		<string _locid="208017">Click to travel to &lt;color=0.32 0.65 1.0&gt;Crete&lt;/color&gt; and play this mode.</string>
+		<string _locid="208018">Click to travel to &lt;color=0.32 0.65 1.0&gt;Cyprus&lt;/color&gt; and play this mode.</string>
+		<!-- ====================================================-->
+		<!-- PvP Ranked Guide (209000-209500) -->
+		<string _locid="209000">PvP Guide</string>
+		<string _locid="209001">PvP Combat Guide</string>
+		<string _locid="209002">Greetings, Warrior!</string>
+		<string _locid="209003">Welcome to the PvP Combat Guide</string>
+		<string _locid="209004">Here you can find everything you need to get started with PvP combat in Age of Empires Online. \n \nClick on one of the icons on the left to get started. \n \nClick on the icon below to view information about Champion Mode, including Tech Trees, Unit Stats and active Ranked maps, alongside a link to join the PvP Discord where you can find additional learning resources and interact with other players to discuss strategies, find practice partners, and play games together! \n \nGlory to the brave, we will see you on the battlefield.</string>
+		<string _locid="209005">Basic Questions</string>
+		<string _locid="209006">Fundamentals</string>
+		<string _locid="209007">&lt;color=0.71 0.43 0.26&gt;Basic&lt;/color&gt; Tips</string>
+		<string _locid="209008">&lt;color=0.78 0.78 0.78&gt;Intermediate&lt;/color&gt; Tips</string>
+		<string _locid="209009">&lt;color=1.0 0.80 0&gt;Advanced&lt;/color&gt; Tips</string>
+		<string _locid="209010">Build Orders</string>
+		<string _locid="209011">Barracks into Town Center</string>
+		<string _locid="209012">Town Center First</string>
+		<string _locid="209013">Dock First (&lt;color=1.0 0.80 0&gt;Advanced&lt;/color&gt;)</string>
+		<string _locid="209014">Early Game Tips</string>
+		<string _locid="209015">Unit Control</string>
+		<string _locid="209016">&lt;color=0.71 0.43 0.26&gt;Basic&lt;/color&gt; Unit Control Tips</string>
+		<string _locid="209017">&lt;color=0.78 0.78 0.78&gt;Intermediate&lt;/color&gt; Unit Control Tips</string>
+		<string _locid="209018">&lt;color=1.0 0.80 0&gt;Advanced&lt;/color&gt; Unit Control Tips</string>
+		<string _locid="209019">Economy Management</string>
+		<string _locid="209020">&lt;color=0.71 0.43 0.26&gt;Basic&lt;/color&gt; Economy Management Tips</string>
+		<string _locid="209021">&lt;color=0.78 0.78 0.78&gt;Intermediate&lt;/color&gt; Economy Management Tips</string>
+		<string _locid="209022">&lt;color=1.0 0.80 0&gt;Advanced&lt;/color&gt; Economy Management Tips</string>
+		<string _locid="209023">Scouting Tips</string>
+		<!-- Section 1 - Basic Questions -->
+		<string _locid="209024">1. Do Levels and Gear matter?</string>
+		<string _locid="209025">They don&apos;t! While playing Champion Mode PvP (the default PvP mode in Sparta and Arena) gear is used only for visuals and everyone has access to the same Units, Technologies and Stats, regardless of their level and everyone plays on equal grounds.</string>
+		<string _locid="209026">2. Does only winning count?</string>
+		<string _locid="209027">Nope! You get rewards for playing PvP matches regardless of winning or losing, so it doesn&apos;t matter if you don&apos;t win every game. Every game you play also counts towards your seasonal badge progress. You don&apos;t lose anything by losing your match, so don&apos;t worry!</string>
+		<string _locid="209028">3. What are the rewards?</string>
+		<string _locid="209029">In addition to Coin, Sparta Points and Empire Points, you also become eligible for End-of-Season rewards, Legendary Gear, special seasonal badges and more! Check the Rewards page for more details.</string>
+		<string _locid="209030">4. How Do I Improve?</string>
+		<string _locid="209031">This guide will provide you with everything you need to get started. Once you are done reading, you can also visit our Forums, Discord and YouTube channels for additional learning resources. Don&apos;t be afraid to ask any questions you might have. We have an awesome community!</string>
+		<!-- ==== -->
+		<!-- Section 2 - Fundamentals -->
+		<string _locid="209032">1. Always Make Villagers</string>
+		<string _locid="209033">Constantly train Villagers until you have 70-90 of them. The only time your Town Center should not be training Villagers is when you are aging up or researching something in it. If you follow this simple yet critically important rule, you will quickly see improved results in your matches.</string>
+		<string _locid="209034">2. Avoid Idle Villagers</string>
+		<string _locid="209035">Idle Villagers are nothing but a detriment to your economy. Constantly pay attention to the Idle Villager notification and make sure to assign a Hotkey for it (Default Hotkey: V) so you’re always ready to task your idle Villagers to get to work and not stand idle. Idle Villagers are useless Villagers!</string>
+		<string _locid="209036">3. Spend your resources!</string>
+		<string _locid="209037">Try and keep all of your resources spent at all times. The only time you should stop spending resources is for when you are saving up to advance to the next Age or to research an expensive upgrade. If you are starting to stockpile on a certain resource, don&apos;t hesitate to move your Villagers from one resource type to another!</string>
+		<!-- ==== -->
+		<string _locid="209038">1. Keep Making Units</string>
+		<string _locid="209039">Constantly train Military Units. The only time when you should consider stopping Military Unit production is when you are saving up resource to research an expensive Upgrade, or to build an expensive Building, such as a Town Center, or a Fortress.</string>
+		<string _locid="209040">2. Keep Making Buildings</string>
+		<string _locid="209041">Many new players don&apos;t make enough Buildings. Having additional Military production Buildings allows you to reinforce much faster so that you can overwhelm your opponent and go for a victory. Have extra Wood stockpiled? Make some more Military Buildings!</string>
+		<string _locid="209042">3. Research Upgrades</string>
+		<string _locid="209043">Upgrades improve your Villagers&apos; efficiency, your Military Units&apos; combat effectiveness and benefit your civilization in various ways. Armory Upgrades are particularly important, as they make your Units much more cost-effective and pop-effective, resulting in a much higher quality army. Research them as soon as possible!</string>
+		<!-- ==== -->
+		<string _locid="209044">1. Use Hotkeys for Production</string>
+		<string _locid="209045">Hotkeys allow you to perform actions much, much faster than you would otherwise be able to. By default, Unit Production Hotkeys are based on an ASDF layout on your keyboard. You can easily remember this layout and train Units by pressing the corresponding Hotkey for them, rather than clicking on their icons. \n \nAnother group of Hotkeys are "Find Unit Hotkeys" which allow you to quickly select a Unit and Building, regardless of where it is on the map. You can utilize this type of Hotkey in various situations such as when you want to find your Scout to do more Scouting, or perhaps when you want to select a Storehouse to quickly research an economy upgrade without looking for a Storehouse on the map and clicking on it. \n \nThere are many different and useful Hotkeys in the Hotkeys section of the Options menu. Take your time and learn them. You won&apos;t regret it!</string>
+		<string _locid="209046">2. Use Control Groups</string>
+		<string _locid="209047">Control groups let you select Units or Buildings that curently aren&apos;t on your screen and learning them will turn you into a much better player. \n \nYou can create a new control group by selecting a Unit or Building, holding Ctrl and then pressing a number key. \n \nFor example, Ctrl + 1 would assign control group 1 to any Unit or Building you have selected and you can simply press 1 to highlight it, wherever it is. \n \nIf you want to add new Units or Buildings to your Control group, you can select them and hold Shift + 1 to add them to your existing Control group 1. \n \nCheck the "Selection Group Hotkeys" section of the Hotkeys menu to find out more about Control Group Hotkeys.</string>
+		<string _locid="209048">3. Watch your Minimap</string>
+		<string _locid="209049">The minimap is an excellent tool to keep an overview of what&apos;s going on in your match. You can see enemy Units moving towards your base and prepare your defenses accordingly, always being one step ahead of your opponent. \n \nYou can also keep an eye on different Resources on the map, both for yourself and your opponent.</string>
+		<!-- ==== -->
+		<!-- Section 3 - Build Orders -->
+		<!-- ==== -->
+		<string _locid="209050">1. Barracks into Town Center</string>
+		<string _locid="209051">The goal of this build is to have some Age I Military Units early on to either put some pressure or defend against the opponent&apos;s pressure.</string>
+		<string _locid="209052">Start by sending your first 3 Villagers to your Hunt. \n \nThe next Villagers that are trained from your Town Center will go to the small Tree patches around the Town Center. \n \nOnce you have 200 Wood you can start building your Barracks. \n \nGather 50 more Wood so you can afford a Storehouse next to your Woodline. \n \nThe next Villagers from your Town Center will go to the Hunt to increase your Food income so you can afford making Villagers and Military Units. \n \nIf you use this opening to be aggressive you can use your units to harass your opponent’s Hunt or Woodline. When harassing their Woodline keep constant attention to your Units so they don’t get hit by too many shots from your opponent&apos;s Town Center. \n \nOnce you can sustain Villager and Military production, build a Storehouse next to your Stone Mine and start gathering Stone so you can build your second Town Center when you reach Age II.</string>
+		<string _locid="209053">1. Gather Wood from Trees</string>
+		<string _locid="209054">2. Build your Barracks</string>
+		<string _locid="209055">3. Start training Military</string>
+		<!-- ==== -->
+		<string _locid="209056">2. Town Center First</string>
+		<string _locid="209057">This build will alow you to get ahead of your opponent by securing an economic advantage early on, but is susceptible to early aggression.</string>
+		<string _locid="209058">Start by sending your first 3 Villagers to your Hunt. \n \nYour fourth Villager (The first one you train) will build a Storehouse in your Woodline. \n \nYour fifth villager will go to your Hunt (4 total). \n \nSixth and Seventh Villagers will go to your Woodline (3 total). \n \nEighth Villager will build a Storehouse at your starting Stone Mine. \n \nNinth and Tenth Villagers will also go to your Stone Mine (3 total). Eleventh villager will go to your Wood (4 on Wood total) and the Twelvth villager will go your Stone Mine (4 total). \n \nAs soon as you have 200 Food and 200 Wood you can age up. Take 2 Villagers from your Hunt and send one to your Woodline (5 total) and another to your Stone Mine (5 total). As soon as you age up you should have around 300 Wood and 300 Stone and you can build your 2nd Town Center. \n \nTake your 5 Villagers off of your Stone Mine and build your 2nd Town Center.\n \nWhile you are aging up, make sure to know where you are going to place it. It can be in a more defensive position, such as in range of your first Town Center, on your Woodline, Gold Mine or another resource. \n \nAlternatively if you know your opponent didn&apos;t make early Military Units you can build your 2nd Town Center a bit further away to secure some resources outside of your main base. \n \nThis build will need small variations if you play the Babylonians, due to the need to make extra Ox Carts but the timings are roughly the same and you can adjust your build with a little practice. Practice makes perfect!</string>
+		<string _locid="209059">1. Start with your Hunt</string>
+		<string _locid="209060">2. Start mining Stone</string>
+		<string _locid="209061">3. Build your Town Center</string>
+		<!-- ==== -->
+		<string _locid="209062">3. Dock First (Water Maps)</string>
+		<string _locid="209063">This build is more advanced than the previous two, and should be used only on maps with Water available. Use it only once you&apos;re comfortable with the previous builds.</string>
+		<string _locid="209064">In the Mountain Crossing map you can use your Dock as your first Wood Storehouse, placing it between to your Woodline and the lake behind you. You can build the dock with the fourth Villager, the initial three being on your closest Hunt. \n \nBased on what resource you need the most, you can assign the Villager who built the Dock to either gather from the Fish next to your Dock, or the Woodline next to it.\n \nOn other maps like Inland, Oasis or Treasure Island you can build a fast Dock after your Hunt and Wood storehouse. You send your initial 3 Villagers to your Hunt, the fourth one to build a Storehouse on the Woodline. \n \nThe next Villagers that train of your Town Center will go to your Woodline. Once you have 100 Wood you can start sending a Villager to the shoreline, so once it gets there you have around 150 wood to build your dock. \n \nSome civilizations (such as the Babylonians) have docks that cost 200 wood, so send your Villager a bit later. \n \nAlternatively, you can build your dock off of one Storehouse, sending your fourth Villager to build the dock and gather Wood around your Hunt Storehouse or around your Town Center. \n \nSince Fishing Boats will provide you with a very high Food income, you can leave only 3 Villagers on your Hunt and send the rest of your Villagers to your Woodline. If your Dock gets attacked by your opponent, don&apos;t hesitate to use your Fishing Boats to repair it! They also have a Ranged Attack that can be used to buy time for you until you can train some Military Units of your own to defend against the incoming pressure. \n \nWhen using this build, pay attention to what your opponent is doing by Scouting them. If they are also going for a greedy strategy, you can start gathering Stone and make a Town Center in addition to your Dock, giving you lots of extra resources. But if your opponent is opting for a more aggressive strategy, be careful not to get overrun by the opponent&apos;s Military aggression before you have anything to defend with.</string>
+		<string _locid="209065">1. Build your Dock</string>
+		<string _locid="209066">2. Use your Dock as a dropoff</string>
+		<string _locid="209067">3. Start training Fishing Boats</string>
+		<!-- ==== -->
+		<!-- Section 4 - Early Game Tips -->
+		<string _locid="209068">1. Build a Barracks Early</string>
+		<string _locid="209069">Every civilization has access to their Barracks in Age I. By making a Barracks early on, not only do you enable yourself to defend against early aggression from your opponent, but also to move out with your own troops and put pressure on your opponent instead.</string>
+		<string _locid="209070">2. Consider Researching Loom</string>
+		<string _locid="209071">Loom increases your Villagers&apos; survivability by a substantial amount, so if your opponent is being very aggressive with their units in Age I, consider researching this Upgrade early on so you have more time to react and escape with your Villagers. Better safe than sorry!</string>
+		<string _locid="209072">3. Use your Scout</string>
+		<string _locid="209073">Scouts are excellent at delaying your opponent&apos;s incoming Units. Keep a close eye to your opponent&apos;s Barracks and as soon as you see them sending Units towards your base, start attacking them with your Scout.</string>
+		<string _locid="209074">4. Abandon your Hunt</string>
+		<string _locid="209075">If you are being overwhelmed by your opponent&apos;s Units, quickly move your Villagers away from your hunts and start gathering from the Berry Bushes next to your Town Center instead. \n \nEven though Berries are slower than Hunts, it&apos;s better to gather from Berries safely than to lose your Villagers. \n \nDon&apos;t forget to research Picker&apos;s Gloves if you do so!</string>
+		<!-- ==== -->
+		<!-- Section 5 - Unit Control Tips -->
+		<!-- ==== -->
+		<string _locid="209076">1. Unit Counter System</string>
+		<string _locid="209077">Generally speaking, there are 3 main Military Unit types that you will most commonly deal with when playing PvP Matches - Infantry, Ranged and Cavalry. \n \nIn almost every case, the counter system works this way: \n \nInfantry beat Cavalry \n \nCavalry beat Ranged \n \nRanged beat Infantry \n \nThere are a few exceptions to this rule, but you can find out about each unit&apos;s specific role by hovering over its icon in the Unit Production tab (inside each Building). \n \nMaking the proper Units against what your opponent has is the key to victory!</string>
+		<string _locid="209078">2. What is Attack Move?</string>
+		<string _locid="209079">Attack Move is a command that you can give to your Unit by pressing the Attack Move Hotkey (Default Hotkey: A) and then left-clicking somewhere on the ground. The unit will move towards that destination, attacking the closest enemy Unit or Building that it encounters along the way. \n \nThis is most useful for Melee Units to ensure that they all attack the enemy and not stand idle at the back.</string>
+		<string _locid="209080">3. When not to use it?</string>
+		<string _locid="209081">As explained in the previous tip, Attack Move commands Units to attack the nearest enemy Unit. \n \nWhen using Ranged units, this leads to all of your Units attacking the same target, resulting in massive overkill where your Ranged Units all attack one single enemy Unit, wasting most of their Damage until they are ready to fire their next volley. \n \nIt&apos;s better to move your Ranged units and then use the Stop Command Hotkey (Default Hotkey: S) which will result in your Ranged units evenly spreading their fire.\n \nSo to quickly summarize: Attack Move your Melee Units. Stop Command your Ranged Units. (This also extends to Ranged Siege Units, not just Bowman Type units.)</string>
+		<!-- ==== -->
+		<string _locid="209082">1. Find all of the same Type</string>
+		<string _locid="209083">When you need to select every Unit of the same Type (such as all of your Spearmen) you can simply hold Ctrl and then left-click on one of those units. It will highlight every Unit of that Type on your screen. \n \nThis is very useful for situations such as when you want to move your Spearmen to defend against the flanking Cavalry of your opponent, or when you want to use your own Cavalry to flank the enemy backline. \n \nAnother way of selecting every Unit of the same Type is using the "Find all of the Selected Unit" Hotkey (inside the Find Unit Hotkeys section), but beware that this will select every Unit (or Building) of the same type in the match, regardless of where they are, unlike the Ctrl-Click method which only selects the ones on your screen.</string>
+		<string _locid="209084">2. Easy Drag Military</string>
+		<string _locid="209085">Enabling this option inside the "Camera and Chat" section of the Options menu will allow you to select only Military Units when dragging a box around them. \n \nThis is particularly useful for moving your Military Units around without taking your Villagers off of the resource they were gathering. \n \nIf you enable this option, you can hold Alt and then drag around your Units to include Villagers (and other non-Military Units, where applicable) in your selection.</string>
+		<string _locid="209086">3. Raiding and Defense</string>
+		<string _locid="209087">Harassing your opponent&apos;s economy is pivotal in securing yourself an advantage and winning the match. \n \nSend some of your faster Units to attack the enemy Villagers. Cavalry and faster Infantry Units are great choices for this. \n \nIn return, you should have some of your own Units next to your Villagers in order to be prepared to defend against your opponent&apos;s raids.</string>
+		<!-- ==== -->
+		<string _locid="209088">1. Split vs Splash Damage</string>
+		<string _locid="209089">Against Units that have Splash (area-of-effect) Damage such as Siege Units or Fortresses, it is very important to make sure that your Units are not clumped up together in a small area. \n \nQuickly select a group of your Units and move them away from the center of the Damage Area, then select another group and move them in another direction to minimize the Damage taken. \n \nSimilarly, when using Units that have Splash Damage, try and target groups of enemy Units to get the most out of your Splash Damage Unit.</string>
+		<string _locid="209090">2. Flank Enemy Ranged Units</string>
+		<string _locid="209091">Units that stand back in the army are generally high Damage but low Health units. This is particularly true for Bowman Type Units. \n \nSend your Anti-Ranged Units (such as your Cavalry) to move around the backline and flank them, quickly killing them and relieving a lot of pressure from your own front line.</string>
+		<string _locid="209092">3. Pull Back Weak Units</string>
+		<string _locid="209093">Particularly useful in the early game where Unit counts are low and every single Unit counts. \n \nPay attention to your Units&apos; Health Bars (located above them) and pull them back from the fight right before they die. \n \nIf your opponent doesn&apos;t pay attention, their Units will start attacking your other Units, allowing you to get out of the fight with your injured Unit.</string>
+		<!-- ==== -->
+		<!-- Section 6 - Economy Management Tips -->
+		<!-- ==== -->
+		<string _locid="209094">1. Research Economy Upgrades</string>
+		<string _locid="209095">Storehouse Upgrades are one of the most important aspects of economy management. Make sure you get your Upgrades as soon as you can. If you are gathering from Berries, make sure to research Picker&apos;s Gloves.</string>
+		<string _locid="209096">2. Replace Wood Storehouses</string>
+		<string _locid="209097">Your Villagers move further into the treeline over time. This will result in lots of gathering time lost when walking from Trees to Storehouses. Constantly replace your Wood Storehouses to ensure efficient Wood gathering.</string>
+		<string _locid="209098">3. Hunts or Berries?</string>
+		<string _locid="209099">Huntable animals and Berry Bushes are both great Food sources. However, Huntables gather much faster than Berries, therefore you should try and gather from them before moving over to Berries. \n \nBe careful, however, that while Huntables are a faster source of Food, they also deplete faster than Berries and are usually more exposed than them.</string>
+		<!-- ==== -->
+		<string _locid="209100">1. Gold and Stone Storehouses</string>
+		<string _locid="209101">When building a Storehouse next to Gold and Stone deposits, make sure to leave a gap between them and the Storehouse so your Villagers can fit in and have efficient gathering. Taking that one extra second to carefully place your Storehouse can been a huge difference in your income in the long run!</string>
+		<string _locid="209102">2. Don&apos;t get House Blocked!</string>
+		<string _locid="209103">Once you reach your maximum population capacity, you will be unable to queue up any additional Units. This can be devastating especially in the early game. One easy way of not getting House blocked is having 1 Villager constantly building one House after another.</string>
+		<string _locid="209104">3. Villager Distribution</string>
+		<string _locid="209105">It is important to have a balanced economy. Pay attention to what army composition you are going for and then distribute your Villagers based on that. \n \nGoing for an Infantry-heavy army? You will need more Villagers on Food than you normally would. \n \nGoing for mainly Ranged Units? Send more Villagers to Wood. You can see the number of Villagers on each resource on the bottom right corner of each resource&apos;s icon in the resource bar at the top of the screen (As shown in the picture). You can also click on those icons to move your camera to a group of that resource&apos;s gatherers. \n \nA sign of a good player is to know when to change their Villager distribution to match their Unit composition&apos;s required resources. Don&apos;t be afraid to move Villagers around!</string>
+		<!-- ==== -->
+		<string _locid="209106">1. Two-For-One Storehouses</string>
+		<string _locid="209107">Storehouses can be used as a resource dropoff for every resource Type. Take advantage of this and build Storehouses in places where you can gather from more than one resource Type at a time!</string>
+		<string _locid="209108">2. Set up a Market Route</string>
+		<string _locid="209109">While Gold Deposits are the primary source of Gold for most of the game, they will eventually deplete and then your only source of Gold would be to use Caravans. Think ahead and plan a Market route for yourself. \n \nSend one or two Villagers to build a Market as far away from your Town Center as possible. The longer the travel distance between your Market and your Town Center, the more Gold your Caravans will bring in. \n \nBe careful, however, that the longer your Market route is, the more susceptible it is to being attacked from your opponent, so try to find a balance between distance and safety. \n \nOnce you are done building your Market, you can use the same Villagers to build Walls (and Guard Towers) next to your market to help defend it.</string>
+		<string _locid="209110">3. Fishing (Water Maps)</string>
+		<string _locid="209111">Fishing is another source of Food that you can utilize. They are by far the best way of gathering Food, particularly in the early game where your Dock can act as an extra Economic Unit prodcution facility, while your Town Center trains Villagers to be sent to gather from other resources. But it is also the riskiest source of Food. If your opponent manages to kill your Fishing Boats or destroy your Dock, then you will be stranded for Food and your economy will suffer a major blow while you try to fix it. \n \nKeep an eye on your opponent&apos;s activity if you opt to go with a Dock. If they move out against you, be prepared to defend your Fishing Boats. Remember that Fishing Boats have a Ranged Attack and can repair (both your Dock and each other!) so use them to buy yourself some time while you send some land Military Units to aid your Dock&apos;s defense.</string>
+		<!-- ==== -->
+		<!-- Section 7 - Scouting Tips -->
+		<string _locid="209112">1. Find your Huntables</string>
+		<string _locid="209113">Huntables are one of the fastest sources of Food available. When the match starts, try and find your nearby Huntables and kill them with your scout (they don&apos;t decay!). You can then bring your Villagers and build a Storehouse next to them and start gathering Food. \n \nFor the most efficient gathering possible, try and spread your Villagers so that you have one on each Huntable animal.</string>
+		<string _locid="209114">2. Scout your opponent&apos;s Base</string>
+		<string _locid="209115">Once you are done killing your Huntables, send your Scout towards your opponent&apos;s base. See where their resources are located, if they are gathering from Huntables or Berries, if they are making early Military Units, etc. \n \nKnowing what your opponent is doing is extremely important in making your next decisions. Keep on Scouting!</string>
+		<string _locid="209116">3. Check the opponent&apos;s Stone</string>
+		<string _locid="209117">Keep an eye on your opponent&apos;s Stone deposit. If they are mining Stone, it is likely that they are going for an early 2nd Town Center. Knowing this can help you make a decision whether you want to respond with a Town Center of your own, or to try a more aggressive strategy. \n \nBe careful, though! If your opponent only has 1-2 Villagers on Stone, it may mean that they are going for an aggressive Tower Rush strategy! In that case, make sure to opt for a more defensive strategy and be prepared for a Tower Rush.</string>
+		<string _locid="209118">4. Build Watch Posts</string>
+		<string _locid="209119">Watch Posts are very useful for getting vision on key parts of the map. Use your Scout to build them in strategic places (such as where your opponent might send a group of units to attack you, or a Gold Deposit that your opponent might start gathering from soon) so you&apos;re always one step ahead. \n \nIn case your Scout dies, you can still use your Villagers to build Watch Posts. Preparation is key!</string>
+		<!-- ==== -->
+		<!-- ====================================================-->
 		<!-- New cStrings (300001-400000) -->
 		<!-- ====================================================-->
 		<string _locid="300001" symbol="cStringSelfHealEffectNoAction">Regen. Rate: %s%.1f Health Per Second</string>
-        <string _locid="300002" symbol="cStringHasteEffectNoAction">Attack Speed: %s%.1f%%</string> 
-        <string _locid="300003" symbol="cStringAbstractNameFarm">Farm</string>
-        <string _locid="300004" symbol="cStringAbstractNameWall">Wall</string>
-        <string _locid="300005" symbol="cStringAbstractNameTownCenter">Town Center</string>
-        <string _locid="300006" symbol="cStringAbstractNameDock">Dock</string>
-        <string _locid="300007" symbol="cStringAbstractNameHouse">House</string>
-        <string _locid="300008" symbol="cStringAbstractNameMarket">Market</string>
-        <string _locid="300009" symbol="cStringAbstractNameStorehouse">Storehouse</string>
-        <string _locid="300010" symbol="cStringAbstractNameTower">Guard Tower</string>
-        <string _locid="300011" symbol="cStringAbstractNameFortress">Fortress</string>
+		<string _locid="300002" symbol="cStringHasteEffectNoAction">Attack Speed: %s%.1f%%</string> 
+		<string _locid="300003" symbol="cStringAbstractNameFarm">Farm</string>
+		<string _locid="300004" symbol="cStringAbstractNameWall">Wall</string>
+		<string _locid="300005" symbol="cStringAbstractNameTownCenter">Town Center</string>
+		<string _locid="300006" symbol="cStringAbstractNameDock">Dock</string>
+		<string _locid="300007" symbol="cStringAbstractNameHouse">House</string>
+		<string _locid="300008" symbol="cStringAbstractNameMarket">Market</string>
+		<string _locid="300009" symbol="cStringAbstractNameStorehouse">Storehouse</string>
+		<string _locid="300010" symbol="cStringAbstractNameTower">Guard Tower</string>
+		<string _locid="300011" symbol="cStringAbstractNameFortress">Fortress</string>
+		<string _locid="300012" symbol="cStringCoopQuestOnly">This quest can be played in Co-op mode only. Invite a player to your party to play this quest.</string>
+		<string _locid="300013" symbol="cStringCapCityBldgBuildLimitReached">Build limit reached for this building type.</string>
+		<!-- Roman Strings -->
+		<string _locid="430001" symbol="cStringCivNameRoman">Roman</string>
+		<string _locid="430002">The glorious Roman Empire marches triumphantly! At its height, Rome holds almost all of the known world under its yoke.\n \nTake command of Rome&apos;s Elite officers and lead your Legionaries to victory with the support of auxiliary troops conscripted from Rome&apos;s foreign provinces.\n \nEmploy Engineers to construct your empire and bolster your siege weapons. Expand Rome&apos;s influence through technological upgrades at the Forum.\n \nWage Bellum Romanum and conquer the world. Roma Invicta!\n \n \n</string>
+		<string _locid="430003">Fortune favors the bold!</string>
 	</language>
 </stringtable>

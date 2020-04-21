@@ -170,6 +170,9 @@ module.exports = {
                     case 'RangedAttack':
                         stats[damageType] = action.Damage
                         break
+                    case 'MeleeAttack':
+                        stats[damageType] = action.Damage
+                        break
                     // Other?
                 }
             }
