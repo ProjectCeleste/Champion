@@ -9709,7 +9709,8 @@
 		<string _locid="60345">Use: Grants a Metalworking School the ability to create this equipment</string>
 		<string _locid="60346">Use: Grants a Metalworking School the ability to create this consumable</string>
 		<string _locid="60347" symbol="cStringDefaultNuggetRollover">Contains treasure</string>
-		<string _locid="60348">Increases &lt;color=0.32 0.65 1.0&gt;Celtic Villager&lt;/color&gt; damage.*&lt;color=0.0 1.0 0.0&gt;+150% Melee-Infantry Damage&lt;/color&gt;</string>
+		<string _locid="60348">Increases &lt;color=0.32 0.65 1.0&gt;Celtic Villager&lt;/color&gt; damage.*&lt;color=0.0 1.0 0.0&gt;+250% Melee-Infantry Damage&lt;/color&gt;</string>
+		<!-- EDIT ORG 150% -->
 		<string _locid="60349">Wonder upgrade 1</string>
 		<string _locid="60350">Sells general goods for Empire Points</string>
 		<string _locid="60351">Sells general goods for Empire Points</string>
@@ -17772,7 +17773,7 @@
 		<string _locid="202168">\n \nBattle the Helvetii and Oxubii in an all new Region!</string>
 		<string _locid="202169">Fight epic battles on all-new battlegrounds!</string>
 		<string _locid="202170">New Region and exclusive Gear!</string>
-		<string _locid="202171">Available in the Lodi region for level 40 players. Adventure awaits!</string>
+		<string _locid="202171">Available in the Lodi region for level 35+ players. Adventure awaits!</string>
 		<string _locid="202173">Visit Lodi</string>
 		<string _locid="202174">Are you sure you want to travel to Lodi?</string>
 		<!-- Region -->

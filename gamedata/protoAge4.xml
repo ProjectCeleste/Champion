@@ -10004,6 +10004,8 @@
 		<Trait1>Scepter</Trait1>
 		<Trait3>ArmorCloth</Trait3>
 		<Trait4>GearPriest</Trait4>
+		<VanTrait1>VanityWeapon</VanTrait1>
+		<!-- EDIT ADDED -->
 		<VanTrait3>VanityHelm</VanTrait3>
 		<ObstructionRadiusX>0.4900</ObstructionRadiusX>
 		<ObstructionRadiusZ>0.4900</ObstructionRadiusZ>
@@ -44147,7 +44149,8 @@
 		<MaxRunVelocity>9.0000</MaxRunVelocity>
 		<MovementType>land</MovementType>
 		<TurnRate>18.0000</TurnRate>
-		<AnimFile>CivCelt\Units\Civilian\Villager\Villager.xml</AnimFile>
+		<AnimFile>Celeste\CivCelt\Units\Civilian\Villager\Villager.xml</AnimFile>
+		<!-- <AnimFile>CivCelt\Units\Civilian\Villager\Villager.xml</AnimFile> -->
 		<CorpseDecalTime>0.0000</CorpseDecalTime>
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
@@ -49719,12 +49722,14 @@
 		<Cost resourcetype ='Wood'>100.0000</Cost>
 		<CarryCapacity resourcetype ='Gold'>10.0000</CarryCapacity>
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
-		<MaxContained>10</MaxContained>
+		<MaxContained>20</MaxContained>
+		<!-- EDIT ORG 10 -->
 		<AllowedAge>2</AllowedAge>
 		<SocketUnitType>MinedResource</SocketUnitType>
 		<InputContext>GarrisonAccel</InputContext>
 		<SoundFile>Ce_Bldg_GoldMine</SoundFile>
-		<BuilderLimit>10</BuilderLimit>
+		<BuilderLimit>20</BuilderLimit>
+		<!-- EDIT ORG 10 -->
 		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
 		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
@@ -64590,15 +64595,18 @@
 		<MaxHitpoints>10.0000</MaxHitpoints>
 		<LOS>6.0000</LOS>
 		<UnitAIType>HerdAnimal</UnitAIType>
-		<TrainPoints>30.0000</TrainPoints>
-		<BuildLimit>25</BuildLimit>
+		<TrainPoints>15.0000</TrainPoints>
+		<!-- EDIT ORG 30 -->
+		<BuildLimit>40</BuildLimit>
+		<!-- EDIT ORG 25-->
 		<Bounty>0.0000</Bounty>
-		<Cost resourcetype ='Wood'>10.0000</Cost>
-		<InitialResource resourcetype ='Food'>150.0000</InitialResource>
+		<Cost resourcetype ='Wood'>15.0000</Cost>
+		<InitialResource resourcetype ='Food'>250.0000</InitialResource>
 		<ResourceSubType>meat</ResourceSubType>
-		<VisualScale>1.0000</VisualScale>
+		<VisualScale>1.1000</VisualScale>
+		<!-- EDIT ORG 1.0 -->
 		<SoundFile>Deer</SoundFile>
-		<GathererLimit>8</GathererLimit>
+		<GathererLimit>10</GathererLimit>
 		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
 		<UnitType>LogicalTypeHealed</UnitType>
 		<UnitType>LogicalTypeGarrisonInShips</UnitType>
@@ -93512,7 +93520,8 @@
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
-		<Cost resourcetype ='Gold'>120.0000</Cost>
+		<Cost resourcetype ='Gold'>80.0000</Cost>
+		<!-- EDIT ORG 120 -->
 		<CarryCapacity resourcetype ='Food'>100.0000</CarryCapacity>
 		<AllowedAge>2</AllowedAge>
 		<VisualScale>1.0000</VisualScale>
@@ -98031,53 +98040,58 @@
 		<EditorNameID>67464</EditorNameID>
 		<ObstructionRadiusX>0.4900</ObstructionRadiusX>
 		<ObstructionRadiusZ>0.4900</ObstructionRadiusZ>
-		<FormationCategory>Body</FormationCategory>
+		<FormationCategory>Mobile</FormationCategory>
+		<!-- <FormationCategory>Body</FormationCategory> -->
 		<MaxVelocity>14.0000</MaxVelocity>
 		<MaxRunVelocity>21.0000</MaxRunVelocity>
 		<MovementType>air</MovementType>
 		<TurnRate>30.0000</TurnRate>
-		<AnimFile>CivNorse/Units/Infantry/Seer/SeerRaven.xml</AnimFile>
+		<AnimFile>Celeste/CivNorse/Units/Infantry/Seer/SeerRaven.xml</AnimFile>
+		<!-- <AnimFile>CivNorse/Units/Infantry/Seer/SeerRaven.xml</AnimFile> -->
 		<CorpseDecalTime>0.0000</CorpseDecalTime>
-		<Lifespan>20.0000</Lifespan>
+		<!-- <Lifespan>20.0000</Lifespan> -->
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
 		<Icon>UserInterface\Icons\Units\NRaven64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Units\AvatarNRaven_ua</PortraitIcon>
 		<RolloverTextID>67768</RolloverTextID>
 		<ShortRolloverTextID>67769</ShortRolloverTextID>
-		<InitialHitpoints>20.0000</InitialHitpoints>
-		<MaxHitpoints>20.0000</MaxHitpoints>
-		<LOS>26.0000</LOS>
-		<UnitAIType>HandCombative</UnitAIType>
+		<InitialHitpoints>250.0000</InitialHitpoints>
+		<!-- EDIT ORG 20 -->
+		<MaxHitpoints>250.0000</MaxHitpoints>
+		<!-- EDIT ORG 20 -->
+		<LOS>36.0000</LOS>
+		<UnitAIType>Passive</UnitAIType>
+		<!-- <UnitAIType>HandCombative</UnitAIType> -->
 		<TrainPoints>10.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
-		<Cost resourcetype ='Food'>40.0000</Cost>
+		<!-- <Cost resourcetype ='Food'>40.0000</Cost> -->
 		<AllowedAge>0</AllowedAge>
 		<VisualScale>1.0000</VisualScale>
 		<SoundFile>Env_Seagull</SoundFile>
 		<Decay delay ='0.2500' duration ='0.1500'/>
-		<UnitType>LogicalTypeAnimalsAttack</UnitType>
+		<!-- <UnitType>LogicalTypeAnimalsAttack</UnitType> -->
 		<UnitType>LogicalTypeHealed</UnitType>
-		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
-		<UnitType>LogicalTypeGarrisonInShips</UnitType>
+		<!-- <UnitType>LogicalTypeHandUnitsAutoAttack</UnitType> -->
+		<!-- <UnitType>LogicalTypeGarrisonInShips</UnitType> -->
 		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
-		<UnitType>LogicalTypeVillagersAttack</UnitType>
-		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<!-- <UnitType>LogicalTypeVillagersAttack</UnitType> -->
+		<!-- <UnitType>LogicalTypeHandUnitsAttack</UnitType> -->
 		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
 		<UnitType>Unit</UnitType>
 		<UnitType>UnitClass</UnitType>
-		<Armor type ='Ranged' value ='0.3000'/>
+		<!-- <Armor type ='Ranged' value ='0.3000'/> -->
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>ObscuredByUnits</Flag>
-		<Flag>DoNotDieAtZeroHitpoints</Flag>
+		<!-- <Flag>DoNotDieAtZeroHitpoints</Flag> -->
 		<Flag>NotDeleteable</Flag>
 		<Flag>FlyingUnit</Flag>
-		<Flag>NoHPBar</Flag>
+		<!-- <Flag>NoHPBar</Flag> -->
 		<Flag>VisibleUnderFogIfGaia</Flag>
 		<Flag>NoTieToGround</Flag>
 		<Flag>DontRotateObstruction</Flag>
 		<Flag>ApplyHandicapTraining</Flag>
-		<Flag>Invulnerable</Flag>
+		<!-- <Flag>Invulnerable</Flag> -->
 		<Flag>Tracked</Flag>
 	</Unit>
 	<Unit id ='1375' name ='NPC_NorthernHero01'>

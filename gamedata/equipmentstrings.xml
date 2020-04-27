@@ -235,7 +235,8 @@
 		<string _locid="700547">Swanship</string>
 		<string _locid="700551">Swanship Champion</string>
 		<string _locid="700552">Call to Arms</string>
-		<string _locid="700553">Increases &lt;color=0.32 0.65 1.0&gt;Celtic Villager&lt;/color&gt; damage.*&lt;color=0.0 1.0 0.0&gt;+150% Melee-Infantry Damage&lt;/color&gt;</string>
+		<string _locid="700553">Increases &lt;color=0.32 0.65 1.0&gt;Celtic Villager&lt;/color&gt; damage.*&lt;color=0.0 1.0 0.0&gt;+250% Melee-Infantry Damage&lt;/color&gt;</string>
+		<!-- EDIT ORG 150% -->
 		<string _locid="700557">Long Swordsman Champion</string>
 		<string _locid="700558">Improves &lt;color=0.32 0.65 1.0&gt;Long Swordsman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Melee-Infantry Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;</string>
 		<string _locid="700559">Champion Champion</string>
