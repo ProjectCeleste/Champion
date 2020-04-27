@@ -12879,9 +12879,10 @@
 			<TechStatus status="Active">TechLoom1</TechStatus>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" action="MeleeAttack" amount="2.5000" scaling="0.0000" subtype="Damage" relativity="Percent">
+			<Effect type="Data" action="MeleeAttack" amount="3.5000" scaling="0.0000" subtype="Damage" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Civ_Villager</Target>
 			</Effect>
+			<!-- EDIT ORG 2.5 -->
 		</Effects>
 	</Tech>
 	<Tech name="CeltTechSpearman1" type="Normal">
