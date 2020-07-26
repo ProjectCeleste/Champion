@@ -16777,7 +16777,7 @@
 		<string _locid="100132">Heimdal&apos;s Training Sword</string>
 		<string _locid="100133">Gerda&apos;s Gardening Essentials</string>
 		<string _locid="100134">Hadad&apos;s Remarkable Hull</string>
-		<string _locid="100135">Tyr&apos;s Mithril Breastplate</string>
+		<string _locid="100135">Tyr&apos;s Magnificent Breastplate</string>
 		<string _locid="100136">Great Walls of Kronos</string>
 		<!-- ====================================================-->
 		<!-- Summer Event 2019-->
@@ -16833,6 +16833,12 @@
 		<string _locid="100187">Nugget_Npc_SummerElephantArcher_U_</string>
 		<string _locid="100188">Nugget_Npc_SummerArmoredElephant_C_</string>
 		<string _locid="100189">Nugget_Npc_SummerElephantArcher_C_</string>
+		<string _locid="100190">Believe in your shelf.\n \nAllows previous years&apos; &lt;color=&quot;1.0 1.0 0.0&quot;&gt;Summer Event Legendary quests&lt;/color&gt; to be played after the event is over.\n \n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="100191">Believe in your shelf.\n \nAllows previous years&apos; &lt;color=&quot;1.0 1.0 0.0&quot;&gt;Summer Event Legendary quests&lt;/color&gt; to be played after the event is over.\n \n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="100192">Library of Horus</string>
+		<string _locid="100193">Gn_Cap_SummerLibraryHorus_</string>
+		<string _locid="100194">Librarian of Horus</string>
+		<string _locid="100195">Welcome to the Library of Horus! Here we keep records of previous quests. Which one would you like to see?</string>
 		<!-- ====================================================-->
 		<!-- Celeste PVP Balance Changes -->
 		<string _locid="110028">Improves &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
@@ -16907,7 +16913,7 @@
 		<string _locid="110097">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;</string>
 		<string _locid="110098">Decreases &lt;color=0.32 0.65 1.0&gt;Sacred Deer&lt;/color&gt; Training Time and Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; Food gathering from &lt;color=0.32 0.65 1.0&gt;Herdable&lt;/color&gt; animals.*&lt;color=0.0 1.0 0.0&gt;-25% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Gathering Rate&lt;/color&gt;</string>
 		<string _locid="110099">Gift of Druantia</string>
-		<string _locid="110100">Improves &lt;color=0.32 0.65 1.0&gt;Prodromos&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Siege&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Snare&lt;/color&gt;</string>
+		<string _locid="110100">Improves &lt;color=0.32 0.65 1.0&gt;Prodromos&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Siege&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Snare&lt;/color&gt;</string>
 		<string _locid="110101">Improves &lt;color=0.32 0.65 1.0&gt;Wall&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Health&lt;/color&gt;</string>
 		<string _locid="110102">Improves &lt;color=0.32 0.65 1.0&gt;Gastraphetes&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Attack Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110103">Improves &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; units.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;</string>
@@ -17645,7 +17651,7 @@
 		<string _locid="202028">The Romans!</string>
 		<string _locid="202029">Coming 2020 \nRoma Invicta!</string>
 		<!-- Summer Event 2019 -->
-		<string _locid="202030">Summer Event 2019!</string>
+		<string _locid="202030">Summer Event!</string>
 		<string _locid="202031">City of the Sun God</string>
 		<string _locid="202032">New Region and Quests Available</string>
 		<string _locid="202033">This summer, the City of Rhakotis sends out for help. The servants of the evil god Set have stolen relics from the temples of the Sun God and they need your help taking them back!</string>
@@ -17798,6 +17804,16 @@
 		<string _locid="202191">Van_Cap_EP_CE_Bush1__</string>
 		<string _locid="202192">Small Celtic Bush</string>
 		<string _locid="202193">Van_Cap_EP_CE_Bush2__</string>
+		<!-- Summer Event 2020 -->
+		<string _locid="202194">Snappie</string>
+		<string _locid="202195">Snappie&apos;s Mother</string>
+		<string _locid="202196">Snappie&apos;s Sister</string>
+		<string _locid="202197">Snappie&apos;s Brother</string>
+		<string _locid="202198">Snappie&apos;s Other Brother</string>
+		<string _locid="202199">Set&apos;s Sash of the Solstice</string>
+		<string _locid="202200">Ra&apos;s Bow of the Solstice</string>
+		<string _locid="202201">Ra&apos;s Ram Head of the Solstice</string>
+		<string _locid="202202">Set&apos;s Chiton of the Solstice</string>
 		<!-- ====================================================-->
 		<!-- New Gaia (205001-207000) -->
 		<!-- ====================================================-->
