@@ -166,6 +166,9 @@
 		<Cost resourcetype="Gold">25.0000</Cost>
 		<TrainPoints>11.0000</TrainPoints>
 	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Eg_Spc_PriestRa">
+		<TrainPoints>20.0000</TrainPoints>
+	</ProtoUnitOverride>
 	<!-- ===============================-->
 	<!-- Non-shared Persians - PE -->
 	<!-- ===============================-->
@@ -459,6 +462,8 @@
 			<ImpactEffect>effects\impacts\sword</ImpactEffect>
 		</ProtoAction>
 		<Tactics>pvp_berserker.tactics</Tactics>
+		<Cost resourcetype ='Gold'>120.0000</Cost>
+		<TrainPoints>20.0000</TrainPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Inf_Ulfhednar">
 		<MaxHitpoints>290.0000</MaxHitpoints>

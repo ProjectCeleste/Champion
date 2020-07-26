@@ -34947,9 +34947,10 @@
 			<SpecificAge>Age3</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Gr_Cav_Podromos</Target>
 			</Effect>
+			<!-- EDIT ORG 1.5 -->
 			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArtillery" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Gr_Cav_Podromos</Target>
 			</Effect>
