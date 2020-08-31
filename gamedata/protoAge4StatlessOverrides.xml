@@ -891,6 +891,11 @@
 			<Rate type="ConvertableSiege">15.000000</Rate>
 			<!--edit org 16-->
 		</ProtoAction>
+		<ProtoAction>
+			<Name>Heal</Name>
+			<Rate type ='LogicalTypeHealed'>15.000000</Rate>
+			<MaxRange>16.000000</MaxRange>
+		</ProtoAction>
 		<Tactics>pvp_bard.tactics</Tactics>
 	</ProtoUnitOverride>
 	<!-- ================-->

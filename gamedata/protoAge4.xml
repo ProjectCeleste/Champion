@@ -3676,6 +3676,8 @@
 		<Flag>UseAlignedObstructionOnMinimap</Flag>
 		<Flag>ColonyBuilding</Flag>
 		<Flag>Tracked</Flag>
+		<Flag>PlaceAnywhere</Flag>
+		<!-- EDIT ADDED -->
 		<Command row ='0' page ='10' column ='1'>Delete</Command>
 	</Unit>
 	<Unit id ='102' name ='BerryBush'>
@@ -21178,6 +21180,8 @@
 		<Flag>UseAlignedObstructionOnMinimap</Flag>
 		<Flag>ColonyBuilding</Flag>
 		<Flag>Tracked</Flag>
+		<Flag>PlaceAnywhere</Flag>
+		<!-- EDIT ADDED -->
 		<Command row ='0' page ='10' column ='1'>Delete</Command>
 	</Unit>
 	<Unit id ='328' name ='Eg_Cap_BasicStore01'>
@@ -28197,6 +28201,8 @@
 		<GathererLimit>8</GathererLimit>
 		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
 		<UnitType>LogicalTypeHealed</UnitType>
+		<UnitType>LogicalTypeEasySelectAvoid</UnitType>
+		<!-- EDIT ADDED -->
 		<UnitType>LogicalTypeGarrisonInShips</UnitType>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>Unit</UnitType>
@@ -49616,6 +49622,8 @@
 		<Flag>UseAlignedObstructionOnMinimap</Flag>
 		<Flag>ColonyBuilding</Flag>
 		<Flag>Tracked</Flag>
+		<Flag>PlaceAnywhere</Flag>
+		<!-- EDIT ADDED -->
 		<Command row ='0' page ='10' column ='1'>Delete</Command>
 	</Unit>
 	<Unit id ='710' name ='Gn_CraftHall_MetalWorking'>
@@ -52215,6 +52223,8 @@
 		<GathererLimit>8</GathererLimit>
 		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
 		<UnitType>LogicalTypeHealed</UnitType>
+		<UnitType>LogicalTypeEasySelectAvoid</UnitType>
+		<!-- EDIT ADDED -->
 		<UnitType>LogicalTypeGarrisonInShips</UnitType>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>Unit</UnitType>
@@ -60036,6 +60046,8 @@
 		<Flag>UseAlignedObstructionOnMinimap</Flag>
 		<Flag>ColonyBuilding</Flag>
 		<Flag>Tracked</Flag>
+		<Flag>PlaceAnywhere</Flag>
+		<!-- EDIT ADDED -->
 		<Command row ='0' page ='10' column ='1'>Delete</Command>
 	</Unit>
 	<Unit id ='843' name ='Pe_WallStraight1'>
@@ -64609,6 +64621,8 @@
 		<GathererLimit>10</GathererLimit>
 		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
 		<UnitType>LogicalTypeHealed</UnitType>
+		<UnitType>LogicalTypeEasySelectAvoid</UnitType>
+		<!-- EDIT ADDED -->
 		<UnitType>LogicalTypeGarrisonInShips</UnitType>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>Unit</UnitType>
@@ -75770,6 +75784,8 @@
 		<Flag>UseAlignedObstructionOnMinimap</Flag>
 		<Flag>ColonyBuilding</Flag>
 		<Flag>Tracked</Flag>
+		<Flag>PlaceAnywhere</Flag>
+		<!-- EDIT ADDED -->
 		<Command row ='0' page ='10' column ='1'>Delete</Command>
 	</Unit>
 	<Unit id ='1070' name ='A02_WallStraight2'>
@@ -76988,6 +77004,8 @@
 		<Flag>UseAlignedObstructionOnMinimap</Flag>
 		<Flag>ColonyBuilding</Flag>
 		<Flag>Tracked</Flag>
+		<Flag>PlaceAnywhere</Flag>
+		<!-- EDIT ADDED -->
 		<Command row ='0' page ='10' column ='1'>Delete</Command>
 	</Unit>
 	<Unit id ='1090' name ='A01_Cap_DelianPalace'>
@@ -77535,6 +77553,8 @@
 		<Flag>UseAlignedObstructionOnMinimap</Flag>
 		<Flag>ColonyBuilding</Flag>
 		<Flag>Tracked</Flag>
+		<Flag>PlaceAnywhere</Flag>
+		<!-- EDIT ADDED -->
 		<Command row ='0' page ='10' column ='1'>Delete</Command>
 	</Unit>
 	<Unit id ='1099' name ='A01_WallStraight2'>
@@ -83971,8 +83991,10 @@
 		<PopulationCount>1</PopulationCount>
 		<Trait3>ArmorCloth</Trait3>
 		<Trait4>GearVill</Trait4>
-		<ObstructionRadiusX>0.3300</ObstructionRadiusX>
-		<ObstructionRadiusZ>0.3300</ObstructionRadiusZ>
+		<ObstructionRadiusX>0.8590</ObstructionRadiusX>
+		<!-- EDIT ORG 0.33 -->
+		<ObstructionRadiusZ>0.8590</ObstructionRadiusZ>
+		<!-- EDIT ORG 0.33 -->
 		<FormationCategory>Protected</FormationCategory>
 		<MaxVelocity>6.0000</MaxVelocity>
 		<MaxRunVelocity>9.0000</MaxRunVelocity>
@@ -84538,7 +84560,7 @@
 		<MaxVelocity>4.5000</MaxVelocity>
 		<MaxRunVelocity>7.0000</MaxRunVelocity>
 		<MovementType>land</MovementType>
-		<TurnRate>3.0000</TurnRate>		
+		<TurnRate>3.0000</TurnRate>
 		<AnimFile>Celeste/CivBabylonian/Units/Siege/Palintonon/Palintonon.xml</AnimFile>
 		<!-- ORG <AnimFile>CivBabylonian/Units/Siege/Palintonon/Palintonon.xml</AnimFile> -->
 		<ImpactType>Flesh</ImpactType>
@@ -86175,6 +86197,8 @@
 		<Flag>UseAlignedObstructionOnMinimap</Flag>
 		<Flag>ColonyBuilding</Flag>
 		<Flag>Tracked</Flag>
+		<Flag>PlaceAnywhere</Flag>
+		<!-- EDIT ADDED -->
 		<Command row ='0' page ='10' column ='1'>Delete</Command>
 	</Unit>
 	<Unit id ='1219' name ='Ba_Arc_Slinger'>
@@ -86293,7 +86317,8 @@
 		<PhysicsInfo>dude</PhysicsInfo>
 		<Icon>UserInterface\Icons\Units\BChariotArcher64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Units\AvatarBChariotArcher_ua</PortraitIcon>
-		<RolloverTextID>66071</RolloverTextID>
+		<RolloverTextID>66070</RolloverTextID>
+		<!-- EDIT ORG 66071 -->
 		<ShortRolloverTextID>66070</ShortRolloverTextID>
 		<InitialHitpoints>340.0000</InitialHitpoints>
 		<MaxHitpoints>340.0000</MaxHitpoints>
@@ -89490,8 +89515,8 @@
 		<ObstructionRadiusZ>2.0000</ObstructionRadiusZ>
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
-        <AnimFile>Celeste\CivBabylonian\Buildings\Storehouse\Storehouse.xml</AnimFile>
-        <!-- <AnimFile>CivGreek\Buildings\Storehouse\Storehouse.xml</AnimFile> -->
+		<AnimFile>Celeste\CivBabylonian\Buildings\Storehouse\Storehouse.xml</AnimFile>
+		<!-- <AnimFile>CivGreek\Buildings\Storehouse\Storehouse.xml</AnimFile> -->
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>buildinglarge.xml</PlacementFile>
@@ -93670,7 +93695,8 @@
 		<Command row ='0' page ='10' column ='0'>Stance1</Command>
 		<Command row ='0' page ='10' column ='2'>Stance3</Command>
 		<Command row ='0' page ='10' column ='1'>Delete</Command>
-		<Tactics>ranged.tactics</Tactics>
+		<Tactics>norsethrowingaxeman.tactics</Tactics>
+		<!-- <Tactics>ranged.tactics</Tactics> -->
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>6.500000</Damage>
@@ -95417,6 +95443,8 @@
 		<Flag>UseAlignedObstructionOnMinimap</Flag>
 		<Flag>ColonyBuilding</Flag>
 		<Flag>Tracked</Flag>
+		<Flag>PlaceAnywhere</Flag>
+		<!-- EDIT ADDED -->
 		<Command row ='0' page ='10' column ='1'>Delete</Command>
 	</Unit>
 	<Unit id ='1335' name ='No_Inf_Spearman'>
@@ -96741,7 +96769,7 @@
 		<ObstructionRadiusZ>8.0000</ObstructionRadiusZ>
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>water</MovementType>
-		<!-- <AnimFile>CivPersian\Buildings\Capital\TradeDock\TradeDock.xml</AnimFile> -->		
+		<!-- <AnimFile>CivPersian\Buildings\Capital\TradeDock\TradeDock.xml</AnimFile> -->
 		<AnimFile>Celeste\CivNorse\Buildings\Capital\TradeDock\TradeDock.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
@@ -106684,7 +106712,7 @@
 		<Flag>DoppleOnlyWhenDead</Flag>
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
-	</Unit>	
+	</Unit>
 	<Unit id ='1513' name ='SPC_WU_Unit_NorseTraveller'>
 		<DBID>3310</DBID>
 		<DisplayNameID>191204</DisplayNameID>
@@ -107990,7 +108018,7 @@
 		<Command row ='0' page ='10' column ='4'>Delete</Command>
 		<Command row ='0' page ='10' column ='0'>SetGatherPointEconomy</Command>
 		<Command row ='0' page ='10' column ='1'>SetGatherPointMilitary</Command>
-	</Unit>	
+	</Unit>
 	<Unit id ='1529' name ='Nugget_Obj_TempleApophis'>
 		<DBID>3326</DBID>
 		<DisplayNameID>100170</DisplayNameID>
@@ -108122,8 +108150,8 @@
 		<PortraitIcon>UserInterface\Icons\Units\AvatarEEliteElephant_ua</PortraitIcon>
 		<RolloverTextID>56742</RolloverTextID>
 		<ShortRolloverTextID>56741</ShortRolloverTextID>
-		<InitialHitpoints>9000.0000</InitialHitpoints>
-		<MaxHitpoints>9000.0000</MaxHitpoints>
+		<InitialHitpoints>3000.0000</InitialHitpoints>
+		<MaxHitpoints>3000.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
 		<UnitAIType>HandCombative</UnitAIType>
 		<Bounty>1.0000</Bounty>
@@ -108210,8 +108238,8 @@
 		<PortraitIcon>UserInterface\Icons\Units\AvatarEElephantArcher_ua</PortraitIcon>
 		<RolloverTextID>56752</RolloverTextID>
 		<ShortRolloverTextID>56751</ShortRolloverTextID>
-		<InitialHitpoints>3500.0000</InitialHitpoints>
-		<MaxHitpoints>3500.0000</MaxHitpoints>
+		<InitialHitpoints>2000.0000</InitialHitpoints>
+		<MaxHitpoints>2000.0000</MaxHitpoints>
 		<LOS>30.0000</LOS>
 		<ProjectileProtoUnit>Proj_SlingRock</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
@@ -108360,8 +108388,8 @@
 		<PortraitIcon>UserInterface\Icons\Units\AvatarEEliteElephant_ua</PortraitIcon>
 		<RolloverTextID>56742</RolloverTextID>
 		<ShortRolloverTextID>56741</ShortRolloverTextID>
-		<InitialHitpoints>6000.0000</InitialHitpoints>
-		<MaxHitpoints>6000.0000</MaxHitpoints>
+		<InitialHitpoints>2800.0000</InitialHitpoints>
+		<MaxHitpoints>2800.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
 		<UnitAIType>HandCombative</UnitAIType>
 		<Bounty>1.0000</Bounty>
@@ -108448,8 +108476,8 @@
 		<PortraitIcon>UserInterface\Icons\Units\AvatarEElephantArcher_ua</PortraitIcon>
 		<RolloverTextID>56752</RolloverTextID>
 		<ShortRolloverTextID>56751</ShortRolloverTextID>
-		<InitialHitpoints>2800.0000</InitialHitpoints>
-		<MaxHitpoints>2800.0000</MaxHitpoints>
+		<InitialHitpoints>1800.0000</InitialHitpoints>
+		<MaxHitpoints>1800.0000</MaxHitpoints>
 		<LOS>30.0000</LOS>
 		<ProjectileProtoUnit>Proj_SlingRock</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
@@ -108527,8 +108555,8 @@
 		<PortraitIcon>UserInterface\Icons\Units\AvatarEEliteElephant_ua</PortraitIcon>
 		<RolloverTextID>56742</RolloverTextID>
 		<ShortRolloverTextID>56741</ShortRolloverTextID>
-		<InitialHitpoints>4500.0000</InitialHitpoints>
-		<MaxHitpoints>4500.0000</MaxHitpoints>
+		<InitialHitpoints>2650.0000</InitialHitpoints>
+		<MaxHitpoints>2650.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
 		<UnitAIType>HandCombative</UnitAIType>
 		<Bounty>1.0000</Bounty>
@@ -108615,8 +108643,8 @@
 		<PortraitIcon>UserInterface\Icons\Units\AvatarEElephantArcher_ua</PortraitIcon>
 		<RolloverTextID>56752</RolloverTextID>
 		<ShortRolloverTextID>56751</ShortRolloverTextID>
-		<InitialHitpoints>2500.0000</InitialHitpoints>
-		<MaxHitpoints>2500.0000</MaxHitpoints>
+		<InitialHitpoints>1650.0000</InitialHitpoints>
+		<MaxHitpoints>1650.0000</MaxHitpoints>
 		<LOS>30.0000</LOS>
 		<ProjectileProtoUnit>Proj_SlingRock</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
@@ -108694,8 +108722,8 @@
 		<PortraitIcon>UserInterface\Icons\Units\AvatarEEliteElephant_ua</PortraitIcon>
 		<RolloverTextID>56742</RolloverTextID>
 		<ShortRolloverTextID>56741</ShortRolloverTextID>
-		<InitialHitpoints>4000.0000</InitialHitpoints>
-		<MaxHitpoints>4000.0000</MaxHitpoints>
+		<InitialHitpoints>2400.0000</InitialHitpoints>
+		<MaxHitpoints>2400.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
 		<UnitAIType>HandCombative</UnitAIType>
 		<Bounty>1.0000</Bounty>
@@ -108782,8 +108810,8 @@
 		<PortraitIcon>UserInterface\Icons\Units\AvatarEElephantArcher_ua</PortraitIcon>
 		<RolloverTextID>56752</RolloverTextID>
 		<ShortRolloverTextID>56751</ShortRolloverTextID>
-		<InitialHitpoints>2000.0000</InitialHitpoints>
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<InitialHitpoints>1450.0000</InitialHitpoints>
+		<MaxHitpoints>1450.0000</MaxHitpoints>
 		<LOS>30.0000</LOS>
 		<ProjectileProtoUnit>Proj_SlingRock</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
@@ -108861,8 +108889,8 @@
 		<PortraitIcon>UserInterface\Icons\Units\AvatarEEliteElephant_ua</PortraitIcon>
 		<RolloverTextID>56742</RolloverTextID>
 		<ShortRolloverTextID>56741</ShortRolloverTextID>
-		<InitialHitpoints>3800.0000</InitialHitpoints>
-		<MaxHitpoints>3800.0000</MaxHitpoints>
+		<InitialHitpoints>2200.0000</InitialHitpoints>
+		<MaxHitpoints>2200.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
 		<UnitAIType>HandCombative</UnitAIType>
 		<Bounty>1.0000</Bounty>
@@ -108949,8 +108977,8 @@
 		<PortraitIcon>UserInterface\Icons\Units\AvatarEElephantArcher_ua</PortraitIcon>
 		<RolloverTextID>56752</RolloverTextID>
 		<ShortRolloverTextID>56751</ShortRolloverTextID>
-		<InitialHitpoints>1500.0000</InitialHitpoints>
-		<MaxHitpoints>1500.0000</MaxHitpoints>
+		<InitialHitpoints>1100.0000</InitialHitpoints>
+		<MaxHitpoints>1100.0000</MaxHitpoints>
 		<LOS>30.0000</LOS>
 		<ProjectileProtoUnit>Proj_SlingRock</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
@@ -109939,6 +109967,8 @@
 		<GathererLimit>8</GathererLimit>
 		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
 		<UnitType>LogicalTypeHealed</UnitType>
+		<UnitType>LogicalTypeEasySelectAvoid</UnitType>
+		<!-- EDIT ADDED -->
 		<UnitType>LogicalTypeGarrisonInShips</UnitType>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>Unit</UnitType>
@@ -110607,7 +110637,7 @@
 		<Command row ='0' page ='10' column ='0'>SetGatherPointEconomy</Command>
 		<Command row ='0' page ='10' column ='1'>SetGatherPointMilitary</Command>
 	</Unit>
-	<!-- Winter Event 2019 -->	
+	<!-- Winter Event 2019 -->
 	<Unit id ='1557' name ='Winter_Snowmen'>
 		<DBID>3364</DBID>
 		<DisplayNameID>202118</DisplayNameID>
@@ -110740,7 +110770,7 @@
 			<Projectile>Proj_BoltClusterFire</Projectile>
 			<MaxHeight>2.000000</MaxHeight>
 		</ProtoAction>
-	</Unit>	
+	</Unit>
 	<Unit id ='1559' name ='Gn_WinterWallConnector'>
 		<DBID>3366</DBID>
 		<DisplayNameID>202102</DisplayNameID>
@@ -111049,6 +111079,8 @@
 		<Flag>UseAlignedObstructionOnMinimap</Flag>
 		<Flag>ColonyBuilding</Flag>
 		<Flag>Tracked</Flag>
+		<Flag>PlaceAnywhere</Flag>
+		<!-- EDIT ADDED -->
 		<Command row ='0' page ='10' column ='1'>Delete</Command>
 	</Unit>
 	<Unit id ='1564' name ='Gn_Cap_WinterIgloo01'>
@@ -111166,7 +111198,7 @@
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
 		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
-	</Unit>	
+	</Unit>
 	<Unit id ='1566' name ='Gn_Cap_WinterIgloo03'>
 		<DBID>3372</DBID>
 		<DisplayNameID>202114</DisplayNameID>
@@ -112580,5 +112612,75 @@
 		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
 		<Command>Delete</Command>
+	</Unit>
+	<Unit id ='1587' name ='Gn_Cap_SummerLibraryHorus'>
+		<DBID>3393</DBID>
+		<DisplayNameID>100192</DisplayNameID>
+		<EditorNameID>100193</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>10.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>10.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\SummerEvent\LibraryOfHorus\LibraryOfHorus.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>Celeste\UserInterface\Icons\Vanity\LibraryOfHorus_ua</Icon>
+		<PortraitIcon>Celeste\UserInterface\Icons\Vanity\AvatarLibraryOfHorus_ua</PortraitIcon>
+		<RolloverTextID>100190</RolloverTextID>
+		<ShortRolloverTextID>100191</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>10.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Gr_Cap_LibraryCelsus</SoundFile>
+		<VisualScale>1.0000</VisualScale>
+		<BuilderLimit>14</BuilderLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>Economic</UnitType>
+		<UnitType>CountsTowardEconomicScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>RewardDelivery</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>StartsAtFullEfficiency</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>PaintTextureWhenPlacing</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>StartingColonyBuilding</Flag>
+		<Flag>ColonyPlacementCenter</Flag>
+		<Flag>TileAlignPlacement</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>Tracked</Flag>
+		<Contain>AbstractVillager</Contain>
+		<Command row ='0' page ='10' column ='2'>Eject</Command>
+		<Command row ='0' page ='10' column ='3'>TownBell</Command>
+		<Command row ='0' page ='10' column ='3'>ReturnToWork</Command>
+		<Command row ='0' page ='10' column ='4'>Delete</Command>
+		<Command row ='0' page ='10' column ='0'>SetGatherPointEconomy</Command>
+		<Command row ='0' page ='10' column ='1'>SetGatherPointMilitary</Command>
 	</Unit>
 </Proto>

@@ -2845,6 +2845,10 @@
 			<Effect type="Data" amount="0.6600" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="Tech">NorseCapAge4</Target>
 			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="0.6600" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">RomanCapAge4</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Sappho_C" type="Normal">
@@ -2864,7 +2868,7 @@
 			</Effect>
 			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostBuildingTechs" resource="Wood" relativity="Percent">
 				<Target type="ProtoUnit">Gr_Bldg_Academy</Target>
-			</Effect> -->			
+			</Effect> -->
 			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="ResearchPoints" relativity="Percent">
 				<Target type="TechAll"/>
 			</Effect>
@@ -3795,6 +3799,10 @@
 			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
 				<Target type="Tech">BabylonCapAge4</Target>
 			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">RomanCapAge4</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Onesiphoros_U" type="Normal">
@@ -3838,6 +3846,10 @@
 			</Effect>
 			<Effect type="Data" amount="0.7300" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="Tech">NorseCapAge4</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="0.7300" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">RomanCapAge4</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -3918,6 +3930,10 @@
 			</Effect>
 			<Effect type="Data" amount="0.6000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
 				<Target type="Tech">NorseCapAge4</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="0.6000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">RomanCapAge4</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -18668,7 +18684,7 @@
 			<Effect type="Data" action="SelfHeal" amount="3.0000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
 				<Target type="ProtoUnit">AbstractCavalry</Target>
 			</Effect>
-			<!-- EDIT ORG 
+			<!-- EDIT ORG
 			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">AbstractCavalry</Target>
 			</Effect> -->
@@ -20150,16 +20166,150 @@
 			</Effect>
 		</Effects>
 	</Tech>
-	<Tech name="TrimmedNode_156" type="Normal"/>
-	<Tech name="TrimmedNode_157" type="Normal"/>
-	<Tech name="TrimmedNode_158" type="Normal"/>
-	<Tech name="TrimmedNode_159" type="Normal"/>
-	<Tech name="TrimmedNode_160" type="Normal"/>
-	<Tech name="TrimmedNode_161" type="Normal"/>
-	<Tech name="TrimmedNode_162" type="Normal"/>
-	<Tech name="TrimmedNode_163" type="Normal"/>
-	<Tech name="TrimmedNode_164" type="Normal"/>
-	<Tech name="TrimmedNode_165" type="Normal"/>
+	<Tech name="C05_L05_A" type="Normal">
+		<DBID>5166</DBID>
+		<DisplayNameID>420081</DisplayNameID>
+		<Status>UNOBTAINABLE</Status>
+		<RolloverTextID>420082</RolloverTextID>
+		<Flag>IsAward</Flag>
+		<Effects>
+			<!-- <Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeBldgStorehouse</Target>
+			</Effect>-->
+			<Effect type="Data" action="Gather" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="Huntable" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="C05_L05_B" type="Normal">
+		<DBID>5167</DBID>
+		<DisplayNameID>420083</DisplayNameID>
+		<Status>UNOBTAINABLE</Status>
+		<RolloverTextID>420084</RolloverTextID>
+		<Flag>IsAward</Flag>
+		<Effects>
+			<!-- <Effect type="Data" amount="1.0500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">AbstractArtillery</Target>
+			</Effect> -->
+			<Effect type="Data" amount="1.0400" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="C05_L10_A" type="Normal">
+		<DBID>5168</DBID>
+		<DisplayNameID>420085</DisplayNameID>
+		<Status>UNOBTAINABLE</Status>
+		<RolloverTextID>420086</RolloverTextID>
+		<Flag>IsAward</Flag>
+		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ship</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="C05_L10_B" type="Normal">
+		<DBID>5169</DBID>
+		<DisplayNameID>420087</DisplayNameID>
+		<Status>UNOBTAINABLE</Status>
+		<RolloverTextID>420088</RolloverTextID>
+		<Flag>IsAward</Flag>
+		<Effects>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">AbstractCavalry</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="C05_L20_A" type="Normal">
+		<DBID>5170</DBID>
+		<DisplayNameID>420089</DisplayNameID>
+		<Status>UNOBTAINABLE</Status>
+		<RolloverTextID>420090</RolloverTextID>
+		<Flag>IsAward</Flag>
+		<Effects>
+			<Effect type="Data" amount="0.9600" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">AbstractInfantry</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="C05_L20_B" type="Normal">
+		<DBID>5171</DBID>
+		<DisplayNameID>420091</DisplayNameID>
+		<Status>UNOBTAINABLE</Status>
+		<RolloverTextID>420092</RolloverTextID>
+		<Flag>IsAward</Flag>
+		<Effects>
+			<!-- <Effect type="Data" amount="0.9500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractArcher</Target>
+			</Effect>-->
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeBldgStorehouse</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeMobileStorehouse1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="C05_L30_A" type="Normal">
+		<DBID>5172</DBID>
+		<DisplayNameID>420093</DisplayNameID>
+		<Status>UNOBTAINABLE</Status>
+		<RolloverTextID>420094</RolloverTextID>
+		<Flag>IsAward</Flag>
+		<Effects>
+			<!-- <Effect type="Data" amount="1.0400" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">AbstractInfantry</Target>
+			</Effect>-->
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">AbstractArtillery</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="C05_L30_B" type="Normal">
+		<DBID>5173</DBID>
+		<DisplayNameID>420095</DisplayNameID>
+		<Status>UNOBTAINABLE</Status>
+		<RolloverTextID>420096</RolloverTextID>
+		<Flag>IsAward</Flag>
+		<Effects>
+			<!-- <Effect type="Data" amount="1.0400" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractCavalry</Target>
+			</Effect> -->
+			<Effect type="Data" action="SelfHeal" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
+				<Target type="ProtoUnit">AbstractCavalry</Target>
+			</Effect>
+			<Effect type="Data" action="SelfHeal" amount="2.0000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
+				<Target type="ProtoUnit">AbstractCavalry</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="C05_L40_A" type="Normal">
+		<DBID>5174</DBID>
+		<DisplayNameID>420097</DisplayNameID>
+		<Status>UNOBTAINABLE</Status>
+		<RolloverTextID>420098</RolloverTextID>
+		<Flag>IsAward</Flag>
+		<Effects>
+			<Effect type="Data" amount="0.9200" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Building</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="C05_L40_B" type="Normal">
+		<DBID>5175</DBID>
+		<DisplayNameID>420099</DisplayNameID>
+		<Status>UNOBTAINABLE</Status>
+		<RolloverTextID>420100</RolloverTextID>
+		<Flag>IsAward</Flag>
+		<Effects>
+			<!-- <Effect type="Data" amount="1.2000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">AbstractArtillery</Target>
+			</Effect> -->
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">AbstractArtillery</Target>
+			</Effect>
+		</Effects>
+	</Tech>
 	<Tech name="C03_L40_A" type="Normal">
 		<DBID>5176</DBID>
 		<DisplayNameID>66570</DisplayNameID>
@@ -21195,6 +21345,10 @@
 			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="Damage" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
 			</Effect>
+			<Effect type="Data" action="MeleeAttack" amount="0.8333" scaling="0.0000" subtype="Damage" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Shp_Enneris</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
 		</Effects>
 	</Tech>
 	<Tech name="TechMeleeAttack2" type="Normal">
@@ -21226,6 +21380,10 @@
 			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="Damage" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
 			</Effect>
+			<Effect type="Data" action="MeleeAttack" amount="0.8333" scaling="0.0000" subtype="Damage" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Shp_Enneris</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
 		</Effects>
 	</Tech>
 	<Tech name="TechMeleeAttack3" type="Normal">
@@ -21257,6 +21415,10 @@
 			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="Damage" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
 			</Effect>
+			<Effect type="Data" action="MeleeAttack" amount="0.8333" scaling="0.0000" subtype="Damage" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Shp_Enneris</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
 		</Effects>
 	</Tech>
 	<Tech name="TechPierceAttack1" type="Normal">
@@ -30905,7 +31067,11 @@
 			<Effect type="Data" action="Gather" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="Herdable" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="1.2500" scaling="0.0000" subtype="Haste" relativity="Percent">
+			<Effect type="Data" action="Gather" amount="1.2500" scaling="0.0000" subtype="Yield" unittype="Huntable" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" action="Gather" amount="1.2500" scaling="0.0000" subtype="Yield" unittype="Herdable" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!--EDIT ADDED-->
@@ -35261,6 +35427,2354 @@
 				<Target type="ProtoUnit">Ce_Arc_Carpentom</Target>
 			</Effect>
 			<Effect type="SetName" proto="Ce_Arc_Carpentom" culture="none" newName="64652"/>
+		</Effects>
+	</Tech>
+	<!-- Romans -->
+	<Tech name="RomanCapStartCiv" type="Normal">
+		<DBID>7000</DBID>
+		<DisplayNameID>67458</DisplayNameID>
+		<Status>UNOBTAINABLE</Status>
+		<ContentPack>11</ContentPack>
+		<Flag>Shadow</Flag>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">CapitolBldgRoman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">CapitolBldgAll</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Cav_Scout</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanCapAge2" type="Normal">
+		<DBID>7001</DBID>
+		<DisplayNameID>67453</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Wood">200.0000</Cost>
+		<ResearchPoints>45.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
+		<RolloverTextID>67452</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>AgeUpgrade</Flag>
+		<Flag>IsAward</Flag>
+		<Effects>
+			<Effect type="SetAge">Age1</Effect>
+			<Effect type="Data" amount="1.3330" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">AbstractTownCenter</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3330" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractTownCenter</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_TownCenter</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanCapAge3" type="Normal">
+		<DBID>7002</DBID>
+		<DisplayNameID>67455</DisplayNameID>
+		<Cost resourcetype="Food">400.0000</Cost>
+		<Cost resourcetype="Wood">400.0000</Cost>
+		<Cost resourcetype="Gold">400.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\AgeUpL3_ua</Icon>
+		<RolloverTextID>67454</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>AgeUpgrade</Flag>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<TechStatus status="Active">RomanCapAge2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetAge">Age2</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_TownCenter</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3330" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractTownCenter</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3330" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">AbstractTownCenter</Target>
+			</Effect>
+			<!--<Effect type="Data" amount="3.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
+			</Effect> -->
+			<!-- <Effect type="Data" amount="4.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
+			</Effect>-->
+		</Effects>
+	</Tech>
+	<Tech name="RomanCapAge4" type="Normal">
+		<DBID>7003</DBID>
+		<DisplayNameID>67457</DisplayNameID>
+		<Cost resourcetype="Food">1000.0000</Cost>
+		<Cost resourcetype="Wood">1000.0000</Cost>
+		<Cost resourcetype="Gold">1000.0000</Cost>
+		<Cost resourcetype="stone">600.0000</Cost>
+		<ResearchPoints>75.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
+		<RolloverTextID>67456</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>AgeUpgrade</Flag>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<TechStatus status="Active">RomanCapAge3</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetAge">Age3</Effect>
+			<Effect type="Data" amount="1.3330" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractTownCenter</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3330" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">AbstractTownCenter</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_TownCenter</Target>
+			</Effect>
+			<!--<Effect type="Data" amount="4.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
+			</Effect> -->
+			<!-- <Effect type="Data" amount="4.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
+			</Effect>
+			<Effect type="Data" amount="4.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Inf_Centurion</Target>
+			</Effect>
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Inf_Aquilifer</Target>
+			</Effect> -->
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_BldgAuxiliaCamp1" type="Normal">
+		<DBID>7004</DBID>
+		<DisplayNameID>67472</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_AuxiliaCamp</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_BldgBarracks1" type="Normal">
+		<DBID>7005</DBID>
+		<DisplayNameID>67473</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_Barracks</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_BldgArmory1" type="Normal">
+		<DBID>7006</DBID>
+		<DisplayNameID>67474</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_Armory</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_BldgDock1" type="Normal">
+		<DBID>7007</DBID>
+		<DisplayNameID>67475</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_Dock</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_BldgFarm1" type="Normal">
+		<DBID>7008</DBID>
+		<DisplayNameID>67476</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_Farm</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_BldgFortress1" type="Normal">
+		<DBID>7009</DBID>
+		<DisplayNameID>67477</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_Fortress</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_BldgGuardTower1" type="Normal">
+		<DBID>7010</DBID>
+		<DisplayNameID>67478</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_GuardTower</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_BldgHouse1" type="Normal">
+		<DBID>7011</DBID>
+		<DisplayNameID>67479</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_House</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_BldgMarket1" type="Normal">
+		<DBID>7012</DBID>
+		<DisplayNameID>67480</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_Market</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_BldgOfficerTent1" type="Normal">
+		<DBID>7013</DBID>
+		<DisplayNameID>67481</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_OfficerTent</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_AuxiliaCamp</Target>
+			</Effect>
+			<!-- Might need to revert this later -->
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_BldgTownCenter1" type="Normal">
+		<DBID>7014</DBID>
+		<DisplayNameID>67482</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_TownCenter</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_BldgWall1" type="Normal">
+		<DBID>7015</DBID>
+		<DisplayNameID>67483</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_WallConnector</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_WallStraight1</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_WallStraight2</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_WallStraight5</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_WallGate</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_BldgWatchPost1" type="Normal">
+		<DBID>7016</DBID>
+		<DisplayNameID>67484</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_LookoutTower</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_BldgWonder1" type="Normal">
+		<DBID>7017</DBID>
+		<DisplayNameID>67485</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age4</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_Wonder</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_BldgTemplum1" type="Normal">
+		<DBID>7018</DBID>
+		<DisplayNameID>67486</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Flag>Shadow</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_Templum</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_BldgStorehouse1" type="Normal">
+		<DBID>7019</DBID>
+		<DisplayNameID>67487</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_StoreHouse</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_BldgSiegeWorkshop1" type="Normal">
+		<DBID>7020</DBID>
+		<DisplayNameID>67487</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_SiegeWorkshop</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_BldgForum1" type="Normal">
+		<DBID>7021</DBID>
+		<DisplayNameID>67487</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_Forum</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_UnitSpearman1" type="Normal">
+		<DBID>7022</DBID>
+		<DisplayNameID>67488</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Inf_Spearman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_UnitLegionary1" type="Normal">
+		<DBID>7023</DBID>
+		<DisplayNameID>67489</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_UnitEques1" type="Normal">
+		<DBID>7024</DBID>
+		<DisplayNameID>67492</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Cav_Eques</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_UnitSlinger1" type="Normal">
+		<DBID>7025</DBID>
+		<DisplayNameID>67499</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_UnitBowman1" type="Normal">
+		<DBID>7026</DBID>
+		<DisplayNameID>67500</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_UnitHorseman1" type="Normal">
+		<DBID>7027</DBID>
+		<DisplayNameID>67501</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age4</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_UnitAquilifer1" type="Normal">
+		<DBID>7028</DBID>
+		<DisplayNameID>67512</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Inf_Aquilifer</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_UnitCenturion1" type="Normal">
+		<DBID>7029</DBID>
+		<DisplayNameID>67513</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Inf_Centurion</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_UnitDecurion1" type="Normal">
+		<DBID>7030</DBID>
+		<DisplayNameID>67514</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_UnitPrimusPilus1" type="Normal">
+		<DBID>7031</DBID>
+		<DisplayNameID>67515</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age4</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Cav_PrimusPilus</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_UnitBatteringRam1" type="Normal">
+		<DBID>7032</DBID>
+		<DisplayNameID>67503</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Sie_BatteringRam</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_UnitScorpio1" type="Normal">
+		<DBID>7033</DBID>
+		<DisplayNameID>67504</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Sie_Scorpio</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_UnitOnager1" type="Normal">
+		<DBID>7034</DBID>
+		<DisplayNameID>67505</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age4</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Sie_Onager</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_UnitPalintonon1" type="Normal">
+		<DBID>7035</DBID>
+		<DisplayNameID>67495</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Sie_Palintonon</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_UnitFishingBoat1" type="Normal">
+		<DBID>7036</DBID>
+		<DisplayNameID>67491</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Civ_FishingBoat</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_UnitMerchantTransport1" type="Normal">
+		<DBID>7037</DBID>
+		<DisplayNameID>67494</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Civ_UtilityBoat</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_UnitLiburnian1" type="Normal">
+		<DBID>7038</DBID>
+		<DisplayNameID>67515</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Shp_Liburnian</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_UnitEnneris1" type="Normal">
+		<DBID>7039</DBID>
+		<DisplayNameID>67497</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Shp_Enneris</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_UnitScout1" type="Normal">
+		<DBID>7040</DBID>
+		<DisplayNameID>67502</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Cav_Scout</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_UnitVillager1" type="Normal">
+		<DBID>7041</DBID>
+		<DisplayNameID>67507</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Civ_Villager</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_UnitEngineer1" type="Normal">
+		<DBID>7042</DBID>
+		<DisplayNameID>67506</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_UnitClinicus1" type="Normal">
+		<DBID>7043</DBID>
+		<DisplayNameID>67511</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Spc_Clinicus</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_UnitCaravan1" type="Normal">
+		<DBID>7044</DBID>
+		<DisplayNameID>67490</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Civ_Caravan</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_UnitPriest1" type="Normal">
+		<DBID>7045</DBID>
+		<DisplayNameID>67496</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Spc_Priest</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechAuxiliaCampUpgrade1" type="Normal">
+		<DBID>7046</DBID>
+		<DisplayNameID>420008</DisplayNameID>
+		<Cost resourcetype="Food">50.0000</Cost>
+		<Cost resourcetype="Wood">50.0000</Cost>
+		<Cost resourcetype="Gold">25.0000</Cost>
+		<ResearchPoints>20.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechAuxiliaCamp_Upgrade1_ua</Icon>
+		<RolloverTextID>420009</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechAuxiliaCampUpgrade2" type="Normal">
+		<DBID>7047</DBID>
+		<DisplayNameID>420010</DisplayNameID>
+		<Cost resourcetype="Food">75.0000</Cost>
+		<Cost resourcetype="Wood">75.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechAuxiliaCamp_Upgrade2_ua</Icon>
+		<RolloverTextID>420011</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">RomanTechAuxiliaCampUpgrade1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechAuxiliaCampUpgrade3" type="Normal">
+		<DBID>7048</DBID>
+		<DisplayNameID>420012</DisplayNameID>
+		<Cost resourcetype="Food">450.0000</Cost>
+		<Cost resourcetype="Wood">450.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechAuxiliaCamp_Upgrade3_ua</Icon>
+		<RolloverTextID>420013</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">RomanTechAuxiliaCampUpgrade2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechBarracksUpgrade1" type="Normal">
+		<DBID>7049</DBID>
+		<DisplayNameID>420014</DisplayNameID>
+		<Cost resourcetype="Food">150.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
+		<ResearchPoints>20.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfConditioning_ua</Icon>
+		<RolloverTextID>420015</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Eques</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechBarracksUpgrade2" type="Normal">
+		<DBID>7050</DBID>
+		<DisplayNameID>420016</DisplayNameID>
+		<Cost resourcetype="Food">300.0000</Cost>
+		<Cost resourcetype="Gold">200.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfCombinedArms_ua</Icon>
+		<RolloverTextID>420017</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">RomanTechBarracksUpgrade1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Eques</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechBarracksUpgrade3" type="Normal">
+		<DBID>7051</DBID>
+		<DisplayNameID>420018</DisplayNameID>
+		<Cost resourcetype="Food">900.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfCloseCombatExpertise_ua</Icon>
+		<RolloverTextID>420019</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">RomanTechBarracksUpgrade2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Eques</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Eques</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechPraesidium" type="Normal">
+		<DBID>7052</DBID>
+		<DisplayNameID>420075</DisplayNameID>
+		<Cost resourcetype="Wood">150.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechPraesidium_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<RolloverTextID>420076</RolloverTextID>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<!-- <Effect type="SetName" proto="Ro_Bldg_Barracks" culture="none" newName="420016"/> -->
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Bldg_Barracks</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_Barracks</Target>
+			</Effect>
+			<!-- <Effect type="Data" amount="1.2500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Bldg_Barracks</Target>
+			</Effect> -->
+			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_Barracks</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechSpearman_Upgrade1" type="Normal">
+		<DBID>7053</DBID>
+		<DisplayNameID>420077</DisplayNameID>
+		<Cost resourcetype="Gold">250.0000</Cost>
+		<ResearchPoints>20.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechSpearmanChampion_ua</Icon>
+		<RolloverTextID>420078</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="Ro_Inf_Spearman" culture="none" newName="420077"/>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" action="MeleeAttack" amount="0.8696" scaling="0.0000" subtype="TargetSpeedBoost" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Spearman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechLegionary_Upgrade1" type="Normal">
+		<DBID>7054</DBID>
+		<DisplayNameID>420020</DisplayNameID>
+		<Cost resourcetype="Gold">450.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechLegionaryChampion_ua</Icon>
+		<RolloverTextID>420021</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="Ro_Inf_Legionary" culture="none" newName="420020"/>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
+			</Effect>
+			<Effect type="TechStatus" status="obtainable">RomanTechLegionary_Upgrade2</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechLegionary_Upgrade2" type="Normal">
+		<DBID>7055</DBID>
+		<DisplayNameID>420022</DisplayNameID>
+		<Cost resourcetype="Gold">1000.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechBellumRomanum_ua</Icon>
+		<RolloverTextID>420023</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">RomanTechLegionary_Upgrade1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="Ro_Inf_Legionary" culture="none" newName="420024"/>
+			<Effect type="Data" action="Charge" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechEques_Upgrade1" type="Normal">
+		<DBID>7056</DBID>
+		<DisplayNameID>420025</DisplayNameID>
+		<Cost resourcetype="Gold">800.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechEquesChampion_ua</Icon>
+		<RolloverTextID>420026</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="Ro_Cav_Eques" culture="none" newName="420025"/>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Eques</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Eques</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Eques</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechSlinger_Upgrade1" type="Normal">
+		<DBID>7057</DBID>
+		<DisplayNameID>420027</DisplayNameID>
+		<Cost resourcetype="Gold">350.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechBalearicSlingerChampion_ua</Icon>
+		<RolloverTextID>420028</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="Ro_Arc_Slinger" culture="none" newName="420027"/>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.1500" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.1500" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechBowman_Upgrade1" type="Normal">
+		<DBID>7058</DBID>
+		<DisplayNameID>420029</DisplayNameID>
+		<Cost resourcetype="Gold">800.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechCretanBowmanChampion_ua</Icon>
+		<RolloverTextID>420030</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="Ro_Arc_Bowman" culture="none" newName="420029"/>
+			<Effect type="Data" action="RangedAttack" amount="1.1000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechHorseman_Upgrade1" type="Normal">
+		<DBID>7059</DBID>
+		<DisplayNameID>420031</DisplayNameID>
+		<Cost resourcetype="Gold">1000.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechGallicHorsemanChampion_ua</Icon>
+		<RolloverTextID>420032</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="Ro_Cav_Horseman" culture="none" newName="420031"/>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArtillery" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechBatteringRam_Upgrade1" type="Normal">
+		<DBID>7060</DBID>
+		<DisplayNameID>420033</DisplayNameID>
+		<Cost resourcetype="Gold">400.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTechRamS_ua</Icon>
+		<RolloverTextID>420034</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="Ro_Sie_BatteringRam" culture="none" newName="420033"/>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_BatteringRam</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_BatteringRam</Target>
+			</Effect>
+			<Effect type="Data" amount="1000.0000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_BatteringRam</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechScorpio_Upgrade1" type="Normal">
+		<DBID>7061</DBID>
+		<DisplayNameID>420035</DisplayNameID>
+		<Cost resourcetype="Gold">1000.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechScorpioChampion_ua</Icon>
+		<RolloverTextID>420036</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="Ro_Sie_Scorpio" culture="none" newName="420035"/>
+			<Effect type="Data" action="RangedAttack" amount="0.7500" scaling="0.0000" subtype="TargetSpeedBoost" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Scorpio</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Scorpio</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="0.0000" scaling="0.0000" subtype="MinimumRange" relativity="Assign">
+				<Target type="ProtoUnit">Ro_Sie_Scorpio</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechOnager_Upgrade1" type="Normal">
+		<DBID>7062</DBID>
+		<DisplayNameID>420037</DisplayNameID>
+		<Cost resourcetype="Gold">1000.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechOnagerChampion_ua</Icon>
+		<RolloverTextID>420038</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="Ro_Sie_Onager" culture="none" newName="420037"/>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Onager</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Onager</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechPalintonon_Upgrade1" type="Normal">
+		<DBID>7063</DBID>
+		<DisplayNameID>66193</DisplayNameID>
+		<Cost resourcetype="Gold">1200.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTechPalintononS_ua</Icon>
+		<RolloverTextID>66192</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="Ro_Sie_Palintonon" culture="none" newName="66194"/>
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Palintonon</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Palintonon</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechPriest1" type="Normal">
+		<DBID>7064</DBID>
+		<DisplayNameID>420039</DisplayNameID>
+		<Cost resourcetype="Gold">1200.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechPaxDeorum_ua</Icon>
+		<RolloverTextID>420040</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="Ro_Spc_Priest" culture="none" newName="420041"/>
+			<Effect type="Data" action="Convert" amount="0.8000" scaling="0.0000" subtype="WorkRate" unittype="StandardConvertable" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Spc_Priest</Target>
+			</Effect>
+			<Effect type="Data" action="Convert" amount="0.8000" scaling="0.0000" subtype="WorkRate" unittype="ConvertableInfantry" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Spc_Priest</Target>
+			</Effect>
+			<Effect type="Data" action="Convert" amount="0.8000" scaling="0.0000" subtype="WorkRate" unittype="ConvertableCavalry" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Spc_Priest</Target>
+			</Effect>
+			<Effect type="Data" action="Convert" amount="0.8000" scaling="0.0000" subtype="WorkRate" unittype="ConvertableSiege" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Spc_Priest</Target>
+			</Effect>
+			<Effect type="Data" action="Convert" amount="1.1500" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Spc_Priest</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Spc_Priest</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechLiburnian_Upgrade1" type="Normal">
+		<DBID>7065</DBID>
+		<DisplayNameID>420042</DisplayNameID>
+		<Cost resourcetype="Gold">350.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechLiburnianChampion_ua</Icon>
+		<RolloverTextID>420043</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="Ro_Shp_Liburnian" culture="none" newName="420042"/>
+			<Effect type="Data" action="RangedAttack" amount="1.1500" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Shp_Liburnian</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Shp_Liburnian</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechEnneris_Upgrade1" type="Normal">
+		<DBID>7066</DBID>
+		<DisplayNameID>420044</DisplayNameID>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechEnnerisChampion_ua</Icon>
+		<RolloverTextID>420045</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="Ro_Shp_Enneris" culture="none" newName="420044"/>
+			<Effect type="Data" action="MeleeAttack" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Shp_Enneris</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Shp_Enneris</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="UpdateVisual" unittype="Ro_Shp_Enneris" relativity="Absolute">
+				<Target type="Player"/>
+			</Effect>
+
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechCaravan1" type="Normal">
+		<DBID>7067</DBID>
+		<DisplayNameID>420046</DisplayNameID>
+		<Cost resourcetype="Wood">300.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\C03TechWoodenRoad_ua</Icon>
+		<RolloverTextID>420047</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeCaravan1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechAbacus" type="Normal">
+		<DBID>7068</DBID>
+		<DisplayNameID>420048</DisplayNameID>
+		<Cost resourcetype="Food">150.0000</Cost>
+		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Gold">75.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechAbacus_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<RolloverTextID>420049</RolloverTextID>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="-0.8000" scaling="0.0000" subtype="Market" component="SellDelta" relativity="Absolute">
+				<Target type="Player"/>
+			</Effect>
+			<Effect type="Data" amount="-0.8000" scaling="0.0000" subtype="Market" component="BuyDelta" relativity="Absolute">
+				<Target type="Player"/>
+			</Effect>
+			<Effect type="Data" amount="-0.1000" scaling="0.0000" subtype="Market" component="BuyFactor" relativity="Absolute">
+				<Target type="Player"/>
+			</Effect>
+			<Effect type="Data" amount="0.1000" scaling="0.0000" subtype="Market" component="SellFactor" relativity="Absolute">
+				<Target type="Player"/>
+			</Effect>
+			<!--<Effect type="Data" amount="-0.1000" scaling="0.0000" subtype="TributePenalty" relativity="Absolute">
+				<Target type="Player"/>
+			</Effect> -->
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechSPQR" type="Normal">
+		<DBID>7069</DBID>
+		<DisplayNameID>420050</DisplayNameID>
+		<Cost resourcetype="Wood">250.0000</Cost>
+		<Cost resourcetype="Gold">250.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechSPQR_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<RolloverTextID>420051</RolloverTextID>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Civ_Villager</Target>
+			</Effect>
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Civ_Villager</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechAqueducts" type="Normal">
+		<DBID>7070</DBID>
+		<DisplayNameID>420052</DisplayNameID>
+		<Cost resourcetype="Food">150.0000</Cost>
+		<Cost resourcetype="Gold">150.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechAqueducts_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<RolloverTextID>420053</RolloverTextID>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="SelfHeal" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
+				<Target type="ProtoUnit">Ro_Civ_Villager</Target>
+			</Effect>
+			<Effect type="Data" action="SelfHeal" amount="2.0000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Civ_Villager</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Civ_Villager</Target>
+			</Effect>
+			<Effect type="Data" action="SelfHeal" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
+			</Effect>
+			<Effect type="Data" action="SelfHeal" amount="2.0000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="UpdateVisual" unittype="Ro_Bldg_Forum" relativity="Absolute">
+				<Target type="Player"/>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="UpdateVisual" unittype="Ro_Bldg_TownCenter" relativity="Absolute">
+				<Target type="Player"/>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechArchConstruction" type="Normal">
+		<DBID>7071</DBID>
+		<DisplayNameID>420054</DisplayNameID>
+		<Cost resourcetype="Wood">300.0000</Cost>
+		<Cost resourcetype="stone">300.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechArchConstruction_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<RolloverTextID>420055</RolloverTextID>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.6500" scaling="0.0000" subtype="Cost" resource="Stone" relativity="Percent">
+				<Target type="ProtoUnit">Building</Target>
+			</Effect>
+			<Effect type="Data" amount="1.4100" scaling="0.0000" subtype="Armor" damagetype="Siege" relativity="Percent">
+				<Target type="ProtoUnit">Building</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechFortifications" type="Normal">
+		<DBID>7072</DBID>
+		<DisplayNameID>420056</DisplayNameID>
+		<Cost resourcetype="Wood">250.0000</Cost>
+		<Cost resourcetype="stone">250.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechFortifications_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<RolloverTextID>420057</RolloverTextID>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">RomanTechArchConstruction</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.4100" scaling="0.0000" subtype="Armor" damagetype="Siege" relativity="Percent">
+				<Target type="ProtoUnit">Building</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechBolster" type="Normal">
+		<DBID>7073</DBID>
+		<DisplayNameID>420058</DisplayNameID>
+		<Cost resourcetype="Wood">250.0000</Cost>
+		<Cost resourcetype="Gold">250.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechBolster_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<RolloverTextID>420059</RolloverTextID>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="Repair" amount="2.0000" scaling="0.0000" subtype="WorkRate" unittype="AbstractArtillery" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
+			</Effect>
+			<!-- <Effect type="Data" action="AutoRepair" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
+			</Effect> -->
+			<Effect type="Data" action="Build" amount="1.4000" scaling="0.0000" subtype="WorkRate" unittype="Building" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechMarianReformation" type="Normal">
+		<DBID>7074</DBID>
+		<DisplayNameID>420060</DisplayNameID>
+		<Cost resourcetype="Food">300.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechMarianReformation_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<RolloverTextID>420061</RolloverTextID>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
+			</Effect>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Aquilifer</Target>
+			</Effect>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Centurion</Target>
+			</Effect>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
+			</Effect>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_PrimusPilus</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechOfficerTentUpgrade1" type="Normal">
+		<DBID>7075</DBID>
+		<DisplayNameID>420062</DisplayNameID>
+		<Cost resourcetype="Food">350.0000</Cost>
+		<Cost resourcetype="Gold">350.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechRomaInvicta_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<RolloverTextID>420063</RolloverTextID>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Inf_Aquilifer</Target>
+			</Effect>
+			<Effect type="Data" amount="4.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Inf_Centurion</Target>
+			</Effect>
+			<Effect type="Data" amount="4.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
+			</Effect>
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Aquilifer</Target>
+			</Effect>
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Centurion</Target>
+			</Effect>
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
+			</Effect>
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_PrimusPilus</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_RomanCapAge3" type="Normal">
+		<DBID>7076</DBID>
+		<DisplayNameID>67650</DisplayNameID>
+		<Cost resourcetype="Food">300.0000</Cost>
+		<Cost resourcetype="Wood">300.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\AgeUpL3_ua</Icon>
+		<RolloverTextID>67649</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>AgeUpgrade</Flag>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<TechStatus status="Active">RomanCapAge2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetAge">Age2</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_TownCenter</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3330" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractTownCenter</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3330" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">AbstractTownCenter</Target>
+			</Effect>
+			<!--<Effect type="Data" amount="3.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
+			</Effect> -->
+			<!-- <Effect type="Data" amount="4.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
+			</Effect> -->
+		</Effects>
+	</Tech>
+	<Tech name="PVP_RomanCapAge4" type="Normal">
+		<DBID>7077</DBID>
+		<DisplayNameID>67654</DisplayNameID>
+		<Cost resourcetype="Food">1000.0000</Cost>
+		<Cost resourcetype="Wood">1000.0000</Cost>
+		<Cost resourcetype="Gold">1000.0000</Cost>
+		<Cost resourcetype="stone">600.0000</Cost>
+		<ResearchPoints>75.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
+		<RolloverTextID>67653</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>AgeUpgrade</Flag>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<TechStatus status="Active">PVP_RomanCapAge3</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetAge">Age3</Effect>
+			<Effect type="Data" amount="1.3330" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractTownCenter</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3330" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">AbstractTownCenter</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_TownCenter</Target>
+			</Effect>
+			<!--<Effect type="Data" amount="4.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
+			</Effect> -->
+			<!--<Effect type="Data" amount="4.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
+			</Effect>
+			<Effect type="Data" amount="4.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Inf_Centurion</Target>
+			</Effect>
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Inf_Aquilifer</Target>
+			</Effect> -->
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechHerbalMedicine" type="Normal">
+		<DBID>7078</DBID>
+		<DisplayNameID>420064</DisplayNameID>
+		<Cost resourcetype="Gold">400.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechHerbalMedicine_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<RolloverTextID>420065</RolloverTextID>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="Ro_Spc_Clinicus" culture="none" newName="420066"/>
+			<!-- <Effect type="Data" action="Heal" amount="1.5000" scaling="0.0000" subtype="AOERadius" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Spc_Clinicus</Target>
+			</Effect> -->
+			<Effect action="Heal" amount="0.00" relativity="Absolute" subtype="ActionEnable" type="Data">
+				<Target type="ProtoUnit">Ro_Spc_Clinicus</Target>
+			</Effect>
+			<Effect action="AreaHeal" amount="1.00" relativity="Absolute" subtype="ActionEnable" type="Data">
+				<Target type="ProtoUnit">Ro_Spc_Clinicus</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_Ro_Ct_BldgTownCenter1" type="Normal">
+		<DBID>7079</DBID>
+		<DisplayNameID>67482</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_TownCenter</Target>
+			</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_TechScoutHPRegen1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_RomanTechCivilEngineering</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_Ro_Ct_BldgDock1" type="Normal">
+		<DBID>7080</DBID>
+		<DisplayNameID>67475</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_Dock</Target>
+			</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_TechUtilityBoat_Upgrade1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_PersiaTechFishingBoat2</Effect>
+			<Effect type="Data" amount="-100.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Civ_UtilityBoat</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechDecurion_Upgrade1" type="Normal">
+		<DBID>7081</DBID>
+		<DisplayNameID>420067</DisplayNameID>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechDecurionChampion_ua</Icon>
+		<RolloverTextID>420068</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="Ro_Cav_Decurion" culture="none" newName="420067"/>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonusReduction" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="ConvertResist" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechCenturion_Upgrade1" type="Normal">
+		<DBID>7082</DBID>
+		<DisplayNameID>420069</DisplayNameID>
+		<Cost resourcetype="Gold">400.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechCenturionChampion_ua</Icon>
+		<RolloverTextID>420070</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="Ro_Inf_Centurion" culture="none" newName="420069"/>
+			<Effect type="Data" action="RangedAttack" amount="1.1500" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Centurion</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Centurion</Target>
+			</Effect>
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="Armor" damagetype="Hand" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Centurion</Target>
+			</Effect>
+			<Effect type="Data" amount="0.6000" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Inf_Centurion</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechAquilifer_Upgrade1" type="Normal">
+		<DBID>7083</DBID>
+		<DisplayNameID>420071</DisplayNameID>
+		<Cost resourcetype="Gold">400.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechAquiliferChampion_ua</Icon>
+		<RolloverTextID>420072</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="Ro_Inf_Aquilifer" culture="none" newName="420071"/>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Aquilifer</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Aquilifer</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechPrimusPilus_Upgrade1" type="Normal">
+		<DBID>7084</DBID>
+		<DisplayNameID>420073</DisplayNameID>
+		<Cost resourcetype="Gold">400.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechPrimusPilusChampion_ua</Icon>
+		<RolloverTextID>420074</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="Ro_Cav_PrimusPilus" culture="none" newName="420073"/>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_PrimusPilus</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_PrimusPilus</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Ro_Ct_BldgMillarium1" type="Normal">
+		<DBID>7085</DBID>
+		<DisplayNameID>67481</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_Millarium</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_RomanTechBatteringRam_Upgrade1" type="Normal">
+		<DBID>7086</DBID>
+		<DisplayNameID>420033</DisplayNameID>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTechRamS_ua</Icon>
+		<RolloverTextID>420034</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="Ro_Sie_BatteringRam" culture="none" newName="420033"/>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_BatteringRam</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_BatteringRam</Target>
+			</Effect>
+			<Effect type="Data" amount="1000.0000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_BatteringRam</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_RomanTechPalintonon_Upgrade1" type="Normal">
+		<DBID>7087</DBID>
+		<DisplayNameID>66193</DisplayNameID>
+		<Cost resourcetype="Gold">1000.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTechPalintononS_ua</Icon>
+		<RolloverTextID>110061</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="RangedAttack" amount="1.1500" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Palintonon</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Palintonon</Target>
+			</Effect>
+			<Effect type="SetName" proto="Ro_Sie_Palintonon" culture="none" newName="66194"/>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_RomanTechCivilEngineering" type="Normal">
+		<DBID>7088</DBID>
+		<DisplayNameID>420079</DisplayNameID>
+		<Cost resourcetype="Wood">250.0000</Cost>
+		<Cost resourcetype="Gold">250.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechPVPCivilEngineering_ua</Icon>
+		<RolloverTextID>420080</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="MovementSpeedAuraVillager" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_Millarium</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- Roman Advisors -->
+	<Tech name="Advisor_Caesar_L" type="Normal">
+		<DBID>7089</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Pompey_L" type="Normal">
+		<DBID>7090</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonusReduction" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonusReduction" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Crassus_L" type="Normal">
+		<DBID>7091</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Effects>
+			<Effect type="Data" action="AutoGather" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_House</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Civ_Caravan</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_MarkAntony_E" type="Normal">
+		<DBID>7092</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_MarkAntony_R" type="Normal">
+		<DBID>7093</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.1600" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_MarkAntony_U" type="Normal">
+		<DBID>7094</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.1200" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_MarkAntony_C" type="Normal">
+		<DBID>7095</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.0800" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Octavius_E" type="Normal">
+		<DBID>7096</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Octavius_R" type="Normal">
+		<DBID>7097</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0800" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0800" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0800" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Octavius_U" type="Normal">
+		<DBID>7098</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0600" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0600" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0600" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Octavius_C" type="Normal">
+		<DBID>7099</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0400" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0400" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0400" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Gladius_E" type="Normal">
+		<DBID>7100</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Scorpio</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Scorpio</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Gladius_R" type="Normal">
+		<DBID>7101</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Scorpio</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1200" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Scorpio</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Gladius_U" type="Normal">
+		<DBID>7102</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Scorpio</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0900" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Scorpio</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Gladius_C" type="Normal">
+		<DBID>7103</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Scorpio</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0600" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Scorpio</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 </TechTree>
