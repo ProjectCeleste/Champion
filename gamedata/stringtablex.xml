@@ -394,7 +394,8 @@
 		<string _locid="19893" symbol="cStringSaveGameError">An error occurred saving the game &apos;%s&apos;.</string>
 		<string _locid="19894" symbol="cStringSaveScenarioSuccess">Scenario &apos;%s&apos; was saved successfully.</string>
 		<string _locid="19895" symbol="cStringSaveScenarioError">An error occurred saving the scenario &apos;%s&apos;.</string>
-		<string _locid="19898" symbol="cStringOOSTryAgain">Your copy of the game is out of sync. Exit and try again.</string>
+		<string _locid="19898" symbol="cStringOOSTryAgain">Your copy of the game is out of sync. Press ESC to continue out of sync.</string>
+		<!-- <string _locid="19898" symbol="cStringOOSTryAgain">Your copy of the game is out of sync. Exit and try again.</string> -->
 		<string _locid="19899" symbol="cStringSyncError">Sync Error</string>
 		<string _locid="19900" symbol="cStringPleaseWaitAOMExit">Please wait while the game exits...</string>
 		<string _locid="19901" symbol="cStringLoadingScenario">Loading Scenario...</string>
@@ -8637,7 +8638,7 @@
 		<string _locid="59107">Metalworking School</string>
 		<string _locid="59108">Gn_CraftHall_MetalWorking__</string>
 		<string _locid="59109">Metalworking</string>
-		<string _locid="59110">Create Celtic equipment and consumables.</string>
+		<string _locid="59110">Create Celtic equipment and consumables. \n \nExclusive to the Celtic civilization.</string>
 		<string _locid="59111">Garrisons Villagers for more efficient gathering of Gold and bonus Gold conservation</string>
 		<string _locid="59112">Builds on top of Gold Deposits and garrisons Villagers for more efficient gathering of Gold and bonus Gold conservation</string>
 		<string _locid="59113">Gold Mine</string>
@@ -9706,8 +9707,8 @@
 		<string _locid="60342" symbol="cStringMatchmakerFoundOpponentCreatingSession">Match found</string>
 		<string _locid="60343" symbol="cStringMatchmakerConnectingToOpponents">Connecting to opponent</string>
 		<string _locid="60344" symbol="cStringMatchmakerStartingGame">Starting match</string>
-		<string _locid="60345">Use: Grants a Metalworking School the ability to create this equipment</string>
-		<string _locid="60346">Use: Grants a Metalworking School the ability to create this consumable</string>
+		<string _locid="60345">Use: Grants a Metalworking School the ability to create this equipment \n \n(&lt;color=1.0 1.0 0.0&gt;Exclusive to the Celtic civilization&lt;/color&gt;)</string>
+		<string _locid="60346">Use: Grants a Metalworking School the ability to create this consumable  \n \n(&lt;color=1.0 1.0 0.0&gt;Exclusive to the Celtic civilization&lt;/color&gt;)</string>
 		<string _locid="60347" symbol="cStringDefaultNuggetRollover">Contains treasure</string>
 		<string _locid="60348">Increases &lt;color=0.32 0.65 1.0&gt;Celtic Villager&lt;/color&gt; damage.*&lt;color=0.0 1.0 0.0&gt;+250% Melee-Infantry Damage&lt;/color&gt;</string>
 		<!-- EDIT ORG 150% -->
@@ -10995,15 +10996,15 @@
 		<string _locid="61910">Gifts of Minos</string>
 		<string _locid="61911">Minoan Defense</string>
 		<string _locid="61917">16-slot warehouse</string>
-		<string _locid="61918">16-slot Capital City warehouse</string>
+		<string _locid="61918">16-slot warehouse \n(&lt;color=1.0 1.0 0.0&gt;Starting warehouse - cannot be repacked&lt;/color&gt;)</string>
 		<string _locid="61919">Mostoragorium</string>
 		<string _locid="61920">Gr_Cap_Warehouse03CivReward__</string>
 		<string _locid="61921">16-slot warehouse</string>
-		<string _locid="61922">16-slot Capital City warehouse</string>
+		<string _locid="61922">16-slot warehouse \n(&lt;color=1.0 1.0 0.0&gt;Starting warehouse - cannot be repacked&lt;/color&gt;)</string>
 		<string _locid="61923">Ma&apos; Terial&apos;s Tomb</string>
 		<string _locid="61924">Eg_Cap_Warehouse03CivReward__</string>
 		<string _locid="61925">16-slot warehouse</string>
-		<string _locid="61926">16-slot Capital City warehouse</string>
+		<string _locid="61926">16-slot warehouse \n(&lt;color=1.0 1.0 0.0&gt;Starting warehouse - cannot be repacked&lt;/color&gt;)</string>
 		<string _locid="61927">Vercingestorage</string>
 		<string _locid="61928">Ce_Cap_Warehouse03CivReward__</string>
 		<string _locid="61929">16-slot warehouse \n(&lt;color=1.0 1.0 0.0&gt;Starting warehouse - cannot be repacked&lt;/color&gt;)</string>
@@ -11011,7 +11012,7 @@
 		<string _locid="61931">Perstockolis</string>
 		<string _locid="61932">Pe_Cap_Warehouse03Starting__</string>
 		<string _locid="61933">16-slot warehouse</string>
-		<string _locid="61934">16-slot Capital City warehouse</string>
+		<string _locid="61934">16-slot Capital City warehouse \n(&lt;color=1.0 1.0 0.0&gt;Starting warehouse - cannot be repacked&lt;/color&gt;)</string>
 		<string _locid="61935">Perstockolis</string>
 		<string _locid="61936">Pe_Cap_Warehouse03CivReward__</string>
 		<string _locid="61937" symbol="cStringChatUIAllowedCharacters">abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_</string>
@@ -14327,8 +14328,10 @@
 		<string _locid="66153">War Chariot upgrade 1</string>
 		<string _locid="66154">Sapper upgrade 1</string>
 		<string _locid="66155">Villager upgrade 1</string>
-		<string _locid="66156">Reduces training and research time at all Buildings</string>
-		<string _locid="66157">Reduces training and research time at all Buildings</string>
+		<string _locid="66156">Reduces training and research time at all Buildings, provides a small trickle of Food</string>
+		<string _locid="66157">Reduces training and research time at all Buildings, provides a small trickle of Food</string>
+		<!-- <string _locid="66156">Reduces training and research time at all Buildings</string>
+		<string _locid="66157">Reduces training and research time at all Buildings</string> -->
 		<string _locid="66158">Garden</string>
 		<string _locid="66159">Ba_Bldg_Garden__</string>
 		<string _locid="66160">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;</string>
@@ -14664,7 +14667,7 @@
 		<string _locid="66490">Repositamia</string>
 		<string _locid="66491">Ba_Cap_Warehouse03__</string>
 		<string _locid="66492">16-slot warehouse</string>
-		<string _locid="66493">16-slot Capital City warehouse</string>
+		<string _locid="66493">16-slot Capital City warehouse \n(&lt;color=1.0 1.0 0.0&gt;Starting warehouse - cannot be repacked&lt;/color&gt;)</string>
 		<string _locid="66494">Repositamia</string>
 		<string _locid="66495">Ba_Cap_Warehouse03CivReward__</string>
 		<string _locid="66496">16-slot warehouse \n(&lt;color=1.0 1.0 0.0&gt;Starting warehouse - cannot be repacked&lt;/color&gt;)</string>
@@ -15506,7 +15509,7 @@
 		<string _locid="67341">Vaulthalla</string>
 		<string _locid="67342">No_Cap_Warehouse03__</string>
 		<string _locid="67343">16-slot warehouse</string>
-		<string _locid="67344">16-slot Capital City warehouse</string>
+		<string _locid="67344">16-slot Capital City warehouse \n(&lt;color=1.0 1.0 0.0&gt;Starting warehouse - cannot be repacked&lt;/color&gt;)</string>
 		<string _locid="67345">Vaulthalla</string>
 		<string _locid="67346">No_Cap_Warehouse03CivReward__</string>
 		<string _locid="67347">16-slot warehouse \n(&lt;color=1.0 1.0 0.0&gt;Starting warehouse - cannot be repacked&lt;/color&gt;)</string>
@@ -16720,8 +16723,8 @@
 		<!-- ====================================================-->
 		<!-- NEW ATHENS -->
 		<string _locid="100019">Athens</string>
-		<string _locid="100020">Athens was the main city of ancient Greece in the region called Attica, located southeast of Continental Greece. It is a rocky, triangular peninsula that penetrates the Aegean Sea. \n \nDespite being a mountainous region, it has three important plains. Eleusis, Athens and Marathon. The port of Athens was Piraeus.\n \nIts secure location on the Acropolis and its access to the sea provided a natural advantage over potential rivals such as Thebes and Sparta. \n 	\nThe most widespread legend was that the first king had been Aegeus, whose son-successor Theseus gave splendor to the city of Athens.</string>
-		<string _locid="100021">Leader Hoplite</string>
+		<string _locid="100020">Athens is one of the biggest and oldest cities in all of Greece. The city itself is built around the Athenian Acropolis, a mountain plateau where temples to the gods stand tall. Due to its geographical position, Athens profits from the Aegean trade and has grown wealthy over the years, to the envy of many. Despite being several kilometers away from the coast, the Athenians built huge walls to connect their city with the port of Piraeus. \n \nUnlike the other Greek city-states, Athens is ruled through democracy. Every citizen of Athenian birth can participate in political affairs, with the Archons and the Strategos being the de-facto rulers of the city. \n \nThe most famous legend surrounding Athens&apos; founding was that of Theseus. According to the legend, king Aegeus&apos; son Theseus went to Crete to slay the minotaur so he could save his countrymen from a terrible fate. Unfortunately, Theseus forgot to hoist the white sails to indicate his victory, and Aegeus, seeing his black sails, cast himself from the Attic cliffs out of sorrow because he presumed Theseus had died. Theseus&apos; ship was preserved in the harbor for centuries thereafter.</string>
+		<string _locid="100021">Hoplite Leader</string>
 		<string _locid="100022">Professor Socrates</string>
 		<string _locid="100023">Hail to you stranger! I still need your help, are you interested in helping out?</string>
 		<string _locid="100024">Messenger of Aristagoras</string>
@@ -16884,7 +16887,7 @@
 		<string _locid="110068">Improves &lt;color=0.32 0.65 1.0&gt;Immortal&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;</string>
 		<string _locid="110069">Improves &lt;color=0.32 0.65 1.0&gt;Immortal&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;</string>
 		<string _locid="110070">Improves &lt;color=0.32 0.65 1.0&gt;Ox Cart&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Ability to Garrison 15 &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-50% Training Time&lt;/color&gt;</string>
-		<string _locid="110071">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; Food gathering from &lt;color=0.32 0.65 1.0&gt;Huntable&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Herdable&lt;/color&gt; animals.*&lt;color=0.0 1.0 0.0&gt;+10% Gathering Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Huntables&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Attack Speed vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Huntables&lt;/color&gt;</string>
+		<string _locid="110071">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; Food gathering from &lt;color=0.32 0.65 1.0&gt;Huntable&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Herdable&lt;/color&gt; animals.*&lt;color=0.0 1.0 0.0&gt;+10% Gathering Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Huntables&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Conservation&lt;/color&gt;</string>
 		<string _locid="110072">Increases &lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt; movement speed.*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110073">Furor Celtica</string>
 		<string _locid="110074">Increases &lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt; health.*&lt;color=0.0 1.0 0.0&gt;+5% Health&lt;/color&gt;</string>
@@ -17053,7 +17056,7 @@
 		<string _locid="140403">You have reached your reset limit for this week. Try later.</string>
 		<string _locid="140404">10000</string>
 		<string _locid="140405">Reset was successful. Please login again to see the changes.</string>
-		<string _locid="140406">You need to wait %d days %d hours %d minutes %d seconds before you can reset your milestones again.</string>	
+		<string _locid="140406">You need to wait %d days %d hours %d minutes %d seconds before you can reset your milestones again.</string>
 		<!-- ====================================================-->
 		<!-- Hades Vanity Set -->
 		<string _locid="140420">Hades Shield</string>
@@ -17214,9 +17217,9 @@
 		<string _locid="151021">Sun Shard</string>
 		<string _locid="151022">One drop from this poison can send anyone to their demise</string>
 		<string _locid="151023">King Cobra Venom</string>
-		<string _locid="151024">A stone blessed by the Sun God himself</string>		
+		<string _locid="151024">A stone blessed by the Sun God himself</string>
 		<string _locid="151025">Essence of Ra</string>
-		<string _locid="151026">Purchase these tickets for a chance to win the weekly Lottery</string>		
+		<string _locid="151026">Purchase these tickets for a chance to win the weekly Lottery</string>
 		<string _locid="151027">Bahram&apos;s Ticket</string>
 		<!-- ====================================================-->
 		<!-- Celeste Chat Channel -->
@@ -17232,12 +17235,12 @@
 		<!-- Celeste Vendor Stuff -->
 		<string _locid="170001">Epic Treasure Chest</string>
 		<string _locid="170002">Classic Legendary Treasure Chest</string>
-		<string _locid="170003">Athens Legendary Treasure Chest</string>
+		<string _locid="170003">Celeste Legendary Treasure Chest</string>
 		<string _locid="170004">Mystery Epic Advisor</string>
-		<string _locid="170005">An Unknown Epic item waits for you inside this chest!</string>
-		<string _locid="170006">An Unknown Legendary item from the Classic set lies inside!</string>
-		<string _locid="170007">An Unknown Legendary item from the Athens set lies inside!</string>
-		<string _locid="170008">An Unknown Epic Advisor waits inside!</string>
+		<string _locid="170005">An unknown &lt;color=0.80 0.32 1.0&gt;Epic&lt;/color&gt; item waits for you inside this chest!</string>
+		<string _locid="170006">An unknown &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; item from the &lt;color=1.0 1.0 0.0&gt;Classic&lt;/color&gt; set waits for you inside this chest!</string>
+		<string _locid="170007">An unknown &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; item from the &lt;color=1.0 1.0 0.0&gt;Celeste&lt;/color&gt; set waits for you inside this chest!</string>
+		<string _locid="170008">An unknown &lt;color=0.80 0.32 1.0&gt;Epic&lt;/color&gt; Advisor waits inside!</string>
 		<string _locid="170009">Spartan Chest</string>
 		<string _locid="170010">An unknown item waits for you inside this chest!</string>
 		<string _locid="170011">Spartan Large Chest</string>
@@ -17852,7 +17855,7 @@
 		<!-- Crete -->
 		<string _locid="208005">Pack up your army and head to &lt;color=0.32 0.65 1.0&gt;Crete&lt;/color&gt;! \n \n - Beat back waves of relentless invaders \n - Team up with friends to play in &lt;color=0.32 0.65 1.0&gt;co-op&lt;/color&gt; mode! \n - Earn new gear and awesome rewards \n - Protect the Minoan Wonders from being destroyed! \n - Receive &lt;color=0.32 0.65 1.0&gt;End of Season rewards&lt;/color&gt;! \n \n -Available modes: &lt;color=0.32 0.65 1.0&gt;Solo&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;co-op&lt;/color&gt;</string>
 		<!-- Skirmish Hall -->
-		<string _locid="208006">Create your own battle in a &lt;color=0.32 0.65 1.0&gt;Classic Age of Empires Experience&lt;/color&gt;! \n \n - Play with up to &lt;color=0.32 0.65 1.0&gt;3&lt;/color&gt; other friends against &lt;color=0.32 0.65 1.0&gt;computer-controlled opponents&lt;/color&gt;. \n - Play on more than &lt;color=0.32 0.65 1.0&gt;20&lt;/color&gt; unique battlegrounds! \n - &lt;color=0.32 0.65 1.0&gt;Customize&lt;/color&gt; your opponent&apos;s startegy! \n - Receive &lt;color=0.32 0.65 1.0&gt;exclusive Advisors&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;vanity trophies&lt;/color&gt;! \n \n - Available modes: &lt;color=0.32 0.65 1.0&gt;Solo&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;co-op&lt;/color&gt; (up to &lt;color=0.32 0.65 1.0&gt;4 Players&lt;/color&gt;)</string>
+		<string _locid="208006">Create your own battle in a &lt;color=0.32 0.65 1.0&gt;Classic Age of Empires Experience&lt;/color&gt;! \n \n - Play with up to &lt;color=0.32 0.65 1.0&gt;3&lt;/color&gt; other friends against &lt;color=0.32 0.65 1.0&gt;computer-controlled opponents&lt;/color&gt;. \n - Play on more than &lt;color=0.32 0.65 1.0&gt;20&lt;/color&gt; unique battlegrounds! \n - &lt;color=0.32 0.65 1.0&gt;Customize&lt;/color&gt; your opponent&apos;s strategy! \n - Receive &lt;color=0.32 0.65 1.0&gt;exclusive Advisors&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;vanity trophies&lt;/color&gt;! \n \n - Available modes: &lt;color=0.32 0.65 1.0&gt;Solo&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;co-op&lt;/color&gt; (up to &lt;color=0.32 0.65 1.0&gt;4 Players&lt;/color&gt;)</string>
 		<!-- Game Mode 5 -->
 		<string _locid="208007">Play custom PvP Matches in &lt;color=0.32 0.65 1.0&gt;Champion Mode&lt;/color&gt;, where your level doesn&apos;t matter and gear is &lt;color=0.32 0.65 1.0&gt;only for visuals&lt;/color&gt; and everyone has access to the same technologies, units and stats. \nAlternatively you can disable &lt;color=0.32 0.65 1.0&gt;Champion Mode&lt;/color&gt; and play with all gear, milestones and Advisors enabled. \n \n -Play with your friends! \n -Play on the map of your choice \n \n -Up to &lt;color=0.32 0.65 1.0&gt;2 Teams&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;4 Players&lt;/color&gt; and up to &lt;color=0.32 0.65 1.0&gt;3 Spectators&lt;/color&gt; (maximum of &lt;color=0.32 0.65 1.0&gt;5 Party Members&lt;/color&gt;)</string>
 		<!-- Game Mode 6 -->
@@ -18014,11 +18017,32 @@
 		<string _locid="209118">4. Build Watch Posts</string>
 		<string _locid="209119">Watch Posts are very useful for getting vision on key parts of the map. Use your Scout to build them in strategic places (such as where your opponent might send a group of units to attack you, or a Gold Deposit that your opponent might start gathering from soon) so you&apos;re always one step ahead. \n \nIn case your Scout dies, you can still use your Villagers to build Watch Posts. Preparation is key!</string>
 		<!-- ==== -->
+		<!-- New Empire Points Store (209501-209550) -->
+		<string _locid="209501">Main Ways to Earn Empire Points:</string>
+		<string _locid="209502">1. Quests and PvP</string>
+		<string _locid="209503">2. Community Contests</string>
+		<string _locid="209504">3. Daily Login</string>
+		<!-- ==== -->
+		<!-- Skirmish Hall Rewards UI (209551-209750) -->
+		<string _locid="209551">Skirmish Hall Unique Rewards</string>
+		<string _locid="209552">These Advisors can be earned via the quests given by the Skirmish Commander quest giver.</string>
+		<string _locid="209553">Vanity Trophies</string>
+		<string _locid="209554">Check the Vanity Trophies section for more information on how to unlock these rewards.</string>
+		<string _locid="209555">How to Unlock:</string>
+		<string _locid="209556">The quests that unlock these trophies are given by the Skirmish Commander quest giver.</string>
+		<string _locid="209557">Defeat a total of 10 opponents in Skirmish.</string>
+		<string _locid="209558">Defeat a total of 100 opponents in Skirmish.</string>
+		<string _locid="209559">Defeat a total of 1000 opponents in Skirmish.</string>
+		<string _locid="209560">Win a Skirmish match on every available map.</string>
+		<string _locid="209561">Win a 4v4 Skirmish match against \n standard or stronger opponents.</string>
+		<string _locid="209562">Win a Skirmish match with each victory condition \n against standard or stronger opponents.</string>
+		<string _locid="209563">Defeat all of the heroes in the Skirmish Hall.</string>
+		<string _locid="209564">Win a 1v4 Skirmish match against \n standard or stronger opponents.</string>
 		<!-- ====================================================-->
 		<!-- New cStrings (300001-400000) -->
 		<!-- ====================================================-->
 		<string _locid="300001" symbol="cStringSelfHealEffectNoAction">Regen. Rate: %s%.1f Health Per Second</string>
-		<string _locid="300002" symbol="cStringHasteEffectNoAction">Attack Speed: %s%.1f%%</string> 
+		<string _locid="300002" symbol="cStringHasteEffectNoAction">Attack Speed: %s%.1f%%</string>
 		<string _locid="300003" symbol="cStringAbstractNameFarm">Farm</string>
 		<string _locid="300004" symbol="cStringAbstractNameWall">Wall</string>
 		<string _locid="300005" symbol="cStringAbstractNameTownCenter">Town Center</string>
