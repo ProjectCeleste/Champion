@@ -513,7 +513,8 @@
 		<string _locid="701102">Boasting an exceptionally long spear, the Lancer slams into Infantry lines, dealing incredible damage.</string>
 		<string _locid="701103">A durable chariot, the War Chariot excels at defeating other large Ranged units.</string>
 		<string _locid="701104">Capable of garrisoning large armies, the Siege Tower often surprises its enemy while laying siege.</string>
-		<string _locid="701105">Empowers all &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-3% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-3% Research Time&lt;/color&gt;</string>
+		<string _locid="701105">Empowers all &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt; and provides a small trickle of Food. Cost increases by 10 &lt;icon=&quot;(32)(UserInterface/InGame/ResourceWood_ua)&quot;&gt; and 10 &lt;icon=&quot;(32)(UserInterface/InGame/ResourceGold_ua)&quot;&gt; per constructed &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-3% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-3% Research Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+0.5 Food per Second (per &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt;)&lt;/color&gt;</string>
+		<!-- <string _locid="701105">Empowers all &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-3% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-3% Research Time&lt;/color&gt;</string> -->
 		<string _locid="701106">Improves &lt;color=0.32 0.65 1.0&gt;Bireme&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;</string>
 		<string _locid="701107">Predecessor to the Trireme, the Bireme effectively battles in the open sea.</string>
 		<string _locid="701108">Trains &lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;. Researches advanced upgrades. Advances civilization to Bronze, Silver, and Golden Age.</string>

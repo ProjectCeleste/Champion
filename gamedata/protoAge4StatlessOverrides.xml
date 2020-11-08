@@ -67,6 +67,10 @@
 		<!-- EDIT ADDED -->
 		<Cost resourcetype="Food">110.0000</Cost>
 		<!-- EDIT ADDED -->
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>30.000000</Damage>
+		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Bldg_Temple">
 		<Cost resourcetype="Wood">150.0000</Cost>
@@ -120,13 +124,10 @@
 		<MaxHitpoints>400.0000</MaxHitpoints>
 		<!-- edit add-->
 		<Armor type="Ranged" value="0.2000"/>
+		<Armor type="Cavalry" value="0.2000"/>
+		<!-- EDIT ADDED -->
 		<MaxVelocity>11.0000</MaxVelocity>
 		<MaxRunVelocity>16.50000</MaxRunVelocity>
-		<ProtoAction>
-			<!-- edit add -->
-			<Name>MeleeAttack</Name>
-			<DamageBonus type="Eg_Cav_CamelRider">0.800000</DamageBonus>
-		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Arc_ChariotArcher">
 		<MaxVelocity>8.5000</MaxVelocity>
@@ -268,6 +269,8 @@
 			<DamageBonus type="AbstractArcher">2.750000</DamageBonus>
 			<!--EDIT ORG 2.5x-->
 		</ProtoAction>
+		<Armor type="Ranged" value="0.4000"/>
+		<!-- EDIT ADDED -->
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Bldg_GoldMine">
 		<Cost resourcetype="Wood">175.0000</Cost>
@@ -341,8 +344,13 @@
 	<!-- Non-shared Babylonians - BA -->
 	<!-- ===============================-->
 	<ProtoUnitOverride name="Ba_Bldg_Garden">
-		<BuildLimit>2</BuildLimit>
 		<BuildPoints>40.0000</BuildPoints>
+		<ProtoAction>
+			<Name>AutoGather</Name>
+			<Rate type ='Food'>0.250000</Rate>
+			<Type>AutoGather</Type>
+			<Active>1</Active>
+		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Civ_Villager">
 		<TrainPoints>16.0000</TrainPoints>
@@ -524,6 +532,9 @@
 		<MaxVelocity>16.0000</MaxVelocity>
 		<MaxRunVelocity>24.0000</MaxRunVelocity>
 		<LOS>36.0000</LOS>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="No_Cav_WarDog">
+		<Cost resourcetype="Food">20.0000</Cost>
 	</ProtoUnitOverride>
 	<!-- ===============================-->
 	<!-- Non-shared Romans - RO -->

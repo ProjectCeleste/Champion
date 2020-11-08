@@ -2720,15 +2720,20 @@
 		<string _locid="51594">Select All Military</string>
 		<string _locid="51595">Select All Idle Villagers</string>
 		<string _locid="52077">Survivalist Agathon</string>
-		<string _locid="52078">Villagers cost 8% less Food and have 20% more health</string>
+		<string _locid="52078">Villagers cost 10% less Food and have 20% more health</string>
+		<!-- <string _locid="52078">Villagers cost 8% less Food and have 20% more health</string> -->
 		<string _locid="52079">Lumberjack Thutmose</string>
-		<string _locid="52080">Villagers gather 5% more Wood from Trees</string>
+		<string _locid="52080">Villagers gather 6% more Wood from Trees and have 10% conservation</string>
+		<!-- <string _locid="52080">Villagers gather 5% more Wood from Trees</string> -->
 		<string _locid="52081">Miner Kleon</string>
-		<string _locid="52082">Villagers gather 6% more Gold from Gold Deposits </string>
+		<string _locid="52082">Villagers gather 6% more Gold from Gold Deposits and have 20% conservation</string>
+		<!-- <string _locid="52082">Villagers gather 6% more Gold from Gold Deposits </string> -->
 		<string _locid="52083">Rockhound Erastos</string>
-		<string _locid="52084">Villagers gather 10% more Stone from Stone Mines</string>
+		<string _locid="52084">Villagers gather 10% more Stone from Stone Mines and have 20% conservation</string>
+		<!-- <string _locid="52084">Villagers gather 10% more Stone from Stone Mines</string> -->
 		<string _locid="52085">Net Maker Aapep</string>
-		<string _locid="52086">Villagers gather Food 6% faster from fish, berry bushes, and huntable animals</string>
+		<string _locid="52086">Villagers gather Food 6% faster from fish, berry bushes, and huntable animals and have 15% conservation</string>
+		<!-- <string _locid="52086">Villagers gather Food 6% faster from fish, berry bushes, and huntable animals</string> -->
 		<string _locid="52087">Closet Organizer Irene</string>
 		<string _locid="52088">Storehouse upgrades cost 45% less</string>
 		<string _locid="52089">Apprentice Mason Philon</string>
@@ -2757,7 +2762,8 @@
 		<string _locid="52111">Engineer Ligeia</string>
 		<string _locid="52112">Siege units train in 15% less time</string>
 		<string _locid="52113">Penny-Pincher Kleitos</string>
-		<string _locid="52114">Armory upgrades cost 20% less</string>
+		<string _locid="52114">Armory upgrades cost 20% less and research 20% faster, Armories cost 20% less and build in 20% less time</string>
+		<!-- <string _locid="52114">Armory upgrades cost 20% less</string> -->
 		<string _locid="52115">Blacksmith Kosmas</string>
 		<string _locid="52116">Ranged units are able to snare enemy units on attack, slowing them by 8%</string>
 		<string _locid="52117">Good Sailor Ammon</string>
@@ -2772,7 +2778,8 @@
 		<string _locid="52125">Senior Mason Stephanos</string>
 		<string _locid="52126">Town Centers, Guard Towers, and Fortresses cost 15% less Stone</string>
 		<string _locid="52127">Irrigation Specialist Sophia</string>
-		<string _locid="52128">Farms cost 20% less</string>
+		<string _locid="52128">Farms cost 20% less and build in 20% less time</string>
+		<!-- <string _locid="52128">Farms cost 20% less</string> -->
 		<string _locid="52129">Castle Builder Sostrate</string>
 		<string _locid="52130">Fortresses build in 20% less time</string>
 		<string _locid="52131">Leonidas</string>
@@ -2782,7 +2789,8 @@
 		<string _locid="52134">Hippikons gain a 6% chance to deal a critical strike</string>
 		<!-- EDIT ORG <string _locid="52134">Hippikons gain a 2% chance to deal a critical strike</string>-->
 		<string _locid="52135">Leather-Worker Ptolemais</string>
-		<string _locid="52136">Toxotai and Gastraphetes have 15% more armor against Infantry units</string>
+		<string _locid="52136">Toxotai and Gastraphetes deal 15% bonus damage against Infantry and Siege units and have 20% more armor against splash damage</string>
+		<!-- <string _locid="52136">Toxotai and Gastraphetes have 15% more armor against Infantry units</string> -->
 		<string _locid="52137">Bolt-Carrier Seleucus</string>
 		<string _locid="52138">Ballistas deal 15% more damage.</string>
 		<string _locid="52139">Ship Engineer Tryphon</string>
@@ -2793,13 +2801,14 @@
 		<string _locid="52143">Fort Lieutenant Xanthe</string>
 		<string _locid="52144">Fortresses have 20% more health and see 55% farther</string>
 		<string _locid="52145">Trajectory Specialist Timo</string>
-		<string _locid="52146">Palintonons, Stone Throwers and Log Throwers can attack and see 20% farther</string>
+		<string _locid="52146">Palintonons, Stone Throwers and Log Throwers can attack and see 10% farther, Stone Throwers and Log Throwers attack 10% faster</string>
 		<!--<string _locid="52146">Palintonons and Stone Throwers can attack and see 20% farther</string> -->
 		<string _locid="52147">Slave Driver Zephyros</string>
 		<string _locid="52148">Villagers move 10% faster and carry 10% more resources</string>
 		<!-- EDIT ORG <string _locid="52148">Villagers move 10% faster</string> -->
 		<string _locid="52149">Savvy Merchant Zeno</string>
-		<string _locid="52166">Caravans trade for 8% more Gold</string>
+		<string _locid="52166">Caravans trade for 15% more Gold and train in 6% less time</string>
+		<!-- <string _locid="52166">Caravans trade for 8% more Gold</string> -->
 		<string _locid="52193">Increases Ballista Trireme health and damage by 25%</string>
 		<string _locid="52194">Ballista Trireme Champion</string>
 		<string _locid="52277">Improves &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;</string>
@@ -5334,7 +5343,8 @@
 		<string _locid="55355" symbol="cStringAbstractActionTrade">Trade</string>
 		<string _locid="55356" symbol="cStringAbstractActionWorkRate">Work Rate</string>
 		<string _locid="55357" symbol="cStringAdvisorSeatFailed">You have already invited %s.</string>
-		<string _locid="55358" symbol="cStringWorldMapRolloverHelp">Open Quest Map</string>
+		<string _locid="55358" symbol="cStringWorldMapRolloverHelp">Toggle Quest Map</string>
+		<!-- <string _locid="55358" symbol="cStringWorldMapRolloverHelp">Open Quest Map</string> -->
 		<string _locid="55359" symbol="cStringAdvisorLearned">%s has been added to your Advisor Hall.</string>
 		<string _locid="55360">Recon Man</string>
 		<string _locid="55361">Summons 1 Greek Scout to add to your ranks</string>
@@ -6844,20 +6854,34 @@
 		<string _locid="56979" symbol="cStringGetMailFailedMailError">An unexpected mail error occurred in retrieving this item.</string>
 		<string _locid="56980" symbol="cStringGetMailFailedNeedCoinCODItem">You do not have enough Coin available to complete this transaction.</string>
 		<string _locid="56981" symbol="cStringConfirmCOD">Are you sure you want to buy this item for %d Coin?</string>
-		<string _locid="56982">Villagers cost 12% less Food and have 30% more health</string>
+		<string _locid="56982">Villagers cost 15% less Food and have 30% more health</string>
+		<string _locid="56983">Villagers cost 20% less Food and have 40% more health</string>
+		<string _locid="56984">Villagers cost 25% less Food and have 50% more health</string>
+		<!-- <string _locid="56982">Villagers cost 12% less Food and have 30% more health</string>
 		<string _locid="56983">Villagers cost 16% less Food and have 40% more health</string>
-		<string _locid="56984">Villagers cost 20% less Food and have 50% more health</string>
-		<string _locid="56985">Villagers gather 6% more Wood from Trees</string>
-		<string _locid="56986">Villagers gather 7% more Wood from Trees</string>
-		<string _locid="56988">Villagers gather 9% more Gold from Gold Deposits</string>
+		<string _locid="56984">Villagers cost 20% less Food and have 50% more health</string> -->
+		<string _locid="56985">Villagers gather 8% more Wood from Trees and have 15% conservation </string>
+		<string _locid="56986">Villagers gather 10% more Wood from Trees and have 20% conservation</string>
+		<!-- <string _locid="56985">Villagers gather 6% more Wood from Trees</string>
+		<string _locid="56986">Villagers gather 7% more Wood from Trees</string>-->
+		<string _locid="56988">Villagers gather 12% more Gold from Gold Deposits and have 27% conservation</string>
+		<string _locid="56989">Villagers gather 16% more Gold from Gold Deposits and have 34% conservation</string>
+		<string _locid="56990">Villagers gather 20% more Gold from Gold Deposits and have 40% conservation</string>
+		<!-- <string _locid="56988">Villagers gather 9% more Gold from Gold Deposits</string>
 		<string _locid="56989">Villagers gather 12% more Gold from Gold Deposits</string>
-		<string _locid="56990">Villagers gather 15% more Gold from Gold Deposits</string>
-		<string _locid="56991">Villagers gather 15% more Stone from Stone Mines</string>
+		<string _locid="56990">Villagers gather 15% more Gold from Gold Deposits</string> -->
+		<string _locid="56991">Villagers gather 15% more Stone from Stone Mines and have 30% conservation</string>
+		<string _locid="56992">Villagers gather 20% more Stone from Stone Mines and have 40% conservation</string>
+		<string _locid="56993">Villagers gather 25% more Stone from Stone Mines and have 50% conservation</string>
+		<!-- <string _locid="56991">Villagers gather 15% more Stone from Stone Mines</string>
 		<string _locid="56992">Villagers gather 20% more Stone from Stone Mines</string>
-		<string _locid="56993">Villagers gather 25% more Stone from Stone Mines</string>
-		<string _locid="56994">Villagers gather Food 8% faster from fish, berry bushes, and huntable animals</string>
+		<string _locid="56993">Villagers gather 25% more Stone from Stone Mines</string> -->
+		<string _locid="56994">Villagers gather Food 9% faster from fish, berry bushes, and huntable animals and have 20% conservation</string>
+		<string _locid="56995">Villagers gather Food 12% faster from fish, berry bushes, and huntable animals and have 25% conservation</string>
+		<string _locid="56996">Villagers gather Food 15% faster from fish, berry bushes, and huntable animals and have 30% conservation</string>
+		<!-- <string _locid="56994">Villagers gather Food 8% faster from fish, berry bushes, and huntable animals</string>
 		<string _locid="56995">Villagers gather Food 10% faster from fish, berry bushes, and huntable animals</string>
-		<string _locid="56996">Villagers gather Food 12% faster from fish, berry bushes, and huntable animals</string>
+		<string _locid="56996">Villagers gather Food 12% faster from fish, berry bushes, and huntable animals</string> -->
 		<string _locid="56997">Storehouse upgrades cost 55% less</string>
 		<string _locid="56998">Storehouse upgrades cost 65% less</string>
 		<string _locid="56999">Storehouse upgrades cost 75% less</string>
@@ -6874,10 +6898,14 @@
 		<string _locid="57010">Ranged units train in 15% less time</string>
 		<string _locid="57011" symbol="cStringMailErrorGeneric">A problem occurred in sending this mail.</string>
 		<string _locid="57012">Trainer Thoth</string>
-		<string _locid="57013">All units cost 5% less Food</string>
+		<string _locid="57013">All units cost 6% less Food and train in 2% less time</string>
+		<string _locid="57014">All units cost 9% less Food and train in 3% less time</string>
+		<string _locid="57015">All units cost 12% less Food and train in 4% less time</string>
+		<string _locid="57016">All units cost 15% less Food and train in 5% less time</string>
+		<!-- <string _locid="57013">All units cost 5% less Food</string>
 		<string _locid="57014">All units cost 6% less Food</string>
 		<string _locid="57015">All units cost 7% less Food</string>
-		<string _locid="57016">All units cost 8% less Food</string>
+		<string _locid="57016">All units cost 8% less Food</string> -->
 		<string _locid="57017" symbol="cStringMailErrorInsufficientCoin">You do not have enough Coin to send this.</string>
 		<string _locid="57018">Sells decoration blueprints</string>
 		<string _locid="57019">Sells decoration blueprints</string>
@@ -6944,9 +6972,12 @@
 		<string _locid="57073">A fascinating Sphinx</string>
 		<string _locid="57074">Sphinx</string>
 		<string _locid="57075">Eg_Van_Sphinx__</string>
-		<string _locid="57076">Armory upgrades cost 30% less</string>
+		<string _locid="57076">Armory upgrades cost 30% less and research 25% faster, Armories cost 30% less and build in 25% less time</string>
+		<string _locid="57077">Armory upgrades cost 40% less and research 30% faster, Armories cost 40% less and build in 30% less time</string>
+		<string _locid="57078">Armory upgrades cost 50% less and research 35% faster, Armories cost 50% less and build in 35% less time</string>
+		<!-- <string _locid="57076">Armory upgrades cost 30% less</string>
 		<string _locid="57077">Armory upgrades cost 40% less</string>
-		<string _locid="57078">Armory upgrades cost 50% less</string>
+		<string _locid="57078">Armory upgrades cost 50% less</string> -->
 		<string _locid="57079">Ranged units are able to snare enemy units on attack, slowing them by 12%</string>
 		<string _locid="57080">Ranged units are able to snare enemy units on attack, slowing them by 16%</string>
 		<string _locid="57081">Ranged units are able to snare enemy units on attack, slowing them by 20%</string>
@@ -7008,9 +7039,12 @@
 		<string _locid="57134">Town Centers, Guard Towers and Fortresses cost 20% less Stone</string>
 		<string _locid="57135">Town Centers, Guard Towers and Fortresses cost 25% less Stone</string>
 		<string _locid="57136">Town Centers, Guard Towers and Fortresses cost 30% less Stone</string>
-		<string _locid="57137">Farms cost 30% less</string>
+		<string _locid="57137">Farms cost 30% less and build in 30% less time</string>
+		<string _locid="57138">Farms cost 40% less and build in 40% less time</string>
+		<string _locid="57139">Farms cost 50% less and build in 50% less time</string>
+		<!-- <string _locid="57137">Farms cost 30% less</string>
 		<string _locid="57138">Farms cost 40% less</string>
-		<string _locid="57139">Farms cost 50% less</string>
+		<string _locid="57139">Farms cost 50% less</string> -->
 		<string _locid="57140">Fortresses build in 25% less time</string>
 		<string _locid="57141">Fortresses build in 30% less time</string>
 		<string _locid="57142">Fortresses build in 35% less time</string>
@@ -7041,9 +7075,12 @@
 		<!-- EDIT ORG <string _locid="57154">Hippikons gain a 3% chance to deal a critical strike</string>
 		<string _locid="57155">Hippikons gain a 4% chance to deal a critical strike</string>
 		<string _locid="57156">Hippikons gain a 5% chance to deal a critical strike</string>-->
-		<string _locid="57157">Toxotai and Gastraphetes have 20% more armor against Infantry units</string>
+		<string _locid="57157">Toxotai and Gastraphetes deal 20% bonus damage against Infantry and Siege units and have 30% more armor against splash damage</string>
+		<string _locid="57158">Toxotai and Gastraphetes deal 25% bonus damage against Infantry and Siege units and have 40% more armor against splash damage</string>
+		<string _locid="57159">Toxotai and Gastraphetes deal 30% bonus damage against Infantry and Siege units and have 50% more armor against splash damage</string>
+		<!-- <string _locid="57157">Toxotai and Gastraphetes have 20% more armor against Infantry units</string>
 		<string _locid="57158">Toxotai and Gastraphetes have 25% more armor against Infantry units</string>
-		<string _locid="57159">Toxotai and Gastraphetes have 30% more armor against Infantry units</string>
+		<string _locid="57159">Toxotai and Gastraphetes have 30% more armor against Infantry units</string> -->
 		<string _locid="57160">Ballistas deal 20% more damage</string>
 		<string _locid="57161">Ballistas deal 25% more damage</string>
 		<string _locid="57162">Ballistas deal 30% more damage</string>
@@ -7059,9 +7096,9 @@
 		<string _locid="57169">Fortresses have 30% more health and see 70% farther</string>
 		<string _locid="57170">Fortresses have 40% more health and see 85% farther</string>
 		<string _locid="57171">Fortresses have 50% more health and see 100% farther</string>
-		<string _locid="57172">Palintonons, Stone Throwers and Log Throwers can attack and see 25% farther</string>
-		<string _locid="57173">Palintonons, Stone Throwers and Log Throwers can attack and see 30% farther</string>
-		<string _locid="57174">Palintonons, Stone Throwers and Log Throwers can attack and see 35% farther</string>
+		<string _locid="57172">Palintonons, Stone Throwers and Log Throwers can attack and see 15% farther, Stone Throwers and Log Throwers attack 15% faster</string>
+		<string _locid="57173">Palintonons, Stone Throwers and Log Throwers can attack and see 20% farther, Stone Throwers and Log Throwers attack 20% faster</string>
+		<string _locid="57174">Palintonons, Stone Throwers and Log Throwers can attack and see 25% farther, Stone Throwers and Log Throwers attack 25% faster</string>
 		<!-- <string _locid="57172">Palintonons and Stone Throwers can attack and see 25% farther</string>
 		<string _locid="57173">Palintonons and Stone Throwers can attack and see 30% farther</string>
 		<string _locid="57174">Palintonons and Stone Throwers can attack and see 35% farther</string> -->
@@ -7075,9 +7112,12 @@
 		<string _locid="57179">A grand pyramid</string>
 		<string _locid="57180">Large Pyramid</string>
 		<string _locid="57181">Eg_Van_Pyramid3__Large</string>
-		<string _locid="57182">Caravans trade for 12% more Gold</string>
+		<string _locid="57182">Caravans trade for 20% more Gold and train in 9% less time</string>
+		<string _locid="57183">Caravans trade for 25% more Gold and train in 12% less time</string>
+		<string _locid="57184">Caravans trade for 30% more Gold and train in 15% less time</string>
+		<!-- <string _locid="57182">Caravans trade for 12% more Gold</string>
 		<string _locid="57183">Caravans trade for 16% more Gold</string>
-		<string _locid="57184">Caravans trade for 20% more Gold</string>
+		<string _locid="57184">Caravans trade for 20% more Gold</string> -->
 		<string _locid="57185">War Elephants deal 6% more damage</string>
 		<string _locid="57186">War Elephants deal 8% more damage</string>
 		<string _locid="57187">War Elephants deal 10% more damage</string>
@@ -7532,7 +7572,8 @@
 		<string _locid="57681">Desert Wolf</string>
 		<string _locid="57682">Split:</string>
 		<string _locid="57684">Star Bonus Building Hitpoints upgrade 1</string>
-		<string _locid="57685" symbol="cStringQuestRewardFactionPoints1Desc">Earn Mycenae Points to buy powerful items in Mycenae.</string>
+		<string _locid="57685" symbol="cStringQuestRewardFactionPoints1Desc">You earn Halloween Points during the Halloween Event.</string>
+		<!-- <string _locid="57685" symbol="cStringQuestRewardFactionPoints1Desc">Earn Mycenae Points to buy powerful items in Mycenae.</string> -->
 		<string _locid="57686" symbol="cStringQuestRewardFactionPoints2Desc">You earn Winter Points during the Winter Event.</string>
 		<!--EDIT ORG <string _locid="57686" symbol="cStringQuestRewardFactionPoints2Desc">Earn Argos Points to buy powerful items in Argos.</string> -->
 		<string _locid="57687" symbol="cStringQuestRewardFactionPoints3Desc">You earn Summer Points during the Summer Event.</string>
@@ -7553,6 +7594,7 @@
 		<string _locid="57701">Battering Ram</string>
 		<string _locid="57702" symbol="cStringArenaQuestName">Arena PvP</string>
 		<string _locid="57703" symbol="cStringArena">Arena</string>
+		<string _locid="57704" symbol="cStringArenaQuestNameFFA">Arena PvP FFA</string> <!-- Celeste Exclusive! -->
 		<string _locid="57706">Market Hotkeys</string>
 		<string _locid="57707">Caravan</string>
 		<string _locid="57708">Merchant Transport</string>
@@ -8427,14 +8469,22 @@
 		<string _locid="58818">Barracks cost 15% less</string>
 		<string _locid="58819">Barracks cost 20% less</string>
 		<string _locid="58820">Barracks cost 25% less</string> -->
-		<string _locid="58821">All units cost 4% less Gold</string>
+		<string _locid="58821">All units cost 8% less Gold and train in 2% less time</string>
+		<string _locid="58822">All units cost 12% less Gold and train in 3% less time</string>
+		<string _locid="58823">All units cost 16% less Gold and train in 4% less time</string>
+		<string _locid="58824">All units cost 20% less Gold and train in 5% less time</string>
+		<!-- <string _locid="58821">All units cost 4% less Gold</string>
 		<string _locid="58822">All units cost 6% less Gold</string>
 		<string _locid="58823">All units cost 8% less Gold</string>
-		<string _locid="58824">All units cost 10% less Gold</string>
-		<string _locid="58825">Caravans cost 20% less and move 4% faster</string>
+		<string _locid="58824">All units cost 10% less Gold</string> -->
+		<string _locid="58825">Caravans cost 10% less and move 5% faster</string>
+		<string _locid="58826">Caravans cost 15% less and move 6% faster</string>
+		<string _locid="58827">Caravans cost 20% less and move 7% faster</string>
+		<string _locid="58828">Caravans cost 25% less and move 8% faster</string>
+		<!-- <string _locid="58825">Caravans cost 20% less and move 4% faster</string>
 		<string _locid="58826">Caravans cost 30% less and move 6% faster</string>
 		<string _locid="58827">Caravans cost 40% less and move 8% faster</string>
-		<string _locid="58828">Caravans cost 50% less and move 10% faster</string>
+		<string _locid="58828">Caravans cost 50% less and move 10% faster</string> -->
 		<string _locid="58829">Fortresses and Guard Towers cost 6% less</string>
 		<string _locid="58830">Fortresses and Guard Towers cost 9% less</string>
 		<string _locid="58831">Fortresses and Guard Towers cost 12% less</string>
@@ -8443,30 +8493,42 @@
 		<string _locid="58830">Fortresses cost 9% less</string>
 		<string _locid="58831">Fortresses cost 12% less</string>
 		<string _locid="58832">Fortresses cost 15% less</string> -->
-		<string _locid="58833">Druids and Augurs train in 10% less time and have 10% more health</string>
+		<string _locid="58833">Druids and Augurs train in 20% less time and have 20% more health</string>
+		<string _locid="58834">Druids and Augurs train in 27% less time and have 27% more health</string>
+		<string _locid="58835">Druids and Augurs train in 34% less time and have 34% more health</string>
+		<string _locid="58836">Druids and Augurs train in 40% less time and have 40% more health</string>
+		<!-- <string _locid="58833">Druids and Augurs train in 10% less time and have 10% more health</string>
 		<string _locid="58834">Druids and Augurs train in 15% less time and have 15% more health</string>
 		<string _locid="58835">Druids and Augurs train in 20% less time and have 20% more health</string>
-		<string _locid="58836">Druids and Augurs train in 25% less time and have 25% more health</string>
+		<string _locid="58836">Druids and Augurs train in 25% less time and have 25% more health</string> -->
 		<string _locid="58837">Cavalry units move 4% faster</string>
 		<string _locid="58838">Cavalry units move 6% faster</string>
 		<string _locid="58839">Cavalry units move 8% faster</string>
 		<string _locid="58840">Cavalry units move 10% faster</string>
-		<string _locid="58841">All ships cost 6% less</string>
+		<string _locid="58841">All ships cost 8% less and move 4% faster</string>
+		<string _locid="58842">All ships cost 12% less and move 6% faster</string>
+		<string _locid="58843">All ships cost 16% less and move 8% faster</string>
+		<string _locid="58844">All ships cost 20% less and move 10% faster</string>
+		<!-- <string _locid="58841">All ships cost 6% less</string>
 		<string _locid="58842">All ships cost 9% less</string>
 		<string _locid="58843">All ships cost 12% less</string>
-		<string _locid="58844">All ships cost 15% less</string>
+		<string _locid="58844">All ships cost 15% less</string> -->
 		<string _locid="58845">Infantry units move 4% faster</string>
 		<string _locid="58846">Infantry units move 6% faster</string>
 		<string _locid="58847">Infantry units move 8% faster</string>
 		<string _locid="58848">Infantry units move 10% faster</string>
-		<string _locid="58849">All units are 20% more resistant to conversion</string>
+		<string _locid="58849">All units are 20% more resistant to conversion and deal 20% bonus damage against Priest units</string>
+		<string _locid="58850">All units are 30% more resistant to conversion and deal 30% bonus damage against Priest units</string>
+		<string _locid="58851">All units are 40% more resistant to conversion and deal 40% bonus damage against Priest units</string>
+		<string _locid="58852">All units are 50% more resistant to conversion and deal 50% bonus damage against Priest units</string>
+		<!-- <string _locid="58849">All units are 20% more resistant to conversion</string>
 		<string _locid="58850">All units are 30% more resistant to conversion</string>
 		<string _locid="58851">All units are 40% more resistant to conversion</string>
-		<string _locid="58852">All units are 50% more resistant to conversion</string>
-		<string _locid="58853">Docks and Markets cost 45% less</string>
-		<string _locid="58854">Docks and Markets cost 55% less</string>
-		<string _locid="58855">Docks and Markets cost 65% less</string>
-		<string _locid="58856">Docks and Markets cost 75% less</string>
+		<string _locid="58852">All units are 50% more resistant to conversion</string> -->
+		<string _locid="58853">Docks and Markets cost 45% less and build in 45% less time</string>
+		<string _locid="58854">Docks and Markets cost 55% less and build in 55% less time</string>
+		<string _locid="58855">Docks and Markets cost 65% less and build in 65% less time</string>
+		<string _locid="58856">Docks and Markets cost 75% less and build in 75% less time</string>
 		<!-- EDIT ORG <string _locid="58853">Wonders cost 20% less</string>
 		<string _locid="58854">Wonders cost 27% less</string>
 		<string _locid="58855">Wonders cost 34% less</string>
@@ -8475,10 +8537,14 @@
 		<string _locid="58858">Town Centers have 30% more health, deal 30% more damage, and build in 30% less time</string>
 		<string _locid="58859">Town Centers have 40% more health, deal 40% more damage, and build in 40% less time</string>
 		<string _locid="58860">Town Centers have 50% more health, deal 50% more damage, and build in 50% less time</string>
-		<string _locid="58861">All resources trickle in at a rate of 1.25 per second</string>
+		<string _locid="58861">All resources trickle in at a rate of 2.5 per second</string>
+		<string _locid="58862">All resources trickle in at a rate of 3.0 per second</string>
+		<string _locid="58863">All resources trickle in at a rate of 3.5 per second</string>
+		<string _locid="58864">All resources trickle in at a rate of 4.0 per second</string>
+		<!-- <string _locid="58861">All resources trickle in at a rate of 1.25 per second</string>
 		<string _locid="58862">All resources trickle in at a rate of 1.5 per second</string>
 		<string _locid="58863">All resources trickle in at a rate of 1.75 per second</string>
-		<string _locid="58864">All resources trickle in at a rate of 2.0 per second</string>
+		<string _locid="58864">All resources trickle in at a rate of 2.0 per second</string> -->
 		<string _locid="58865">Champions deal 6% more damage</string>
 		<string _locid="58866">Champions deal 9% more damage</string>
 		<string _locid="58867">Champions deal 12% more damage</string>
@@ -9925,7 +9991,8 @@
 		<!-- <string _locid="60578">To train this unit yourself, acquire Blademaster Khaba for your Advisor Hall. Advisors require a premium civilization.</string> -->
 		<string _locid="60579" symbol="cStringInsufficientHDSpaceToLaunchQuest">You have insufficient hard drive space to launch a quest. Please free at least 100 MB of hard drive space.</string>
 		<string _locid="60580">Can only be sold to a store.</string>
-		<string _locid="60581">Villagers gather 8% more Wood from Trees.</string>
+		<string _locid="60581">Villagers gather 12% more Wood from Trees and have 25% conservation</string>
+		<!-- <string _locid="60581">Villagers gather 8% more Wood from Trees.</string> -->
 		<string _locid="60582" symbol="cStringTradeInitiate">%s would like to trade with you.</string>
 		<string _locid="60583" symbol="cStringTradeWait">Waiting for other player.</string>
 		<string _locid="60584" symbol="cStringTradeDeclined">%s&lt;color=0.905882,0.788235,0.156862&gt; declined the trade.&lt;/color&gt;</string>
@@ -15088,7 +15155,7 @@
 		<string _locid="66921">Slots</string>
 		<string _locid="66922">Milestones</string>
 		<string _locid="66923">Choose Your Milestone Tech</string>
-		<string _locid="66924">Whoa, you sure about this?\n \nThis choice is permanent and can&apos;t be undone unless you reset all of your milestones.</string>
+		<string _locid="66924">Whoa, you sure about this?\n \nRemember, while these milestones affect this civilization, you can select one milestone per civilization to affect your other civilizations as well. \n \nThis choice is permanent and can&apos;t be undone unless you reset all of your milestones.</string>
 		<!-- ORG <string _locid="66924">Whoa, you sure about this?\n \nThis choice is permanent and can&apos;t be undone.</string> -->
 		<string _locid="66925" symbol="cStringMilestoneChoice">Are you sure you want to choose %s?</string>
 		<string _locid="66926">Enter the new name for your Capital City.</string>
@@ -15135,7 +15202,7 @@
 		<string _locid="66967">The Fertile Crescent Booster</string>
 		<string _locid="66968">Show Vanity Gear</string>
 		<string _locid="66969">Display Vanity Gear.</string>
-		<string _locid="66970">Spectators</string>
+		<string _locid="66970" symbol="cStringTeamSpectators">Spectators</string>
 		<string _locid="66971">Enable the Spectator UI</string>
 		<string _locid="66972">Change Spectator focus</string>
 		<string _locid="66973">Players left in the Spectator area will be added to the match as a Spectator.</string>
@@ -16842,6 +16909,14 @@
 		<string _locid="100193">Gn_Cap_SummerLibraryHorus_</string>
 		<string _locid="100194">Librarian of Horus</string>
 		<string _locid="100195">Welcome to the Library of Horus! Here we keep records of previous quests. Which one would you like to see?</string>
+		<!-- Legendary Craftables Set 2 -->
+		<string _locid="100196">Fereydoon&apos;s Blackened Gorget</string>
+		<string _locid="100197">Nets of the Sun</string>
+		<string _locid="100198">Cartimandua&apos;s Frightful Brand</string>
+		<string _locid="100199">Hadrian&apos;s Wall</string>
+		<string _locid="100200">Sword of Tiberius</string>
+		<string _locid="100201">Robes of Babylon</string>
+		<string _locid="100202">Camillus&apos; Prized War Horn</string>
 		<!-- ====================================================-->
 		<!-- Celeste PVP Balance Changes -->
 		<string _locid="110028">Improves &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
@@ -16924,6 +16999,12 @@
 		<string _locid="110105">Improves &lt;color=0.32 0.65 1.0&gt;Carpentom&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Area Damage&lt;/color&gt;</string>
 		<string _locid="110106">Improves &lt;color=0.32 0.65 1.0&gt;War Elephant&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Elephant Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-25% Training Time&lt;/color&gt;</string>
 		<string _locid="110107">Ptolemy&apos;s Might</string>
+		<string _locid="110108">Improves &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+0.25% Training Time Reduction&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+0.25% Research Time Reduction&lt;/color&gt;</string>
+		<string _locid="110109">Improves &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+0.25% Training Time Reduction&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+0.25% Research Time Reduction&lt;/color&gt;</string>
+		<string _locid="110110">Improves &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+0.25 Food Per Second&lt;/color&gt;</string>
+		<string _locid="110111">Improves &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+0.25 Food Per Second&lt;/color&gt;</string>
+		<string _locid="110112">Improves &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+0.25 Food Per Second&lt;/color&gt;</string>
+		<string _locid="110113">Improves &lt;color=0.32 0.65 1.0&gt;Royal Guard&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Attack Rate&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;</string>
 		<!-- ====================================================-->
 		<!-- Celeste New PvP Maps -->
 		<string _locid="130001" symbol="cStringMarshlands">Marshlands</string>
@@ -16937,6 +17018,8 @@
 		<string _locid="130009" symbol="cStringWateringHole">Watering Hole</string>
 		<string _locid="130010" symbol="cStringGhostLake">Ghost Lake</string>
 		<string _locid="130011" symbol="cStringTundra">Tundra</string>
+		<string _locid="130012" symbol="cStringCompetitiveRandom">Competitive Random</string>
+		<string _locid="130013" symbol="cStringSpartaMapPool">Ranked Map Pool</string>
 		<!-- ====================================================-->
 		<!-- Heroic Spartan Vanity -->
 		<string _locid="140001">Vanity Shield</string>
@@ -17073,24 +17156,50 @@
 		<string _locid="140430">Heroic Gallic Showcase</string>
 		<string _locid="140431">Gn_VanityShowCase_HeroicGallic__</string>
 		<!-- ====================================================-->
+		<!-- Quest Reward Info Strings -->
+		<string _locid="140500">Classic Legendary Chest (Level %d)</string>
+		<string _locid="140501">These Treasure Chests contain random items, including &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items from the &lt;color=1.0 1.0 0.0&gt;Classic&lt;/color&gt; set. (&lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items only exist in level 40 Chests.)</string>
+		<string _locid="140502">Celeste Legendary Chest (Level %d)</string>
+		<string _locid="140503">These Treasure Chests contain random items, including &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items from the &lt;color=1.0 1.0 0.0&gt;Celeste&lt;/color&gt; and &lt;color=1.0 1.0 0.0&gt;Classic&lt;/color&gt; sets. (&lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items only exist in level 40 Chests.)</string>
+		<string _locid="140504">Event Legendary Chest (Level %d)</string>
+		<string _locid="140505">These Treasure Chests contain random items, including &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items from the &lt;color=1.0 1.0 0.0&gt;Celeste&lt;/color&gt; and &lt;color=1.0 1.0 0.0&gt;Classic&lt;/color&gt; sets, but have higher quality items in them compared to regular Treasure Chests and Event Treasure Chests and appear only during Events. (&lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items only exist in level 40 Chests.)</string>
+		<string _locid="140506">Event Treasure Chest (Level %d)</string>
+		<string _locid="140507">These Treasure Chests contain random items, including &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items from the &lt;color=1.0 1.0 0.0&gt;Celeste&lt;/color&gt; and &lt;color=1.0 1.0 0.0&gt;Classic&lt;/color&gt; sets, but have higher quality items in them compared to regular Treasure Chests and appear only during Events. (&lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items only exist in level 40 Chests.)</string>
+		<string _locid="140508">Crete Legendary Chest (Level %d)</string>
+		<string _locid="140509">These Treasure Chests contain random items, including &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items from the &lt;color=1.0 1.0 0.0&gt;Classic&lt;/color&gt; set, but also exclusive &lt;color=1.0 1.0 0.0&gt;Skirmish Hall&lt;/color&gt; items. (&lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items only exist in level 40 Chests.)</string>
+		<string _locid="140510">Crete Treasure Chest (Level %d)</string>
+		<string _locid="140511">These Treasure Chests contain random items, including &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items from the &lt;color=1.0 1.0 0.0&gt;Classic&lt;/color&gt; set, but also exclusive &lt;color=1.0 1.0 0.0&gt;Crete&lt;/color&gt; items. (&lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items only exist in level 40 Chests.)</string>
+		<string _locid="140512">Elite Meet in Crete Legendary Chest (Level %d)</string>
+		<string _locid="140513">These Treasure Chests contain random items, including &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items from the &lt;color=1.0 1.0 0.0&gt;Classic&lt;/color&gt; set, but also exclusive &lt;color=1.0 1.0 0.0&gt;Crete&lt;/color&gt; items, with a higher quality loot compared to regular Crete Treasure Chests.</string>
+		<string _locid="140514">Skirmish Legendary Chest (Level %d)</string>
+		<string _locid="140515">These Treasure Chests contain random items, including &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items from the &lt;color=1.0 1.0 0.0&gt;Classic&lt;/color&gt; set, but also exclusive &lt;color=1.0 1.0 0.0&gt;Skirmish Hall&lt;/color&gt; items. (&lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items only exist in level 40 Chests.)</string>
+		<string _locid="140516">Skirmish Treasure Chest (Level %d)</string>
+		<string _locid="140517">These Treasure Chests contain random items, including &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items from the &lt;color=1.0 1.0 0.0&gt;Classic&lt;/color&gt; set, but also exclusive &lt;color=1.0 1.0 0.0&gt;Skirmish Hall&lt;/color&gt; items. (&lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items only exist in level 40 Chests.)</string>
+		<string _locid="140518">Guaranteed Legendary Chest (Level %d)</string>
+		<string _locid="140519">These Treasure Chests contain a random guaranteed &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; item from the &lt;color=1.0 1.0 0.0&gt;Celeste&lt;/color&gt; and &lt;color=1.0 1.0 0.0&gt;Classic&lt;/color&gt; sets.</string>
+		<string _locid="140520">Guaranteed Epic or Legendary Chest (Level %d)</string>
+		<string _locid="140521">These Treasure Chests contain a random guaranteed &lt;color=0.80 0.32 1.0&gt;Epic&lt;/color&gt; or &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; item from the &lt;color=1.0 1.0 0.0&gt;Celeste&lt;/color&gt; and &lt;color=1.0 1.0 0.0&gt;Classic&lt;/color&gt; sets. (&lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items only exist in level 40 Chests.)</string>
+		<string _locid="140522">Guaranteed Epic Chest (Level %d)</string>
+		<string _locid="140523">These Treasure Chests contain a random guaranteed &lt;color=0.80 0.32 1.0&gt;Epic&lt;/color&gt; item from the &lt;color=1.0 1.0 0.0&gt;Celeste&lt;/color&gt; and &lt;color=1.0 1.0 0.0&gt;Classic&lt;/color&gt; sets.</string>
+		<!-- ====================================================-->
 		<!-- Celeste New Advisors -->
 		<string _locid="150001">Alexander The Great</string>
 		<string _locid="150002">Toxotai and Peltasts attack 30% faster and can attack and see 20% farther</string>
 		<string _locid="150003">Khepri&apos;s Coin Curator</string>
-		<string _locid="150004">Changes War Elephants&apos; cost to all gold, but increases their hitpoints by 10% and reduces their train time by 15%</string>
+		<string _locid="150004">Changes War Elephants&apos; cost to all gold, but increases their hitpoints by 10% and reduces their train time and movement speed by 10%</string>
 		<string _locid="150005">Brann the Bloodletter</string>
-		<string _locid="150006">Woad Raiders have 30% more hitpoints and gain a 30% chance to deal a critical strike</string>
+		<string _locid="150006">Woad Raiders have 15% more hitpoints and gain a 25% chance to deal a critical strike</string>
 		<string _locid="150007">Xerxes The Great</string>
 		<string _locid="150008">War Wagons move 25% faster, deal 20% more damage and see 25% farther</string>
 		<string _locid="150009">King Nebuchadnezzar</string>
-		<string _locid="150010">Stable units deal 12% more damage</string>
+		<string _locid="150010">Lancers and Mounted Archers deal 15% more damage, Mounted Archers have 15% more health</string>
 		<string _locid="150011">War Leader Beorix</string>
-		<string _locid="150012">Gold trickles in at a rate of 30.0 per second</string>
+		<string _locid="150012">Bowmen and Skirmishers attack and move 12% faster, Skirmishers deal 75% more damage and attack and see 25% farther</string>
 		<string _locid="150013">Lucky Lookout Leucon</string>
-		<string _locid="150014">Scouts deal 100% more damage to huntables, move 10% faster and see 10% farther</string>
-		<string _locid="150015">Scouts deal 85% more damage to huntables, move 8% faster and see 8% farther</string>
-		<string _locid="150016">Scouts deal 70% more damage to huntables, move 6% faster and see 6% farther</string>
-		<string _locid="150017">Scouts deal 55% more damage to huntables, move 4% faster and see 4% farther</string>
+		<string _locid="150014">Scouts deal 100% more damage to huntables, move 15% faster and see 15% farther, build 100% faster and have 50% more health</string>
+		<string _locid="150015">Scouts deal 85% more damage to huntables, move 12% faster and see 12% farther, build 85% faster and have 40% more health</string>
+		<string _locid="150016">Scouts deal 70% more damage to huntables, move 9% faster and see 9% farther, build 70% faster and have 30% more health</string>
+		<string _locid="150017">Scouts deal 55% more damage to huntables, move 6% faster and see 6% farther, build 55% faster and have 20% more health</string>
 		<string _locid="150018">Tribe Leader Andrasta</string>
 		<string _locid="150019">All Military units move 7% faster</string>
 		<string _locid="150020">All Military units move 6% faster</string>
@@ -17162,15 +17271,15 @@
 		<string _locid="150086">Priest units heal and convert 12% faster</string>
 		<string _locid="150087">Priest units heal and convert 8% faster</string>
 		<string _locid="150088">Aristocrat Apollonius</string>
-		<string _locid="150089">Cavalry units have 15% more health and move 10% faster</string>
+		<string _locid="150089">Cavalry units have 15% more health, attack 15% faster and are 20% more resistant to pierce damage</string>
 		<string _locid="150090">Prince Sesostris</string>
-		<string _locid="150091">Priestesses of Ra heal 50% faster, Priests of Set convert and see 25% farther, Priests of Ptah cost one less population. Temples cost 50% less</string>
+		<string _locid="150091">Priests of Ptah cost one less population and convert and see 50% farther. Temples of Ptah cost 50% less</string>
 		<string _locid="150092">King Brennos</string>
 		<string _locid="150093">Champions are immune to snare and attack and move 15% faster</string>
 		<string _locid="150094">Rostam, Guardian of the Land</string>
-		<string _locid="150095">Sparabara move 15% faster, Takabara attack and see 15% farther, Asabara have 15% more health</string>
+		<string _locid="150095">Asabara have 20% more health, Takabara and Mounted Archers attack 20% faster and attack and see 20% farther</string>
 		<string _locid="150096">Amytis of Media</string>
-		<string _locid="150097">Siege Towers have 15% more health, deal 15% more damage and can garrison 8 more units</string>
+		<string _locid="150097">Siege Towers have 15% more health, deal 15% more damage and cost one less population</string>
 		<string _locid="150098">Chief Vemundr</string>
 		<string _locid="150099">Ulfheðinns have 30% more health and attack 20% faster. War Dogs have 300% more health and 36 additional can be created</string>
 		<!-- Legendary Advisors Set 3 -->
@@ -17428,6 +17537,39 @@
 		<string _locid="171510">Gn_Cap_GingerbreadResident01__</string>
 		<string _locid="171511">Capital housing decoration.\n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
 		<string _locid="171512">Capital housing decoration.\n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<!-- Celeste Halloween Event 2020  -->
+		<string _locid="171513">Large Pumpkin Residence</string>
+		<string _locid="171514">Gn_Cap_PumpkinResident03__</string>
+		<string _locid="171515">Medium Pumpkin Residence</string>
+		<string _locid="171516">Gn_Cap_PumpkinResident02__</string>
+		<string _locid="171517">Small Pumpkin Residence</string>
+		<string _locid="171518">Gn_Cap_PumpkinResident01__</string>
+		<string _locid="171519">Zahhak&apos;s Axe of the Undying</string>
+		<string _locid="171520">Zahhak&apos;s Idol of the Undying</string>
+		<string _locid="171521">Piece of snake.\n \nAllows previous years&apos; &lt;color=&quot;1.0 1.0 0.0&quot;&gt;Halloween Event Legendary quests&lt;/color&gt; to be played after the event is over.\n \n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="171522">Piece of snake.\n \nAllows previous years&apos; &lt;color=&quot;1.0 1.0 0.0&quot;&gt;Halloween Event Legendary quests&lt;/color&gt; to be played after the event is over.\n \n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="171523">Prison of Zahhak</string>
+		<string _locid="171524">Gn_Cap_HalloweenZahhakPrison</string>
+		<string _locid="171525">Prison Keeper</string>
+		<string _locid="171526">This is where we keep Zahhak Imprisoned. Careful not to fall in the pits!We also keep records of previous quests here. Which one would you like to see?</string>
+		<string _locid="171527">Halloween Coffins</string>
+		<string _locid="171528">Env_Halloween_Coffins_</string>
+		<string _locid="171529">Spooky coffin\n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="171530">Halloween Coffin</string>
+		<string _locid="171531">Van_Cap_HalloweenCoffin1_</string>
+		<string _locid="171532">Van_Cap_HalloweenCoffin2_</string>
+		<string _locid="171533">Van_Cap_HalloweenCoffin3_</string>
+		<string _locid="171534">Van_Cap_HalloweenCoffin4_</string>
+		<string _locid="171535">Spooky tombstone\n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="171536">Halloween Tombstone</string>
+		<string _locid="171537">Van_Cap_HalloweenTombstone1_</string>
+		<string _locid="171538">Van_Cap_HalloweenTombstone2_</string>
+		<string _locid="171539">It&apos;s boo-tiful.\n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="171540">Halloween Mausoleum</string>
+		<string _locid="171541">Gn_Cap_HalloweenMausoleum_</string>
+		<string _locid="171542">Shiva the Tiger</string>
+		<string _locid="171543">Bahram&apos;s Humble Abode</string>
+		<string _locid="171544">Shiva&apos;s Pen</string>
 		<!-- ====================================================-->
 		<!-- Celeste System Message -->
 		<string _locid="185011">January</string>
@@ -17690,7 +17832,7 @@
 		<string _locid="202059">Are you sure you want to travel to Rhakotis?</string>
 		<string _locid="202060">The Nile</string>
 		<!-- Halloween Event 2019 -->
-		<string _locid="202061">Halloween Event 2019!</string>
+		<string _locid="202061">Halloween Event!</string>
 		<string _locid="202062">The Haunted Isle</string>
 		<string _locid="202063">New Region and Quests Available</string>
 		<string _locid="202064">Bahram has found his way to Haunted Isle. Go to him and see what he&apos;s up to!</string>
@@ -18023,7 +18165,7 @@
 		<string _locid="209503">2. Community Contests</string>
 		<string _locid="209504">3. Daily Login</string>
 		<!-- ==== -->
-		<!-- Skirmish Hall Rewards UI (209551-209750) -->
+		<!-- Skirmish Hall Rewards UI (209551-209650) -->
 		<string _locid="209551">Skirmish Hall Unique Rewards</string>
 		<string _locid="209552">These Advisors can be earned via the quests given by the Skirmish Commander quest giver.</string>
 		<string _locid="209553">Vanity Trophies</string>
@@ -18038,6 +18180,27 @@
 		<string _locid="209562">Win a Skirmish match with each victory condition \n against standard or stronger opponents.</string>
 		<string _locid="209563">Defeat all of the heroes in the Skirmish Hall.</string>
 		<string _locid="209564">Win a 1v4 Skirmish match against \n standard or stronger opponents.</string>
+		<!-- Crete Rewards UI -->
+		<string _locid="209651">Defense of Crete Unique Rewards</string>
+		<string _locid="209652">Minotaur&apos;s Golden Hide</string>
+		<!-- Arena Rework UI (209751-209850) -->
+		<string _locid="209751">Setting a handicap increases the gathering, training and research rates and building construction speed of a player in order to have a more competitive game between players of different skills.</string>
+		<string _locid="209752">Select the color of this player. Click to cycle through available colors</string>
+		<string _locid="209753">Select the handicap amount for this player</string>
+		<!-- Quest Reward Info UI (209851-210000) -->
+		<string _locid="209851">Types of Items found in Treasure Chests</string>
+		<string _locid="209852">The main source of Treasure Chests are Quest Rewards.</string>
+		<string _locid="209853">You can find new Quests by talking to various Quest Givers in the game.</string>
+		<string _locid="209854">While playing Quests, you will encounter guarded camps that contain Treasure Chests.</string>
+		<string _locid="209855">The number and quality of Chests you get depends on how well guarded the camp is.</string>
+		<string _locid="209856">View information about Treasure Chests.</string>
+		<string _locid="209857">Recipes</string>
+		<string _locid="209858">Item Sets Explained</string>
+		<string _locid="209859">The Classic Set</string>
+		<string _locid="209860">The majority of the items present in the game belong to the Classic Set. This Set contains every item that existed in the game prior to Project Celeste.\n \nAdvisors, Materials, Gear, Consumables, Blueprints and Crafting Recipes can all be found in the Classic Set. \n \nOnce you reach level 40, you also have a chance of finding legendary items in level 40 Treasure Chests (this includes all level 40 Treasure Chests, not only legendary ones, although Legendary Treasure Chests have a much higher chance of dropping legendary items).</string>
+		<string _locid="209861">The Celeste Set</string>
+		<string _locid="209862">This Set contains newer items that were added in Project Celeste, and it is the Set that continues to receive new items. \n \nAvailable only after reaching level 40 (and also in Event Quests, regardless of level), Chests from this Set have every item from the Classic Set in them, with the newer items also included in their loot table. \n \nYou can see which Quests have Treasure Chests from the Celeste Set by looking in the rewards section of Quest description. \n \nYou can also search for Celeste items using the Search Tool on our website and searching for “celeste”. Click on the button below to open the Search Tool!</string>
+		<string _locid="209863">Item Sets</string>
 		<!-- ====================================================-->
 		<!-- New cStrings (300001-400000) -->
 		<!-- ====================================================-->
@@ -18054,6 +18217,13 @@
 		<string _locid="300011" symbol="cStringAbstractNameFortress">Fortress</string>
 		<string _locid="300012" symbol="cStringCoopQuestOnly">This quest can be played in Co-op mode only. Invite a player to your party to play this quest.</string>
 		<string _locid="300013" symbol="cStringCapCityBldgBuildLimitReached">Build limit reached for this building type.</string>
+		<string _locid="300014" symbol="cStringChatFFAPVPInvite">%s invites you to a PvP FFA game.\n \n</string>
+		<string _locid="300015" symbol="cStringChatChampionFFAPVPInvite">%s invites you to a Champion PvP FFA game.\n \n</string>
+		<string _locid="300016" symbol="cStringChatArenaSummaryTitle">== Arena Match Summary ==</string>
+		<string _locid="300017" symbol="cStringChatArenaSpectatorNameDisplay">- Spectator %s</string>
+		<string _locid="300018" symbol="cStringChatArenaPlayerNameDisplay">- Player %s</string>
+		<string _locid="300019" symbol="cStringChatArenaPlayerTeamDisplay">- Player %s Team %d</string>
+		<string _locid="300020" symbol="cStringChatArenaPlayerHandicapAmount">with Handicap +%d%%</string>
 		<!-- Roman Strings -->
 		<string _locid="430001" symbol="cStringCivNameRoman">Roman</string>
 		<string _locid="430002">The glorious Roman Empire marches triumphantly! At its height, Rome holds almost all of the known world under its yoke.\n \nTake command of Rome&apos;s Elite officers and lead your Legionaries to victory with the support of auxiliary troops conscripted from Rome&apos;s foreign provinces.\n \nEmploy Engineers to construct your empire and bolster your siege weapons. Expand Rome&apos;s influence through technological upgrades at the Forum.\n \nWage Bellum Romanum and conquer the world. Roma Invicta!\n \n \n</string>

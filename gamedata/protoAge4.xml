@@ -7297,7 +7297,8 @@
 			<DamageFlags>Gaia Enemy</DamageFlags>
 			<DamageType>Siege</DamageType>
 			<ImpactEffect>effects\impacts\siege2</ImpactEffect>
-			<DamageBonus type ='Building'>3.000000</DamageBonus>
+			<DamageBonus type ='Building'>2.500000</DamageBonus>
+			<!-- EDIT ORG 3.0 -->
 		</ProtoAction>
 	</Unit>
 	<Unit id ='144' name ='Gr_Cav_Scout'>
@@ -13684,6 +13685,10 @@
 		<Event name ='Winter'>
 			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile>
 		</Event>
+		<!-- EDIT ADDED -->
+		<Event name ='Halloween'>
+			<AnimFile>Celeste\HalloweenEvent\PumpkinResidents\PumpkinResidentV3.xml</AnimFile>
+		</Event>
 	</Unit>
 	<Unit id ='232' name ='Gr_Cap_Resident02'>
 		<DBID>1692</DBID>
@@ -13744,6 +13749,10 @@
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
 			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile>
+		</Event>
+		<!-- EDIT ADDED -->
+		<Event name ='Halloween'>
+			<AnimFile>Celeste\HalloweenEvent\PumpkinResidents\PumpkinResidentV2.xml</AnimFile>
 		</Event>
 	</Unit>
 	<Unit id ='233' name ='Gr_Cap_BasicStore01'>
@@ -21668,6 +21677,10 @@
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
 			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile>
+		</Event>
+		<!-- EDIT ADDED -->
+		<Event name ='Halloween'>
+			<AnimFile>Celeste\HalloweenEvent\PumpkinResidents\PumpkinResidentV3.xml</AnimFile>
 		</Event>
 	</Unit>
 	<Unit id ='335' name ='Eg_Cap_Start_Bldg'>
@@ -35100,6 +35113,10 @@
 		<Event name ='Winter'>
 			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidence.xml</AnimFile>
 		</Event>
+		<!-- EDIT ADDED -->
+		<Event name ='Halloween'>
+			<AnimFile>Celeste\HalloweenEvent\PumpkinResidents\PumpkinResidentV1.xml</AnimFile>
+		</Event>
 	</Unit>
 	<Unit id ='507' name ='Eg_Cap_Resident02'>
 		<DBID>2027</DBID>
@@ -35161,6 +35178,10 @@
 		<Event name ='Winter'>
 			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile>
 		</Event>
+		<!-- EDIT ADDED -->
+		<Event name ='Halloween'>
+			<AnimFile>Celeste\HalloweenEvent\PumpkinResidents\PumpkinResidentV2.xml</AnimFile>
+		</Event>
 	</Unit>
 	<Unit id ='508' name ='Eg_Cap_Resident03'>
 		<DBID>2028</DBID>
@@ -35221,6 +35242,10 @@
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
 			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidence.xml</AnimFile>
+		</Event>
+		<!-- EDIT ADDED -->
+		<Event name ='Halloween'>
+			<AnimFile>Celeste\HalloweenEvent\PumpkinResidents\PumpkinResidentV1.xml</AnimFile>
 		</Event>
 	</Unit>
 	<Unit id ='509' name ='Nugget_Obj_Tent'>
@@ -48720,6 +48745,10 @@
 		<Event name ='Winter'>
 			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile>
 		</Event>
+		<!-- EDIT ADDED -->
+		<Event name ='Halloween'>
+			<AnimFile>Celeste\HalloweenEvent\PumpkinResidents\PumpkinResidentV3.xml</AnimFile>
+		</Event>
 	</Unit>
 	<Unit id ='696' name ='Ce_Cap_Resident02'>
 		<DBID>2235</DBID>
@@ -48742,7 +48771,7 @@
 		<MaxHitpoints>500.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
 		<BuildPoints>5.0000</BuildPoints>
-		<!-- EDIT REMOVED 
+		<!-- EDIT REMOVED
 		<BuildLimit>25</BuildLimit> -->
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
@@ -48783,6 +48812,10 @@
 		<Event name ='Winter'>
 			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile>
 		</Event>
+		<!-- EDIT ADDED -->
+		<Event name ='Halloween'>
+			<AnimFile>Celeste\HalloweenEvent\PumpkinResidents\PumpkinResidentV2.xml</AnimFile>
+		</Event>
 	</Unit>
 	<Unit id ='697' name ='Ce_Cap_Resident03'>
 		<DBID>2236</DBID>
@@ -48805,7 +48838,7 @@
 		<MaxHitpoints>500.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
 		<BuildPoints>5.0000</BuildPoints>
-		<!-- EDIT REMOVED 
+		<!-- EDIT REMOVED
 		<BuildLimit>25</BuildLimit> -->
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
@@ -48845,6 +48878,10 @@
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
 			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidence.xml</AnimFile>
+		</Event>
+		<!-- EDIT ADDED -->
+		<Event name ='Halloween'>
+			<AnimFile>Celeste\HalloweenEvent\PumpkinResidents\PumpkinResidentV1.xml</AnimFile>
 		</Event>
 	</Unit>
 	<Unit id ='698' name ='Ce_Cap_SkillBuilding'>
@@ -54956,7 +54993,8 @@
 		<MaxRunVelocity>9.0000</MaxRunVelocity>
 		<MovementType>land</MovementType>
 		<TurnRate>30.0000</TurnRate>
-		<AnimFile>CivPersian/Units/Infantry/Immortal/Immortal.xml</AnimFile>
+		<AnimFile>Celeste\CivPersian\Units\Infantry\Immortal\Immortal.xml</AnimFile>
+		<!-- <AnimFile>CivPersian/Units/Infantry/Immortal/Immortal.xml</AnimFile> -->		
 		<CorpseDecalTime>0.0000</CorpseDecalTime>
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
@@ -61523,6 +61561,10 @@
 		<Event name ='Winter'>
 			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile>
 		</Event>
+		<!-- EDIT ADDED -->
+		<Event name ='Halloween'>
+			<AnimFile>Celeste\HalloweenEvent\PumpkinResidents\PumpkinResidentV3.xml</AnimFile>
+		</Event>
 	</Unit>
 	<Unit id ='865' name ='Pe_Cap_Resident02'>
 		<DBID>2448</DBID>
@@ -61584,6 +61626,10 @@
 		<Event name ='Winter'>
 			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile>
 		</Event>
+		<!-- EDIT ADDED -->
+		<Event name ='Halloween'>
+			<AnimFile>Celeste\HalloweenEvent\PumpkinResidents\PumpkinResidentV2.xml</AnimFile>
+		</Event>
 	</Unit>
 	<Unit id ='866' name ='Pe_Cap_Resident03'>
 		<DBID>2449</DBID>
@@ -61644,6 +61690,10 @@
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
 			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidence.xml</AnimFile>
+		</Event>
+		<!-- EDIT ADDED -->
+		<Event name ='Halloween'>
+			<AnimFile>Celeste\HalloweenEvent\PumpkinResidents\PumpkinResidentV1.xml</AnimFile>
 		</Event>
 	</Unit>
 	<Unit id ='867' name ='Pe_Cap_SkillBuilding'>
@@ -84632,7 +84682,8 @@
 			<DamageFlags>Gaia Enemy</DamageFlags>
 			<DamageType>Siege</DamageType>
 			<ImpactEffect>effects\impacts\siege2</ImpactEffect>
-			<DamageBonus type ='Building'>3.000000</DamageBonus>
+			<DamageBonus type ='Building'>2.500000</DamageBonus>
+			<!-- EDIT ORG 3.0x -->
 		</ProtoAction>
 	</Unit>
 	<Unit id ='1200' name ='Ba_Spc_Priest'>
@@ -86584,6 +86635,8 @@
 			<MaxRange>22.000000</MaxRange>
 			<DamageArea>1.000000</DamageArea>
 			<DamageType>Ranged</DamageType>
+			<DamageFlags>Gaia Enemy</DamageFlags>
+			<!-- EDIT ADDED -->
 			<Projectile>Proj_HelepolisArrow</Projectile>
 			<ImpactEffect>effects\impact\arrow</ImpactEffect>
 		</ProtoAction>
@@ -86679,6 +86732,8 @@
 			<ROF>0.000000</ROF>
 			<MaxRange>18.000000</MaxRange>
 			<DamageType>Ranged</DamageType>
+			<DamageFlags>Gaia Enemy</DamageFlags>
+			<!-- EDIT ADDED -->
 			<MaxHeight>2.000000</MaxHeight>
 			<ImpactEffect>effects\impacts\meleelite</ImpactEffect>
 		</ProtoAction>
@@ -88367,6 +88422,10 @@
 		<Event name ='Winter'>
 			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile>
 		</Event>
+		<!-- EDIT ADDED -->
+		<Event name ='Halloween'>
+			<AnimFile>Celeste\HalloweenEvent\PumpkinResidents\PumpkinResidentV3.xml</AnimFile>
+		</Event>
 	</Unit>
 	<Unit id ='1247' name ='Ba_Cap_Resident02'>
 		<DBID>3024</DBID>
@@ -88428,6 +88487,10 @@
 		<Event name ='Winter'>
 			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile>
 		</Event>
+		<!-- EDIT ADDED -->
+		<Event name ='Halloween'>
+			<AnimFile>Celeste\HalloweenEvent\PumpkinResidents\PumpkinResidentV2.xml</AnimFile>
+		</Event>
 	</Unit>
 	<Unit id ='1248' name ='Ba_Cap_Resident03'>
 		<DBID>3025</DBID>
@@ -88488,6 +88551,10 @@
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
 			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidence.xml</AnimFile>
+		</Event>
+		<!-- EDIT ADDED -->
+		<Event name ='Halloween'>
+			<AnimFile>Celeste\HalloweenEvent\PumpkinResidents\PumpkinResidentV1.xml</AnimFile>
 		</Event>
 	</Unit>
 	<Unit id ='1249' name ='Ba_Cap_SkillBuilding'>
@@ -96413,6 +96480,10 @@
 		<Event name ='Winter'>
 			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile>
 		</Event>
+		<!-- EDIT ADDED -->
+		<Event name ='Halloween'>
+			<AnimFile>Celeste\HalloweenEvent\PumpkinResidents\PumpkinResidentV3.xml</AnimFile>
+		</Event>
 	</Unit>
 	<Unit id ='1349' name ='No_Cap_Resident02'>
 		<DBID>3130</DBID>
@@ -96474,6 +96545,10 @@
 		<Event name ='Winter'>
 			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile>
 		</Event>
+		<!-- EDIT ADDED -->
+		<Event name ='Halloween'>
+			<AnimFile>Celeste\HalloweenEvent\PumpkinResidents\PumpkinResidentV2.xml</AnimFile>
+		</Event>
 	</Unit>
 	<Unit id ='1350' name ='No_Cap_Resident03'>
 		<DBID>3131</DBID>
@@ -96534,6 +96609,10 @@
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
 			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidence.xml</AnimFile>
+		</Event>
+		<!-- EDIT ADDED -->
+		<Event name ='Halloween'>
+			<AnimFile>Celeste\HalloweenEvent\PumpkinResidents\PumpkinResidentV1.xml</AnimFile>
 		</Event>
 	</Unit>
 	<Unit id ='1351' name ='No_Cap_SkillBuilding'>
@@ -111088,8 +111167,8 @@
 		<DisplayNameID>202110</DisplayNameID>
 		<EditorNameID>202111</EditorNameID>
 		<PopulationCapAddition>5</PopulationCapAddition>
-		<ObstructionRadiusX>5.0000</ObstructionRadiusX>
-		<ObstructionRadiusZ>5.0000</ObstructionRadiusZ>
+		<ObstructionRadiusX>3.0100</ObstructionRadiusX>
+		<ObstructionRadiusZ>3.0100</ObstructionRadiusZ>
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
 		<AnimFile>Celeste\WinterEvent\WinterIgloos/IglooV1.xml</AnimFile>
@@ -111146,8 +111225,8 @@
 		<DisplayNameID>202112</DisplayNameID>
 		<EditorNameID>202113</EditorNameID>
 		<PopulationCapAddition>5</PopulationCapAddition>
-		<ObstructionRadiusX>5.0000</ObstructionRadiusX>
-		<ObstructionRadiusZ>5.0000</ObstructionRadiusZ>
+		<ObstructionRadiusX>4.2000</ObstructionRadiusX>
+		<ObstructionRadiusZ>4.2000</ObstructionRadiusZ>
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
 		<AnimFile>Celeste\WinterEvent\WinterIgloos/IglooV2.xml</AnimFile>
@@ -112682,5 +112761,724 @@
 		<Command row ='0' page ='10' column ='4'>Delete</Command>
 		<Command row ='0' page ='10' column ='0'>SetGatherPointEconomy</Command>
 		<Command row ='0' page ='10' column ='1'>SetGatherPointMilitary</Command>
+	</Unit>
+	<Unit id ='1588' name ='Gn_Cap_HalloweenZahhakPrison'>
+		<DBID>3394</DBID>
+		<DisplayNameID>171523</DisplayNameID>
+		<EditorNameID>171524</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>10.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>10.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\HalloweenEvent\ZahhakPrison\ZahhakPrison.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>Celeste\UserInterface\Icons\Vanity\ZahhaksPrison64_ua</Icon>
+		<PortraitIcon>Celeste\UserInterface\Icons\Vanity\AvatarZahhaksPrison_ua</PortraitIcon>
+		<RolloverTextID>171521</RolloverTextID>
+		<ShortRolloverTextID>171522</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>10.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Gn_Cap_HalloweenWarehouse05</SoundFile>
+		<VisualScale>1.0000</VisualScale>
+		<BuilderLimit>14</BuilderLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>Economic</UnitType>
+		<UnitType>CountsTowardEconomicScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>RewardDelivery</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>StartsAtFullEfficiency</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>PaintTextureWhenPlacing</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>StartingColonyBuilding</Flag>
+		<Flag>ColonyPlacementCenter</Flag>
+		<Flag>TileAlignPlacement</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>Tracked</Flag>
+		<Contain>AbstractVillager</Contain>
+		<Command row ='0' page ='10' column ='2'>Eject</Command>
+		<Command row ='0' page ='10' column ='3'>TownBell</Command>
+		<Command row ='0' page ='10' column ='3'>ReturnToWork</Command>
+		<Command row ='0' page ='10' column ='4'>Delete</Command>
+		<Command row ='0' page ='10' column ='0'>SetGatherPointEconomy</Command>
+		<Command row ='0' page ='10' column ='1'>SetGatherPointMilitary</Command>
+	</Unit>
+	<Unit id ='1589' name ='Halloween_Coffins'>
+		<DBID>3395</DBID>
+		<DisplayNameID>171527</DisplayNameID>
+		<EditorNameID>171528</EditorNameID>
+		<ObstructionRadiusX>0.5000</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.5000</ObstructionRadiusZ>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\HalloweenEvent\HalloweenCoffins/HalloweenCoffins.xml</AnimFile>
+		<Icon>ui\Buildings\house_icon</Icon>
+		<PortraitIcon>ui\Buildings\house_portrait</PortraitIcon>
+		<SoundFile>Env_GreekGrassBlades</SoundFile>
+		<UnitType>EmbellishmentClass</UnitType>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>DoNotCreateUnitGroupAutomatically</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>VisibleUnderFog</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>ForceToGaia</Flag>
+		<Flag>DoNotShowOnMiniMap</Flag>
+		<Flag>NotSelectable</Flag>
+		<Flag>NonCollideable</Flag>
+		<Flag>NotCommandable</Flag>
+		<Flag>NoUnitAI</Flag>
+		<Flag>PlaceAnywhere</Flag>
+		<Flag>StartOnNoUpdate</Flag>
+		<Flag>DestroyUnderBuilding</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>Invulnerable</Flag>
+	</Unit>
+	<Unit id ='1590' name ='Gn_Cap_HalloweenMausoleum'>
+		<DBID>3396</DBID>
+		<DisplayNameID>171540</DisplayNameID>
+		<EditorNameID>171541</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>5.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>5.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\HalloweenEvent\HalloweenMausoleum\HalloweenMausoleum.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>UserInterface\Icons\Vanity\Graveyard_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Vanity\AvatarGraveyard_ua</PortraitIcon>
+		<RolloverTextID>171539</RolloverTextID>
+		<ShortRolloverTextID>171539</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>10.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Gn_Cap_HalloweenGraveyard</SoundFile>
+		<VisualScale>1.0000</VisualScale>
+		<BuilderLimit>14</BuilderLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>Economic</UnitType>
+		<UnitType>CountsTowardEconomicScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>RewardDelivery</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>StartsAtFullEfficiency</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>PaintTextureWhenPlacing</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>StartingColonyBuilding</Flag>
+		<Flag>ColonyPlacementCenter</Flag>
+		<Flag>TileAlignPlacement</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>Tracked</Flag>
+		<Contain>AbstractVillager</Contain>
+		<Command row ='0' page ='10' column ='2'>Eject</Command>
+		<Command row ='0' page ='10' column ='3'>TownBell</Command>
+		<Command row ='0' page ='10' column ='3'>ReturnToWork</Command>
+		<Command row ='0' page ='10' column ='4'>Delete</Command>
+		<Command row ='0' page ='10' column ='0'>SetGatherPointEconomy</Command>
+		<Command row ='0' page ='10' column ='1'>SetGatherPointMilitary</Command>
+	</Unit>
+	<Unit id ='1591' name ='Halloween_Tombs'>
+		<DBID>3397</DBID>
+		<DisplayNameID>171222</DisplayNameID>
+		<EditorNameID>171223</EditorNameID>
+		<ObstructionRadiusX>3.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>3.0000</ObstructionRadiusZ>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\HalloweenEvent\HalloweenTombs/HalloweenTombs.xml</AnimFile>
+		<Icon>ui\Buildings\house_icon</Icon>
+		<PortraitIcon>ui\Buildings\house_portrait</PortraitIcon>
+		<SoundFile>Env_GreekGrassBlades</SoundFile>
+		<UnitType>EmbellishmentClass</UnitType>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>DoNotCreateUnitGroupAutomatically</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>VisibleUnderFog</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>ForceToGaia</Flag>
+		<Flag>DoNotShowOnMiniMap</Flag>
+		<Flag>NotSelectable</Flag>
+		<Flag>NotCommandable</Flag>
+		<Flag>NoUnitAI</Flag>
+		<Flag>PlaceAnywhere</Flag>
+		<Flag>StartOnNoUpdate</Flag>
+		<Flag>DestroyUnderBuilding</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>Invulnerable</Flag>
+		<Flag>ObscuresUnits</Flag>
+	</Unit>
+	<!-- Halloween Pumpkin Houses -->
+	<Unit id ='1592' name ='Gn_Cap_PumpkinResident03'>
+		<DBID>3398</DBID>
+		<DisplayNameID>171513</DisplayNameID>
+		<EditorNameID>171514</EditorNameID>
+		<PopulationCapAddition>5</PopulationCapAddition>
+		<ObstructionRadiusX>5.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>5.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\HalloweenEvent\PumpkinResidents\PumpkinResidentV3.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>UserInterface\Icons\Buildings\Residence_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Buildings\AvatarResidence_ua</PortraitIcon>
+		<RolloverTextID>171503</RolloverTextID>
+		<ShortRolloverTextID>171504</ShortRolloverTextID>
+		<InitialHitpoints>500.0000</InitialHitpoints>
+		<MaxHitpoints>500.0000</MaxHitpoints>
+		<LOS>20.0000</LOS>
+		<BuildPoints>5.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Gr_Cap_Resident01</SoundFile>
+		<BuilderLimit>14</BuilderLimit>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>ColonyBuilding</UnitType>
+		<UnitType>CountsTowardEconomicScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>StartsAtFullEfficiency</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>PaintTextureWhenPlacing</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>TileAlignPlacement</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>Tracked</Flag>
+	</Unit>
+	<Unit id ='1593' name ='Gn_Cap_PumpkinResident02'>
+		<DBID>3399</DBID>
+		<DisplayNameID>171515</DisplayNameID>
+		<EditorNameID>171516</EditorNameID>
+		<PopulationCapAddition>5</PopulationCapAddition>
+		<ObstructionRadiusX>4.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>4.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\HalloweenEvent\PumpkinResidents\PumpkinResidentV2.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>UserInterface\Icons\Buildings\Residence_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Buildings\AvatarResidence_ua</PortraitIcon>
+		<RolloverTextID>171507</RolloverTextID>
+		<ShortRolloverTextID>171508</ShortRolloverTextID>
+		<InitialHitpoints>500.0000</InitialHitpoints>
+		<MaxHitpoints>500.0000</MaxHitpoints>
+		<LOS>20.0000</LOS>
+		<BuildPoints>5.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Gr_Cap_Resident02</SoundFile>
+		<BuilderLimit>14</BuilderLimit>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>ColonyBuilding</UnitType>
+		<UnitType>CountsTowardEconomicScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>StartsAtFullEfficiency</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>PaintTextureWhenPlacing</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>TileAlignPlacement</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>Tracked</Flag>
+	</Unit>
+	<Unit id ='1594' name ='Gn_Cap_PumpkinResident01'>
+		<DBID>3400</DBID>
+		<DisplayNameID>171517</DisplayNameID>
+		<EditorNameID>171518</EditorNameID>
+		<PopulationCapAddition>5</PopulationCapAddition>
+		<ObstructionRadiusX>3.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>3.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\HalloweenEvent\PumpkinResidents\PumpkinResidentV1.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>UserInterface\Icons\Buildings\Residence_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Buildings\AvatarResidence_ua</PortraitIcon>
+		<RolloverTextID>171511</RolloverTextID>
+		<ShortRolloverTextID>171512</ShortRolloverTextID>
+		<InitialHitpoints>500.0000</InitialHitpoints>
+		<MaxHitpoints>500.0000</MaxHitpoints>
+		<LOS>20.0000</LOS>
+		<BuildPoints>5.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Gr_Cap_Resident02</SoundFile>
+		<BuilderLimit>14</BuilderLimit>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>ColonyBuilding</UnitType>
+		<UnitType>CountsTowardEconomicScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>StartsAtFullEfficiency</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>PaintTextureWhenPlacing</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>TileAlignPlacement</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>Tracked</Flag>
+	</Unit>
+	<Unit id ='1595' name ='Van_Cap_HalloweenCoffin1'>
+		<DBID>3401</DBID>
+		<DisplayNameID>171530</DisplayNameID>
+		<EditorNameID>171531</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>1.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\HalloweenEvent\HalloweenCoffins/HalloweenCapCoffinV1.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>UserInterface\Icons\Vanity\Graveyard_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Vanity\AvatarGraveyard_ua</PortraitIcon>
+		<RolloverTextID>171529</RolloverTextID>
+		<ShortRolloverTextID>171529</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>0.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Van_Cap_Vase</SoundFile>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>RotateInPlace</Flag>
+		<Flag>Invulnerable</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>Tracked</Flag>
+		<Command>Delete</Command>
+	</Unit>
+	<Unit id ='1596' name ='Van_Cap_HalloweenCoffin2'>
+		<DBID>3402</DBID>
+		<DisplayNameID>171530</DisplayNameID>
+		<EditorNameID>171532</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>1.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\HalloweenEvent\HalloweenCoffins/HalloweenCapCoffinV2.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>UserInterface\Icons\Vanity\Graveyard_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Vanity\AvatarGraveyard_ua</PortraitIcon>
+		<RolloverTextID>171529</RolloverTextID>
+		<ShortRolloverTextID>171529</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>0.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Van_Cap_Vase</SoundFile>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>RotateInPlace</Flag>
+		<Flag>Invulnerable</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>Tracked</Flag>
+		<Command>Delete</Command>
+	</Unit>
+	<Unit id ='1597' name ='Van_Cap_HalloweenCoffin3'>
+		<DBID>3403</DBID>
+		<DisplayNameID>171530</DisplayNameID>
+		<EditorNameID>171533</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>1.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\HalloweenEvent\HalloweenCoffins/HalloweenCapCoffinV3.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>UserInterface\Icons\Vanity\Graveyard_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Vanity\AvatarGraveyard_ua</PortraitIcon>
+		<RolloverTextID>171529</RolloverTextID>
+		<ShortRolloverTextID>171529</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>0.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Van_Cap_Vase</SoundFile>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>RotateInPlace</Flag>
+		<Flag>Invulnerable</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>Tracked</Flag>
+		<Command>Delete</Command>
+	</Unit>
+	<Unit id ='1598' name ='Van_Cap_HalloweenCoffin4'>
+		<DBID>3404</DBID>
+		<DisplayNameID>171530</DisplayNameID>
+		<EditorNameID>171534</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>1.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\HalloweenEvent\HalloweenCoffins/HalloweenCapCoffinV4.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>UserInterface\Icons\Vanity\Graveyard_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Vanity\AvatarGraveyard_ua</PortraitIcon>
+		<RolloverTextID>171529</RolloverTextID>
+		<ShortRolloverTextID>171529</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>0.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Van_Cap_Vase</SoundFile>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>RotateInPlace</Flag>
+		<Flag>Invulnerable</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>Tracked</Flag>
+		<Command>Delete</Command>
+	</Unit>
+	<Unit id ='1599' name ='Van_Cap_HalloweenTombstone1'>
+		<DBID>3405</DBID>
+		<DisplayNameID>171536</DisplayNameID>
+		<EditorNameID>171537</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>1.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\HalloweenEvent\HalloweenTombs/HalloweenCapTombSmall.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>UserInterface\Icons\Vanity\Graveyard_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Vanity\AvatarGraveyard_ua</PortraitIcon>
+		<RolloverTextID>171535</RolloverTextID>
+		<ShortRolloverTextID>171535</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>0.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Van_Cap_Vase</SoundFile>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>RotateInPlace</Flag>
+		<Flag>Invulnerable</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>Tracked</Flag>
+		<Command>Delete</Command>
+	</Unit>
+	<Unit id ='1600' name ='Van_Cap_HalloweenTombstone2'>
+		<DBID>3406</DBID>
+		<DisplayNameID>171536</DisplayNameID>
+		<EditorNameID>171538</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>1.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\HalloweenEvent\HalloweenTombs/HalloweenCapTombLarge.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>UserInterface\Icons\Vanity\Graveyard_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Vanity\AvatarGraveyard_ua</PortraitIcon>
+		<RolloverTextID>171535</RolloverTextID>
+		<ShortRolloverTextID>171535</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>0.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Van_Cap_Vase</SoundFile>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>RotateInPlace</Flag>
+		<Flag>Invulnerable</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>Tracked</Flag>
+		<Command>Delete</Command>
 	</Unit>
 </Proto>

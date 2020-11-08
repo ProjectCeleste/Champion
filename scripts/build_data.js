@@ -64,7 +64,7 @@ const maps = helpers.buildMaps(mapsSrc/*, progress*/)
 const overrides = require('../gamedata/overrides.json')
 const ageOverrides = require('../gamedata/ageOverrides.json')
 const tabOverrides = require('../gamedata/tabOverrides.json')
-let index = 1
+// let index = 1
 // progress = new ProgressBar()
 // progress.init('Importing tech', equipment.length + helpers.getOverridesLength(overrides))
 const data = {}
@@ -236,7 +236,7 @@ function parseTech(e, tech, data) {
             }
 
             if(type == 'Building') {
-                unit.Icon = unit.Icon.replace(/\\/g, '/').replace(/Buildings/g, 'buildings').replace(/\/[^\/]*$/, function(v) { return v.toLowerCase() })
+                unit.Icon = unit.Icon.replace(/\\/g, '/').replace(/Buildings/g, 'buildings').replace(/\/[^/]*$/, function(v) { return v.toLowerCase() })
             }
 
             let tacticsFile = unit.Tactics
@@ -301,7 +301,6 @@ function parseTech(e, tech, data) {
 
 for(let key in equipment) {
     const e = equipment[key]
-    let civ = e.civ
     let tech = Array.isArray(e.ranks.rank) ? helpers.findByAttribute(e.ranks.rank, 'tech') : e.ranks.rank.attr.tech
 
     if(tech) {
