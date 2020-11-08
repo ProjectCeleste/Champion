@@ -4,7 +4,7 @@
         @mouseleave="hover = false"
         @mousedown="clicked = true"
         @mouseup="clicked = false"
-        @click="$router.push(tab)">
+        @click="onClick(tab)">
         <keep-alive>
             <img class="techtree-tab-selector-background" :src="tabBackground">
         </keep-alive>
@@ -37,6 +37,13 @@
                 else if (this.clicked) return require(`../assets/img/${this.C.tabs[this.tab].clicked}`)
                 else if (this.hover)   return require(`../assets/img/${this.C.tabs[this.tab].hover}`)
                 else                   return require(`../assets/img/${this.C.tabs[this.tab].unselected}`)
+            }
+        },
+        methods: {
+            onClick: function(tab) {
+                if (!this.selected) {
+                    this.$router.push(tab)
+                }
             }
         }
     }
