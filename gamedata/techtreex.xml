@@ -32394,7 +32394,7 @@
 		<Flag>IsAward</Flag>
 		<Prereqs>
 			<SpecificAge>Age3</SpecificAge>
-			<TechStatus status="Active">BabylonTechGarden_Upgrade1</TechStatus>
+			<TechStatus status="Active">PVP_BabylonTechGarden_Upgrade1</TechStatus>
 		</Prereqs>
 		<Effects>
 			<Effect type="SetName" proto="Ba_Bldg_Garden" culture="none" newName="66738"/>
