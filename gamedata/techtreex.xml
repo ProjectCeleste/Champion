@@ -2700,31 +2700,31 @@
 		<ContentPack>1</ContentPack>
 		<Effects>
 			<Effect type="Data" action="Gather" amount="1.0600" scaling="0.0000" subtype="WorkRate" unittype="AbstractFish" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
+			<!-- EDIT ORIGINAL TARGET Abstract Villager -->
 			<Effect type="Data" action="Gather" amount="1.0600" scaling="0.0000" subtype="WorkRate" unittype="Huntable" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
+			<!-- EDIT ORIGINAL TARGET Abstract Villager -->
 			<Effect type="Data" action="Gather" amount="1.0600" scaling="0.0000" subtype="WorkRate" unittype="AbstractFruit" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
+			<!-- EDIT ORIGINAL TARGET Abstract Villager -->
 			<Effect type="Data" action="FishGather" amount="1.0600" scaling="0.0000" subtype="WorkRate" unittype="AbstractFish" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
-			<Effect type="Data" action="Gather" amount="1.1500" scaling="0.0000" subtype="Yield" unittype="AbstractFish" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
-			</Effect>
-			<!-- EDIT ADDED -->
+			<!-- EDIT ORIGINAL TARGET Abstract Villager -->
 			<Effect type="Data" action="Gather" amount="1.1500" scaling="0.0000" subtype="Yield" unittype="Huntable" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
 			<Effect type="Data" action="Gather" amount="1.1500" scaling="0.0000" subtype="Yield" unittype="AbstractFruit" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
 			<Effect type="Data" action="FishGather" amount="1.1500" scaling="0.0000" subtype="Yield" unittype="AbstractFish" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
 		</Effects>
@@ -4343,35 +4343,35 @@
 		<ContentPack>1</ContentPack>
 		<Effects>
 			<Effect type="Data" action="Gather" amount="1.0900" scaling="0.0000" subtype="WorkRate" unittype="AbstractFish" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
+			<!-- EDIT ORIGINAL TARGET Abstract Villager -->
 			<!-- EDIT ORG 1.08 -->
 			<Effect type="Data" action="Gather" amount="1.0900" scaling="0.0000" subtype="WorkRate" unittype="Huntable" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
+			<!-- EDIT ORIGINAL TARGET Abstract Villager -->
 			<!-- EDIT ORG 1.08 -->
 			<Effect type="Data" action="Gather" amount="1.0900" scaling="0.0000" subtype="WorkRate" unittype="AbstractFruit" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
+			<!-- EDIT ORIGINAL TARGET Abstract Villager -->
 			<!-- EDIT ORG 1.08 -->
 			<Effect type="Data" action="FishGather" amount="1.0900" scaling="0.0000" subtype="WorkRate" unittype="AbstractFish" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
+			<!-- EDIT ORIGINAL TARGET Abstract Villager -->
 			<!-- EDIT ORG 1.08 -->
-			<Effect type="Data" action="Gather" amount="1.2000" scaling="0.0000" subtype="Yield" unittype="AbstractFish" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
-			</Effect>
-			<!-- EDIT ADDED -->
 			<Effect type="Data" action="Gather" amount="1.2000" scaling="0.0000" subtype="Yield" unittype="Huntable" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
 			<Effect type="Data" action="Gather" amount="1.2000" scaling="0.0000" subtype="Yield" unittype="AbstractFruit" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
 			<Effect type="Data" action="FishGather" amount="1.2000" scaling="0.0000" subtype="Yield" unittype="AbstractFish" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
 		</Effects>
@@ -4382,35 +4382,35 @@
 		<ContentPack>1</ContentPack>
 		<Effects>
 			<Effect type="Data" action="Gather" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="AbstractFish" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
+			<!-- EDIT ORIGINAL TARGET Abstract Villager -->
 			<!-- EDIT ORG 1.10 -->
 			<Effect type="Data" action="Gather" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="Huntable" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
+			<!-- EDIT ORIGINAL TARGET Abstract Villager -->
 			<!-- EDIT ORG 1.10 -->
 			<Effect type="Data" action="Gather" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="AbstractFruit" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
+			<!-- EDIT ORIGINAL TARGET Abstract Villager -->
 			<!-- EDIT ORG 1.10 -->
 			<Effect type="Data" action="FishGather" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="AbstractFish" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
+			<!-- EDIT ORIGINAL TARGET Abstract Villager -->
 			<!-- EDIT ORG 1.10 -->
-			<Effect type="Data" action="Gather" amount="1.2500" scaling="0.0000" subtype="Yield" unittype="AbstractFish" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
-			</Effect>
-			<!-- EDIT ADDED -->
 			<Effect type="Data" action="Gather" amount="1.2500" scaling="0.0000" subtype="Yield" unittype="Huntable" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
 			<Effect type="Data" action="Gather" amount="1.2500" scaling="0.0000" subtype="Yield" unittype="AbstractFruit" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
 			<Effect type="Data" action="FishGather" amount="1.2500" scaling="0.0000" subtype="Yield" unittype="AbstractFish" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
 		</Effects>
@@ -4421,35 +4421,35 @@
 		<ContentPack>1</ContentPack>
 		<Effects>
 			<Effect type="Data" action="Gather" amount="1.1500" scaling="0.0000" subtype="WorkRate" unittype="AbstractFish" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
+			<!-- EDIT ORIGINAL TARGET Abstract Villager -->
 			<!-- EDIT ORG 1.12 -->
 			<Effect type="Data" action="Gather" amount="1.1500" scaling="0.0000" subtype="WorkRate" unittype="Huntable" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
+			<!-- EDIT ORIGINAL TARGET Abstract Villager -->
 			<!-- EDIT ORG 1.12 -->
 			<Effect type="Data" action="Gather" amount="1.1500" scaling="0.0000" subtype="WorkRate" unittype="AbstractFruit" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
+			<!-- EDIT ORIGINAL TARGET Abstract Villager -->
 			<!-- EDIT ORG 1.12 -->
 			<Effect type="Data" action="FishGather" amount="1.1500" scaling="0.0000" subtype="WorkRate" unittype="AbstractFish" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
+			<!-- EDIT ORIGINAL TARGET Abstract Villager -->
 			<!-- EDIT ORG 1.12 -->
-			<Effect type="Data" action="Gather" amount="1.3000" scaling="0.0000" subtype="Yield" unittype="AbstractFish" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
-			</Effect>
-			<!-- EDIT ADDED -->
 			<Effect type="Data" action="Gather" amount="1.3000" scaling="0.0000" subtype="Yield" unittype="Huntable" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
 			<Effect type="Data" action="Gather" amount="1.3000" scaling="0.0000" subtype="Yield" unittype="AbstractFruit" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
 			<Effect type="Data" action="FishGather" amount="1.3000" scaling="0.0000" subtype="Yield" unittype="AbstractFish" relativity="Percent">
-				<Target type="ProtoUnit">AbstractVillager</Target>
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
 		</Effects>
@@ -4962,9 +4962,12 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.6600" scaling="0.0000" subtype="Cost" resource="Stone" relativity="Percent">
+			<Effect type="Data" amount="0.6600" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">AbstractWall</Target>
 			</Effect>
+			<!-- <Effect type="Data" amount="0.6600" scaling="0.0000" subtype="Cost" resource="Stone" relativity="Percent">
+				<Target type="ProtoUnit">AbstractWall</Target>
+			</Effect> -->
 			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
 				<Target type="ProtoUnit">AbstractWall</Target>
 			</Effect>
@@ -10529,9 +10532,12 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.3300" scaling="0.0000" subtype="Cost" resource="Stone" relativity="Percent">
+			<Effect type="Data" amount="0.3300" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">AbstractWall</Target>
 			</Effect>
+			<!-- <Effect type="Data" amount="0.3300" scaling="0.0000" subtype="Cost" resource="Stone" relativity="Percent">
+				<Target type="ProtoUnit">AbstractWall</Target>
+			</Effect> -->
 			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
 				<Target type="ProtoUnit">AbstractWall</Target>
 			</Effect>
@@ -10543,9 +10549,12 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.3300" scaling="0.0000" subtype="Cost" resource="Stone" relativity="Percent">
+			<Effect type="Data" amount="0.3300" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">AbstractWall</Target>
 			</Effect>
+			<!-- <Effect type="Data" amount="0.3300" scaling="0.0000" subtype="Cost" resource="Stone" relativity="Percent">
+				<Target type="ProtoUnit">AbstractWall</Target>
+			</Effect> -->
 			<Effect type="Data" amount="0.6000" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
 				<Target type="ProtoUnit">AbstractWall</Target>
 			</Effect>
@@ -10557,9 +10566,12 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.6600" scaling="0.0000" subtype="Cost" resource="Stone" relativity="Percent">
+			<Effect type="Data" amount="0.6600" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">AbstractWall</Target>
 			</Effect>
+			<!-- <Effect type="Data" amount="0.6600" scaling="0.0000" subtype="Cost" resource="Stone" relativity="Percent">
+				<Target type="ProtoUnit">AbstractWall</Target>
+			</Effect>-->
 			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
 				<Target type="ProtoUnit">AbstractWall</Target>
 			</Effect>
@@ -22872,7 +22884,7 @@
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C03TechChampionChampion_ua</Icon>
-		<RolloverTextID>110031</RolloverTextID>
+		<RolloverTextID>110154</RolloverTextID>
 		<!--EDIT ORG 64653-->
 		<ContentPack>5</ContentPack>
 		<Flag>IsAward</Flag>
@@ -31530,7 +31542,8 @@
 			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
 				<Target type="ProtoUnit">Eg_Cav_WarElephant</Target>
 			</Effect>
-			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
+			<!-- EDIT ORG 1.3 -->
+			<Effect type="Data" amount="1.7500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Cav_WarElephant</Target>
 			</Effect>
 			<!-- <Effect type="Data" amount="1.3000" scaling="0.0000" subtype="ConvertResist" relativity="Percent"><Target type="ProtoUnit">Eg_Cav_WarElephant</Target></Effect> EDITING THIS OUT FOR NOW -->
@@ -34220,6 +34233,7 @@
 				<Target type="ProtoUnit">Ba_Bldg_TownCenter</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechScoutHPRegen1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_BabylonTechAge2_Shadow</Effect>
 			<!-- Garden Rework -->
 			<Effect type="TechStatus" status="unobtainable">BabylonTechGarden01</Effect>
 			<Effect type="TechStatus" status="unobtainable">BabylonTechGarden02</Effect>
@@ -38500,7 +38514,7 @@
 	</Tech>
 	<!-- Garden Rework Start -->
 	<Tech name="PVP_BabylonTechGarden01" type="Normal">
-		<DBID>5440</DBID>
+		<DBID>7104</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38516,7 +38530,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechGarden02" type="Normal">
-		<DBID>5446</DBID>
+		<DBID>7105</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38532,7 +38546,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechGarden03" type="Normal">
-		<DBID>5447</DBID>
+		<DBID>7106</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38548,7 +38562,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechGarden04" type="Normal">
-		<DBID>5448</DBID>
+		<DBID>7107</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38564,7 +38578,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechGarden05" type="Normal">
-		<DBID>5449</DBID>
+		<DBID>7108</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38580,7 +38594,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechGarden06" type="Normal">
-		<DBID>5450</DBID>
+		<DBID>7109</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38596,7 +38610,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechGarden07" type="Normal">
-		<DBID>5451</DBID>
+		<DBID>7110</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38612,7 +38626,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechGarden08" type="Normal">
-		<DBID>5452</DBID>
+		<DBID>7111</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38628,7 +38642,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechGarden09" type="Normal">
-		<DBID>5453</DBID>
+		<DBID>7112</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38644,7 +38658,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechGarden10" type="Normal">
-		<DBID>5454</DBID>
+		<DBID>7113</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38660,7 +38674,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechGarden11" type="Normal">
-		<DBID>5455</DBID>
+		<DBID>7114</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38676,7 +38690,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechGarden12" type="Normal">
-		<DBID>5456</DBID>
+		<DBID>7115</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38692,7 +38706,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechLargeGarden01" type="Normal">
-		<DBID>5491</DBID>
+		<DBID>7116</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38708,7 +38722,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechLargeGarden02" type="Normal">
-		<DBID>5492</DBID>
+		<DBID>7117</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38724,7 +38738,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechLargeGarden03" type="Normal">
-		<DBID>5493</DBID>
+		<DBID>7118</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38740,7 +38754,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechLargeGarden04" type="Normal">
-		<DBID>5494</DBID>
+		<DBID>7119</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38756,7 +38770,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechLargeGarden05" type="Normal">
-		<DBID>5495</DBID>
+		<DBID>7120</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38772,7 +38786,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechLargeGarden06" type="Normal">
-		<DBID>5496</DBID>
+		<DBID>7121</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38788,7 +38802,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechLargeGarden07" type="Normal">
-		<DBID>5497</DBID>
+		<DBID>7122</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38804,7 +38818,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechLargeGarden08" type="Normal">
-		<DBID>5498</DBID>
+		<DBID>7123</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38820,7 +38834,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechLargeGarden09" type="Normal">
-		<DBID>5499</DBID>
+		<DBID>7124</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38836,7 +38850,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechLargeGarden10" type="Normal">
-		<DBID>5500</DBID>
+		<DBID>7125</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38852,7 +38866,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechLargeGarden11" type="Normal">
-		<DBID>5501</DBID>
+		<DBID>7126</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38868,7 +38882,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechLargeGarden12" type="Normal">
-		<DBID>5502</DBID>
+		<DBID>7127</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38884,7 +38898,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechRoyalGarden01" type="Normal">
-		<DBID>5503</DBID>
+		<DBID>7128</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38900,7 +38914,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechRoyalGarden02" type="Normal">
-		<DBID>5504</DBID>
+		<DBID>7129</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38916,7 +38930,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechRoyalGarden03" type="Normal">
-		<DBID>5505</DBID>
+		<DBID>7130</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38932,7 +38946,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechRoyalGarden04" type="Normal">
-		<DBID>5506</DBID>
+		<DBID>7131</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38948,7 +38962,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechRoyalGarden05" type="Normal">
-		<DBID>5507</DBID>
+		<DBID>7132</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38964,7 +38978,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechRoyalGarden06" type="Normal">
-		<DBID>5508</DBID>
+		<DBID>7133</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38980,7 +38994,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechRoyalGarden07" type="Normal">
-		<DBID>5509</DBID>
+		<DBID>7134</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -38996,7 +39010,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechRoyalGarden08" type="Normal">
-		<DBID>5510</DBID>
+		<DBID>7135</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -39012,7 +39026,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechRoyalGarden09" type="Normal">
-		<DBID>5511</DBID>
+		<DBID>7136</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -39028,7 +39042,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechRoyalGarden10" type="Normal">
-		<DBID>5512</DBID>
+		<DBID>7137</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -39044,7 +39058,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechRoyalGarden11" type="Normal">
-		<DBID>5513</DBID>
+		<DBID>7138</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -39060,7 +39074,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechRoyalGarden12" type="Normal">
-		<DBID>5514</DBID>
+		<DBID>7139</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -39076,7 +39090,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechGardenCost01" type="Normal">
-		<DBID>5686</DBID>
+		<DBID>7140</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -39095,7 +39109,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechGardenCost02" type="Normal">
-		<DBID>5687</DBID>
+		<DBID>7141</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -39114,7 +39128,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechGardenCost03" type="Normal">
-		<DBID>5688</DBID>
+		<DBID>7142</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -39133,7 +39147,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechGardenCost04" type="Normal">
-		<DBID>5689</DBID>
+		<DBID>7143</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -39152,7 +39166,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechGardenCost05" type="Normal">
-		<DBID>5690</DBID>
+		<DBID>7144</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -39171,7 +39185,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechGardenCost06" type="Normal">
-		<DBID>5691</DBID>
+		<DBID>7145</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -39190,7 +39204,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechGardenCost07" type="Normal">
-		<DBID>5692</DBID>
+		<DBID>7146</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -39209,7 +39223,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechGardenCost08" type="Normal">
-		<DBID>5693</DBID>
+		<DBID>7147</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -39228,7 +39242,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechGardenCost09" type="Normal">
-		<DBID>5694</DBID>
+		<DBID>7148</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -39247,7 +39261,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechGardenCost10" type="Normal">
-		<DBID>5695</DBID>
+		<DBID>7149</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -39266,7 +39280,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechGardenCost11" type="Normal">
-		<DBID>5696</DBID>
+		<DBID>7150</DBID>
 		<ResearchPoints>0.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
@@ -39285,7 +39299,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechCultivation1" type="Normal">
-		<DBID>5697</DBID>
+		<DBID>7151</DBID>
 		<DisplayNameID>66242</DisplayNameID>
 		<Cost resourcetype="Food">150.0000</Cost>
 		<Cost resourcetype="Wood">150.0000</Cost>
@@ -39306,7 +39320,7 @@
 	</Tech>
 	<!-- Garden Rework End -->
 	<Tech name="PVP_BabylonTechRoyalGuard_Upgrade1" type="Normal">
-		<DBID>5698</DBID>
+		<DBID>7152</DBID>
 		<DisplayNameID>66187</DisplayNameID>
 		<Cost resourcetype="Gold">800.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
@@ -39325,6 +39339,1554 @@
 			</Effect>
 			<Effect type="Data" amount="0.2500" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Inf_RoyalGuard</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- PvP Rax Archery Factory Techs Rework -->
+	<Tech name="PVP_GreekTechBarracksUpgrade1" type="Normal">
+		<DBID>7153</DBID>
+		<DisplayNameID>64499</DisplayNameID>
+		<Cost resourcetype="Food">150.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
+		<ResearchPoints>20.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfConditioning_ua</Icon>
+		<RolloverTextID>110114</RolloverTextID>
+		<ContentPack>1</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Hoplite</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Hypaspist</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Hoplite</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Hypaspist</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Spearman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_GreekTechBarracksUpgrade2" type="Normal">
+		<DBID>7154</DBID>
+		<DisplayNameID>64501</DisplayNameID>
+		<Cost resourcetype="Food">300.0000</Cost>
+		<Cost resourcetype="Gold">200.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfCombinedArms_ua</Icon>
+		<RolloverTextID>110115</RolloverTextID>
+		<ContentPack>1</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">PVP_GreekTechBarracksUpgrade1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Hoplite</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Hypaspist</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Hoplite</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Hypaspist</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Spearman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_GreekTechBarracksUpgrade3" type="Normal">
+		<DBID>7155</DBID>
+		<DisplayNameID>64503</DisplayNameID>
+		<Cost resourcetype="Food">900.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfCloseCombatExpertise_ua</Icon>
+		<RolloverTextID>110116</RolloverTextID>
+		<ContentPack>1</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">PVP_GreekTechBarracksUpgrade2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Hypaspist</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Hoplite</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Hoplite</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Hypaspist</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Hoplite</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Hypaspist</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Spearman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_GreekTechArcheryUpgrade1" type="Normal">
+		<DBID>7156</DBID>
+		<DisplayNameID>64505</DisplayNameID>
+		<Cost resourcetype="Wood">75.0000</Cost>
+		<Cost resourcetype="Gold">50.0000</Cost>
+		<ResearchPoints>20.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechArchMarksmanship_ua</Icon>
+		<RolloverTextID>110117</RolloverTextID>
+		<ContentPack>1</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Arc_Toxotai</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Arc_Gastrophes</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Arc_Peltast</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Arc_Toxotai</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Arc_Gastrophes</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Arc_Peltast</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_GreekTechArcheryUpgrade2" type="Normal">
+		<DBID>7157</DBID>
+		<DisplayNameID>64507</DisplayNameID>
+		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechArchImprovedFletching_ua</Icon>
+		<RolloverTextID>110118</RolloverTextID>
+		<ContentPack>1</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">PVP_GreekTechArcheryUpgrade1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Arc_Toxotai</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Arc_Peltast</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Arc_Gastrophes</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Arc_Toxotai</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Arc_Gastrophes</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Arc_Peltast</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_GreekTechArcheryUpgrade3" type="Normal">
+		<DBID>7158</DBID>
+		<DisplayNameID>64509</DisplayNameID>
+		<Cost resourcetype="Wood">900.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechArchCompositeBow_ua</Icon>
+		<RolloverTextID>110119</RolloverTextID>
+		<ContentPack>1</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">PVP_GreekTechArcheryUpgrade2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Arc_Toxotai</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Arc_Peltast</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Arc_Gastrophes</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Arc_Peltast</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Arc_Gastrophes</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Arc_Toxotai</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Arc_Toxotai</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Arc_Gastrophes</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Arc_Peltast</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_EgyptTechBarracksUpgrade1" type="Normal">
+		<DBID>7159</DBID>
+		<DisplayNameID>64586</DisplayNameID>
+		<Cost resourcetype="Food">150.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
+		<ResearchPoints>20.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfConditioning_ua</Icon>
+		<RolloverTextID>110120</RolloverTextID>
+		<ContentPack>2</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Inf_Axeman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Inf_Axeman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Arc_Slinger</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_EgyptTechBarracksUpgrade2" type="Normal">
+		<DBID>7160</DBID>
+		<DisplayNameID>64588</DisplayNameID>
+		<Cost resourcetype="Food">300.0000</Cost>
+		<Cost resourcetype="Gold">200.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfCombinedArms_ua</Icon>
+		<RolloverTextID>110121</RolloverTextID>
+		<ContentPack>2</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">PVP_EgyptTechBarracksUpgrade1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Inf_Axeman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Inf_Axeman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Arc_Slinger</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_EgyptTechBarracksUpgrade3" type="Normal">
+		<DBID>7161</DBID>
+		<DisplayNameID>64590</DisplayNameID>
+		<Cost resourcetype="Food">900.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfCloseCombatExpertise_ua</Icon>
+		<RolloverTextID>110122</RolloverTextID>
+		<ContentPack>2</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">PVP_EgyptTechBarracksUpgrade2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Inf_Axeman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Inf_Axeman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Inf_Axeman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Arc_Slinger</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_CeltTechBarracksUpgrade1" type="Normal">
+		<DBID>7162</DBID>
+		<DisplayNameID>65172</DisplayNameID>
+		<Cost resourcetype="Food">150.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
+		<ResearchPoints>20.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfConditioning_ua</Icon>
+		<RolloverTextID>110123</RolloverTextID>
+		<ContentPack>5</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_LongSwordsman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_WoadRaider</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_Champion</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_LongSwordsman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_WoadRaider</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_Champion</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_CeltTechBarracksUpgrade2" type="Normal">
+		<DBID>7163</DBID>
+		<DisplayNameID>65174</DisplayNameID>
+		<Cost resourcetype="Food">300.0000</Cost>
+		<Cost resourcetype="Gold">200.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfCombinedArms_ua</Icon>
+		<RolloverTextID>110124</RolloverTextID>
+		<ContentPack>5</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">PVP_CeltTechBarracksUpgrade1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_LongSwordsman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_WoadRaider</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_Champion</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_LongSwordsman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_WoadRaider</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_Champion</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_CeltTechBarracksUpgrade3" type="Normal">
+		<DBID>7164</DBID>
+		<DisplayNameID>65176</DisplayNameID>
+		<Cost resourcetype="Food">900.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfCloseCombatExpertise_ua</Icon>
+		<RolloverTextID>110125</RolloverTextID>
+		<ContentPack>5</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">PVP_CeltTechBarracksUpgrade2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_WoadRaider</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_LongSwordsman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_LongSwordsman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_WoadRaider</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_Champion</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_Champion</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_LongSwordsman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_WoadRaider</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_Champion</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_CeltTechArcheryUpgrade1" type="Normal">
+		<DBID>7165</DBID>
+		<DisplayNameID>65166</DisplayNameID>
+		<Cost resourcetype="Wood">75.0000</Cost>
+		<Cost resourcetype="Gold">50.0000</Cost>
+		<ResearchPoints>20.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechArchMarksmanship_ua</Icon>
+		<RolloverTextID>110126</RolloverTextID>
+		<ContentPack>5</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Slinger</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_CeltTechArcheryUpgrade2" type="Normal">
+		<DBID>7166</DBID>
+		<DisplayNameID>65168</DisplayNameID>
+		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechArchImprovedFletching_ua</Icon>
+		<RolloverTextID>110127</RolloverTextID>
+		<ContentPack>5</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">PVP_CeltTechArcheryUpgrade1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Slinger</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_CeltTechArcheryUpgrade3" type="Normal">
+		<DBID>7167</DBID>
+		<DisplayNameID>65170</DisplayNameID>
+		<Cost resourcetype="Wood">900.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechArchCompositeBow_ua</Icon>
+		<RolloverTextID>110128</RolloverTextID>
+		<ContentPack>5</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">PVP_CeltTechArcheryUpgrade2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Slinger</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_PersiaTechBarracksUpgrade1" type="Normal">
+		<DBID>7168</DBID>
+		<DisplayNameID>65152</DisplayNameID>
+		<Cost resourcetype="Food">150.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
+		<ResearchPoints>20.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfConditioning_ua</Icon>
+		<RolloverTextID>110129</RolloverTextID>
+		<ContentPack>6</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Inf_Sparabara</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Inf_Sparabara</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Inf_Spearman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_PersiaTechBarracksUpgrade2" type="Normal">
+		<DBID>7169</DBID>
+		<DisplayNameID>65148</DisplayNameID>
+		<Cost resourcetype="Food">300.0000</Cost>
+		<Cost resourcetype="Gold">200.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfCombinedArms_ua</Icon>
+		<RolloverTextID>110130</RolloverTextID>
+		<ContentPack>6</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">PVP_PersiaTechBarracksUpgrade1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Inf_Sparabara</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Inf_Sparabara</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Inf_Spearman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_PersiaTechBarracksUpgrade3" type="Normal">
+		<DBID>7170</DBID>
+		<DisplayNameID>65156</DisplayNameID>
+		<Cost resourcetype="Food">900.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfCloseCombatExpertise_ua</Icon>
+		<RolloverTextID>110131</RolloverTextID>
+		<ContentPack>6</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">PVP_PersiaTechBarracksUpgrade2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Inf_Sparabara</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Inf_Sparabara</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Inf_Sparabara</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Inf_Spearman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_PersiaTechArcheryUpgrade1" type="Normal">
+		<DBID>7171</DBID>
+		<DisplayNameID>65146</DisplayNameID>
+		<Cost resourcetype="Wood">75.0000</Cost>
+		<Cost resourcetype="Gold">50.0000</Cost>
+		<ResearchPoints>20.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechArchMarksmanship_ua</Icon>
+		<RolloverTextID>110132</RolloverTextID>
+		<ContentPack>6</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Arc_Takabara</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Arc_Takabara</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_PersiaTechArcheryUpgrade2" type="Normal">
+		<DBID>7172</DBID>
+		<DisplayNameID>65164</DisplayNameID>
+		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechArchImprovedFletching_ua</Icon>
+		<RolloverTextID>110133</RolloverTextID>
+		<ContentPack>6</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">PVP_PersiaTechArcheryUpgrade1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Arc_Takabara</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Arc_Takabara</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_PersiaTechArcheryUpgrade3" type="Normal">
+		<DBID>7173</DBID>
+		<DisplayNameID>65150</DisplayNameID>
+		<Cost resourcetype="Wood">900.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechArchCompositeBow_ua</Icon>
+		<RolloverTextID>110134</RolloverTextID>
+		<ContentPack>6</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">PVP_PersiaTechArcheryUpgrade2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Arc_Takabara</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Arc_Takabara</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Arc_Takabara</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_RomanTechBarracksUpgrade1" type="Normal">
+		<DBID>7174</DBID>
+		<DisplayNameID>420014</DisplayNameID>
+		<Cost resourcetype="Food">150.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
+		<ResearchPoints>20.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfConditioning_ua</Icon>
+		<RolloverTextID>110135</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Eques</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Eques</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_RomanTechBarracksUpgrade2" type="Normal">
+		<DBID>7175</DBID>
+		<DisplayNameID>420016</DisplayNameID>
+		<Cost resourcetype="Food">300.0000</Cost>
+		<Cost resourcetype="Gold">200.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfCombinedArms_ua</Icon>
+		<RolloverTextID>110136</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">PVP_RomanTechBarracksUpgrade1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Eques</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Eques</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_RomanTechBarracksUpgrade3" type="Normal">
+		<DBID>7176</DBID>
+		<DisplayNameID>420018</DisplayNameID>
+		<Cost resourcetype="Food">900.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfCloseCombatExpertise_ua</Icon>
+		<RolloverTextID>110137</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">PVP_RomanTechBarracksUpgrade2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Eques</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Eques</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Eques</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_RomanTechAuxiliaCampUpgrade1" type="Normal">
+		<DBID>7177</DBID>
+		<DisplayNameID>420008</DisplayNameID>
+		<Cost resourcetype="Food">50.0000</Cost>
+		<Cost resourcetype="Wood">50.0000</Cost>
+		<Cost resourcetype="Gold">25.0000</Cost>
+		<ResearchPoints>20.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechAuxiliaCamp_Upgrade1_ua</Icon>
+		<RolloverTextID>110138</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_RomanTechAuxiliaCampUpgrade2" type="Normal">
+		<DBID>7178</DBID>
+		<DisplayNameID>420010</DisplayNameID>
+		<Cost resourcetype="Food">75.0000</Cost>
+		<Cost resourcetype="Wood">75.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechAuxiliaCamp_Upgrade2_ua</Icon>
+		<RolloverTextID>110139</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">PVP_RomanTechAuxiliaCampUpgrade1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_RomanTechAuxiliaCampUpgrade3" type="Normal">
+		<DBID>7179</DBID>
+		<DisplayNameID>420012</DisplayNameID>
+		<Cost resourcetype="Food">450.0000</Cost>
+		<Cost resourcetype="Wood">450.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechAuxiliaCamp_Upgrade3_ua</Icon>
+		<RolloverTextID>110140</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">PVP_RomanTechAuxiliaCampUpgrade2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_RomanTechOfficerTentUpgrade1" type="Normal">
+		<DBID>7180</DBID>
+		<DisplayNameID>420062</DisplayNameID>
+		<Cost resourcetype="Food">350.0000</Cost>
+		<Cost resourcetype="Gold">350.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechRomaInvicta_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<RolloverTextID>110141</RolloverTextID>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Inf_Aquilifer</Target>
+			</Effect>
+			<Effect type="Data" amount="4.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Inf_Centurion</Target>
+			</Effect>
+			<Effect type="Data" amount="4.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
+			</Effect>
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Aquilifer</Target>
+			</Effect>
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Centurion</Target>
+			</Effect>
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
+			</Effect>
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_PrimusPilus</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Aquilifer</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Centurion</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_PrimusPilus</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_BabylonTechBarracksUpgrade1" type="Normal">
+		<DBID>7181</DBID>
+		<DisplayNameID>66170</DisplayNameID>
+		<Cost resourcetype="Food">150.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
+		<ResearchPoints>20.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfConditioning_ua</Icon>
+		<RolloverTextID>110142</RolloverTextID>
+		<ContentPack>22</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_RoyalGuard</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_Sapper</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_RoyalGuard</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_Sapper</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_BabylonTechBarracksUpgrade2" type="Normal">
+		<DBID>7182</DBID>
+		<DisplayNameID>66172</DisplayNameID>
+		<Cost resourcetype="Food">300.0000</Cost>
+		<Cost resourcetype="Gold">200.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfCombinedArms_ua</Icon>
+		<RolloverTextID>110143</RolloverTextID>
+		<ContentPack>22</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">PVP_BabylonTechBarracksUpgrade1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_RoyalGuard</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_Sapper</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_RoyalGuard</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_Sapper</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_BabylonTechBarracksUpgrade3" type="Normal">
+		<DBID>7183</DBID>
+		<DisplayNameID>66174</DisplayNameID>
+		<Cost resourcetype="Food">900.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfCloseCombatExpertise_ua</Icon>
+		<RolloverTextID>110144</RolloverTextID>
+		<ContentPack>22</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">PVP_BabylonTechBarracksUpgrade2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_Sapper</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_RoyalGuard</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_RoyalGuard</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_Sapper</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_RoyalGuard</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_Sapper</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_BabylonTechArcheryUpgrade1" type="Normal">
+		<DBID>7184</DBID>
+		<DisplayNameID>66161</DisplayNameID>
+		<Cost resourcetype="Wood">75.0000</Cost>
+		<Cost resourcetype="Gold">50.0000</Cost>
+		<ResearchPoints>20.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechArchMarksmanship_ua</Icon>
+		<RolloverTextID>110145</RolloverTextID>
+		<ContentPack>22</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Slinger</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_BabylonTechArcheryUpgrade2" type="Normal">
+		<DBID>7185</DBID>
+		<DisplayNameID>66163</DisplayNameID>
+		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechArchImprovedFletching_ua</Icon>
+		<RolloverTextID>110146</RolloverTextID>
+		<ContentPack>22</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">PVP_BabylonTechArcheryUpgrade1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Slinger</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_BabylonTechArcheryUpgrade3" type="Normal">
+		<DBID>7186</DBID>
+		<DisplayNameID>66165</DisplayNameID>
+		<Cost resourcetype="Wood">900.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechArchCompositeBow_ua</Icon>
+		<RolloverTextID>110147</RolloverTextID>
+		<ContentPack>22</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">PVP_BabylonTechArcheryUpgrade2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Slinger</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_NorseTechBarracksUpgrade1" type="Normal">
+		<DBID>7187</DBID>
+		<DisplayNameID>67525</DisplayNameID>
+		<Cost resourcetype="Food">150.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
+		<ResearchPoints>20.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfConditioning_ua</Icon>
+		<RolloverTextID>110148</RolloverTextID>
+		<ContentPack>24</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Ulfhednar</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Axeman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Berserker</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Ulfhednar</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Axeman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Berserker</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_NorseTechBarracksUpgrade2" type="Normal">
+		<DBID>7188</DBID>
+		<DisplayNameID>67570</DisplayNameID>
+		<Cost resourcetype="Food">300.0000</Cost>
+		<Cost resourcetype="Gold">200.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfCombinedArms_ua</Icon>
+		<RolloverTextID>110149</RolloverTextID>
+		<ContentPack>24</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">PVP_NorseTechBarracksUpgrade1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Ulfhednar</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Axeman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Berserker</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Ulfhednar</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Axeman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Berserker</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_NorseTechBarracksUpgrade3" type="Normal">
+		<DBID>7189</DBID>
+		<DisplayNameID>67527</DisplayNameID>
+		<Cost resourcetype="Food">900.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfCloseCombatExpertise_ua</Icon>
+		<RolloverTextID>110150</RolloverTextID>
+		<ContentPack>24</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">PVP_NorseTechBarracksUpgrade2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Axeman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Ulfhednar</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Ulfhednar</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Axeman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Berserker</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Berserker</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Ulfhednar</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Axeman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Berserker</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_NorseTechArcheryUpgrade1" type="Normal">
+		<DBID>7190</DBID>
+		<DisplayNameID>67519</DisplayNameID>
+		<Cost resourcetype="Wood">75.0000</Cost>
+		<Cost resourcetype="Gold">50.0000</Cost>
+		<ResearchPoints>20.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechArchMarksmanship_ua</Icon>
+		<RolloverTextID>110151</RolloverTextID>
+		<ContentPack>24</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">No_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">No_Arc_Skirmisher</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">No_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">No_Arc_Skirmisher</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_NorseTechArcheryUpgrade2" type="Normal">
+		<DBID>7191</DBID>
+		<DisplayNameID>67521</DisplayNameID>
+		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechArchImprovedFletching_ua</Icon>
+		<RolloverTextID>110152</RolloverTextID>
+		<ContentPack>24</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">PVP_NorseTechArcheryUpgrade1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">No_Arc_Skirmisher</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">No_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">No_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">No_Arc_Skirmisher</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_NorseTechArcheryUpgrade3" type="Normal">
+		<DBID>7192</DBID>
+		<DisplayNameID>67523</DisplayNameID>
+		<Cost resourcetype="Wood">900.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechArchCompositeBow_ua</Icon>
+		<RolloverTextID>110153</RolloverTextID>
+		<ContentPack>24</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">PVP_NorseTechArcheryUpgrade2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">No_Arc_Skirmisher</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">No_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">No_Arc_Skirmisher</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">No_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">No_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">No_Arc_Skirmisher</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_BabylonTechAge2_Shadow" type="Normal">
+		<DBID>7193</DBID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>terrain\trees\berrybush_icon_64</Icon>
+		<ContentPack>22</ContentPack>
+		<Prereqs>
+			<TechStatus status="Active">BabylonCapAge2</TechStatus>
+			<TypeCount unit="Ba_Bldg_Ziggurat" count="1.0000" state="aliveState" operator="gte"/>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="-200.0000" scaling="0.0000" subtype="Cost" resource="Food" relativity="Absolute">
+				<Target type="ProtoUnit">Ba_Bldg_Ziggurat</Target>
 			</Effect>
 		</Effects>
 	</Tech>

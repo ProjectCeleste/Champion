@@ -34,8 +34,10 @@
 		<type>Charge</type>
 		<maxrange>22.0</maxrange>
 		<rate type="Military">1.0</rate>
-		<timer>10.0</timer>
-		<damagebonus type="Military">2.75</damagebonus>
+		<timer>15.0</timer>
+		<!-- EDIT ORG 10 -->
+		<damagebonus type="Military">2.5</damagebonus>
+		<!-- EDIT ORG 2.75 -->
 		<targetspeedboost>1.75</targetspeedboost>
 		<active>0</active>
 	</action>

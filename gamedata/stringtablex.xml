@@ -602,7 +602,7 @@
 		<string _locid="20397">Clear AI</string>
 		<string _locid="20473" symbol="cStringCantOpenLogFile">A log file cannot be created. Make sure that you have read-write permission to the folder where Age of Empires Online resides and that you have enough disk space available.\n Error: </string>
 		<string _locid="20478">Editor Paused</string>
-		<string _locid="20479">Forbidden Units</string>
+		<string _locid="20479" symbol="cStringForbiddenUnits">Forbidden Units</string>
 		<string _locid="20481">Create an army with selected units.</string>
 		<string _locid="20482">Create Army</string>
 		<string _locid="20483">Delete the selected army.</string>
@@ -1073,9 +1073,9 @@
 		<string _locid="32593" symbol="cStringWhisperErrorResult" comment="1 - player, 2 - reason">An error occurred sending a whisper to &apos;%1s&apos; for this reason: &apos;%2s&apos;</string>
 		<string _locid="32604" symbol="cStringExpert">Expert</string>
 		<string _locid="32605" symbol="cStringSandbox">Sandbox</string>
-		<string _locid="32607">Allowed Units</string>
-		<string _locid="32608">Allowed Techs</string>
-		<string _locid="32609">Forbidden Techs</string>
+		<string _locid="32607" symbol="cStringAllowedUnits">Allowed Units</string>
+		<string _locid="32608" symbol="cStringAllowedTechs">Allowed Techs</string>
+		<string _locid="32609" symbol="cStringForbiddenTechs">Forbidden Techs</string>
 		<string _locid="32610">Display Units</string>
 		<string _locid="32611">Display Techs</string>
 		<string _locid="32706" symbol="cStringPGATotalAwardXP">Award Experience (from above)</string>
@@ -1175,6 +1175,9 @@
 		<string _locid="34264" symbol="cStringExplorerDogKnockoutTooltipText">Horatio, I am dead; thou livest; report me and my cause aright to the unsatisfied.</string>
 		<string _locid="34353">Set HC</string>
 		<string _locid="34354">Reset HC</string>
+		<string _locid="34355">Save Character</string>
+		<string _locid="34356">Load Character</string>
+		<string _locid="34359">Delete Character</string>
 		<string _locid="34369" symbol="cStringObjectiveFormatXPValue">(%d XP)</string>
 		<string _locid="34370" symbol="cStringObjectiveFormatXPValueRecurring">(%d XP each)</string>
 		<string _locid="34447" symbol="cStringUICostLabel">Cost:</string>
@@ -1439,7 +1442,10 @@
 		<string _locid="38140" symbol="cStringAvailableCoinFormatString">Available Coin:   %.0f</string>
 		<string _locid="38141" symbol="cStringGaiaObjectsFormatString">Gaia Objects:     %d</string>
 		<string _locid="38142" symbol="cStringAvailableStoneFormatString">Available Stone:  %.0f</string>
+		<string _locid="38143" symbol="cStringNonGaiaObjectsFormatString">Non-Gaia Objects: %d</string>
 		<string _locid="38144" symbol="cStringPlayerInfoFormatString" comment="1 - player name, 2 - civ, 3 - ai, 4 - food, 5 - wood, 6 - coin">%1!-12.12s! %2!-9.9s! %3!-7.7s! %4!-5.5s! %5!-5.5s! %6!-5.5s!</string>
+		<string _locid="38145" symbol="cStringProtoUnitsFormatString">ProtoUnits:       %d</string>
+		<string _locid="38146" symbol="cStringProtoUnitName">ProtoUnit Name:</string>
 		<string _locid="38147" symbol="cStringPlayerInfoName">Name</string>
 		<string _locid="38148" symbol="cStringPlayerInfoCiv">Civ</string>
 		<string _locid="38149" symbol="cStringPlayerInfoType">Type</string>
@@ -7760,7 +7766,8 @@
 		<string _locid="58029" symbol="cStringPartyInvitePendingAlready">%s has already been sent a party invitation.</string>
 		<string _locid="58030" symbol="cStringPartyPendingInvitePromoteError">You cannot promote while you have pending invites. Invites expire after %d seconds.</string>
 		<string _locid="58031">Somatophylax can be trained at the Fortress</string>
-		<string _locid="58032" symbol="cStringMustBeSoloForMM">You cannot begin matchmaking while in a party.</string>
+		<string _locid="58032" symbol="cStringMustBeSoloForMM">You cannot begin matchmaking while in a party. You can leave your party by right-clicking on your name at the top left of the screen.</string>
+		<!-- <string _locid="58032" symbol="cStringMustBeSoloForMM">You cannot begin matchmaking while in a party.</string> -->
 		<string _locid="58033">Somatophylax Veteran can be trained at the Fortress</string>
 		<string _locid="58034">Somatophylax Master can be trained at the Fortress</string>
 		<string _locid="58035">Somatophylax Champion can be trained at the Fortress</string>
@@ -10906,7 +10913,7 @@
 		<string _locid="61681">Increases attack range of &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;, but decreases their health.*&lt;color=0.0 1.0 0.0&gt;+30% Maximum Range&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-15% Health&lt;/color&gt;</string>
 		<string _locid="61683">Increases &lt;color=0.32 0.65 1.0&gt;Sparabara&lt;/color&gt; health and crush armor, but decreases their speed.*&lt;color=0.0 1.0 0.0&gt;+20% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+180% Crush Armor&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-10% Movement Speed&lt;/color&gt;</string>
 		<string _locid="61684">Reduces training time of &lt;color=0.32 0.65 1.0&gt;Immortal Camp&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Siege Workshop&lt;/color&gt;, and &lt;color=0.32 0.65 1.0&gt;Fortress units&lt;/color&gt;, but increases their cost.*&lt;color=0.0 1.0 0.0&gt;-60% Training Time&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;+30% Cost&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Can Be Toggled On/Off&lt;/color&gt;</string>
-		<string _locid="61685">Grants &lt;color=0.32 0.65 1.0&gt;Storehouses&lt;/color&gt; the ability to heal nearby friendly units.</string>
+		<string _locid="61685">Grants &lt;color=0.32 0.65 1.0&gt;Storehouses&lt;/color&gt; the ability to heal nearby friendly units.*&lt;color=0.0 1.0 0.0&gt;+10 Health Regen. Per Second&lt;/color&gt;</string>
 		<string _locid="61686">Improves &lt;color=0.32 0.65 1.0&gt;Caravan&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;</string>
 		<string _locid="61687">Improves &lt;color=0.32 0.65 1.0&gt;Magus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Conversion Rate&lt;/color&gt;</string>
 		<string _locid="61688" symbol="cStringRichPresenceUnranked">Playing an unranked PvP match</string>
@@ -16920,7 +16927,7 @@
 		<!-- ====================================================-->
 		<!-- Celeste PVP Balance Changes -->
 		<string _locid="110028">Improves &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110029">Improves &lt;color=0.32 0.65 1.0&gt;Lancer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Charge Attack\n(x2.75 Bonus Damage)&lt;/color&gt;</string>
+		<string _locid="110029">Improves &lt;color=0.32 0.65 1.0&gt;Lancer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Charge Attack\n(x2.5 Bonus Damage)&lt;/color&gt;</string>
 		<string _locid="110030">Improves &lt;color=0.32 0.65 1.0&gt;Siege Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Maxiumum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Snare Immunity&lt;/color&gt;</string>
 		<string _locid="110031">Improves &lt;color=0.32 0.65 1.0&gt;Champion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;</string>
 		<string _locid="110032">Freyja&apos;s Blessing</string>
@@ -17005,6 +17012,49 @@
 		<string _locid="110111">Improves &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+0.25 Food Per Second&lt;/color&gt;</string>
 		<string _locid="110112">Improves &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+0.25 Food Per Second&lt;/color&gt;</string>
 		<string _locid="110113">Improves &lt;color=0.32 0.65 1.0&gt;Royal Guard&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Attack Rate&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;</string>
+		<string _locid="110114">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Hypaspist&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Hoplite&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110115">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Hypaspist&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Hoplite&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110116">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Hypaspist&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Hoplite&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110117">Improves &lt;color=0.32 0.65 1.0&gt;Toxotes&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Peltast&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gastraphetes&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110118">Improves &lt;color=0.32 0.65 1.0&gt;Toxotes&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Peltast&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gastraphetes&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110119">Improves &lt;color=0.32 0.65 1.0&gt;Toxotes&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Peltast&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gastraphetes&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110120">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Axeman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110121">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Axeman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110122">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Axeman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110123">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Long Swordsman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Woad Raider&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Champion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110124">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Long Swordsman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Woad Raider&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Champion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110125">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Long Swordsman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Woad Raider&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Champion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110126">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110127">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110128">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110129">Improves &lt;color=0.32 0.65 1.0&gt;Sparabara&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110130">Improves &lt;color=0.32 0.65 1.0&gt;Sparabara&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110131">Improves &lt;color=0.32 0.65 1.0&gt;Sparabara&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110132">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110133">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110134">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<!-- TODO ROMANS -->
+		<string _locid="110135">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;</string>
+		<string _locid="110136">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;</string>
+		<string _locid="110137">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;</string>
+		<string _locid="110138">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;</string>
+		<string _locid="110139">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;</string>
+		<string _locid="110140">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;</string>
+		<string _locid="110141">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;</string>
+		<!-- TODO ROMANS END -->
+		<string _locid="110142">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Shield Bearer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Royal Guard&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110143">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Shield Bearer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Royal Guard&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110144">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Shield Bearer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Royal Guard&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110145">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110146">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110147">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110148">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Throwing Axeman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Harjar&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Berserker&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Ulfheðinn&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110149">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Throwing Axeman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Harjar&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Berserker&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Ulfheðinn&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110150">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Throwing Axeman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Harjar&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Berserker&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Ulfheðinn&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110151">Improves &lt;color=0.32 0.65 1.0&gt;Skirmisher&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110152">Improves &lt;color=0.32 0.65 1.0&gt;Skirmisher&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110153">Improves &lt;color=0.32 0.65 1.0&gt;Skirmisher&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110154">Improves &lt;color=0.32 0.65 1.0&gt;Champion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;</string>
 		<!-- ====================================================-->
 		<!-- Celeste New PvP Maps -->
 		<string _locid="130001" symbol="cStringMarshlands">Marshlands</string>
@@ -17080,9 +17130,9 @@
 		<string _locid="140222">Spartan Forge</string>
 		<string _locid="140223">Gn_SpartaSpecialStore02_SpartanForge</string>
 		<string _locid="140224">Reforge</string>
-		<string _locid="140225">Do you want to reforge this item? It will no longer be tradeable.</string>
-		<string _locid="140226">You have insufficient Empire Points to reforge this item.</string>
-		<string _locid="140227">You have insufficient Sparta Points to reforge this item.</string>
+		<string _locid="140225" symbol="cStringReforgeNoLongerTradable">Do you want to reforge this item? It will no longer be tradeable.</string>
+		<string _locid="140226" symbol="cStringReforgeNotEnoughEmpirePoints">You have insufficient Empire Points to reforge this item.</string>
+		<string _locid="140227" symbol="cStringReforgeNotEnoughSpartaPoints">You have insufficient Sparta Points to reforge this item.</string>
 		<string _locid="140228">Drag and drop any Legendary Item of your choice to give it new statistics. All new statistics shall be within the ranges shown below. Once you reforge your item, it cannot be traded anymore.\n \nThe cost for reforging goes up every time you do it, so spend wisely! \nRemember, Store-bought Items and Event Legendary Gear cannot be reforged.</string>
 		<string _locid="140229">Power Level</string>
 		<!-- ====================================================-->
@@ -17134,12 +17184,12 @@
 		<!-- ====================================================-->
 		<!-- Milestones Reset Button -->
 		<string _locid="140400">Reset your milestones. (only for this civilization)</string>
-		<string _locid="140401">You do not have enough Empire Points to reset your milestones.</string>
-		<string _locid="140402">Are you sure you want to reset your milestones?</string>
-		<string _locid="140403">You have reached your reset limit for this week. Try later.</string>
+		<string _locid="140401" symbol="cStringMilestoneResetNotEnough">You do not have enough Empire Points to reset your milestones.</string>
+		<string _locid="140402" symbol="cStringMilestoneResetYorn">Are you sure you want to reset your milestones?</string>
+		<string _locid="140403" symbol="cStringMilestoneResetReachedResetLimit">You have reached your reset limit for this week. Try later.</string>
 		<string _locid="140404">10000</string>
-		<string _locid="140405">Reset was successful. Please login again to see the changes.</string>
-		<string _locid="140406">You need to wait %d days %d hours %d minutes %d seconds before you can reset your milestones again.</string>
+		<string _locid="140405" symbol="cStringMilestoneResetSuccessful">Reset was successful. Please login again to see the changes.</string>
+		<string _locid="140406" symbol="cStringMilestoneResetFmtWait">You need to wait %d days %d hours %d minutes %d seconds before you can reset your milestones again.</string>
 		<!-- ====================================================-->
 		<!-- Hades Vanity Set -->
 		<string _locid="140420">Hades Shield</string>
@@ -17642,7 +17692,7 @@
 		<string _locid="191016">Defeats</string>
 		<string _locid="191017">You need a score of at least %d to qualify for these rewards</string>
 		<string _locid="191018">(Not available in co-op) Enable and disable Skirmish Champion mode, which disables advisors, milestones and stats for gear. Enable this mode if you want to have a classic Age of Empires experience.</string>
-		<string _locid="191019">Do you want to travel to Sparta now?</string>
+		<string _locid="191019" symbol="cStringYouWantToTravelSparta">Do you want to travel to Sparta now?</string>
 		<string _locid="191020">Low/None</string>
 		<!-- ====================================================-->
 		<!-- NORSE PACK -->
@@ -17959,6 +18009,21 @@
 		<string _locid="202200">Ra&apos;s Bow of the Solstice</string>
 		<string _locid="202201">Ra&apos;s Ram Head of the Solstice</string>
 		<string _locid="202202">Set&apos;s Chiton of the Solstice</string>
+		<!-- Winter Event 2020 -->
+		<string _locid="202203">Winter Candy Cane Tree</string>
+		<string _locid="202204">TreeWinterCandyCane__</string>
+		<string _locid="202205">A winter candy cane tree. Source of Wood</string>
+		<string _locid="202206">Winter Candy Cane Tree</string>
+		<string _locid="202207">TreeWinterCandyCane2x2__</string>
+		<string _locid="202208">A winter candy cane tree. Source of Wood</string>
+		<string _locid="202209">Ice to meet you.\n \nAllows previous years&apos; &lt;color=&quot;1.0 1.0 0.0&quot;&gt;Winter Event Legendary quests&lt;/color&gt; to be played after the event is over.\n \n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="202210">Ice to meet you.\n \nAllows previous years&apos; &lt;color=&quot;1.0 1.0 0.0&quot;&gt;Winter Event Legendary quests&lt;/color&gt; to be played after the event is over.\n \n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="202211">Ice King&apos;s Stronghold</string>
+		<string _locid="202212">Gn_Cap_IceKingsStronghold</string>
+		<string _locid="202213">Snowman</string>
+		<string _locid="202214">Ice to meet you! We keep records of previous quests here. Which one would you like to see?</string>
+		<string _locid="202215">Heavy Spear of the Ice King</string>
+		<string _locid="202216">Javelin of the Ice King</string>
 		<!-- ====================================================-->
 		<!-- New Gaia (205001-207000) -->
 		<!-- ====================================================-->

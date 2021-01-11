@@ -20,7 +20,7 @@
   },
   "homepage": "https://gitlab.com/celeste-webdev/champion-mode-tech-tree#readme",
   "dependencies": {
-    "core-js": "^2.6.11",
+    "core-js": "^2.6.12",
     "vue": "^2.6.12",
     "vue-router": "^3.4.9"
   },

@@ -133,6 +133,7 @@
 		<MaxVelocity>8.5000</MaxVelocity>
 		<!-- EDIT ORG 9.0000 -->
 		<MaxRunVelocity>12.75000</MaxRunVelocity>
+		<MaxHitpoints>300.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>34.000000</Damage>
@@ -264,9 +265,9 @@
 	<ProtoUnitOverride name="Ce_Arc_Carpentom">
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>25.000000</Damage>
+			<Damage>20.000000</Damage>
 			<!-- EDIT ORG 28-->
-			<DamageBonus type="AbstractArcher">2.750000</DamageBonus>
+			<DamageBonus type="AbstractArcher">3.500000</DamageBonus>
 			<!--EDIT ORG 2.5x-->
 		</ProtoAction>
 		<Armor type="Ranged" value="0.4000"/>
@@ -328,6 +329,9 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Deer">
 		<TrainPoints>20.0000</TrainPoints>
+		<!-- EDIT ADDED -->
+		<Tactics>pvp_convertable.tactics</Tactics>
+		<LOS>10.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Arc_Slinger">
 		<Armor type="Ranged" value="0.4000"/>
@@ -345,6 +349,7 @@
 	<!-- ===============================-->
 	<ProtoUnitOverride name="Ba_Bldg_Garden">
 		<BuildPoints>40.0000</BuildPoints>
+		<MaxHitpoints>750.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>AutoGather</Name>
 			<Rate type ='Food'>0.250000</Rate>
@@ -363,6 +368,8 @@
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<MaxRange>18.000000</MaxRange>
+			<Damage>9.000000</Damage>
+			<DamageBonus type ='AbstractInfantry'>2.250000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Inf_Sapper">
@@ -512,7 +519,7 @@
 		<Armor type="Ranged" value="0.2000"/>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>5.000000</Damage>
+			<Damage>6.000000</Damage>
 			<ROF>0.000000</ROF>
 			<MaxRange>20.000000</MaxRange>
 			<DamageType>Ranged</DamageType>
@@ -520,6 +527,7 @@
 			<ImpactEffect>effects\impacts\meleelite</ImpactEffect>
 			<DamageBonus type="AbstractArcher">3.500000</DamageBonus>
 		</ProtoAction>
+		<LOS>22.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Arc_Bowman">
 		<MaxHitpoints>140.0000</MaxHitpoints>
@@ -535,6 +543,9 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Cav_WarDog">
 		<Cost resourcetype="Food">20.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="No_Bldg_House">
+		<MaxHitpoints>1250.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<!-- ===============================-->
 	<!-- Non-shared Romans - RO -->
@@ -599,6 +610,8 @@
 			<ImpactEffect>effects\impacts\meleelite</ImpactEffect>
 		</ProtoAction>
 		<Tactics>pvp_spearman.tactics</Tactics>
+		<Cost resourcetype="Food">30.0000</Cost>
+		<Cost resourcetype="Gold">30.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Inf_Spearman">
 		<ProtoAction>
@@ -1371,27 +1384,83 @@
 	<!-- ===============================-->
 	<!-- Gaia and Nonplayable Stuff -->
 	<!-- ===============================-->
+	<!-- Dangerous Animals -->
 	<ProtoUnitOverride name="Bear">
 		<MaxHitpoints>100.0000</MaxHitpoints>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>10.000000</Damage>
+		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="BearPolar">
 		<MaxHitpoints>100.0000</MaxHitpoints>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>10.000000</Damage>
+		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Lion">
 		<MaxHitpoints>100.0000</MaxHitpoints>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>10.000000</Damage>
+		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Crocodile">
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<Damage>12.000000</Damage>
+			<Damage>10.000000</Damage>
 			<ROF>0.000000</ROF>
 			<DamageType>Hand</DamageType>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Rhino">
 		<MaxHitpoints>200.0000</MaxHitpoints>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>6.000000</Damage>
+		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Lynx">
 		<MaxHitpoints>50.0000</MaxHitpoints>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>8.000000</Damage>
+		</ProtoAction>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Wolf">
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>8.000000</Damage>
+		</ProtoAction>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="WolfBlack">
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>8.000000</Damage>
+		</ProtoAction>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="WolfBrown">
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>8.000000</Damage>
+		</ProtoAction>
+	</ProtoUnitOverride>
+	<!-- Herdables -->
+	<ProtoUnitOverride name="Cow">
+		<Tactics>pvp_convertable.tactics</Tactics>
+		<LOS>10.0000</LOS>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Goat">
+		<Tactics>pvp_convertable.tactics</Tactics>
+		<LOS>10.0000</LOS>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Sheep">
+		<Tactics>pvp_convertable.tactics</Tactics>
+		<LOS>10.0000</LOS>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="SheepBrown">
+		<Tactics>pvp_convertable.tactics</Tactics>
+		<LOS>10.0000</LOS>
 	</ProtoUnitOverride>
 </ProtoUnitOverrides>

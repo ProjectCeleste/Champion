@@ -44457,7 +44457,8 @@
 		<MaxRunVelocity>9.0000</MaxRunVelocity>
 		<MovementType>water</MovementType>
 		<TurnRate>3.0000</TurnRate>
-		<AnimFile>CivCelt\Units\Ships\UtilityBoat\UtilityBoat.xml</AnimFile>
+		<AnimFile>Celeste\CivCelt\Units\Ships\UtilityBoat\UtilityBoat.xml</AnimFile>
+		<!-- <AnimFile>CivCelt\Units\Ships\UtilityBoat\UtilityBoat.xml</AnimFile> -->
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
 		<Icon>UserInterface\Icons\Units\CMerchantTransport64_ua</Icon>
@@ -48898,7 +48899,7 @@
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>QuestGiverBldg.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Equipmentorium_ua</Icon>
-		<PortraitIcon>UserInterface\Icons\Buildings\Capital\ArchimedesWorkshop64_ua</PortraitIcon>
+		<PortraitIcon>UserInterface\Icons\Buildings\AvatarEquipmentorium_ua</PortraitIcon>
 		<RolloverTextID>58724</RolloverTextID>
 		<ShortRolloverTextID>58723</ShortRolloverTextID>
 		<InitialHitpoints>10000.0000</InitialHitpoints>
@@ -52692,6 +52693,7 @@
 		<UnitType>ConvertsHerds</UnitType>
 		<UnitType>CapitolBldgAll</UnitType>
 		<UnitType>EquipmentFilterMilitary</UnitType>
+		<UnitType>InvasionWonderBuilding</UnitType>
 		<Armor type ='Ranged' value ='0.8000'/>
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
@@ -52877,6 +52879,7 @@
 		<UnitType>ConvertsHerds</UnitType>
 		<UnitType>CapitolBldgAll</UnitType>
 		<UnitType>EquipmentFilterMilitary</UnitType>
+		<UnitType>InvasionWonderBuilding</UnitType>
 		<Armor type ='Ranged' value ='0.8000'/>
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
@@ -52948,6 +52951,7 @@
 		<UnitType>ConvertsHerds</UnitType>
 		<UnitType>CapitolBldgAll</UnitType>
 		<UnitType>EquipmentFilterMilitary</UnitType>
+		<UnitType>InvasionWonderBuilding</UnitType>
 		<Armor type ='Ranged' value ='0.8000'/>
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
@@ -61710,7 +61714,7 @@
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>QuestGiverBldg.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Equipmentorium_ua</Icon>
-		<PortraitIcon>UserInterface\Icons\Buildings\Capital\ArchimedesWorkshop64_ua</PortraitIcon>
+		<PortraitIcon>UserInterface\Icons\Buildings\AvatarEquipmentorium_ua</PortraitIcon>
 		<RolloverTextID>61248</RolloverTextID>
 		<ShortRolloverTextID>61247</ShortRolloverTextID>
 		<InitialHitpoints>10000.0000</InitialHitpoints>
@@ -88571,7 +88575,7 @@
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>QuestGiverBldg.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Equipmentorium_ua</Icon>
-		<PortraitIcon>UserInterface\Icons\Buildings\Capital\ArchimedesWorkshop64_ua</PortraitIcon>
+		<PortraitIcon>UserInterface\Icons\Buildings\AvatarEquipmentorium_ua</PortraitIcon>
 		<RolloverTextID>66457</RolloverTextID>
 		<ShortRolloverTextID>66456</ShortRolloverTextID>
 		<InitialHitpoints>10000.0000</InitialHitpoints>
@@ -96629,7 +96633,7 @@
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>QuestGiverBldg.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Equipmentorium_ua</Icon>
-		<PortraitIcon>UserInterface\Icons\Buildings\Capital\ArchimedesWorkshop64_ua</PortraitIcon>
+		<PortraitIcon>UserInterface\Icons\Buildings\AvatarEquipmentorium_ua</PortraitIcon>
 		<RolloverTextID>67308</RolloverTextID>
 		<ShortRolloverTextID>67307</ShortRolloverTextID>
 		<InitialHitpoints>10000.0000</InitialHitpoints>
@@ -113480,5 +113484,178 @@
 		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
 		<Command>Delete</Command>
+	</Unit>
+	<!-- Tree Winter Pine-->
+	<Unit id ='1601' name ='TreeWinterCandyCane'>
+		<DBID>3407</DBID>
+		<DisplayNameID>202203</DisplayNameID>
+		<EditorNameID>202204</EditorNameID>
+		<ObstructionRadiusX>1.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\World\CivGeneric\Trees\CandyCaneTrees\CandyCaneTree1x1.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<Icon>UserInterface\Icons\Units\Gaia\Tree64_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Units\Gaia\AvatarTrees_ua</PortraitIcon>
+		<RolloverTextID>202205</RolloverTextID>
+		<ShortRolloverTextID>202205</ShortRolloverTextID>
+		<InitialHitpoints>6.0000</InitialHitpoints>
+		<MaxHitpoints>6.0000</MaxHitpoints>
+		<Bounty>0.0000</Bounty>
+		<InitialResource resourcetype ='Wood'>100.0000</InitialResource>
+		<ResourceSubType>Wood</ResourceSubType>
+		<SoundFile>TreeGreekPine</SoundFile>
+		<MinimapColor red ='0.2300' blue ='0.1000' green ='0.3500'/>
+		<GathererLimit>8</GathererLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>Resource</UnitType>
+		<UnitType>HuntedResource</UnitType>
+		<UnitType>Wood</UnitType>
+		<UnitType>NatureClass</UnitType>
+		<UnitType>Nature</UnitType>
+		<UnitType>Tree</UnitType>
+		<Armor type ='Cavalry' value ='1.0000'/>
+		<Armor type ='Ranged' value ='1.0000'/>
+		<Armor type ='Hand' value ='1.0000'/>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>DieAtZeroResources</Flag>
+		<Flag>DoNotValidateResourceInventory</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>DoNotDieAtZeroHitpoints</Flag>
+		<Flag>DoNotCreateUnitGroupAutomatically</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>ForceToGaia</Flag>
+		<Flag>StartOnNoUpdate</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>DoppleOnlyWhenDead</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>Tracked</Flag>
+	</Unit>
+	<Unit id ='1602' name ='TreeWinterCandyCane2x2'>
+		<DBID>3408</DBID>
+		<DisplayNameID>202206</DisplayNameID>
+		<EditorNameID>202207</EditorNameID>
+		<ObstructionRadiusX>2.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>2.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\World\CivGeneric\Trees\CandyCaneTrees\CandyCaneTree2x2.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<Icon>UserInterface\Icons\Units\Gaia\Tree64_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Units\Gaia\AvatarTrees_ua</PortraitIcon>
+		<RolloverTextID>202208</RolloverTextID>
+		<ShortRolloverTextID>202208</ShortRolloverTextID>
+		<InitialHitpoints>6.0000</InitialHitpoints>
+		<MaxHitpoints>6.0000</MaxHitpoints>
+		<Bounty>0.0000</Bounty>
+		<InitialResource resourcetype ='Wood'>200.0000</InitialResource>
+		<ResourceSubType>Wood</ResourceSubType>
+		<SoundFile>TreeGreekPine2x2</SoundFile>
+		<MinimapColor red ='0.2300' blue ='0.1000' green ='0.2300'/>
+		<GathererLimit>8</GathererLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>Resource</UnitType>
+		<UnitType>HuntedResource</UnitType>
+		<UnitType>Wood</UnitType>
+		<UnitType>NatureClass</UnitType>
+		<UnitType>Nature</UnitType>
+		<UnitType>Tree</UnitType>
+		<Armor type ='Cavalry' value ='1.0000'/>
+		<Armor type ='Ranged' value ='1.0000'/>
+		<Armor type ='Hand' value ='1.0000'/>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>DieAtZeroResources</Flag>
+		<Flag>DoNotValidateResourceInventory</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>DoNotDieAtZeroHitpoints</Flag>
+		<Flag>DoNotCreateUnitGroupAutomatically</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>ForceToGaia</Flag>
+		<Flag>StartOnNoUpdate</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>DoppleOnlyWhenDead</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>Tracked</Flag>
+	</Unit>
+	<Unit id ='1603' name ='Gn_Cap_IceKingsStronghold'>
+		<DBID>3409</DBID>
+		<DisplayNameID>202211</DisplayNameID>
+		<EditorNameID>202212</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>12.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>12.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\WinterEvent\IceKingStronghold\IceKingStronghold.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>Celeste\UserInterface\Icons\Vanity\IceKingsStronghold64_ua</Icon>
+		<PortraitIcon>Celeste\UserInterface\Icons\Vanity\AvatarIceKingsStronghold_ua</PortraitIcon>
+		<RolloverTextID>202209</RolloverTextID>
+		<ShortRolloverTextID>202210</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>10.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Gr_Cap_GreekFortress02</SoundFile>
+		<VisualScale>1.0000</VisualScale>
+		<BuilderLimit>14</BuilderLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>Economic</UnitType>
+		<UnitType>CountsTowardEconomicScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>RewardDelivery</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>StartsAtFullEfficiency</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>PaintTextureWhenPlacing</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>StartingColonyBuilding</Flag>
+		<Flag>ColonyPlacementCenter</Flag>
+		<Flag>TileAlignPlacement</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>Tracked</Flag>
+		<Contain>AbstractVillager</Contain>
+		<Command row ='0' page ='10' column ='2'>Eject</Command>
+		<Command row ='0' page ='10' column ='3'>TownBell</Command>
+		<Command row ='0' page ='10' column ='3'>ReturnToWork</Command>
+		<Command row ='0' page ='10' column ='4'>Delete</Command>
+		<Command row ='0' page ='10' column ='0'>SetGatherPointEconomy</Command>
+		<Command row ='0' page ='10' column ='1'>SetGatherPointMilitary</Command>
 	</Unit>
 </Proto>
