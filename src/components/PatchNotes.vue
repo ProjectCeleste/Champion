@@ -18,7 +18,7 @@
             return {
                 index: 0,
                 patches: [
-                    'Patch21-2.webp',
+                    'Patch22-2.webp',
                     'Patch22-1.webp',
                     'Patch21.webp',
                     'Patch20.webp',
