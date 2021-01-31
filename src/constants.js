@@ -84,7 +84,7 @@ module.exports = {
 		'DamageCavalry': {text: 'Melee-Cavalry DPS', icon: 'US_CavalryDPS_ua.png'},
 		'DamageBonusBuilding': {text: 'Bonus vs. Buildings', icon: 'US_BonusDamagevsBuilding_ua.png'},
 		'DamageSiege': {text: 'Crush DPS', icon: 'US_CrushDPS_ua.png'},
-		'DamageArea': {text: 'Splash Area', icon: 'US_AreaDamage_ua.png'},
+		'DamageArea': {text: 'Damage Area', icon: 'US_AreaDamage_ua.png'},
 		'DamageBonusShip': {text: 'Bonus vs. Ships', icon: 'US_BonusDamagevsShip_ua.png'},
 		'GatherAbstractFish': {text: 'Fish Gather Rate', icon: 'US_FoodGatherRate_ua.png'},
 		'MaxRangeHeal': {text: 'Healing Range', icon: 'US_WeaponRange_ua.png'},
