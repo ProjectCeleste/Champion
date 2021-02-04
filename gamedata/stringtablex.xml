@@ -1129,9 +1129,12 @@
 		<string _locid="33444" symbol="cStringESOPasswordWarning">* Passwords are case-sensitive.</string>
 		<string _locid="33452">Remove Water</string>
 		<string _locid="33524">Reveal Ocean Water</string>
-		<string _locid="33667" symbol="cStringPlayersColonyReachedAge3">%s has reached the Silver Age!</string>
+		<string _locid="33667" symbol="cStringPlayersColonyReachedAge3">%s has reached the &lt;color=0.58 0.74 0.81&gt;Silver Age&lt;/color&gt;!</string>
+		<string _locid="33668" symbol="cStringPlayersColonyReachedAge2">%s has reached the &lt;color=0.94 0.51 0.23&gt;Bronze Age&lt;/color&gt;!</string>
+		<string _locid="33669" symbol="cStringPlayersColonyReachedAge4">%s has reached the &lt;color=0.92 0.64 0.19&gt;Golden Age&lt;/color&gt;!</string>
+		<!-- <string _locid="33667" symbol="cStringPlayersColonyReachedAge3">%s has reached the Silver Age!</string>
 		<string _locid="33668" symbol="cStringPlayersColonyReachedAge2">%s has reached the Bronze Age!</string>
-		<string _locid="33669" symbol="cStringPlayersColonyReachedAge4">%s has reached the Golden Age!</string>
+		<string _locid="33669" symbol="cStringPlayersColonyReachedAge4">%s has reached the Golden Age!</string> -->
 		<string _locid="33712">Set Treasure Type</string>
 		<string _locid="33742">Randomize Treasure Type</string>
 		<string _locid="33753" symbol="cStringNewPassword">New Password:</string>
@@ -2375,7 +2378,8 @@
 		<string _locid="50799">Objective Marker</string>
 		<string _locid="50800">Qst_ObjectiveMarker__</string>
 		<string _locid="50875">Trains Priestesses of Ra</string>
-		<string _locid="50876">Trains Priestesses of Ra and advances to Bronze Age</string>
+		<string _locid="50876">Trains Priestesses of Ra and advances to &lt;color=0.94 0.51 0.23&gt;Bronze Age&lt;/color&gt;</string>
+		<!-- <string _locid="50876">Trains Priestesses of Ra and advances to Bronze Age</string> -->
 		<string _locid="50877">Temple of Ra</string>
 		<string _locid="50878">Eg_Bldg_Temple1__Ra</string>
 		<string _locid="50959">Empowers Buildings, heals friendly units in a small area</string>
@@ -2471,11 +2475,13 @@
 		<string _locid="51150">Archimedes&apos; Mirror Tower</string>
 		<string _locid="51151">Gr_Bldg_ArcMirrorTower__</string>
 		<string _locid="51156">Trains Priests of Set</string>
-		<string _locid="51157">Trains Priests of Set and advances to Silver Age</string>
+		<string _locid="51157">Trains Priests of Set and advances to &lt;color=0.58 0.74 0.81&gt;Silver Age&lt;/color&gt;</string>
+		<!-- <string _locid="51157">Trains Priests of Set and advances to Silver Age</string> -->
 		<string _locid="51158">Temple of Set</string>
 		<string _locid="51159">Eg_Bldg_Temple2__Set</string>
 		<string _locid="51160">Trains Priests of Ptah</string>
-		<string _locid="51161">Trains Priests of Ptah and advances to Golden Age</string>
+		<string _locid="51161">Trains Priests of Ptah and advances to &lt;color=0.92 0.64 0.19&gt;Golden Age&lt;/color&gt;</string>
+		<!-- <string _locid="51161">Trains Priests of Ptah and advances to Golden Age</string> -->
 		<string _locid="51162">Temple of Ptah</string>
 		<string _locid="51163">Eg_Bldg_Temple3__Ptah</string>
 		<string _locid="51175">Chef</string>
@@ -2773,7 +2779,8 @@
 		<string _locid="52115">Blacksmith Kosmas</string>
 		<string _locid="52116">Ranged units are able to snare enemy units on attack, slowing them by 8%</string>
 		<string _locid="52117">Good Sailor Ammon</string>
-		<string _locid="52118">Ships can attack and see 10% farther</string>
+		<string _locid="52118">All ships can attack and see 10% farther</string>
+		<!-- <string _locid="52118">Ships can attack and see 10% farther</string> -->
 		<string _locid="52119">Councilman Onesiphoros</string>
 		<string _locid="52120">Advancing to Golden Age costs 20% less</string>
 		<string _locid="52121">Cowardly Colonel Pamphilos</string>
@@ -2800,7 +2807,8 @@
 		<string _locid="52137">Bolt-Carrier Seleucus</string>
 		<string _locid="52138">Ballistas deal 15% more damage.</string>
 		<string _locid="52139">Ship Engineer Tryphon</string>
-		<string _locid="52140">Ships deal 10% more damage</string>
+		<string _locid="52140">All ships deal 10% more damage</string>
+		<!-- <string _locid="52140">Ships deal 10% more damage</string> -->
 		<string _locid="52141">Architect Tycho</string>
 		<string _locid="52142">Wonders build in 20% less time and cost 20% less</string>
 		<!-- EDIT ORG <string _locid="52142">Wonders build in 20% less time</string> -->
@@ -7007,9 +7015,12 @@
 		<string _locid="57099">An ornate obelisk</string>
 		<string _locid="57100">Large Obelisk</string>
 		<string _locid="57101">Eg_Van_Obelisk1__Large</string>
-		<string _locid="57102">Ships can attack and see 13% farther</string>
+		<string _locid="57102">All ships can attack and see 13% farther</string>
+		<string _locid="57103">All ships can attack and see 16% farther</string>
+		<string _locid="57104">All ships can attack and see 20% farther</string>
+		<!-- <string _locid="57102">Ships can attack and see 13% farther</string>
 		<string _locid="57103">Ships can attack and see 16% farther</string>
-		<string _locid="57104">Ships can attack and see 20% farther</string>
+		<string _locid="57104">Ships can attack and see 20% farther</string> -->
 		<string _locid="57105">An ornate obelisk</string>
 		<string _locid="57106">An ornate obelisk</string>
 		<string _locid="57107">Obelisk</string>
@@ -7090,9 +7101,12 @@
 		<string _locid="57160">Ballistas deal 20% more damage</string>
 		<string _locid="57161">Ballistas deal 25% more damage</string>
 		<string _locid="57162">Ballistas deal 30% more damage</string>
-		<string _locid="57163">Ships deal 13% more damage</string>
+		<string _locid="57163">All ships deal 13% more damage</string>
+		<string _locid="57164">All ships deal 16% more damage</string>
+		<string _locid="57165">All ships deal 20% more damage</string>
+		<!-- <string _locid="57163">Ships deal 13% more damage</string>
 		<string _locid="57164">Ships deal 16% more damage</string>
-		<string _locid="57165">Ships deal 20% more damage</string>
+		<string _locid="57165">Ships deal 20% more damage</string> -->
 		<string _locid="57166">Wonders build in 30% less time and cost 30% less</string>
 		<string _locid="57167">Wonders build in 40% less time and cost 40% less</string>
 		<string _locid="57168">Wonders build in 50% less time and cost 50% less</string>
@@ -7478,7 +7492,8 @@
 		<string _locid="57579" symbol="cStringCriticalHitChance">Critical Hit Chance: +%.1f%%</string>
 		<string _locid="57580" symbol="cStringHitpointsName">Health:</string>
 		<string _locid="57581" symbol="cStringBonusDamage">Bonus Damage:</string>
-		<string _locid="57582" symbol="cStringBonusDamageProtection">Bonus Damage Protection:</string>
+		<string _locid="57582" symbol="cStringBonusDamageProtection">Bonus Dmg. Protection:</string>
+		<!-- <string _locid="57582" symbol="cStringBonusDamageProtection">Bonus Damage Protection:</string> -->
 		<string _locid="57583" symbol="cStringTrainTime">Training Time:</string>
 		<string _locid="57584" symbol="cStringSnare">Snare:</string>
 		<string _locid="57585" symbol="cStringSnareResist">Snare Resist:</string>
@@ -8139,7 +8154,8 @@
 		<string _locid="58465">Swanship</string>
 		<string _locid="58466">Ce_Shp_Warship__</string>
 		<string _locid="58467">Boosts damage dealt by friendly units, heals friendly units in a small area</string>
-		<string _locid="58468">Boosts damage dealt by friendly units, heals friendly units in a small area</string>
+		<string _locid="58468">Boosts damage dealt by friendly units by 20% while healing them, heals friendly units in a small area</string>
+		<!-- <string _locid="58468">Boosts damage dealt by friendly units, heals friendly units in a small area</string> -->
 		<string _locid="58469">Druid</string>
 		<string _locid="58470">Ce_Spc_Druid__</string>
 		<string _locid="58471">Sacrifices animals for powerful boosts, converts enemy units, heals friendly units out of combat</string>
@@ -8713,7 +8729,8 @@
 		<string _locid="59109">Metalworking</string>
 		<string _locid="59110">Create Celtic equipment and consumables. \n \nExclusive to the Celtic civilization.</string>
 		<string _locid="59111">Garrisons Villagers for more efficient gathering of Gold and bonus Gold conservation</string>
-		<string _locid="59112">Builds on top of Gold Deposits and garrisons Villagers for more efficient gathering of Gold and bonus Gold conservation</string>
+		<string _locid="59112">Builds on top of Gold Deposits and garrisons Villagers for more efficient gathering of Gold and 50% bonus Gold conservation</string>
+		<!-- <string _locid="59112">Builds on top of Gold Deposits and garrisons Villagers for more efficient gathering of Gold and bonus Gold conservation</string> -->
 		<string _locid="59113">Gold Mine</string>
 		<string _locid="59114">Ce_Bldg_GoldMine__</string>
 		<string _locid="59115">Village Hall</string>
@@ -8917,7 +8934,8 @@
 		<string _locid="59322">Ram Head</string>
 		<string _locid="59323">Dark-Iron Battle Ram</string>
 		<string _locid="59324">Ram Head</string>
-		<string _locid="59325">Ardwinna&apos;s Great Boar Ram</string>
+		<string _locid="59325">Arduinna&apos;s Great Boar Ram</string>
+		<!-- <string _locid="59325">Ardwinna&apos;s Great Boar Ram</string> -->
 		<string _locid="59326">Scout Special</string>
 		<string _locid="59327">Novice&apos;s Ranger Helm</string>
 		<string _locid="59328">Shield</string>
@@ -9137,7 +9155,8 @@
 		<string _locid="59548">Warpaint</string>
 		<string _locid="59549">Barinthus&apos; Visage of Grounding</string>
 		<string _locid="59550">Warpaint</string>
-		<string _locid="59551">Arduinnna&apos;s Visage of Renewal</string>
+		<string _locid="59551">Arduinna&apos;s Visage of Renewal</string>
+		<!-- <string _locid="59551">Arduinnna&apos;s Visage of Renewal</string> -->
 		<string _locid="59552">Warpaint</string>
 		<string _locid="59553">Epona&apos;s Visage of Quickening</string>
 		<string _locid="59554">Warpaint</string>
@@ -11499,7 +11518,8 @@
 		<!-- EDIT ORG <string _locid="62384">Cavalry units move 5% faster</string> -->
 		<string _locid="62385">Villagers and Caravans train in 15% less time</string>
 		<!-- EDIT ORG <string _locid="62385">Villagers train in 8% less time</string> -->
-		<string _locid="62386">Ships have 25% more health</string>
+		<string _locid="62386">All ships have 25% more health</string>
+		<!-- <string _locid="62386">Ships have 25% more health</string> -->
 		<string _locid="62387">Priest units train in 25% less time and cost 25% less</string>
 		<string _locid="62388">Infantry units are 50% more resistant to snare and are able to snare enemy units on attack, slowing them by 35%</string>
 		<!-- EDIT ORG <string _locid="62388">Infantry units are 50% more resistant to snare</string> -->
@@ -12063,9 +12083,9 @@
 		<string _locid="63604">Acichorios&apos; Trireme</string>
 		<string _locid="63605" symbol="cStringTransferStatusMarketplaceInUse">You have unsold items in the Global Marketplace.</string>
 		<string _locid="63606">The Village of Sens is the home of the Senones tribe of northern Celtica. The people are commanded by the great warrior Brennos. The Senones are an honorable people who are always ready for a fight.</string>
-		<string _locid="63607">Vindelicia is the home of the Vindelici tribe.The Vindelici command a large amount of the Eastern Alps all the way to the Adriatic Sea. Drust currently guides the people.</string>
+		<string _locid="63607">Vindelicia is the home of the Vindelici tribe. The Vindelici command a large amount of the Eastern Alps all the way to the Adriatic Sea. Drust currently guides the people.</string>
 		<string _locid="63608">Massalia is a coastal port town founded by the Greek, Protis, and his Celtic wife, Gyptis. Massalia is a bustling trade port, trading Celtic metal for Greek wine. Since it is a place of great wealth, Massalia is often under attack by pillaging Celtic tribes.</string>
-		<string _locid="63609">Tylis is a Celtic city-state founded by Comontorios. It is the staging point of the Celtic invasion of Greece. Tylis&apos; presence in the region unnerves the Thracians and other neaby city-states, and many pay tribute to avoid conflict.</string>
+		<string _locid="63609">Tylis is a Celtic city-state founded by Comontorios. It is the staging point of the Celtic invasion of Greece. Tylis&apos; presence in the region unnerves the Thracians and other nearby city-states, and many pay tribute to avoid conflict.</string>
 		<string _locid="63612" symbol="cStringChatMatchmakingCommand">You cannot use that command while matchmaking.</string>
 		<string _locid="63613">Skirmish Launch Bundle Offer</string>
 		<string _locid="63614">For a limited time, get the Skirmish Booster Pack when you purchase both Pro Persian and Premium Egyptian Civilization Packs through this offer only.\n \nItems will automatically appear in your game. Be sure not to repurchase items included in this offer.</string>
@@ -14273,7 +14293,8 @@
 		<string _locid="66024">Stables</string>
 		<string _locid="66025">Ba_Bldg_Stables__</string>
 		<string _locid="66026">Trains Priests, researches advanced upgrades</string>
-		<string _locid="66027">Trains Priests, researches advanced upgrades, and advances to Bronze Age</string>
+		<string _locid="66027">Trains Priests, researches advanced upgrades, and advances to &lt;color=0.94 0.51 0.23&gt;Bronze Age&lt;/color&gt;</string>
+		<!-- <string _locid="66027">Trains Priests, researches advanced upgrades, and advances to Bronze Age</string> -->
 		<string _locid="66028">Ziggurat</string>
 		<string _locid="66029">Ba_Bldg_Ziggurat__</string>
 		<string _locid="66030">Trains Siege units</string>
@@ -15641,7 +15662,7 @@
 		<string _locid="67399">Mounted Training</string>
 		<string _locid="67400">Improves &lt;color=0.32 0.65 1.0&gt;Asabara&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Mounted Archer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Cataphract&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Snare Resistance&lt;/color&gt;</string>
 		<string _locid="67401">Horsemanship</string>
-		<string _locid="67402">Improves &lt;color=0.32 0.65 1.0&gt;Asabara&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Mounted Archer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Cataphract&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Resistance&lt;/color&gt;</string>
+		<string _locid="67402">Improves &lt;color=0.32 0.65 1.0&gt;Asabara&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Mounted Archer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Cataphract&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Snare Resistance&lt;/color&gt;</string>
 		<string _locid="67403">Purebred</string>
 		<string _locid="67404">Improves &lt;color=0.32 0.65 1.0&gt;Horseman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Carpentom&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Snare Resistance&lt;/color&gt;</string>
 		<string _locid="67405">Purebred</string>
@@ -16927,8 +16948,8 @@
 		<!-- ====================================================-->
 		<!-- Celeste PVP Balance Changes -->
 		<string _locid="110028">Improves &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110029">Improves &lt;color=0.32 0.65 1.0&gt;Lancer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Charge Attack\n(x2.5 Bonus Damage)&lt;/color&gt;</string>
-		<string _locid="110030">Improves &lt;color=0.32 0.65 1.0&gt;Siege Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Maxiumum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Snare Immunity&lt;/color&gt;</string>
+		<string _locid="110029">Improves &lt;color=0.32 0.65 1.0&gt;Lancer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Charge Attack\n(x2.5 Bonus Damage)&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110030">Improves &lt;color=0.32 0.65 1.0&gt;Siege Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Maxiumum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-1 Population Count&lt;/color&gt;</string>
 		<string _locid="110031">Improves &lt;color=0.32 0.65 1.0&gt;Champion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;</string>
 		<string _locid="110032">Freyja&apos;s Blessing</string>
 		<string _locid="110033">Improves &lt;color=0.32 0.65 1.0&gt;Guard Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;</string>
@@ -16945,7 +16966,7 @@
 		<string _locid="110044">Improves &lt;color=0.32 0.65 1.0&gt;Elephant Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Crush Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Melee-Cavalry Armor&lt;/color&gt; </string>
 		<string _locid="110045">Reduces training time of &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt;, but changes their cost to Gold.*&lt;color=0.0 1.0 0.0&gt;-33% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-40 Food Cost&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;+40 Gold Cost&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Can Be Toggled On/Off&lt;/color&gt;</string>
 		<string _locid="110046">Activate Paid Labor - Villagers train in 33% less time, but changes their cost to Gold</string>
-		<string _locid="110047">Improves &lt;color=0.32 0.65 1.0&gt;Berserker&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+4 Health Regen. Per Second&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Charge&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Snare Immunity&lt;/color&gt;</string>
+		<string _locid="110047">Improves &lt;color=0.32 0.65 1.0&gt;Berserker&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+4 Health Regen. Per Second&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Charge&lt;/color&gt;</string>
 		<string _locid="110048">Improves &lt;color=0.32 0.65 1.0&gt;Magus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Conversion Rate&lt;/color&gt;</string>
 		<string _locid="110049">Improves &lt;color=0.32 0.65 1.0&gt;Priest&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Conversion Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Conversion Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Line-of-Sight&lt;/color&gt;</string>
 		<string _locid="110050">Grand Priest</string>
@@ -16957,8 +16978,8 @@
 		<string _locid="110056">Noble Rhapsode</string>
 		<string _locid="110057">Improves &lt;color=0.32 0.65 1.0&gt;Camel Rider&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;</string>
 		<string _locid="110058">Improves &lt;color=0.32 0.65 1.0&gt;Chariot Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-25% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Conversion Resistance&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;</string>
-		<string _locid="110059">Improves &lt;color=0.32 0.65 1.0&gt;War Elephant&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Conversion Resistance&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110060">Improves &lt;color=0.32 0.65 1.0&gt;Throwing Axeman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Ignore Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Snare&lt;/color&gt;</string>
+		<string _locid="110059">Improves &lt;color=0.32 0.65 1.0&gt;War Elephant&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Conversion Resistance&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110060">Improves &lt;color=0.32 0.65 1.0&gt;Throwing Axeman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Ignore Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Attack Rate&lt;/color&gt;</string>
 		<string _locid="110061">Improves &lt;color=0.32 0.65 1.0&gt;Palintonon&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Maxiumum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Line-of-Sight&lt;/color&gt;</string>
 		<string _locid="110062">Improves &lt;color=0.32 0.65 1.0&gt;Horseman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Snare&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Splash Damage Protection&lt;/color&gt;</string>
 		<string _locid="110063">Improves &lt;color=0.32 0.65 1.0&gt;Hypaspist&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;</string>
@@ -16982,7 +17003,7 @@
 		<string _locid="110081">Call of the Boar</string>
 		<string _locid="110082">Increases &lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt; damage.*&lt;color=0.0 1.0 0.0&gt;+5% Damage&lt;/color&gt;</string>
 		<string _locid="110083">Call of the Bull</string>
-		<string _locid="110084">Improves &lt;color=0.32 0.65 1.0&gt;Ram&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Attack Speed&lt;/color&gt;</string>
+		<string _locid="110084">Improves &lt;color=0.32 0.65 1.0&gt;Ram&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Attack Rate&lt;/color&gt;</string>
 		<string _locid="110085">Call of Ratis</string>
 		<string _locid="110086">Improves &lt;color=0.32 0.65 1.0&gt;Fortress&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-30% Build Time&lt;/color&gt;</string>
 		<string _locid="110087">Ptolemy&apos;s Masonry</string>
@@ -17055,6 +17076,16 @@
 		<string _locid="110152">Improves &lt;color=0.32 0.65 1.0&gt;Skirmisher&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110153">Improves &lt;color=0.32 0.65 1.0&gt;Skirmisher&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110154">Improves &lt;color=0.32 0.65 1.0&gt;Champion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;</string>
+		<string _locid="110155">Boosts damage dealt by friendly units by 10% while healing them, heals friendly units in a small area</string>
+		<string _locid="110156">Builds on top of Gold Deposits and garrisons Villagers for more efficient gathering of Gold and 25% bonus Gold conservation</string>
+		<string _locid="110157">Trains Priestesses of Ra and advances to &lt;color=0.94 0.51 0.23&gt;Bronze Age&lt;/color&gt;; the first Temple of Ra built grants a free &lt;color=0.32 0.65 1.0&gt;Priestess of Ra&lt;/color&gt;</string>
+		<string _locid="110158">Trains Priests of Set and advances to &lt;color=0.58 0.74 0.81&gt;Silver Age&lt;/color&gt;; the first Temple of Set built grants a free &lt;color=0.32 0.65 1.0&gt;Priest of Set&lt;/color&gt;</string>
+		<string _locid="110159">Trains Priests of Ptah and advances to &lt;color=0.92 0.64 0.19&gt;Golden Age&lt;/color&gt;; the first Temple of Ptah built grants a free &lt;color=0.32 0.65 1.0&gt;Priest of Ptah&lt;/color&gt;</string>
+		<string _locid="110160">Improves &lt;color=0.32 0.65 1.0&gt;Caravan&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110161">Improves &lt;color=0.32 0.65 1.0&gt;Sarissophoroi&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Maximum Range&lt;/color&gt;</string>
+		<string _locid="110162">Improves &lt;color=0.32 0.65 1.0&gt;Asabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110163">Improves &lt;color=0.32 0.65 1.0&gt;Mounted Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Snare&lt;/color&gt;</string>
+		<string _locid="110164">Imrpoves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Snare Resistance&lt;/color&gt;</string>
 		<!-- ====================================================-->
 		<!-- Celeste New PvP Maps -->
 		<string _locid="130001" symbol="cStringMarshlands">Marshlands</string>
@@ -17694,6 +17725,7 @@
 		<string _locid="191018">(Not available in co-op) Enable and disable Skirmish Champion mode, which disables advisors, milestones and stats for gear. Enable this mode if you want to have a classic Age of Empires experience.</string>
 		<string _locid="191019" symbol="cStringYouWantToTravelSparta">Do you want to travel to Sparta now?</string>
 		<string _locid="191020">Low/None</string>
+		<string _locid="191021">Losses</string>
 		<!-- ====================================================-->
 		<!-- NORSE PACK -->
 		<!-- REGION -->
@@ -17809,6 +17841,7 @@
 		<string _locid="201012">Find Wood Gatherers (in group)</string>
 		<string _locid="201013">Find Gold Gatherers (in group)</string>
 		<string _locid="201014">Find Stone Gatherers (in group)</string>
+		<string _locid="201046">Norse Infantry Building Construction Hotkeys</string>
 		<!-- ====================================================-->
 		<!-- New Server Tooltips (202001-205000) -->
 		<!-- ====================================================-->
@@ -18024,6 +18057,8 @@
 		<string _locid="202214">Ice to meet you! We keep records of previous quests here. Which one would you like to see?</string>
 		<string _locid="202215">Heavy Spear of the Ice King</string>
 		<string _locid="202216">Javelin of the Ice King</string>
+		<string _locid="202217">Fast, heavy-hitting, effective against Ranged, Siege and Priests</string>
+		<string _locid="202218">Fast, heavy-hitting, effective against Ranged, Siege and Priests</string>
 		<!-- ====================================================-->
 		<!-- New Gaia (205001-207000) -->
 		<!-- ====================================================-->
@@ -18267,10 +18302,38 @@
 		<string _locid="209862">This Set contains newer items that were added in Project Celeste, and it is the Set that continues to receive new items. \n \nAvailable only after reaching level 40 (and also in Event Quests, regardless of level), Chests from this Set have every item from the Classic Set in them, with the newer items also included in their loot table. \n \nYou can see which Quests have Treasure Chests from the Celeste Set by looking in the rewards section of Quest description. \n \nYou can also search for Celeste items using the Search Tool on our website and searching for “celeste”. Click on the button below to open the Search Tool!</string>
 		<string _locid="209863">Item Sets</string>
 		<!-- ====================================================-->
+		<!-- New Loading Screens (290001-299999) -->
+		<!-- ====================================================-->
+		<!-- PvP Guide -->
+		<string _locid="290001">Available Now in Sparta PVP</string>
+		<string _locid="290002">The PvP Guide</string>
+		<string _locid="290003">Learn New Tips and Tricks That Take Your Skills to the Next Level</string>
+		<string _locid="290004">Improve Your Skills!</string>
+		<string _locid="290005">Climb the Leaderboard!</string>
+		<string _locid="290006">Equip Exclusive Vanity Gear!</string>
+		<!-- Bahrams Store -->
+		<string _locid="290007">Available Now in Tarsos</string>
+		<string _locid="290008">Bahram&apos;s Bulk Bundles</string>
+		<string _locid="290009">Buy Materials in Full Stacks, Saving You Precious Time!</string>
+		<string _locid="290010">Buy Full Material Stacks!</string>
+		<string _locid="290011">See the Beautiful City of Tarsos!</string>
+		<string _locid="290012">Visit Bahram&apos;s Store!</string>
+		<!-- Legendary Advisors -->
+		<string _locid="290013">Available Now</string>
+		<string _locid="290014">Legendary Advisors!</string>
+		<string _locid="290015">Powerful Advisors that Take Your Units&apos; Power to the Next Level</string>
+		<string _locid="290016">Available in All Level 40 Treasure Chests</string>
+		<!-- Reforge -->
+		<string _locid="290017">Spartan Forge</string>
+		<string _locid="290018">Reforge Your Legendary Items to Try and Get Better Stats!</string>
+		<string _locid="290019">Most Legendary Gear Can Be Reforged</string>
+		<string _locid="290020">Change Your Items&apos; Stats!</string>
+		<string _locid="290021">Find The Forge Here</string>
+		<!-- ====================================================-->
 		<!-- New cStrings (300001-400000) -->
 		<!-- ====================================================-->
 		<string _locid="300001" symbol="cStringSelfHealEffectNoAction">Regen. Rate: %s%.1f Health Per Second</string>
-		<string _locid="300002" symbol="cStringHasteEffectNoAction">Attack Speed: %s%.1f%%</string>
+		<string _locid="300002" symbol="cStringHasteEffectNoAction">Attack Rate: %s%.1f%%</string>
 		<string _locid="300003" symbol="cStringAbstractNameFarm">Farm</string>
 		<string _locid="300004" symbol="cStringAbstractNameWall">Wall</string>
 		<string _locid="300005" symbol="cStringAbstractNameTownCenter">Town Center</string>
@@ -18289,6 +18352,18 @@
 		<string _locid="300018" symbol="cStringChatArenaPlayerNameDisplay">- Player %s</string>
 		<string _locid="300019" symbol="cStringChatArenaPlayerTeamDisplay">- Player %s Team %d</string>
 		<string _locid="300020" symbol="cStringChatArenaPlayerHandicapAmount">with Handicap +%d%%</string>
+		<string _locid="300021" symbol="cStringIgnoreArmorName">Ignore Armor: </string>
+		<string _locid="300022" symbol="cStringIgnoreArmorIcon">&lt;icon=&quot;(16)(Celeste/UserInterface/Icons/UnitStats/US_IgnoreArmor_ua)&quot;&gt;</string>
+		<string _locid="300023" symbol="cStringAreaDamageArmorIcon">&lt;icon=&quot;(16)(Celeste/UserInterface/Icons/UnitStats/US_SplashArmor_ua)&quot;&gt;</string>
+		<string _locid="300024" symbol="cStringConvertResistIcon">&lt;icon=&quot;(16)(Celeste/UserInterface/Icons/UnitStats/US_ConvertResist_ua)&quot;&gt;</string>
+		<string _locid="300025" symbol="cStringSnareResistName">Snare Resistance: </string>
+		<string _locid="300026" symbol="cStringSnareResistIcon">&lt;icon=&quot;(16)(Celeste/UserInterface/Icons/UnitStats/US_SnareResist_ua)&quot;&gt;</string>
+		<string _locid="300027" symbol="cStringAreaDamageArmorName">Splash Damage Armor: </string>
+		<string _locid="300028" symbol="cStringConvertResistAltName">Conversion Resistance:</string>
+		<string _locid="300029" symbol="cStringHealAreaName">Healing Area: </string>
+		<string _locid="300030" symbol="cStringHealAreaIcon">&lt;icon=&quot;(16)(Celeste/UserInterface/Icons/UnitStats/US_HealArea_ua)&quot;&gt;</string>
+		<string _locid="300031" symbol="cStringSelfHealName">Regen. Rate</string>
+		<string _locid="300032" symbol="cStringSelfHealIcon">&lt;icon=&quot;(16)(Celeste/UserInterface/Icons/UnitStats/US_SelfHeal_ua)&quot;&gt;</string>
 		<!-- Roman Strings -->
 		<string _locid="430001" symbol="cStringCivNameRoman">Roman</string>
 		<string _locid="430002">The glorious Roman Empire marches triumphantly! At its height, Rome holds almost all of the known world under its yoke.\n \nTake command of Rome&apos;s Elite officers and lead your Legionaries to victory with the support of auxiliary troops conscripted from Rome&apos;s foreign provinces.\n \nEmploy Engineers to construct your empire and bolster your siege weapons. Expand Rome&apos;s influence through technological upgrades at the Forum.\n \nWage Bellum Romanum and conquer the world. Roma Invicta!\n \n \n</string>

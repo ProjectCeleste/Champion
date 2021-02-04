@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<tactics>
+	<action>
+		<name>SpawnPriest</name>
+		<type>Maintain</type>
+		<MaintainEntry>
+		  <TrainCount>1</TrainCount>
+		  <UnitsOwned>1</UnitsOwned>
+		  <RateMultiplier>10000.0</RateMultiplier>
+		  <TrainProtoUnit>Eg_Spc_PriestSet</TrainProtoUnit>
+		</MaintainEntry>
+		<active>0</active>
+		<singleuse>1</singleuse>
+		<persistent>1</persistent>
+	</action>
+	<tactic>
+		Normal
+		<action>SpawnPriest</action>
+	</tactic>
+</tactics>

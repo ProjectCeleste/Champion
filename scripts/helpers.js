@@ -43,7 +43,8 @@ module.exports = {
             const string = language[key]
             if(string['#text']) {
                 const text = new String(string['#text']).valueOf()
-                while (words = regex.exec(text)) {
+                let words
+                while ((words = regex.exec(text))) {
                     if(highlightedWords.indexOf(words[1]) === -1) {
                         highlightedWords.push(words[1])
                     }
@@ -101,6 +102,10 @@ module.exports = {
     parseDescription(string) {
         return string.replace(/&lt;color=1\.0 0\.0 0\.0&gt;(.*?)&lt;\/color&gt;/g, '<span class="text-negative">$1</span>')
                      .replace(/&lt;color=0\.0 1\.0 0\.0&gt;(.*?)&lt;\/color&gt;/g, '<span class="text-positive">$1</span>')
+                     .replace(/&lt;color=0\.94 0\.51 0\.23&gt;(.*?)&lt;\/color&gt;/g, '<span class="text-bronze">$1</span>')
+                     .replace(/&lt;color=0\.58 0\.74 0\.81&gt;(.*?)&lt;\/color&gt;/g, '<span class="text-silver">$1</span>')
+                     .replace(/&lt;color=0\.92 0\.64 0\.19&gt;(.*?)&lt;\/color&gt;/g, '<span class="text-golden">$1</span>')
+                     .replace(/&lt;color=0\.32 0\.65 1\.0&gt;(.*?)&lt;\/color&gt;/g, '<span class="text-highlight">$1</span>')
     },
     parseUnitStats(unit, stats) {
         if(unit.MaxHitpoints) {

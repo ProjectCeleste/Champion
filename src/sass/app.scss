@@ -1,5 +1,5 @@
-@import 'fonts';
-@import 'animations';
+@import "fonts";
+@import "animations";
 
 * {
     box-sizing: border-box;
@@ -30,7 +30,7 @@ img {
 body {
     margin: 0;
 
-    background-image: url('~@/assets/img/TechtreeBG5.jpg');
+    background-image: url("~@/assets/img/TechtreeBG5.jpg");
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -38,7 +38,11 @@ body {
     min-height: 100vh;
 }
 
-h1, h2, h3, h4, h5 {
+h1,
+h2,
+h3,
+h4,
+h5 {
     margin: 0;
 }
 
@@ -62,19 +66,34 @@ h1, h2, h3, h4, h5 {
     color: $color-category;
     font-size: 16px;
     text-shadow: none;
-    font-family: 'Ashley Crawford MT';
+    font-family: "Ashley Crawford MT";
 }
 
 .text-heading {
     color: $font-color;
     font-size: 24px;
     text-shadow: 2px 0 2px #192b33;
-    font-family: 'Ashley Crawford MT';
+    font-family: "Ashley Crawford MT";
 }
 
 .text-highlight {
     color: $color-hightlight;
     font-weight: 700;
+    text-shadow: 1px 0 1px #192b33;
+}
+
+.text-bronze {
+    color: $color-bronze;
+    text-shadow: 1px 0 1px #192b33;
+}
+
+.text-silver {
+    color: $color-silver;
+    text-shadow: 1px 0 1px #192b33;
+}
+
+.text-golden {
+    color: $color-golden;
     text-shadow: 1px 0 1px #192b33;
 }
 

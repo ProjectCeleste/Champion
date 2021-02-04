@@ -6541,15 +6541,17 @@
 		<ContentPack>1</ContentPack>
 		<Flag>Shadow</Flag>
 		<Effects>
-			<Effect type="Data" amount="100.0000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
+			<Effect type="Data" amount="10000.0000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeScout1</Target>
 			</Effect>
+			<!-- EDIT ORG 100 -->
 			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">AbstractVillager</Target>
 			</Effect>
-			<Effect type="Data" amount="100.0000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
+			<Effect type="Data" amount="10000.0000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">AbstractNuggetGuard</Target>
 			</Effect>
+			<!-- EDIT ORG 100 -->
 		</Effects>
 	</Tech>
 	<Tech name="TechInfantry Arm2" type="Normal">
@@ -19940,14 +19942,20 @@
 		<DBID>5114</DBID>
 		<DisplayNameID>63874</DisplayNameID>
 		<Cost resourcetype="Food">50.0000</Cost>
-		<ResearchPoints>20.0000</ResearchPoints>
+		<ResearchPoints>15.0000</ResearchPoints>
+		<!-- EDIT ORG 20 -->
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechLoom1_ua</Icon>
-		<RolloverTextID>63873</RolloverTextID>
+		<RolloverTextID>110164</RolloverTextID>
+		<!-- <RolloverTextID>63873</RolloverTextID> -->
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
 		<Effects>
 			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<!-- EDIT ADDED-->
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 		</Effects>
@@ -30571,10 +30579,6 @@
 			<Effect type="Data" action="RangedAttack" amount="1.5000" scaling="0.0000" subtype="DamageArea" relativity="Absolute">
 				<Target type="ProtoUnit">No_Sie_Palintonon</Target>
 			</Effect>
-			<Effect type="Data" action="MeleeAttack" amount="0.9000" scaling="0.0000" subtype="TargetSpeedBoost" relativity="Percent">
-				<Target type="ProtoUnit">No_Inf_Ulfhednar</Target>
-			</Effect>
-			<!-- edit add-->
 		</Effects>
 	</Tech>
 	<Tech name="NorthernHero02_Action02" type="Normal">
@@ -31479,12 +31483,15 @@
 		<ContentPack>24</ContentPack>
 		<Flag>IsAward</Flag>
 		<Effects>
-			<Effect type="Data" amount="0.0800" scaling="0.0000" subtype="ArmorVulnerability" relativity="Percent">
+			<Effect type="Data" amount="0.0800" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+				<Target type="ProtoUnit">AbstractInfantry</Target>
+			</Effect>
+			<!-- <Effect type="Data" amount="0.0800" scaling="0.0000" subtype="ArmorVulnerability" relativity="Percent">
 				<Target type="ProtoUnit">AbstractInfantry</Target>
 			</Effect>
 			<Effect type="Data" amount="0.0800" scaling="0.0000" subtype="ArmorVulnerability" relativity="Percent">
 				<Target type="ProtoUnit">AbstractInfantry</Target>
-			</Effect>
+			</Effect> -->
 		</Effects>
 	</Tech>
 	<Tech name="C07_L40_A" type="Normal">
@@ -31543,7 +31550,7 @@
 				<Target type="ProtoUnit">Eg_Cav_WarElephant</Target>
 			</Effect>
 			<!-- EDIT ORG 1.3 -->
-			<Effect type="Data" amount="1.7500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
+			<Effect type="Data" amount="3.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Cav_WarElephant</Target>
 			</Effect>
 			<!-- <Effect type="Data" amount="1.3000" scaling="0.0000" subtype="ConvertResist" relativity="Percent"><Target type="ProtoUnit">Eg_Cav_WarElephant</Target></Effect> EDITING THIS OUT FOR NOW -->
@@ -32109,7 +32116,7 @@
 			<Effect type="Data" action="Charge" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
 				<Target type="ProtoUnit">Ba_Cav_Lancer</Target>
 			</Effect>
-			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+			<Effect type="Data" amount="1.0510" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Cav_Lancer</Target>
 			</Effect>
 		</Effects>
@@ -32129,7 +32136,7 @@
 		</Prereqs>
 		<Effects>
 			<Effect type="SetName" proto="Ba_Sie_SiegeTower" culture="none" newName="66230"/>
-			<Effect type="Data" amount="1000.0000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
+			<Effect type="Data" amount="-1.0000" scaling="0.0000" subtype="PopulationCount" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Sie_SiegeTower</Target>
 			</Effect>
 			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
@@ -32637,7 +32644,10 @@
 			<Effect type="Data" action="Charge" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
 				<Target type="ProtoUnit">No_Inf_Berserker</Target>
 			</Effect>
-			<Effect type="Data" amount="1000.0000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
+			<!-- <Effect type="Data" amount="1000.0000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Berserker</Target>
+			</Effect> -->
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_Berserker</Target>
 			</Effect>
 		</Effects>
@@ -33016,7 +33026,7 @@
 				<Target type="ProtoUnit">Eg_Cav_WarElephant</Target>
 			</Effect>
 			<Effect type="SetName" proto="Eg_Cav_WarElephant" culture="none" newName="64582"/>
-			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Cav_WarElephant</Target>
 			</Effect>
 		</Effects>
@@ -33039,7 +33049,13 @@
 			<Effect type="Data" amount="0.4000" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
 				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="0.7500" scaling="0.0000" subtype="TargetSpeedBoost" relativity="Percent">
+			<!-- <Effect type="Data" action="RangedAttack" amount="0.7500" scaling="0.0000" subtype="TargetSpeedBoost" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
+			</Effect> -->
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.4000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
 			</Effect>
 		</Effects>
@@ -34110,7 +34126,8 @@
 		<DisplayNameID>110094</DisplayNameID>
 		<Cost resourcetype="Food">25.0000</Cost>
 		<Cost resourcetype="Gold">25.0000</Cost>
-		<ResearchPoints>20.0000</ResearchPoints>
+		<ResearchPoints>15.0000</ResearchPoints>
+		<!-- EDIT ORG 20 -->
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\PVP_TechScoutHPRegen1_ua</Icon>
 		<RolloverTextID>110093</RolloverTextID>
@@ -34172,6 +34189,18 @@
 			<Effect type="TechStatus" status="unobtainable">EgyptTechAge1_Shadow</Effect>
 			<Effect type="TechStatus" status="unobtainable">EgyptTechAge2_Shadow</Effect>
 			<Effect type="TechStatus" status="unobtainable">EgyptTechAge3_Shadow</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_EgyptTechTemple1_Shadow</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_EgyptTechTemple2_Shadow</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_EgyptTechTemple3_Shadow</Effect>
+			<Effect type="Data" action="SpawnPriestess" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Eg_Bldg_Temple1</Target>
+			</Effect>
+			<Effect type="Data" action="SpawnPriest" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Eg_Bldg_Temple2</Target>
+			</Effect>
+			<Effect type="Data" action="SpawnPriest" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Eg_Bldg_Temple3</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="PVP_Pe_Ct_BldgTownCenter1" type="Normal">
@@ -39337,7 +39366,7 @@
 			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Inf_RoyalGuard</Target>
 			</Effect>
-			<Effect type="Data" amount="0.2500" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Inf_RoyalGuard</Target>
 			</Effect>
 		</Effects>
@@ -40887,6 +40916,183 @@
 		<Effects>
 			<Effect type="Data" amount="-200.0000" scaling="0.0000" subtype="Cost" resource="Food" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_Ziggurat</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_EgyptTechTemple1_Shadow" type="Normal">
+		<DBID>7194</DBID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>terrain\trees\berrybush_icon_64</Icon>
+		<ContentPack>2</ContentPack>
+		<Prereqs>
+			<TypeCount unit="Eg_Spc_PriestRa" count="2.0000" state="anyState" operator="gte"/>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="SpawnPriestess" amount="0.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
+				<Target type="ProtoUnit">Eg_Bldg_Temple1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_EgyptTechTemple2_Shadow" type="Normal">
+		<DBID>7195</DBID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>terrain\trees\berrybush_icon_64</Icon>
+		<ContentPack>2</ContentPack>
+		<Prereqs>
+			<TechStatus status="Active">EgpytCapAge3</TechStatus>
+			<TypeCount unit="Eg_Spc_PriestSet" count="1.0000" state="anyState" operator="gte"/>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="SpawnPriest" amount="0.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
+				<Target type="ProtoUnit">Eg_Bldg_Temple2</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_EgyptTechTemple3_Shadow" type="Normal">
+		<DBID>7196</DBID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>terrain\trees\berrybush_icon_64</Icon>
+		<ContentPack>2</ContentPack>
+		<Prereqs>
+			<TechStatus status="Active">EgpytCapAge4</TechStatus>
+			<TypeCount unit="Eg_Spc_PriestPtah" count="1.0000" state="anyState" operator="gte"/>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="SpawnPriest" amount="0.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
+				<Target type="ProtoUnit">Eg_Bldg_Temple3</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_CeltTechCaravan1" type="Normal">
+		<DBID>7197</DBID>
+		<DisplayNameID>59046</DisplayNameID>
+		<Cost resourcetype="Wood">300.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\C03TechWoodenRoad_ua</Icon>
+		<RolloverTextID>110160</RolloverTextID>
+		<ContentPack>5</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeCaravan1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_PersiaTechCaravan1" type="Normal">
+		<DBID>7198</DBID>
+		<DisplayNameID>61334</DisplayNameID>
+		<Cost resourcetype="Wood">300.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\C04TechRoyalRoads_ua</Icon>
+		<RolloverTextID>110160</RolloverTextID>
+		<ContentPack>6</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">Pe_Ct_UnitCaravan1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeCaravan1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_RomanTechCaravan1" type="Normal">
+		<DBID>7199</DBID>
+		<DisplayNameID>420046</DisplayNameID>
+		<Cost resourcetype="Wood">300.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\C03TechWoodenRoad_ua</Icon>
+		<RolloverTextID>110160</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeCaravan1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_GreekTechSarissophoroi_Upgrade1" type="Normal">
+		<DBID>7200</DBID>
+		<DisplayNameID>64473</DisplayNameID>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTechSarissophoroiS_ua</Icon>
+		<RolloverTextID>110161</RolloverTextID>
+		<ContentPack>1</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="RangedAttack" amount="1.4000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Cav_Sarissophoroi</Target>
+			</Effect>
+			<Effect type="SetName" proto="Gr_Cav_Sarissophoroi" culture="none" newName="64474"/>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_PersiaTechAsabara_Upgrade1" type="Normal">
+		<DBID>7201</DBID>
+		<DisplayNameID>64598</DisplayNameID>
+		<Cost resourcetype="Gold">400.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\C04HorsemanS_ua</Icon>
+		<RolloverTextID>110162</RolloverTextID>
+		<ContentPack>6</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Cav_Asabara</Target>
+			</Effect>
+			<Effect type="SetName" proto="Pe_Cav_Asabara" culture="none" newName="64599"/>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Cav_Asabara</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0510" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Cav_Asabara</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_BabylonTechMountedArcher_Upgrade1" type="Normal">
+		<DBID>7202</DBID>
+		<DisplayNameID>66190</DisplayNameID>
+		<Cost resourcetype="Gold">1000.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\C06TechMountedArcherChampion_ua</Icon>
+		<RolloverTextID>110163</RolloverTextID>
+		<ContentPack>22</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="Ba_Arc_MountedArcher" culture="none" newName="66191"/>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_MountedArcher</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="0.8000" scaling="0.0000" subtype="TargetSpeedBoost" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_MountedArcher</Target>
 			</Effect>
 		</Effects>
 	</Tech>

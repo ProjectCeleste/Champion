@@ -154,6 +154,7 @@ function parseTech(e, tech, data) {
 
         let unit, food, wood, gold, stone, pop, time, type
         let description = helpers.findByAttributeValue(language, '_locid', info.RolloverTextID)
+        let isUpgrade = false
 
         const effect = info.Effects ? info.Effects.Effect : undefined
         if(Array.isArray(effect)) {
@@ -168,6 +169,7 @@ function parseTech(e, tech, data) {
         }
 
         if(description) {
+            isUpgrade = true
             food  = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'Food')
             wood  = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'Wood')
             gold  = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'Gold')
@@ -187,6 +189,7 @@ function parseTech(e, tech, data) {
             const unitName = e.Target['#text']
             unit = helpers.findByAttributeValue(proto, 'name', unitName)
             type = helpers.findType(unit)
+            description = helpers.findByAttributeValue(language, '_locid', unit.RolloverTextID)['#text']
             const override = helpers.findByAttributeValue(protoOverrides, 'name', unitName)
 
             food  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Food')
@@ -259,6 +262,10 @@ function parseTech(e, tech, data) {
                 }
             }
 
+            if(override && override.RolloverTextID) {
+                description = helpers.findByAttributeValue(language, '_locid', override.RolloverTextID)['#text']
+            }
+
         }
 
         const cost = {}
@@ -272,11 +279,11 @@ function parseTech(e, tech, data) {
 
         const entry = {
             tech: tech,
-            title: helpers.findByAttributeValue(language, '_locid', description ? info.DisplayNameID : unit.DisplayNameID)['#text'].replace(/&apos;/g, '\''),
+            title: helpers.findByAttributeValue(language, '_locid', isUpgrade ? info.DisplayNameID : unit.DisplayNameID)['#text'].replace(/&apos;/g, '\''),
             type: type,
-            desc: description ? helpers.parseDescription(description) : helpers.findByAttributeValue(language, '_locid', unit.RolloverTextID)['#text'],
+            desc: helpers.parseDescription(description),
             icon: e.icon.replace(/\\/g, '/') + '_Normal_ua.png',
-            iconHover: (description ?
+            iconHover: (isUpgrade ?
                             info.Icon.replace(/\\/g, '/').replace(/Techs/g, 'techs') :
                             unit.Icon.replace(/\\/g, '/')
                         ) + '.png',

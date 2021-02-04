@@ -70,6 +70,7 @@
 	<Tech name="GreekTechArcheryUpgrade1">PVP_GreekTechArcheryUpgrade1</Tech>
 	<Tech name="GreekTechArcheryUpgrade2">PVP_GreekTechArcheryUpgrade2</Tech>
 	<Tech name="GreekTechArcheryUpgrade3">PVP_GreekTechArcheryUpgrade3</Tech> -->
+	<Tech name="GreekTechSarissophoroi_Upgrade1">PVP_GreekTechSarissophoroi_Upgrade1</Tech>
 	<!-- EG -->
 	<Tech name="EgyptTechElephantArcher_Upgrade1">PVP_EgyptTechElephantArcher_Upgrade1</Tech>
 	<Tech name="EgyptTechSiegeTower_Upgrade1">PVP_EgyptTechSiegeTower_Upgrade1</Tech>
@@ -109,6 +110,8 @@
 	<Tech name="PersiaTechArcheryUpgrade1">PVP_PersiaTechArcheryUpgrade1</Tech>
 	<Tech name="PersiaTechArcheryUpgrade2">PVP_PersiaTechArcheryUpgrade2</Tech>
 	<Tech name="PersiaTechArcheryUpgrade3">PVP_PersiaTechArcheryUpgrade3</Tech> -->
+	<Tech name="PersiaTechCaravan1">PVP_PersiaTechCaravan1</Tech>
+	<Tech name="PersiaTechAsabara_Upgrade1">PVP_PersiaTechAsabara_Upgrade1</Tech>
 	<!-- CE -->
 	<Tech name="CeltTechDruidHeal">PVP_CeltTechDruidHeal</Tech>
 	<Tech name="CeltTechHorseman_Upgrade1">PVP_CeltTechHorseman_Upgrade1</Tech>
@@ -130,6 +133,7 @@
 	<Tech name="CeltTechArcheryUpgrade1">PVP_CeltTechArcheryUpgrade1</Tech>
 	<Tech name="CeltTechArcheryUpgrade2">PVP_CeltTechArcheryUpgrade2</Tech>
 	<Tech name="CeltTechArcheryUpgrade3">PVP_CeltTechArcheryUpgrade3</Tech> -->
+	<Tech name="CeltTechCaravan1">PVP_CeltTechCaravan1</Tech>
 	<!-- BA -->
 	<Tech name="BabylonTechSapper_Upgrade1">PVP_BabylonTechSapper_Upgrade1</Tech>
 	<Tech name="BabylonTechLancer_Upgrade1">PVP_BabylonTechLancer_Upgrade1</Tech>
@@ -204,6 +208,7 @@
 	<Tech name="BabylonTechArcheryUpgrade1">PVP_BabylonTechArcheryUpgrade1</Tech>
 	<Tech name="BabylonTechArcheryUpgrade2">PVP_BabylonTechArcheryUpgrade2</Tech>
 	<Tech name="BabylonTechArcheryUpgrade3">PVP_BabylonTechArcheryUpgrade3</Tech> -->
+	<Tech name="BabylonTechMountedArcher_Upgrade1">PVP_BabylonTechMountedArcher_Upgrade1</Tech>
 	<!-- NO -->
 	<Tech name="NorseTechBurningPitch1">PVP_NorseTechBurningPitch1</Tech>
 	<Tech name="NorseTechRaider_Upgrade1">PVP_NorseTechRaider_Upgrade1</Tech>
