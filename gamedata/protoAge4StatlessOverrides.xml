@@ -72,7 +72,7 @@
 		<!-- EDIT ADDED -->
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<Damage>30.000000</Damage>
+			<Damage>27.000000</Damage>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Bldg_Temple">
