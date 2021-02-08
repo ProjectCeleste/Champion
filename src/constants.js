@@ -113,7 +113,8 @@ module.exports = {
 		'MaxRangeConvertStandardConvertable': {text: 'Conversion Range', icon: 'US_WeaponRange_ua.png'},
 		'MaxRangeConvert': {text: 'Conversion Range', icon: 'US_WeaponRange_ua.png'},
 		'MaxRangeChaos': {text: 'Chaos Range', icon: 'US_WeaponRange_ua.png'},
-		'RateChaos': {text: 'Chaos Rate', icon: 'US_ChaosRate_ua.png'}
+		'RateChaos': {text: 'Chaos Rate', icon: 'US_ChaosRate_ua.png'},
+		'BuildLimit': {text: 'Build Limit', icon: 'BuildLimit.png'}
 	},
 	statsOrder: {
         MaxHitpoints: 0,
@@ -128,6 +129,6 @@ module.exports = {
         RateHeal: 12, RateHealInCombat: 12, MaxRangeHeal: 13,
         DamageArea: 18,
         ArmorHand: 19, ArmorRanged: 20, ArmorCavalry: 21, ArmorSiege: 22,
-        LOS: 23, MaxVelocity: 24, TrainPoints: 25, BuildPoints: 26
+        LOS: 23, MaxVelocity: 24, BuildLimit: 25, TrainPoints: 26, BuildPoints: 27
     }
 }

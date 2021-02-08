@@ -153,6 +153,10 @@ module.exports = {
         } else if(unit.BuildPoints) {
             stats.BuildPoints = unit.BuildPoints + 's'
         }
+
+        if(unit.BuildLimit) {
+            stats.BuildLimit = unit.BuildLimit
+        }
     },
     // Parse the given ProtoAction object and puts the result in the
     // given stats object
