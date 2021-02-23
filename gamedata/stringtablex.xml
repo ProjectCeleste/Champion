@@ -2735,13 +2735,13 @@
 		<string _locid="52078">Villagers cost 10% less Food and have 20% more health</string>
 		<!-- <string _locid="52078">Villagers cost 8% less Food and have 20% more health</string> -->
 		<string _locid="52079">Lumberjack Thutmose</string>
-		<string _locid="52080">Villagers gather 6% more Wood from Trees and have 10% conservation</string>
+		<string _locid="52080">Villagers gather Wood 6% faster from Trees, carry 6% more and have 10% conservation</string>
 		<!-- <string _locid="52080">Villagers gather 5% more Wood from Trees</string> -->
 		<string _locid="52081">Miner Kleon</string>
-		<string _locid="52082">Villagers gather 6% more Gold from Gold Deposits and have 20% conservation</string>
+		<string _locid="52082">Villagers gather Gold 6% faster from Gold Deposits, carry 6% more and have 20% conservation</string>
 		<!-- <string _locid="52082">Villagers gather 6% more Gold from Gold Deposits </string> -->
 		<string _locid="52083">Rockhound Erastos</string>
-		<string _locid="52084">Villagers gather 10% more Stone from Stone Mines and have 20% conservation</string>
+		<string _locid="52084">Villagers gather Stone 10% faster from Stone Mines, carry 6% more and have 20% conservation</string>
 		<!-- <string _locid="52084">Villagers gather 10% more Stone from Stone Mines</string> -->
 		<string _locid="52085">Net Maker Aapep</string>
 		<string _locid="52086">Villagers gather Food 6% faster from fish, berry bushes, and huntable animals and have 15% conservation</string>
@@ -6874,19 +6874,19 @@
 		<!-- <string _locid="56982">Villagers cost 12% less Food and have 30% more health</string>
 		<string _locid="56983">Villagers cost 16% less Food and have 40% more health</string>
 		<string _locid="56984">Villagers cost 20% less Food and have 50% more health</string> -->
-		<string _locid="56985">Villagers gather 8% more Wood from Trees and have 15% conservation </string>
-		<string _locid="56986">Villagers gather 10% more Wood from Trees and have 20% conservation</string>
+		<string _locid="56985">Villagers gather Wood 8% faster from Trees, carry 8% more and have 15% conservation </string>
+		<string _locid="56986">Villagers gather Wood 10% faster from Trees, carry 10% more and have 20% conservation</string>
 		<!-- <string _locid="56985">Villagers gather 6% more Wood from Trees</string>
 		<string _locid="56986">Villagers gather 7% more Wood from Trees</string>-->
-		<string _locid="56988">Villagers gather 12% more Gold from Gold Deposits and have 27% conservation</string>
-		<string _locid="56989">Villagers gather 16% more Gold from Gold Deposits and have 34% conservation</string>
-		<string _locid="56990">Villagers gather 20% more Gold from Gold Deposits and have 40% conservation</string>
+		<string _locid="56988">Villagers gather Gold 12% faster from Gold Deposits, carry 12% more and have 27% conservation</string>
+		<string _locid="56989">Villagers gather Gold 16% faster from Gold Deposits, carry 16% more and have 34% conservation</string>
+		<string _locid="56990">Villagers gather Gold 20% faster from Gold Deposits, carry 20% more and have 40% conservation</string>
 		<!-- <string _locid="56988">Villagers gather 9% more Gold from Gold Deposits</string>
 		<string _locid="56989">Villagers gather 12% more Gold from Gold Deposits</string>
 		<string _locid="56990">Villagers gather 15% more Gold from Gold Deposits</string> -->
-		<string _locid="56991">Villagers gather 15% more Stone from Stone Mines and have 30% conservation</string>
-		<string _locid="56992">Villagers gather 20% more Stone from Stone Mines and have 40% conservation</string>
-		<string _locid="56993">Villagers gather 25% more Stone from Stone Mines and have 50% conservation</string>
+		<string _locid="56991">Villagers gather Stone 15% faster from Stone Mines, carry 15% more and have 30% conservation</string>
+		<string _locid="56992">Villagers gather Stone 20% faster from Stone Mines, carry 20% more and have 40% conservation</string>
+		<string _locid="56993">Villagers gather Stone 25% faster from Stone Mines, carry 25% more and have 50% conservation</string>
 		<!-- <string _locid="56991">Villagers gather 15% more Stone from Stone Mines</string>
 		<string _locid="56992">Villagers gather 20% more Stone from Stone Mines</string>
 		<string _locid="56993">Villagers gather 25% more Stone from Stone Mines</string> -->
@@ -7615,7 +7615,8 @@
 		<string _locid="57701">Battering Ram</string>
 		<string _locid="57702" symbol="cStringArenaQuestName">Arena PvP</string>
 		<string _locid="57703" symbol="cStringArena">Arena</string>
-		<string _locid="57704" symbol="cStringArenaQuestNameFFA">Arena PvP FFA</string> <!-- Celeste Exclusive! -->
+		<string _locid="57704" symbol="cStringArenaQuestNameFFA">Arena PvP FFA</string>
+		<!-- Celeste Exclusive! -->
 		<string _locid="57706">Market Hotkeys</string>
 		<string _locid="57707">Caravan</string>
 		<string _locid="57708">Merchant Transport</string>
@@ -10017,7 +10018,7 @@
 		<!-- <string _locid="60578">To train this unit yourself, acquire Blademaster Khaba for your Advisor Hall. Advisors require a premium civilization.</string> -->
 		<string _locid="60579" symbol="cStringInsufficientHDSpaceToLaunchQuest">You have insufficient hard drive space to launch a quest. Please free at least 100 MB of hard drive space.</string>
 		<string _locid="60580">Can only be sold to a store.</string>
-		<string _locid="60581">Villagers gather 12% more Wood from Trees and have 25% conservation</string>
+		<string _locid="60581">Villagers gather Wood 12% faster from Trees, carry 12% more and have 25% conservation</string>
 		<!-- <string _locid="60581">Villagers gather 8% more Wood from Trees.</string> -->
 		<string _locid="60582" symbol="cStringTradeInitiate">%s would like to trade with you.</string>
 		<string _locid="60583" symbol="cStringTradeWait">Waiting for other player.</string>
@@ -16945,6 +16946,7 @@
 		<string _locid="100200">Sword of Tiberius</string>
 		<string _locid="100201">Robes of Babylon</string>
 		<string _locid="100202">Camillus&apos; Prized War Horn</string>
+		<string _locid="100203">Croesus</string>
 		<!-- ====================================================-->
 		<!-- Celeste PVP Balance Changes -->
 		<string _locid="110028">Improves &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
@@ -16976,10 +16978,10 @@
 		<string _locid="110054">War Hound</string>
 		<string _locid="110055">Farseer</string>
 		<string _locid="110056">Noble Rhapsode</string>
-		<string _locid="110057">Improves &lt;color=0.32 0.65 1.0&gt;Camel Rider&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;</string>
+		<string _locid="110057">Improves &lt;color=0.32 0.65 1.0&gt;Camel Rider&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+75% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;</string>
 		<string _locid="110058">Improves &lt;color=0.32 0.65 1.0&gt;Chariot Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-25% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Conversion Resistance&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;</string>
 		<string _locid="110059">Improves &lt;color=0.32 0.65 1.0&gt;War Elephant&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Conversion Resistance&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110060">Improves &lt;color=0.32 0.65 1.0&gt;Throwing Axeman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Ignore Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Attack Rate&lt;/color&gt;</string>
+		<string _locid="110060">Improves &lt;color=0.32 0.65 1.0&gt;Throwing Axeman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Ignore Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+30% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Attack Rate&lt;/color&gt;</string>
 		<string _locid="110061">Improves &lt;color=0.32 0.65 1.0&gt;Palintonon&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Maxiumum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Line-of-Sight&lt;/color&gt;</string>
 		<string _locid="110062">Improves &lt;color=0.32 0.65 1.0&gt;Horseman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Snare&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Splash Damage Protection&lt;/color&gt;</string>
 		<string _locid="110063">Improves &lt;color=0.32 0.65 1.0&gt;Hypaspist&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;</string>
@@ -16988,7 +16990,7 @@
 		<string _locid="110066">Improves &lt;color=0.32 0.65 1.0&gt;Axeman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Area Damage&lt;/color&gt;</string>
 		<string _locid="110067">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-10% Training Time&lt;/color&gt;</string>
 		<string _locid="110068">Improves &lt;color=0.32 0.65 1.0&gt;Immortal&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;</string>
-		<string _locid="110069">Improves &lt;color=0.32 0.65 1.0&gt;Immortal&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;</string>
+		<string _locid="110069">Improves &lt;color=0.32 0.65 1.0&gt;Immortal&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110070">Improves &lt;color=0.32 0.65 1.0&gt;Ox Cart&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Ability to Garrison 15 &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-50% Training Time&lt;/color&gt;</string>
 		<string _locid="110071">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; Food gathering from &lt;color=0.32 0.65 1.0&gt;Huntable&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Herdable&lt;/color&gt; animals.*&lt;color=0.0 1.0 0.0&gt;+10% Gathering Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Huntables&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Conservation&lt;/color&gt;</string>
 		<string _locid="110072">Increases &lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt; movement speed.*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
@@ -17014,7 +17016,7 @@
 		<string _locid="110092">Trading Contracts</string>
 		<string _locid="110093">Improves &lt;color=0.32 0.65 1.0&gt;Scout&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+2 Health Regen. Per Second&lt;/color&gt;</string>
 		<string _locid="110094">Healing Ointment</string>
-		<string _locid="110095">Improves &lt;color=0.32 0.65 1.0&gt;Sparabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Pierce Armor&lt;/color&gt;</string>
+		<string _locid="110095">Improves &lt;color=0.32 0.65 1.0&gt;Sparabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Pierce Armor&lt;/color&gt;</string>
 		<string _locid="110096">Improves &lt;color=0.32 0.65 1.0&gt;Caravan&lt;/color&gt; trading.*&lt;color=0.0 1.0 0.0&gt;+10% Gold Trade&lt;/color&gt;</string>
 		<string _locid="110097">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;</string>
 		<string _locid="110098">Decreases &lt;color=0.32 0.65 1.0&gt;Sacred Deer&lt;/color&gt; Training Time and Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; Food gathering from &lt;color=0.32 0.65 1.0&gt;Herdable&lt;/color&gt; animals.*&lt;color=0.0 1.0 0.0&gt;-25% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Gathering Rate&lt;/color&gt;</string>
@@ -17033,26 +17035,26 @@
 		<string _locid="110111">Improves &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+0.25 Food Per Second&lt;/color&gt;</string>
 		<string _locid="110112">Improves &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+0.25 Food Per Second&lt;/color&gt;</string>
 		<string _locid="110113">Improves &lt;color=0.32 0.65 1.0&gt;Royal Guard&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Attack Rate&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;</string>
-		<string _locid="110114">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Hypaspist&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Hoplite&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110115">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Hypaspist&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Hoplite&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110114">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Hypaspist&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Hoplite&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110115">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Hypaspist&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Hoplite&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110116">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Hypaspist&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Hoplite&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110117">Improves &lt;color=0.32 0.65 1.0&gt;Toxotes&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Peltast&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gastraphetes&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110118">Improves &lt;color=0.32 0.65 1.0&gt;Toxotes&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Peltast&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gastraphetes&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110117">Improves &lt;color=0.32 0.65 1.0&gt;Toxotes&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Peltast&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gastraphetes&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110118">Improves &lt;color=0.32 0.65 1.0&gt;Toxotes&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Peltast&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gastraphetes&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110119">Improves &lt;color=0.32 0.65 1.0&gt;Toxotes&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Peltast&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gastraphetes&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110120">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Axeman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110121">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Axeman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110120">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Axeman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110121">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Axeman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110122">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Axeman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110123">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Long Swordsman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Woad Raider&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Champion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110124">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Long Swordsman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Woad Raider&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Champion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110123">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Long Swordsman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Woad Raider&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Champion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110124">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Long Swordsman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Woad Raider&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Champion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110125">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Long Swordsman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Woad Raider&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Champion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110126">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110127">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110126">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110127">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110128">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110129">Improves &lt;color=0.32 0.65 1.0&gt;Sparabara&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110130">Improves &lt;color=0.32 0.65 1.0&gt;Sparabara&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110129">Improves &lt;color=0.32 0.65 1.0&gt;Sparabara&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110130">Improves &lt;color=0.32 0.65 1.0&gt;Sparabara&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110131">Improves &lt;color=0.32 0.65 1.0&gt;Sparabara&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110132">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110133">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110132">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110133">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110134">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<!-- TODO ROMANS -->
 		<string _locid="110135">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;</string>
@@ -17063,17 +17065,17 @@
 		<string _locid="110140">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;</string>
 		<string _locid="110141">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;</string>
 		<!-- TODO ROMANS END -->
-		<string _locid="110142">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Shield Bearer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Royal Guard&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110143">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Shield Bearer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Royal Guard&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110142">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Shield Bearer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Royal Guard&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110143">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Shield Bearer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Royal Guard&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110144">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Shield Bearer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Royal Guard&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110145">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110146">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110145">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110146">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110147">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110148">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Throwing Axeman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Harjar&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Berserker&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Ulfheðinn&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110149">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Throwing Axeman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Harjar&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Berserker&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Ulfheðinn&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110148">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Throwing Axeman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Harjar&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Berserker&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Ulfheðinn&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110149">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Throwing Axeman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Harjar&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Berserker&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Ulfheðinn&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110150">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Throwing Axeman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Harjar&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Berserker&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Ulfheðinn&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110151">Improves &lt;color=0.32 0.65 1.0&gt;Skirmisher&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110152">Improves &lt;color=0.32 0.65 1.0&gt;Skirmisher&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110151">Improves &lt;color=0.32 0.65 1.0&gt;Skirmisher&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110152">Improves &lt;color=0.32 0.65 1.0&gt;Skirmisher&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110153">Improves &lt;color=0.32 0.65 1.0&gt;Skirmisher&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110154">Improves &lt;color=0.32 0.65 1.0&gt;Champion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;</string>
 		<string _locid="110155">Boosts damage dealt by friendly units by 10% while healing them, heals friendly units in a small area</string>
@@ -17086,6 +17088,17 @@
 		<string _locid="110162">Improves &lt;color=0.32 0.65 1.0&gt;Asabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110163">Improves &lt;color=0.32 0.65 1.0&gt;Mounted Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Snare&lt;/color&gt;</string>
 		<string _locid="110164">Imrpoves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Snare Resistance&lt;/color&gt;</string>
+		<string _locid="110165">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Line-of-Sight&lt;/color&gt;</string>
+		<string _locid="110166">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110167">Improves &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;</string>
+		<string _locid="110168">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Bonus Damage Immunity&lt;/color&gt;</string>
+		<string _locid="110169">Converts enemy units, heals friendly units</string>
+		<string _locid="110170">Converts enemy units, heals friendly units</string>
+		<string _locid="110171">Inflicts chaos on enemy units, heals friendly units</string>
+		<string _locid="110172">Inflicts chaos on enemy units, heals friendly units</string>
+		<string _locid="110173">Sacrifices animals for powerful boosts, converts enemy units, heals friendly units</string>
+		<string _locid="110174">Sacrifices animals for powerful boosts, converts enemy units, heals friendly units</string>
+		<string _locid="110175">Improves &lt;color=0.32 0.65 1.0&gt;Peltast&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
 		<!-- ====================================================-->
 		<!-- Celeste New PvP Maps -->
 		<string _locid="130001" symbol="cStringMarshlands">Marshlands</string>
@@ -17264,13 +17277,13 @@
 		<string _locid="140523">These Treasure Chests contain a random guaranteed &lt;color=0.80 0.32 1.0&gt;Epic&lt;/color&gt; item from the &lt;color=1.0 1.0 0.0&gt;Celeste&lt;/color&gt; and &lt;color=1.0 1.0 0.0&gt;Classic&lt;/color&gt; sets.</string>
 		<!-- ====================================================-->
 		<!-- Celeste New Advisors -->
-		<string _locid="150001">Alexander The Great</string>
+		<string _locid="150001">Alexander the Great</string>
 		<string _locid="150002">Toxotai and Peltasts attack 30% faster and can attack and see 20% farther</string>
 		<string _locid="150003">Khepri&apos;s Coin Curator</string>
 		<string _locid="150004">Changes War Elephants&apos; cost to all gold, but increases their hitpoints by 10% and reduces their train time and movement speed by 10%</string>
 		<string _locid="150005">Brann the Bloodletter</string>
 		<string _locid="150006">Woad Raiders have 15% more hitpoints and gain a 25% chance to deal a critical strike</string>
-		<string _locid="150007">Xerxes The Great</string>
+		<string _locid="150007">Xerxes the Great</string>
 		<string _locid="150008">War Wagons move 25% faster, deal 20% more damage and see 25% farther</string>
 		<string _locid="150009">King Nebuchadnezzar</string>
 		<string _locid="150010">Lancers and Mounted Archers deal 15% more damage, Mounted Archers have 15% more health</string>
@@ -17301,7 +17314,7 @@
 		<string _locid="150035">Immortals train in 16% less time and have 16% more health</string>
 		<string _locid="150036">Immortals train in 12% less time and have 12% more health</string>
 		<string _locid="150037">Immortals train in 8% less time and have 8% more health</string>
-		<string _locid="150038">Grandmaster Garshasp</string>
+		<string _locid="150038">Grand Master Garshasp</string>
 		<string _locid="150039">Cataphracts deal 20% more damage</string>
 		<string _locid="150040">Cataphracts deal 16% more damage</string>
 		<string _locid="150041">Cataphracts deal 12% more damage</string>
@@ -17360,7 +17373,8 @@
 		<string _locid="150094">Rostam, Guardian of the Land</string>
 		<string _locid="150095">Asabara have 20% more health, Takabara and Mounted Archers attack 20% faster and attack and see 20% farther</string>
 		<string _locid="150096">Amytis of Media</string>
-		<string _locid="150097">Siege Towers have 15% more health, deal 15% more damage and cost one less population</string>
+		<string _locid="150097">Siege Towers have 15% more health, deal 30% more damage, cost one less population and deal 50% bonus damage against buildings</string>
+		<!-- <string _locid="150097">Siege Towers have 15% more health, deal 15% more damage and cost one less population</string> -->
 		<string _locid="150098">Chief Vemundr</string>
 		<string _locid="150099">Ulfheðinns have 30% more health and attack 20% faster. War Dogs have 300% more health and 36 additional can be created</string>
 		<!-- Legendary Advisors Set 3 -->
@@ -18166,9 +18180,9 @@
 		<string _locid="209044">1. Use Hotkeys for Production</string>
 		<string _locid="209045">Hotkeys allow you to perform actions much, much faster than you would otherwise be able to. By default, Unit Production Hotkeys are based on an ASDF layout on your keyboard. You can easily remember this layout and train Units by pressing the corresponding Hotkey for them, rather than clicking on their icons. \n \nAnother group of Hotkeys are "Find Unit Hotkeys" which allow you to quickly select a Unit and Building, regardless of where it is on the map. You can utilize this type of Hotkey in various situations such as when you want to find your Scout to do more Scouting, or perhaps when you want to select a Storehouse to quickly research an economy upgrade without looking for a Storehouse on the map and clicking on it. \n \nThere are many different and useful Hotkeys in the Hotkeys section of the Options menu. Take your time and learn them. You won&apos;t regret it!</string>
 		<string _locid="209046">2. Use Control Groups</string>
-		<string _locid="209047">Control groups let you select Units or Buildings that curently aren&apos;t on your screen and learning them will turn you into a much better player. \n \nYou can create a new control group by selecting a Unit or Building, holding Ctrl and then pressing a number key. \n \nFor example, Ctrl + 1 would assign control group 1 to any Unit or Building you have selected and you can simply press 1 to highlight it, wherever it is. \n \nIf you want to add new Units or Buildings to your Control group, you can select them and hold Shift + 1 to add them to your existing Control group 1. \n \nCheck the "Selection Group Hotkeys" section of the Hotkeys menu to find out more about Control Group Hotkeys.</string>
-		<string _locid="209048">3. Watch your Minimap</string>
-		<string _locid="209049">The minimap is an excellent tool to keep an overview of what&apos;s going on in your match. You can see enemy Units moving towards your base and prepare your defenses accordingly, always being one step ahead of your opponent. \n \nYou can also keep an eye on different Resources on the map, both for yourself and your opponent.</string>
+		<string _locid="209047">Control groups let you select Units or Buildings that currently aren&apos;t on your screen and learning them will turn you into a much better player. \n \nYou can create a new control group by selecting a Unit or Building, holding Ctrl and then pressing a number key. \n \nFor example, Ctrl + 1 would assign control group 1 to any Unit or Building you have selected and you can simply press 1 to highlight it, wherever it is. \n \nIf you want to add new Units or Buildings to your Control group, you can select them and hold Shift + 1 to add them to your existing Control group 1. \n \nCheck the "Selection Group Hotkeys" section of the Hotkeys menu to find out more about Control Group Hotkeys.</string>
+		<string _locid="209048">3. Watch your Mini-map</string>
+		<string _locid="209049">The mini-map is an excellent tool to keep an overview of what&apos;s going on in your match. You can see enemy Units moving towards your base and prepare your defenses accordingly, always being one step ahead of your opponent. \n \nYou can also keep an eye on different Resources on the map, both for yourself and your opponent.</string>
 		<!-- ==== -->
 		<!-- Section 3 - Build Orders -->
 		<!-- ==== -->
@@ -18231,7 +18245,7 @@
 		<string _locid="209094">1. Research Economy Upgrades</string>
 		<string _locid="209095">Storehouse Upgrades are one of the most important aspects of economy management. Make sure you get your Upgrades as soon as you can. If you are gathering from Berries, make sure to research Picker&apos;s Gloves.</string>
 		<string _locid="209096">2. Replace Wood Storehouses</string>
-		<string _locid="209097">Your Villagers move further into the treeline over time. This will result in lots of gathering time lost when walking from Trees to Storehouses. Constantly replace your Wood Storehouses to ensure efficient Wood gathering.</string>
+		<string _locid="209097">Your Villagers move farther into the treeline over time. This will result in lots of gathering time lost when walking from Trees to Storehouses. Constantly replace your Wood Storehouses to ensure efficient Wood gathering.</string>
 		<string _locid="209098">3. Hunts or Berries?</string>
 		<string _locid="209099">Huntable animals and Berry Bushes are both great Food sources. However, Huntables gather much faster than Berries, therefore you should try and gather from them before moving over to Berries. \n \nBe careful, however, that while Huntables are a faster source of Food, they also deplete faster than Berries and are usually more exposed than them.</string>
 		<!-- ==== -->
@@ -18329,6 +18343,31 @@
 		<string _locid="290019">Most Legendary Gear Can Be Reforged</string>
 		<string _locid="290020">Change Your Items&apos; Stats!</string>
 		<string _locid="290021">Find The Forge Here</string>
+		<!-- Champion Mode -->
+		<string _locid="290022">PvP Champion Mode</string>
+		<string _locid="290023">Play On a Completely Even Playing Field</string>
+		<string _locid="290024">All Techs and Units Unlocked</string>
+		<string _locid="290025">Gear, Advisors and Milestones are Disabled</string>
+		<string _locid="290026">Equal Stats for Everyone</string>
+		<string _locid="290027">All Units and Techs Are Fully Unlocked!</string>
+		<string _locid="290028">Gear For Visuals Only, Not Stats!</string>
+		<string _locid="290029">(Available by Default in the Arena and Sparta)</string>
+		<!-- Global Marketplace -->
+		<string _locid="290030">Global Marketplace</string>
+		<string _locid="290031">Buy and sell Gear, Advisors, Consumables, Recipes,</string>
+		<string _locid="290032">Materials and Blueprints from other players</string>
+		<string _locid="290033">Find the Global Marketplace Here</string>
+		<string _locid="290034">Buy and Sell items from others</string>
+		<string _locid="290035">Careful! After 30 days, your item will be removed!</string>
+		<string _locid="290036">Your item will be on sale, even when you are not online!</string>
+		<string _locid="290037">(Read the Marketplace Rules section for full information)</string>
+		<!-- Skipping Quests -->
+		<string _locid="290038">Skipping Quests</string>
+		<string _locid="290039">Don&apos;t want to play the same quest for the 7th time?</string>
+		<string _locid="290040">No problem! You can skip it by spending Empire Points.</string>
+		<string _locid="290041">Available only for level 40 civilizations</string>
+		<string _locid="290042">Only non-repeatable quests can be skipped</string>
+		<string _locid="290043">Find The Skip Quest Button Here</string>
 		<!-- ====================================================-->
 		<!-- New cStrings (300001-400000) -->
 		<!-- ====================================================-->

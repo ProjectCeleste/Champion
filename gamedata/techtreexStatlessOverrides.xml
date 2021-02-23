@@ -64,12 +64,12 @@
 	<Tech name="GrE_GreekBldgTownCenter1">PVP_GrE_GreekBldgTownCenter1</Tech>
 	<Tech name="GreekTechPodromos_Upgrade1">PVP_GreekTechPodromos_Upgrade1</Tech>
 	<Tech name="GreekTechGastrophes_Upgrade1">PVP_GreekTechGastrophes_Upgrade1</Tech>
-	<!-- <Tech name="GreekTechBarracksUpgrade1">PVP_GreekTechBarracksUpgrade1</Tech>
+	<Tech name="GreekTechBarracksUpgrade1">PVP_GreekTechBarracksUpgrade1</Tech>
 	<Tech name="GreekTechBarracksUpgrade2">PVP_GreekTechBarracksUpgrade2</Tech>
 	<Tech name="GreekTechBarracksUpgrade3">PVP_GreekTechBarracksUpgrade3</Tech>
 	<Tech name="GreekTechArcheryUpgrade1">PVP_GreekTechArcheryUpgrade1</Tech>
 	<Tech name="GreekTechArcheryUpgrade2">PVP_GreekTechArcheryUpgrade2</Tech>
-	<Tech name="GreekTechArcheryUpgrade3">PVP_GreekTechArcheryUpgrade3</Tech> -->
+	<Tech name="GreekTechArcheryUpgrade3">PVP_GreekTechArcheryUpgrade3</Tech>
 	<Tech name="GreekTechSarissophoroi_Upgrade1">PVP_GreekTechSarissophoroi_Upgrade1</Tech>
 	<!-- EG -->
 	<Tech name="EgyptTechElephantArcher_Upgrade1">PVP_EgyptTechElephantArcher_Upgrade1</Tech>
@@ -86,10 +86,11 @@
 	<Tech name="EgyptTechAge1_Shadow">PVP_EgyptTechAge1_Shadow</Tech>
 	<Tech name="EgyptTechAge2_Shadow">PVP_EgyptTechAge2_Shadow</Tech>
 	<Tech name="EgyptTechAge3_Shadow">PVP_EgyptTechAge3_Shadow</Tech>
-	<!-- <Tech name="EgyptTechBarracksUpgrade1">PVP_EgyptTechBarracksUpgrade1</Tech>
+	<Tech name="EgyptTechBarracksUpgrade1">PVP_EgyptTechBarracksUpgrade1</Tech>
 	<Tech name="EgyptTechBarracksUpgrade2">PVP_EgyptTechBarracksUpgrade2</Tech>
-	<Tech name="EgyptTechBarracksUpgrade3">PVP_EgyptTechBarracksUpgrade3</Tech> -->
+	<Tech name="EgyptTechBarracksUpgrade3">PVP_EgyptTechBarracksUpgrade3</Tech>
 	<Tech name="Eg_Ct_UnitWarElephant1">PVP_Eg_Ct_UnitWarElephant1</Tech>
+	<Tech name="EgyptTechSlinger_Upgrade1">PVP_EgyptTechSlinger_Upgrade1</Tech>
 	<!-- PE -->
 	<Tech name="PersiaTechArcRange1">PVP_PersiaTechArcRange1</Tech>
 	<Tech name="PersiaTechBatteringRam_Upgrade1">PVP_PersiaTechBatteringRam_Upgrade1</Tech>
@@ -104,12 +105,12 @@
 	<Tech name="Pe_Ct_BldgTownCenter1">PVP_Pe_Ct_BldgTownCenter1</Tech>
 	<Tech name="PersiaTechSparabara_Upgrade1">PVP_PersiaTechSparabara_Upgrade1</Tech>
 	<Tech name="Pe_Ct_BldgGuardTower1">PVP_Pe_Ct_BldgGuardTower1</Tech>
-	<!-- <Tech name="PersiaTechBarracksUpgrade1">PVP_PersiaTechBarracksUpgrade1</Tech>
+	<Tech name="PersiaTechBarracksUpgrade1">PVP_PersiaTechBarracksUpgrade1</Tech>
 	<Tech name="PersiaTechBarracksUpgrade2">PVP_PersiaTechBarracksUpgrade2</Tech>
 	<Tech name="PersiaTechBarracksUpgrade3">PVP_PersiaTechBarracksUpgrade3</Tech>
 	<Tech name="PersiaTechArcheryUpgrade1">PVP_PersiaTechArcheryUpgrade1</Tech>
 	<Tech name="PersiaTechArcheryUpgrade2">PVP_PersiaTechArcheryUpgrade2</Tech>
-	<Tech name="PersiaTechArcheryUpgrade3">PVP_PersiaTechArcheryUpgrade3</Tech> -->
+	<Tech name="PersiaTechArcheryUpgrade3">PVP_PersiaTechArcheryUpgrade3</Tech>
 	<Tech name="PersiaTechCaravan1">PVP_PersiaTechCaravan1</Tech>
 	<Tech name="PersiaTechAsabara_Upgrade1">PVP_PersiaTechAsabara_Upgrade1</Tech>
 	<!-- CE -->
@@ -127,13 +128,14 @@
 	<Tech name="Ce_Ct_BldgTownCenter1">PVP_Ce_Ct_BldgTownCenter1</Tech>
 	<Tech name="Ce_Ct_BldgSacredGrove1">PVP_Ce_Ct_BldgSacredGrove1</Tech>
 	<Tech name="CeltTechCarpentom_Upgrade1">PVP_CeltTechCarpentom_Upgrade1</Tech>
-	<!-- <Tech name="CeltTechBarracksUpgrade1">PVP_CeltTechBarracksUpgrade1</Tech>
+	<Tech name="CeltTechBarracksUpgrade1">PVP_CeltTechBarracksUpgrade1</Tech>
 	<Tech name="CeltTechBarracksUpgrade2">PVP_CeltTechBarracksUpgrade2</Tech>
 	<Tech name="CeltTechBarracksUpgrade3">PVP_CeltTechBarracksUpgrade3</Tech>
 	<Tech name="CeltTechArcheryUpgrade1">PVP_CeltTechArcheryUpgrade1</Tech>
 	<Tech name="CeltTechArcheryUpgrade2">PVP_CeltTechArcheryUpgrade2</Tech>
-	<Tech name="CeltTechArcheryUpgrade3">PVP_CeltTechArcheryUpgrade3</Tech> -->
+	<Tech name="CeltTechArcheryUpgrade3">PVP_CeltTechArcheryUpgrade3</Tech>
 	<Tech name="CeltTechCaravan1">PVP_CeltTechCaravan1</Tech>
+	<Tech name="CeltTechSlinger_Upgrade1">PVP_CeltTechSlinger_Upgrade1</Tech>
 	<!-- BA -->
 	<Tech name="BabylonTechSapper_Upgrade1">PVP_BabylonTechSapper_Upgrade1</Tech>
 	<Tech name="BabylonTechLancer_Upgrade1">PVP_BabylonTechLancer_Upgrade1</Tech>
@@ -202,12 +204,12 @@
 	<Tech name="Ba_Ct_BldgDock1">PVP_Ba_Ct_BldgDock1</Tech>
 	<Tech name="Ba_Ct_BldgTownCenter1">PVP_Ba_Ct_BldgTownCenter2</Tech>
 	<Tech name="BabylonTechRoyalGuard_Upgrade1">PVP_BabylonTechRoyalGuard_Upgrade1</Tech>
-	<!-- <Tech name="BabylonTechBarracksUpgrade1">PVP_BabylonTechBarracksUpgrade1</Tech>
+	<Tech name="BabylonTechBarracksUpgrade1">PVP_BabylonTechBarracksUpgrade1</Tech>
 	<Tech name="BabylonTechBarracksUpgrade2">PVP_BabylonTechBarracksUpgrade2</Tech>
 	<Tech name="BabylonTechBarracksUpgrade3">PVP_BabylonTechBarracksUpgrade3</Tech>
 	<Tech name="BabylonTechArcheryUpgrade1">PVP_BabylonTechArcheryUpgrade1</Tech>
 	<Tech name="BabylonTechArcheryUpgrade2">PVP_BabylonTechArcheryUpgrade2</Tech>
-	<Tech name="BabylonTechArcheryUpgrade3">PVP_BabylonTechArcheryUpgrade3</Tech> -->
+	<Tech name="BabylonTechArcheryUpgrade3">PVP_BabylonTechArcheryUpgrade3</Tech>
 	<Tech name="BabylonTechMountedArcher_Upgrade1">PVP_BabylonTechMountedArcher_Upgrade1</Tech>
 	<!-- NO -->
 	<Tech name="NorseTechBurningPitch1">PVP_NorseTechBurningPitch1</Tech>
@@ -225,12 +227,12 @@
 	<Tech name="No_Ct_BldgDock1">PVP_No_Ct_BldgDock1</Tech>
 	<Tech name="No_Ct_BldgTownCenter1">PVP_No_Ct_BldgTownCenter1</Tech>
 	<Tech name="NorseTechSpearman_Upgrade1">PVP_NorseTechSpearman_Upgrade1</Tech>
-	<!-- <Tech name="NorseTechBarracksUpgrade1">PVP_NorseTechBarracksUpgrade1</Tech>
+	<Tech name="NorseTechBarracksUpgrade1">PVP_NorseTechBarracksUpgrade1</Tech>
 	<Tech name="NorseTechBarracksUpgrade2">PVP_NorseTechBarracksUpgrade2</Tech>
 	<Tech name="NorseTechBarracksUpgrade3">PVP_NorseTechBarracksUpgrade3</Tech>
 	<Tech name="NorseTechArcheryUpgrade1">PVP_NorseTechArcheryUpgrade1</Tech>
 	<Tech name="NorseTechArcheryUpgrade2">PVP_NorseTechArcheryUpgrade2</Tech>
-	<Tech name="NorseTechArcheryUpgrade3">PVP_NorseTechArcheryUpgrade3</Tech> -->
+	<Tech name="NorseTechArcheryUpgrade3">PVP_NorseTechArcheryUpgrade3</Tech>
 	<!-- GLOBAL -->
 	<Tech name="TechCaravan1">PVP_TechCaravan1</Tech>
 </TechTreeOverrides>

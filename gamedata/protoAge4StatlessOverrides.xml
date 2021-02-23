@@ -9,10 +9,10 @@
 			<Damage>21.000000</Damage>
 			<!--EDIT ADD-->
 			<DamageBonus type="Building">2.500000</DamageBonus>
-			<PopulationCount>4</PopulationCount>
 			<MaxVelocity>5.5000</MaxVelocity>
 			<MaxRunVelocity>8.2500</MaxRunVelocity>
 		</ProtoAction>
+		<PopulationCount>4</PopulationCount>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Inf_Hypaspist">
 		<TrainPoints>12.0000</TrainPoints>
@@ -84,11 +84,12 @@
 			<Name>RangedAttack</Name>
 			<Damage>9.000000</Damage>
 			<ROF>0.000000</ROF>
-			<MaxRange>17.000000</MaxRange>
+			<MaxRange>20.000000</MaxRange>
 			<DamageType>Ranged</DamageType>
 			<MaxHeight>2.000000</MaxHeight>
 			<ImpactEffect>effects\impacts\meleelite</ImpactEffect>
 		</ProtoAction>
+		<LOS>22.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Inf_Hoplite">
 		<Armor type="Ranged" value="0.3000"/>
@@ -199,7 +200,7 @@
 	<!-- Non-shared Persians - PE -->
 	<!-- ===============================-->
 	<ProtoUnitOverride name="Pe_Inf_Sparabara">
-		<Armor type="Ranged" value="0.4000"/>
+		<Armor type="Ranged" value="0.3000"/>
 		<!-- edit add -->
 		<Cost resourcetype="Gold">10.0000</Cost>
 		<ProtoAction>
@@ -264,7 +265,7 @@
 			<Name>RangedAttack</Name>
 			<Damage>10.000000</Damage>
 			<DamageBonus type="AbstractArcher">2.500000</DamageBonus>
-			<MaxRange>16.000000</MaxRange>
+			<MaxRange>20.000000</MaxRange>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Inf_Immortal">
@@ -272,6 +273,10 @@
 		<Cost resourcetype="Gold">45.0000</Cost>
 		<Armor type="Ranged" value="0.0000"/>
 		<PopulationCount>1</PopulationCount>
+		<MaxVelocity>6.5000</MaxVelocity>
+		<MaxRunVelocity>9.75000</MaxRunVelocity>
+		<!--EDIT ADDED-->
+		<LOS>22.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Bldg_ImmortalCamp">
 		<Cost resourcetype="Wood">175.0000</Cost>
@@ -294,8 +299,8 @@
 			<Damage>15.000000</Damage>
 		</ProtoAction>
 		<!-- EDIT ADDED -->
-		<MaxVelocity>8.0000</MaxVelocity>
-		<MaxRunVelocity>12.00000</MaxRunVelocity>
+		<MaxVelocity>7.5000</MaxVelocity>
+		<MaxRunVelocity>11.25000</MaxRunVelocity>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Arc_Carpentom">
 		<ProtoAction>
@@ -525,8 +530,8 @@
 	<ProtoUnitOverride name="No_Inf_Ulfhednar">
 		<MaxHitpoints>290.0000</MaxHitpoints>
 		<Armor type="Ranged" value="0.4000"/>
-		<MaxVelocity>8.5000</MaxVelocity>
-		<MaxRunVelocity>12.7500</MaxRunVelocity>
+		<MaxVelocity>8.0000</MaxVelocity>
+		<MaxRunVelocity>12.0000</MaxRunVelocity>
 		<ProtoAction>
 			<!-- EDIT ADD-->
 			<Name>Build</Name>
@@ -566,6 +571,9 @@
 			<DamageType>Hand</DamageType>
 			<ImpactEffect>effects\impacts\sword</ImpactEffect>
 		</ProtoAction>
+		<MaxVelocity>6.5000</MaxVelocity>
+		<MaxRunVelocity>9.75000</MaxRunVelocity>
+		<!--EDIT ADDED-->
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Arc_Skirmisher">
 		<Armor type="Ranged" value="0.2000"/>
@@ -842,6 +850,11 @@
 			<ROF>0.000000</ROF>
 		</ProtoAction>
 		<Tactics>pvp_priest.tactics</Tactics>
+		<RolloverTextID>110170</RolloverTextID>
+		<ShortRolloverTextID>110169</ShortRolloverTextID>
+		<MaxVelocity>7.0000</MaxVelocity>
+		<MaxRunVelocity>10.50000</MaxRunVelocity>
+		<!--EDIT ADDED-->
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Spc_PriestPtah">
 		<TrainPoints>30.0000</TrainPoints>
@@ -877,6 +890,8 @@
 			<Rate type="LogicalTypeHealed">40.000000</Rate>
 			<MaxRange>16.000000</MaxRange>
 		</ProtoAction>
+		<RolloverTextID>110171</RolloverTextID>
+		<ShortRolloverTextID>110172</ShortRolloverTextID>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Spc_Magus">
 		<MaxHitpoints>140.0000</MaxHitpoints>
@@ -906,6 +921,11 @@
 			<ROF>0.000000</ROF>
 		</ProtoAction>
 		<Tactics>pvp_priest.tactics</Tactics>
+		<RolloverTextID>110170</RolloverTextID>
+		<ShortRolloverTextID>110169</ShortRolloverTextID>
+		<MaxVelocity>7.0000</MaxVelocity>
+		<MaxRunVelocity>10.50000</MaxRunVelocity>
+		<!--EDIT ADDED-->
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Spc_DruidAugur">
 		<ProtoAction>
@@ -933,6 +953,11 @@
 			<ROF>0.000000</ROF>
 		</ProtoAction>
 		<Tactics>pvp_priest.tactics</Tactics>
+		<RolloverTextID>110174</RolloverTextID>
+		<ShortRolloverTextID>110173</ShortRolloverTextID>
+		<MaxVelocity>7.0000</MaxVelocity>
+		<MaxRunVelocity>10.50000</MaxRunVelocity>
+		<!--EDIT ADDED-->
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Spc_Priest">
 		<ProtoAction>
@@ -960,6 +985,11 @@
 			<ROF>0.000000</ROF>
 		</ProtoAction>
 		<Tactics>pvp_priest.tactics</Tactics>
+		<RolloverTextID>110170</RolloverTextID>
+		<ShortRolloverTextID>110169</ShortRolloverTextID>
+		<MaxVelocity>7.0000</MaxVelocity>
+		<MaxRunVelocity>10.50000</MaxRunVelocity>
+		<!--EDIT ADDED-->
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Spc_Seer">
 		<LOS>34.0000</LOS>
@@ -975,6 +1005,9 @@
 			<Rate type="ConvertableSiege">15.000000</Rate>
 			<!--edit org 16-->
 		</ProtoAction>
+		<MaxVelocity>7.0000</MaxVelocity>
+		<MaxRunVelocity>10.50000</MaxRunVelocity>
+		<!--EDIT ADDED-->
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Spc_Bard">
 		<ProtoAction>
@@ -994,6 +1027,9 @@
 			<MaxRange>16.000000</MaxRange>
 		</ProtoAction>
 		<Tactics>pvp_bard.tactics</Tactics>
+		<MaxVelocity>7.0000</MaxVelocity>
+		<MaxRunVelocity>10.50000</MaxRunVelocity>
+		<!--EDIT ADDED-->
 	</ProtoUnitOverride>
 	<!-- ================-->
 	<!-- Rams -->
