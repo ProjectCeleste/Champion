@@ -9,9 +9,9 @@
 			<Damage>21.000000</Damage>
 			<!--EDIT ADD-->
 			<DamageBonus type="Building">2.500000</DamageBonus>
-			<MaxVelocity>5.5000</MaxVelocity>
-			<MaxRunVelocity>8.2500</MaxRunVelocity>
 		</ProtoAction>
+		<MaxVelocity>5.5000</MaxVelocity>
+		<MaxRunVelocity>8.2500</MaxRunVelocity>
 		<PopulationCount>4</PopulationCount>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Inf_Hypaspist">
@@ -42,7 +42,7 @@
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Cav_Podromos">
-		<MaxHitpoints>420.0000</MaxHitpoints>
+		<MaxHitpoints>400.0000</MaxHitpoints>
 		<!-- EDIT ADD -->
 		<Armor type="Ranged" value="0.2000"/>
 		<!--EDIT ADD-->
@@ -153,14 +153,13 @@
 		<MaxRunVelocity>14.25000</MaxRunVelocity>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Arc_ChariotArcher">
-		<MaxVelocity>8.5000</MaxVelocity>
+		<!-- <MaxVelocity>8.5000</MaxVelocity> -->
 		<!-- EDIT ORG 9.0000 -->
-		<MaxRunVelocity>12.75000</MaxRunVelocity>
-		<MaxHitpoints>300.0000</MaxHitpoints>
-		<ProtoAction>
+		<!-- <MaxRunVelocity>12.75000</MaxRunVelocity> -->
+		<!-- <ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>34.000000</Damage>
-		</ProtoAction>
+		</ProtoAction> -->
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Cav_WarElephant">
 		<Armor type="Ranged" value="0.3000"/>
@@ -175,10 +174,12 @@
 		<Tactics>pvp_eleArcher.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>75.000000</Damage>
+			<Damage>50.000000</Damage>
+			<!-- <Damage>75.000000</Damage> -->
 			<ROF>0.000000</ROF>
 			<MaxRange>27.000000</MaxRange>
-			<DamageArea>0.000000</DamageArea>
+			<DamageArea>1.000000</DamageArea>
+			<!-- <DamageArea>0.000000</DamageArea> -->
 			<DamageFlags>GaiaEnemy</DamageFlags>
 			<DamageType>Ranged</DamageType>
 			<ImpactEffect>effects\impacts\arrow</ImpactEffect>
@@ -195,6 +196,9 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Spc_PriestRa">
 		<TrainPoints>20.0000</TrainPoints>
+		<!--EDIT ADDED-->
+		<MaxVelocity>6.5000</MaxVelocity>
+		<MaxRunVelocity>9.75000</MaxRunVelocity>
 	</ProtoUnitOverride>
 	<!-- ===============================-->
 	<!-- Non-shared Persians - PE -->
@@ -273,10 +277,14 @@
 		<Cost resourcetype="Gold">45.0000</Cost>
 		<Armor type="Ranged" value="0.0000"/>
 		<PopulationCount>1</PopulationCount>
-		<MaxVelocity>6.5000</MaxVelocity>
-		<MaxRunVelocity>9.75000</MaxRunVelocity>
-		<!--EDIT ADDED-->
-		<LOS>22.0000</LOS>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>18.000000</Damage>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<Damage>14.000000</Damage>
+		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Bldg_ImmortalCamp">
 		<Cost resourcetype="Wood">175.0000</Cost>
@@ -299,8 +307,8 @@
 			<Damage>15.000000</Damage>
 		</ProtoAction>
 		<!-- EDIT ADDED -->
-		<MaxVelocity>7.5000</MaxVelocity>
-		<MaxRunVelocity>11.25000</MaxRunVelocity>
+		<MaxVelocity>8.0000</MaxVelocity>
+		<MaxRunVelocity>12.00000</MaxRunVelocity>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Arc_Carpentom">
 		<ProtoAction>
@@ -312,8 +320,8 @@
 		</ProtoAction>
 		<Armor type="Ranged" value="0.4000"/>
 		<!-- EDIT ADDED -->
-		<MaxVelocity>8.5000</MaxVelocity>
-		<MaxRunVelocity>12.7500</MaxRunVelocity>
+		<MaxVelocity>8.0000</MaxVelocity>
+		<MaxRunVelocity>12.0000</MaxRunVelocity>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Bldg_GoldMine">
 		<Cost resourcetype="Wood">175.0000</Cost>
@@ -463,8 +471,8 @@
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Arc_ChariotArcher">
-		<MaxVelocity>8.5000</MaxVelocity>
-		<MaxRunVelocity>12.75000</MaxRunVelocity>
+		<MaxVelocity>8.0000</MaxVelocity>
+		<MaxRunVelocity>12.00000</MaxRunVelocity>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<DamageBonus type="AbstractPriest">1.500000</DamageBonus>
@@ -857,6 +865,8 @@
 		<!--EDIT ADDED-->
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Spc_PriestPtah">
+		<MaxHitpoints>150.0000</MaxHitpoints>
+		<!-- edit add-->
 		<TrainPoints>30.0000</TrainPoints>
 		<ProtoAction>
 			<Name>Convert</Name>
@@ -1233,12 +1243,14 @@
 		<ProtoAction>
 			<!--EDIT ADD-->
 			<Name>RangedAttack</Name>
-			<DamageBonus type="AbstractInfantry">2.000000</DamageBonus>
+			<DamageBonus type="AbstractInfantry">2.500000</DamageBonus>
 		</ProtoAction>
 		<Tactics>pvp_stonethrower.tactics</Tactics>
 		<!--EDIT ADD-->
 		<TrainPoints>25.0000</TrainPoints>
 		<!--EDIT ADD-->
+		<RolloverTextID>110179</RolloverTextID>
+		<ShortRolloverTextID>110179</ShortRolloverTextID>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Sie_Palintonon">
 		<ProtoAction>
@@ -1255,11 +1267,13 @@
 		</ProtoAction>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<DamageBonus type="AbstractInfantry">2.000000</DamageBonus>
+			<DamageBonus type="AbstractInfantry">2.500000</DamageBonus>
 		</ProtoAction>
 		<Tactics>pvp_stonethrower.tactics</Tactics>
 		<TrainPoints>25.0000</TrainPoints>
 		<!--EDIT ADD-->
+		<RolloverTextID>110179</RolloverTextID>
+		<ShortRolloverTextID>110179</ShortRolloverTextID>
 	</ProtoUnitOverride>
 	<!-- ================-->
 	<!-- Merchant Transports -->

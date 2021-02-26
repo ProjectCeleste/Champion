@@ -79,7 +79,7 @@
 	<Tech name="EgyptTechWarElephant_Upgrade1">PVP_EgyptTechWarElephant_Upgrade1</Tech>
 	<Tech name="EgyptTechTrebuchet_Upgrade1">PVP_EgyptTechTrebuchet_Upgrade1</Tech>
 	<Tech name="Eg_Ct_UnitScout1">PVP_Eg_Ct_UnitScout1</Tech>
-	<Tech name="Eg_Ct_UnitElephantArcher1">PVP_Eg_Ct_UnitElephantArcher1</Tech>
+	<!-- <Tech name="Eg_Ct_UnitElephantArcher1">PVP_Eg_Ct_UnitElephantArcher1</Tech> -->
 	<Tech name="Eg_Ct_BldgFort1">PVP_Eg_Ct_BldgFort1</Tech>
 	<Tech name="Eg_Ct_BldgDock1">PVP_Eg_Ct_BldgDock1</Tech>
 	<Tech name="Eg_Ct_BldgTownCenter1">PVP_Eg_Ct_BldgTownCenter1</Tech>
@@ -91,6 +91,7 @@
 	<Tech name="EgyptTechBarracksUpgrade3">PVP_EgyptTechBarracksUpgrade3</Tech>
 	<Tech name="Eg_Ct_UnitWarElephant1">PVP_Eg_Ct_UnitWarElephant1</Tech>
 	<Tech name="EgyptTechSlinger_Upgrade1">PVP_EgyptTechSlinger_Upgrade1</Tech>
+	<Tech name="EgyptTechChariotArcher_Upgrade1">PVP_EgyptTechChariotArcher_Upgrade1</Tech>
 	<!-- PE -->
 	<Tech name="PersiaTechArcRange1">PVP_PersiaTechArcRange1</Tech>
 	<Tech name="PersiaTechBatteringRam_Upgrade1">PVP_PersiaTechBatteringRam_Upgrade1</Tech>
@@ -136,6 +137,7 @@
 	<Tech name="CeltTechArcheryUpgrade3">PVP_CeltTechArcheryUpgrade3</Tech>
 	<Tech name="CeltTechCaravan1">PVP_CeltTechCaravan1</Tech>
 	<Tech name="CeltTechSlinger_Upgrade1">PVP_CeltTechSlinger_Upgrade1</Tech>
+	<Tech name="CeltTechDruidHPDamage">PVP_CeltTechDruidHPDamage</Tech>
 	<!-- BA -->
 	<Tech name="BabylonTechSapper_Upgrade1">PVP_BabylonTechSapper_Upgrade1</Tech>
 	<Tech name="BabylonTechLancer_Upgrade1">PVP_BabylonTechLancer_Upgrade1</Tech>

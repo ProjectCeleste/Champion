@@ -3929,6 +3929,9 @@
 		<UnitType>AbstractCanSeeStealth</UnitType>
 		<Armor type ='Ranged' value ='0.8000'/>
 		<Train row ='0' page ='0' column ='0'>UnitTypeVillager1</Train>
+		<!-- EDIT ADDED -->
+		<Train row ='0' page ='0' column ='1'>SheepBrown</Train>
+		<!-- ========== -->
 		<Tech row ='1' page ='0' column ='0'>GreekCapAge2</Tech>
 		<Tech row ='1' page ='0' column ='0'>GreekCapAge3</Tech>
 		<Tech row ='1' page ='0' column ='0'>GreekCapAge4</Tech>
@@ -19214,6 +19217,9 @@
 		<UnitType>AbstractCanSeeStealth</UnitType>
 		<Armor type ='Ranged' value ='0.8000'/>
 		<Train row ='0' page ='0' column ='0'>UnitTypeVillager1</Train>
+		<!-- EDIT ADDED -->
+		<Train row ='0' page ='0' column ='1'>SheepBrown</Train>
+		<!-- ========== -->
 		<Tech row ='1' page ='0' column ='1'>TechLoom1</Tech>
 		<Tech row ='1' page ='0' column ='2'>TechWheelbarrow1</Tech>
 		<Tech row ='1' page ='0' column ='2'>TechWheelbarrow2</Tech>
@@ -44698,6 +44704,9 @@
 		<UnitType>AbstractCanSeeStealth</UnitType>
 		<Armor type ='Ranged' value ='0.8000'/>
 		<Train row ='0' page ='0' column ='0'>UnitTypeVillager1</Train>
+		<!-- EDIT ADDED -->
+		<Train row ='0' page ='0' column ='1'>SheepBrown</Train>
+		<!-- ========== -->
 		<Tech row ='1' page ='0' column ='1'>TechLoom1</Tech>
 		<Tech row ='1' page ='0' column ='2'>TechWheelbarrow1</Tech>
 		<Tech row ='1' page ='0' column ='2'>TechWheelbarrow2</Tech>
@@ -45773,6 +45782,8 @@
 		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
 		<Command row ='0' page ='10' column ='2'>Delete</Command>
+		<!-- EDIT ADDED -->
+		<Tactics>sacredGrove.tactics</Tactics>
 	</Unit>
 	<Unit id ='657' name ='Ce_Bldg_BardHall'>
 		<DBID>2192</DBID>
@@ -55006,7 +55017,7 @@
 		<MovementType>land</MovementType>
 		<TurnRate>30.0000</TurnRate>
 		<AnimFile>Celeste\CivPersian\Units\Infantry\Immortal\Immortal.xml</AnimFile>
-		<!-- <AnimFile>CivPersian/Units/Infantry/Immortal/Immortal.xml</AnimFile> -->		
+		<!-- <AnimFile>CivPersian/Units/Infantry/Immortal/Immortal.xml</AnimFile> -->
 		<CorpseDecalTime>0.0000</CorpseDecalTime>
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
@@ -58058,6 +58069,9 @@
 		<UnitType>AbstractCanSeeStealth</UnitType>
 		<Armor type ='Ranged' value ='0.8000'/>
 		<Train row ='0' page ='0' column ='0'>UnitTypeVillager1</Train>
+		<!-- EDIT ADDED -->
+		<Train row ='0' page ='0' column ='1'>SheepBrown</Train>
+		<!-- ========== -->
 		<Tech row ='1' page ='0' column ='1'>TechLoom1</Tech>
 		<Tech row ='1' page ='0' column ='2'>TechWheelbarrow1</Tech>
 		<Tech row ='1' page ='0' column ='2'>TechWheelbarrow2</Tech>
@@ -65833,7 +65847,8 @@
 			<ROF>0.000000</ROF>
 			<MinRange>13.000000</MinRange>
 			<MaxRange>41.000000</MaxRange>
-			<DamageArea>1.500000</DamageArea>
+			<DamageArea>1.000000</DamageArea>
+			<!-- <DamageArea>1.500000</DamageArea> -->
 			<DamageFlags>Gaia Enemy</DamageFlags>
 			<DamageType>Siege</DamageType>
 			<Projectile>Proj_Hammer</Projectile>
@@ -84874,6 +84889,9 @@
 		<Armor type ='Ranged' value ='0.8000'/>
 		<Train row ='0' page ='0' column ='0'>UnitTypeVillager1</Train>
 		<Train row ='0' page ='0' column ='1'>UnitTypeMobileStorehouse1</Train>
+		<!-- EDIT ADDED -->
+		<Train row ='0' page ='0' column ='2'>SheepBrown</Train>
+		<!-- ========== -->
 		<Tech row ='1' page ='0' column ='1'>TechLoom1</Tech>
 		<Tech row ='1' page ='0' column ='2'>TechWheelbarrow1</Tech>
 		<Tech row ='1' page ='0' column ='2'>TechWheelbarrow2</Tech>
@@ -92546,7 +92564,8 @@
 		<Command row ='0' page ='10' column ='0'>Stance1</Command>
 		<Command row ='0' page ='10' column ='2'>Stance3</Command>
 		<Command row ='0' page ='10' column ='1'>Delete</Command>
-		<Tactics>melee.tactics</Tactics>
+		<Tactics>harjar.tactics</Tactics>
+		<!-- <Tactics>melee.tactics</Tactics> -->
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<Damage>11.000000</Damage>
@@ -92554,6 +92573,19 @@
 			<DamageType>Hand</DamageType>
 			<ImpactEffect>effects\impacts\sword</ImpactEffect>
 			<DamageBonus type ='AbstractInfantry'>2.000000</DamageBonus>
+		</ProtoAction>
+		<!-- EDIT ADDED -->
+		<ProtoAction>
+			<Name>PoisonAttack</Name>
+			<Damage>11.000000</Damage>
+			<ROF>0.000000</ROF>
+			<Active>0</Active>
+			<DamageFlags>Gaia Enemy</DamageFlags>
+			<HandLogic>1</HandLogic>
+			<DamageType>Hand</DamageType>
+			<Poison>1</Poison>
+			<DamageOverTimeDuration>4.000000</DamageOverTimeDuration>
+			<DamageOverTimeRate>22.500000</DamageOverTimeRate>
 		</ProtoAction>
 	</Unit>
 	<Unit id ='1301' name ='No_Inf_Berserker'>
@@ -93310,7 +93342,8 @@
 			<ROF>0.000000</ROF>
 			<MinRange>13.000000</MinRange>
 			<MaxRange>41.000000</MaxRange>
-			<DamageArea>1.500000</DamageArea>
+			<DamageArea>1.000000</DamageArea>
+			<!-- <DamageArea>1.500000</DamageArea> -->
 			<DamageFlags>Gaia Enemy</DamageFlags>
 			<DamageType>Siege</DamageType>
 			<Projectile>Proj_Log</Projectile>
@@ -93977,6 +94010,9 @@
 		<UnitType>AbstractCanSeeStealth</UnitType>
 		<Armor type ='Ranged' value ='0.8000'/>
 		<Train row ='0' page ='0' column ='0'>UnitTypeVillager1</Train>
+		<!-- EDIT ADDED -->
+		<Train row ='0' page ='0' column ='1'>SheepBrown</Train>
+		<!-- ========== -->
 		<Tech row ='1' page ='0' column ='1'>TechLoom1</Tech>
 		<Tech row ='1' page ='0' column ='2'>TechWheelbarrow1</Tech>
 		<Tech row ='1' page ='0' column ='2'>TechWheelbarrow2</Tech>
@@ -94344,6 +94380,15 @@
 		<Contain>UnitTypeVillager1</Contain>
 		<Command row ='0' page ='10' column ='3'>Eject</Command>
 		<Command row ='0' page ='10' column ='2'>Delete</Command>
+		<!-- EDIT ADDED -->
+		<Tactics>norseLongHouse.tactics</Tactics>
+		<!-- EDIT ADDED -->
+		<ProtoAction>
+			<Name>AutoGather</Name>
+			<Rate type ='Wood'>1.000000</Rate>
+			<Type>AutoGather</Type>
+			<Active>0</Active>
+		</ProtoAction>
 	</Unit>
 	<Unit id ='1320' name ='No_Bldg_Barracks'>
 		<DBID>3100</DBID>

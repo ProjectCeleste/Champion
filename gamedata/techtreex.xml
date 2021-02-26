@@ -2616,7 +2616,10 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<!-- <Effect type="Data" amount="0.8800" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractCavalry</Target>
+			</Effect> -->
+			<Effect type="Data" amount="0.8400" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">AbstractCavalry</Target>
 			</Effect>
 		</Effects>
@@ -2761,7 +2764,10 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<!-- <Effect type="Data" amount="0.8800" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractArcher</Target>
+			</Effect> -->
+			<Effect type="Data" amount="0.8400" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">AbstractArcher</Target>
 			</Effect>
 		</Effects>
@@ -2772,7 +2778,10 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.9400" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<!-- <Effect type="Data" amount="0.9400" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractInfantry</Target>
+			</Effect> -->
+			<Effect type="Data" amount="0.9200" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">AbstractInfantry</Target>
 			</Effect>
 		</Effects>
@@ -2809,7 +2818,12 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<!-- EDIT ORG 0.75 -->
+			<Effect type="Data" amount="0.8400" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractArtillery</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="1.1600" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">AbstractArtillery</Target>
 			</Effect>
 		</Effects>
@@ -2956,6 +2970,10 @@
 		<ContentPack>1</ContentPack>
 		<Effects>
 			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeBldgFortress</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="0.9400" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgFortress</Target>
 			</Effect>
 		</Effects>
@@ -4017,7 +4035,10 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<!-- <Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractArcher</Target>
+			</Effect> -->
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">AbstractArcher</Target>
 			</Effect>
 		</Effects>
@@ -4028,7 +4049,10 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.9100" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<!-- <Effect type="Data" amount="0.9100" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractArcher</Target>
+			</Effect> -->
+			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">AbstractArcher</Target>
 			</Effect>
 		</Effects>
@@ -4039,7 +4063,10 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.9400" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<!-- <Effect type="Data" amount="0.9400" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractArcher</Target>
+			</Effect> -->
+			<Effect type="Data" amount="0.9200" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">AbstractArcher</Target>
 			</Effect>
 		</Effects>
@@ -4220,7 +4247,10 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.9400" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<!-- <Effect type="Data" amount="0.9400" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractCavalry</Target>
+			</Effect> -->
+			<Effect type="Data" amount="0.9200" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">AbstractCavalry</Target>
 			</Effect>
 		</Effects>
@@ -4231,7 +4261,10 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.9100" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<!-- <Effect type="Data" amount="0.9100" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractCavalry</Target>
+			</Effect> -->
+			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">AbstractCavalry</Target>
 			</Effect>
 		</Effects>
@@ -4242,7 +4275,10 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<!-- <Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractCavalry</Target>
+			</Effect> -->
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">AbstractCavalry</Target>
 			</Effect>
 		</Effects>
@@ -4579,7 +4615,10 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.9100" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<!-- <Effect type="Data" amount="0.9100" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractInfantry</Target>
+			</Effect> -->
+			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">AbstractInfantry</Target>
 			</Effect>
 		</Effects>
@@ -4590,7 +4629,10 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<!-- <Effect type="Data" amount="0.8800" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractInfantry</Target>
+			</Effect> -->
+			<Effect type="Data" amount="0.8400" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">AbstractInfantry</Target>
 			</Effect>
 		</Effects>
@@ -4601,7 +4643,10 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<!-- <Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractInfantry</Target>
+			</Effect> -->
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">AbstractInfantry</Target>
 			</Effect>
 		</Effects>
@@ -4698,7 +4743,12 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<!-- EDIT ORG 0.85 -->
+			<Effect type="Data" amount="0.9200" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractArtillery</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="1.0800" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">AbstractArtillery</Target>
 			</Effect>
 		</Effects>
@@ -4709,7 +4759,12 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<!-- EDIT ORG 0.80 -->
+			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractArtillery</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="1.1200" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">AbstractArtillery</Target>
 			</Effect>
 		</Effects>
@@ -4720,7 +4775,12 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<!-- EDIT ORG 0.70 -->
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractArtillery</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">AbstractArtillery</Target>
 			</Effect>
 		</Effects>
@@ -4969,6 +5029,10 @@
 				<Target type="ProtoUnit">AbstractWall</Target>
 			</Effect> -->
 			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractWall</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="1.0800" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">AbstractWall</Target>
 			</Effect>
 		</Effects>
@@ -9385,10 +9449,19 @@
 			<Effect type="Data" amount="0.5500" scaling="0.0000" subtype="CostBuildingTechs" resource="Wood" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Bldg_Temple3</Target>
 			</Effect> -->
-			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
-				<Target type="TechAll"/>
-			</Effect>
 			<!-- EDIT ADDED -->
+			<Effect type="Data" action="Empower" amount="1.5500" scaling="0.0000" subtype="WorkRate" visible="true" unittype="Dropsite" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Spc_PriestRa</Target>
+			</Effect>
+			<Effect type="Data" action="Empower" amount="1.5500" scaling="0.0000" subtype="WorkRate" visible="true" unittype="ActionBuild" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Spc_PriestRa</Target>
+			</Effect>
+			<Effect type="Data" action="Empower" amount="1.5500" scaling="0.0000" subtype="WorkRate" visible="true" unittype="ActionTrain" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Spc_PriestRa</Target>
+			</Effect>
+			<Effect type="Data" action="Heal" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Spc_PriestRa</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Amunet_U" type="Normal">
@@ -9433,10 +9506,19 @@
 			<Effect type="Data" amount="0.4500" scaling="0.0000" subtype="CostBuildingTechs" resource="Wood" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Bldg_Temple3</Target>
 			</Effect> -->
-			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
-				<Target type="TechAll"/>
-			</Effect>
 			<!-- EDIT ADDED -->
+			<Effect type="Data" action="Empower" amount="1.7000" scaling="0.0000" subtype="WorkRate" visible="true" unittype="Dropsite" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Spc_PriestRa</Target>
+			</Effect>
+			<Effect type="Data" action="Empower" amount="1.7000" scaling="0.0000" subtype="WorkRate" visible="true" unittype="ActionBuild" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Spc_PriestRa</Target>
+			</Effect>
+			<Effect type="Data" action="Empower" amount="1.7000" scaling="0.0000" subtype="WorkRate" visible="true" unittype="ActionTrain" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Spc_PriestRa</Target>
+			</Effect>
+			<Effect type="Data" action="Heal" amount="1.3000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Spc_PriestRa</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Amunet_R" type="Normal">
@@ -9481,10 +9563,19 @@
 			<Effect type="Data" amount="0.3500" scaling="0.0000" subtype="CostBuildingTechs" resource="Wood" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Bldg_Temple3</Target>
 			</Effect> -->
-			<Effect type="Data" amount="0.6000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
-				<Target type="TechAll"/>
-			</Effect>
 			<!-- EDIT ADDED -->
+			<Effect type="Data" action="Empower" amount="1.8500" scaling="0.0000" subtype="WorkRate" visible="true" unittype="Dropsite" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Spc_PriestRa</Target>
+			</Effect>
+			<Effect type="Data" action="Empower" amount="1.8500" scaling="0.0000" subtype="WorkRate" visible="true" unittype="ActionBuild" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Spc_PriestRa</Target>
+			</Effect>
+			<Effect type="Data" action="Empower" amount="1.8500" scaling="0.0000" subtype="WorkRate" visible="true" unittype="ActionTrain" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Spc_PriestRa</Target>
+			</Effect>
+			<Effect type="Data" action="Heal" amount="1.4000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Spc_PriestRa</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Amunet_E" type="Normal">
@@ -9529,10 +9620,19 @@
 			<Effect type="Data" amount="0.2500" scaling="0.0000" subtype="CostBuildingTechs" resource="Wood" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Bldg_Temple3</Target>
 			</Effect> -->
-			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
-				<Target type="TechAll"/>
-			</Effect>
 			<!-- EDIT ADDED -->
+			<Effect type="Data" action="Empower" amount="2.0000" scaling="0.0000" subtype="WorkRate" visible="true" unittype="Dropsite" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Spc_PriestRa</Target>
+			</Effect>
+			<Effect type="Data" action="Empower" amount="2.0000" scaling="0.0000" subtype="WorkRate" visible="true" unittype="ActionBuild" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Spc_PriestRa</Target>
+			</Effect>
+			<Effect type="Data" action="Empower" amount="2.0000" scaling="0.0000" subtype="WorkRate" visible="true" unittype="ActionTrain" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Spc_PriestRa</Target>
+			</Effect>
+			<Effect type="Data" action="Heal" amount="1.5000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Spc_PriestRa</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Global_AiWallNerf" type="Normal">
@@ -10543,6 +10643,10 @@
 			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
 				<Target type="ProtoUnit">AbstractWall</Target>
 			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractWall</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Bes_R" type="Normal">
@@ -10560,6 +10664,10 @@
 			<Effect type="Data" amount="0.6000" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
 				<Target type="ProtoUnit">AbstractWall</Target>
 			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="1.1600" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractWall</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Bes_U" type="Normal">
@@ -10575,6 +10683,10 @@
 				<Target type="ProtoUnit">AbstractWall</Target>
 			</Effect>-->
 			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractWall</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="1.1200" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">AbstractWall</Target>
 			</Effect>
 		</Effects>
@@ -10846,6 +10958,10 @@
 			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgFortress</Target>
 			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="0.9100" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeBldgFortress</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Sostrate_R" type="Normal">
@@ -10857,6 +10973,10 @@
 			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgFortress</Target>
 			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeBldgFortress</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Sostrate_E" type="Normal">
@@ -10866,6 +10986,10 @@
 		<ContentPack>1</ContentPack>
 		<Effects>
 			<Effect type="Data" amount="0.6500" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeBldgFortress</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgFortress</Target>
 			</Effect>
 		</Effects>
@@ -11580,7 +11704,7 @@
 			<!-- <Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgBarracks</Target>
 			</Effect> -->
-			<Effect type="Data" amount="0.9400" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
+			<Effect type="Data" amount="0.9200" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
 				<Target type="ProtoUnit">Building</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
@@ -11628,13 +11752,16 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>5</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.9400" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<!-- <Effect type="Data" amount="0.9400" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgFortress</Target>
-			</Effect>
+			</Effect> -->
 			<Effect type="Data" amount="0.9400" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Cartimandua_C" type="Normal">
@@ -11694,7 +11821,8 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>5</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="1.0400" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<!-- EDIT ORG 1.04 -->
+			<Effect type="Data" amount="1.0600" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">AbstractInfantry</Target>
 			</Effect>
 		</Effects>
@@ -11705,7 +11833,8 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>5</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<!-- EDIT ORG 1.10 -->
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">AbstractInfantry</Target>
 			</Effect>
 		</Effects>
@@ -11716,7 +11845,8 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>5</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="1.0800" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<!-- EDIT ORG 1.08 -->
+			<Effect type="Data" amount="1.1200" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">AbstractInfantry</Target>
 			</Effect>
 		</Effects>
@@ -11727,7 +11857,8 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>5</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="1.0600" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<!-- EDIT ORG 1.06 -->
+			<Effect type="Data" amount="1.0900" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">AbstractInfantry</Target>
 			</Effect>
 		</Effects>
@@ -11866,6 +11997,10 @@
 			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgTownCenter</Target>
 			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeBldgTownCenter</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Britomartus_E" type="Normal">
@@ -11881,6 +12016,10 @@
 				<Target type="ProtoUnit">UnitTypeBldgTownCenter</Target>
 			</Effect>
 			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeBldgTownCenter</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgTownCenter</Target>
 			</Effect>
 		</Effects>
@@ -11900,6 +12039,10 @@
 			<Effect type="Data" amount="0.6000" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgTownCenter</Target>
 			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeBldgTownCenter</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Britomartus_U" type="Normal">
@@ -11915,6 +12058,10 @@
 				<Target type="ProtoUnit">UnitTypeBldgTownCenter</Target>
 			</Effect>
 			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeBldgTownCenter</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgTownCenter</Target>
 			</Effect>
 		</Effects>
@@ -12722,7 +12869,7 @@
 			<!-- <Effect type="Data" amount="0.7500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgBarracks</Target>
 			</Effect> -->
-			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
 				<Target type="ProtoUnit">Building</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
@@ -12741,7 +12888,7 @@
 			<!-- <Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgBarracks</Target>
 			</Effect> -->
-			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
+			<Effect type="Data" amount="0.8400" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
 				<Target type="ProtoUnit">Building</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
@@ -12760,7 +12907,7 @@
 			<!-- <Effect type="Data" amount="0.8500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgBarracks</Target>
 			</Effect> -->
-			<Effect type="Data" amount="0.9200" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
+			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
 				<Target type="ProtoUnit">Building</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
@@ -12872,13 +13019,16 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>5</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.9100" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<!-- <Effect type="Data" amount="0.9100" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgFortress</Target>
-			</Effect>
+			</Effect> -->
 			<Effect type="Data" amount="0.9100" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Bolgios_R" type="Normal">
@@ -12887,13 +13037,16 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>5</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<!-- <Effect type="Data" amount="0.8800" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgFortress</Target>
-			</Effect>
+			</Effect> -->
 			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Bolgios_E" type="Normal">
@@ -12902,13 +13055,16 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>5</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<!-- <Effect type="Data" amount="0.8500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgFortress</Target>
-			</Effect>
+			</Effect> -->
 			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="0.6500" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Cartimandua_U" type="Normal">
@@ -15425,8 +15581,26 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>7</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="1.0800" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+			<!-- <Effect type="Data" amount="1.0800" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">AbstractWall</Target>
+			</Effect> -->
+			<Effect type="Data" action="Repair" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="ConvertableSiege" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="Repair" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="Ship" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="Repair" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="BuildingClass" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="Repair" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="ConvertableSiege" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
+			</Effect>
+			<Effect type="Data" action="Repair" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="Ship" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
+			</Effect>
+			<Effect type="Data" action="Repair" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="BuildingClass" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -15436,8 +15610,26 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>7</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+			<!-- <Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">AbstractWall</Target>
+			</Effect> -->
+			<Effect type="Data" action="Repair" amount="1.2500" scaling="0.0000" subtype="WorkRate" unittype="ConvertableSiege" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="Repair" amount="1.2500" scaling="0.0000" subtype="WorkRate" unittype="Ship" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="Repair" amount="1.2500" scaling="0.0000" subtype="WorkRate" unittype="BuildingClass" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="Repair" amount="1.2500" scaling="0.0000" subtype="WorkRate" unittype="ConvertableSiege" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
+			</Effect>
+			<Effect type="Data" action="Repair" amount="1.2500" scaling="0.0000" subtype="WorkRate" unittype="Ship" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
+			</Effect>
+			<Effect type="Data" action="Repair" amount="1.2500" scaling="0.0000" subtype="WorkRate" unittype="BuildingClass" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -15447,8 +15639,26 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>7</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="1.1600" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
-				<Target type="ProtoUnit">AbstractWall</Target>
+			<!-- <Effect type="Data" amount="1.1600" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractWall</Target> 
+			</Effect> -->
+			<Effect type="Data" action="Repair" amount="1.2000" scaling="0.0000" subtype="WorkRate" unittype="ConvertableSiege" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="Repair" amount="1.2000" scaling="0.0000" subtype="WorkRate" unittype="Ship" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="Repair" amount="1.2000" scaling="0.0000" subtype="WorkRate" unittype="BuildingClass" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="Repair" amount="1.2000" scaling="0.0000" subtype="WorkRate" unittype="ConvertableSiege" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
+			</Effect>
+			<Effect type="Data" action="Repair" amount="1.2000" scaling="0.0000" subtype="WorkRate" unittype="Ship" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
+			</Effect>
+			<Effect type="Data" action="Repair" amount="1.2000" scaling="0.0000" subtype="WorkRate" unittype="BuildingClass" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -15458,8 +15668,26 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>7</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="1.1200" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+			<!-- <Effect type="Data" amount="1.1200" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">AbstractWall</Target>
+			</Effect> -->
+			<Effect type="Data" action="Repair" amount="1.1500" scaling="0.0000" subtype="WorkRate" unittype="ConvertableSiege" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="Repair" amount="1.1500" scaling="0.0000" subtype="WorkRate" unittype="Ship" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="Repair" amount="1.1500" scaling="0.0000" subtype="WorkRate" unittype="BuildingClass" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="Repair" amount="1.1500" scaling="0.0000" subtype="WorkRate" unittype="ConvertableSiege" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
+			</Effect>
+			<Effect type="Data" action="Repair" amount="1.1500" scaling="0.0000" subtype="WorkRate" unittype="Ship" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
+			</Effect>
+			<Effect type="Data" action="Repair" amount="1.1500" scaling="0.0000" subtype="WorkRate" unittype="BuildingClass" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -20115,7 +20343,7 @@
 			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
 				<Target type="ProtoUnit">Ce_Bldg_TownCenter</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="1.5000" scaling="0.0000" subtype="DamageArea" relativity="Absolute">
+			<Effect type="Data" action="RangedAttack" amount="1.0000" scaling="0.0000" subtype="DamageArea" relativity="Absolute">
 				<Target type="ProtoUnit">Ce_Sie_Palintonon</Target>
 			</Effect>
 		</Effects>
@@ -22554,7 +22782,8 @@
 	<Tech name="PersiaTechBatteringRam_Upgrade1" type="Normal">
 		<DBID>5242</DBID>
 		<DisplayNameID>64601</DisplayNameID>
-		<Cost resourcetype="Gold">1000.0000</Cost>
+		<Cost resourcetype="Gold">400.0000</Cost>
+		<!-- <Cost resourcetype="Gold">1000.0000</Cost> -->
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\GreekTechRamS_ua</Icon>
@@ -30576,7 +30805,7 @@
 			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
 				<Target type="ProtoUnit">No_Bldg_TownCenter</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="1.5000" scaling="0.0000" subtype="DamageArea" relativity="Absolute">
+			<Effect type="Data" action="RangedAttack" amount="1.0000" scaling="0.0000" subtype="DamageArea" relativity="Absolute">
 				<Target type="ProtoUnit">No_Sie_Palintonon</Target>
 			</Effect>
 		</Effects>
@@ -32963,8 +33192,7 @@
 	<Tech name="PVP_BabylonTechChariotArcher_Upgrade1" type="Normal">
 		<DBID>5758</DBID>
 		<DisplayNameID>66219</DisplayNameID>
-		<Cost resourcetype="Gold">800.0000</Cost>
-		<!-- EDIT ORG 600 -->
+		<Cost resourcetype="Gold">600.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C06TechArcherChariotChampion_ua</Icon>
@@ -32979,9 +33207,9 @@
 			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Arc_ChariotArcher</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="ConvertResist" relativity="Percent">
+			<!-- <Effect type="Data" amount="1.2500" scaling="0.0000" subtype="ConvertResist" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Arc_ChariotArcher</Target>
-			</Effect>
+			</Effect> -->
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Arc_ChariotArcher</Target>
 			</Effect>
@@ -33298,10 +33526,11 @@
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">Pe_Inf_Immortal</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
 				<Target type="ProtoUnit">Pe_Inf_Immortal</Target>
 			</Effect>
-			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<!-- EDIT ORG 1.25 -->
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">Pe_Inf_Immortal</Target>
 			</Effect>
 			<Effect type="SetName" proto="Pe_Inf_Immortal" culture="none" newName="64614"/>
@@ -33569,11 +33798,12 @@
 	<Tech name="PVP_GreekTechBallista_Upgrade1" type="Normal">
 		<DBID>5783</DBID>
 		<DisplayNameID>64440</DisplayNameID>
-		<Cost resourcetype="Gold">800.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<!-- EDIT ORG 800 -->
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\GreekTechBalista1_ua</Icon>
-		<RolloverTextID>64439</RolloverTextID>
+		<RolloverTextID>110178</RolloverTextID>
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
 		<Prereqs>
@@ -34545,34 +34775,9 @@
 			<Effect type="Data" amount="30.0000" scaling="0.0000" subtype="MaximumResourceTrickleRate" resource="Gold" relativity="Absolute">
 				<Target type="Player"/>
 			</Effect> -->
-			<Effect type="Data" action="RangedAttack" amount="1.1200" scaling="0.0000" subtype="Haste" relativity="Percent">
-				<Target type="ProtoUnit">No_Arc_Bowman</Target>
+			<Effect type="Data" action="PoisonAttack" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
+				<Target type="ProtoUnit">No_Inf_Axeman</Target>
 			</Effect>
-			<!-- EDIT ADDED -->
-			<Effect type="Data" amount="1.1200" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
-				<Target type="ProtoUnit">No_Arc_Bowman</Target>
-			</Effect>
-			<!-- EDIT ADDED -->
-			<Effect type="Data" action="RangedAttack" amount="1.1200" scaling="0.0000" subtype="Haste" relativity="Percent">
-				<Target type="ProtoUnit">No_Arc_Skirmisher</Target>
-			</Effect>
-			<!-- EDIT ADDED -->
-			<Effect type="Data" amount="1.1200" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
-				<Target type="ProtoUnit">No_Arc_Skirmisher</Target>
-			</Effect>
-			<!-- EDIT ADDED -->
-			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="LOS" relativity="Percent">
-				<Target type="ProtoUnit">No_Arc_Skirmisher</Target>
-			</Effect>
-			<!-- EDIT ADDED -->
-			<Effect type="Data" action="RangedAttack" amount="1.2500" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
-				<Target type="ProtoUnit">No_Arc_Skirmisher</Target>
-			</Effect>
-			<!-- EDIT ADDED -->
-			<Effect type="Data" amount="1.7500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
-				<Target type="ProtoUnit">No_Arc_Skirmisher</Target>
-			</Effect>
-			<!-- EDIT ADDED -->
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Brann_L" type="Normal">
@@ -34855,6 +35060,8 @@
 			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Percent">
 				<Target type="ProtoUnit">Pe_Civ_Caravan</Target>
 			</Effect>
+			<Effect type="TechStatus" status="active">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketExchance2</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Tahmineh_R" type="Normal">
@@ -34866,6 +35073,8 @@
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Percent">
 				<Target type="ProtoUnit">Pe_Civ_Caravan</Target>
 			</Effect>
+			<Effect type="TechStatus" status="active">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketExchance2</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Tahmineh_U" type="Normal">
@@ -34877,6 +35086,8 @@
 			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Percent">
 				<Target type="ProtoUnit">Pe_Civ_Caravan</Target>
 			</Effect>
+			<Effect type="TechStatus" status="active">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketExchance2</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Tahmineh_C" type="Normal">
@@ -34888,6 +35099,8 @@
 			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Percent">
 				<Target type="ProtoUnit">Pe_Civ_Caravan</Target>
 			</Effect>
+			<Effect type="TechStatus" status="active">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketExchance2</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Rohham_E" type="Normal">
@@ -36096,7 +36309,7 @@
 			<Effect type="Data" amount="1.3500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">No_Cav_Horseman</Target>
 			</Effect>
-			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.3500" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">No_Cav_Horseman</Target>
 			</Effect>
 		</Effects>
@@ -38425,22 +38638,22 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>11</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
 			</Effect>
-			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
 			</Effect>
-			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
 			</Effect>
-			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
 			</Effect>
-			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
 			</Effect>
-			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
 			</Effect>
 		</Effects>
@@ -38451,22 +38664,22 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>11</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<Effect type="Data" amount="0.8400" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
 			</Effect>
-			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<Effect type="Data" amount="0.8400" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
 			</Effect>
-			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<Effect type="Data" amount="0.8400" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
 			</Effect>
-			<Effect type="Data" amount="1.0800" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="0.8400" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
 			</Effect>
-			<Effect type="Data" amount="1.0800" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="0.8400" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
 			</Effect>
-			<Effect type="Data" amount="1.0800" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="0.8400" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
 			</Effect>
 		</Effects>
@@ -38477,22 +38690,22 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>11</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
 			</Effect>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
 			</Effect>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
 			</Effect>
-			<Effect type="Data" amount="1.0600" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
 			</Effect>
-			<Effect type="Data" amount="1.0600" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
 			</Effect>
-			<Effect type="Data" amount="1.0600" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
 			</Effect>
 		</Effects>
@@ -38503,22 +38716,22 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>11</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<Effect type="Data" amount="0.9200" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
 			</Effect>
-			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<Effect type="Data" amount="0.9200" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
 			</Effect>
-			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<Effect type="Data" amount="0.9200" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
 			</Effect>
-			<Effect type="Data" amount="1.0400" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="0.9200" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
 			</Effect>
-			<Effect type="Data" amount="1.0400" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="0.9200" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
 			</Effect>
-			<Effect type="Data" amount="1.0400" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="0.9200" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
 			</Effect>
 		</Effects>
@@ -41187,6 +41400,1956 @@
 				<Target type="ProtoUnit">Ce_Arc_Slinger</Target>
 			</Effect>
 			<Effect type="SetName" proto="Ce_Arc_Slinger" culture="none" newName="64667"/>
+		</Effects>
+	</Tech>
+	<!-- New Advisors Set 3 -->
+	<!-- == -->
+	<Tech name="Advisor_Lycurgus_E" type="Normal">
+		<DBID>7205</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Hoplite</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Lycurgus_R" type="Normal">
+		<DBID>7206</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Hoplite</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Lycurgus_U" type="Normal">
+		<DBID>7207</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Hoplite</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Lycurgus_C" type="Normal">
+		<DBID>7208</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Hoplite</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="Advisor_Tisamenos_E" type="Normal">
+		<DBID>7209</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Hypaspist</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Hypaspist</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Tisamenos_R" type="Normal">
+		<DBID>7210</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Hypaspist</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Hypaspist</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Tisamenos_U" type="Normal">
+		<DBID>7211</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Hypaspist</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Hypaspist</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Tisamenos_C" type="Normal">
+		<DBID>7212</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Hypaspist</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Hypaspist</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="Advisor_Userhet_E" type="Normal">
+		<DBID>7213</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Cav_CamelRider</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Cav_CamelRider</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Userhet_R" type="Normal">
+		<DBID>7214</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Cav_CamelRider</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Cav_CamelRider</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Userhet_U" type="Normal">
+		<DBID>7215</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Cav_CamelRider</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Cav_CamelRider</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Userhet_C" type="Normal">
+		<DBID>7216</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Cav_CamelRider</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Cav_CamelRider</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="Advisor_Seneb_E" type="Normal">
+		<DBID>7217</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonusReduction" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Bldg_Fortress</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Bldg_Fortress</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Seneb_R" type="Normal">
+		<DBID>7218</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonusReduction" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Bldg_Fortress</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.1600" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Bldg_Fortress</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Seneb_U" type="Normal">
+		<DBID>7219</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonusReduction" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Bldg_Fortress</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.1200" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Bldg_Fortress</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Seneb_C" type="Normal">
+		<DBID>7220</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="DamageBonusReduction" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Bldg_Fortress</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.0800" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Bldg_Fortress</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="Advisor_Diviciacus_E" type="Normal">
+		<DBID>7221</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="SpawnDeer_E" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Ce_Bldg_SacredGrove</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Diviciacus_R" type="Normal">
+		<DBID>7222</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="SpawnDeer_R" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Ce_Bldg_SacredGrove</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Diviciacus_U" type="Normal">
+		<DBID>7223</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="SpawnDeer_U" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Ce_Bldg_SacredGrove</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Diviciacus_C" type="Normal">
+		<DBID>7224</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="SpawnDeer_C" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Ce_Bldg_SacredGrove</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="Advisor_Cavarus_E" type="Normal">
+		<DBID>7225</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_Horseman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Carpentom</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Cavarus_R" type="Normal">
+		<DBID>7226</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_Horseman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Carpentom</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Cavarus_U" type="Normal">
+		<DBID>7227</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_Horseman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Carpentom</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Cavarus_C" type="Normal">
+		<DBID>7228</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_Horseman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Carpentom</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="Advisor_Bathanatos_E" type="Normal">
+		<DBID>7229</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="TechStatus" status="obtainable">TechArmorWall2</Effect>
+			<Effect type="TechStatus" status="obtainable">TechTower3</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.1500" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Bathanatos_R" type="Normal">
+		<DBID>7230</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="TechStatus" status="obtainable">TechArmorWall2</Effect>
+			<Effect type="TechStatus" status="obtainable">TechTower3</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.1200" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Bathanatos_U" type="Normal">
+		<DBID>7221</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="TechStatus" status="obtainable">TechArmorWall2</Effect>
+			<Effect type="TechStatus" status="obtainable">TechTower3</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.0900" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Bathanatos_C" type="Normal">
+		<DBID>7222</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="TechStatus" status="obtainable">TechArmorWall2</Effect>
+			<Effect type="TechStatus" status="obtainable">TechTower3</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.0600" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="Advisor_Achichorius_E" type="Normal">
+		<DBID>7223</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_LongSwordsman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Achichorius_R" type="Normal">
+		<DBID>7224</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_LongSwordsman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Achichorius_U" type="Normal">
+		<DBID>7225</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_LongSwordsman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Achichorius_C" type="Normal">
+		<DBID>7226</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Inf_LongSwordsman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="Advisor_Ambiorix_E" type="Normal">
+		<DBID>7227</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="RangedAttack" amount="3.00" subtype="HitPercentDamageMultiplier" relativity ='Assign'>
+				<Target type="ProtoUnit">Ce_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="3.00" subtype="HitPercentDamageMultiplier" relativity ='Assign'>
+				<Target type="ProtoUnit">Ce_Arc_Bowman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Ambiorix_R" type="Normal">
+		<DBID>7228</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="RangedAttack" amount="2.80" subtype="HitPercentDamageMultiplier" relativity ='Assign'>
+				<Target type="ProtoUnit">Ce_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="2.80" subtype="HitPercentDamageMultiplier" relativity ='Assign'>
+				<Target type="ProtoUnit">Ce_Arc_Bowman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Ambiorix_U" type="Normal">
+		<DBID>7229</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="RangedAttack" amount="2.60" subtype="HitPercentDamageMultiplier" relativity ='Assign'>
+				<Target type="ProtoUnit">Ce_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="2.60" subtype="HitPercentDamageMultiplier" relativity ='Assign'>
+				<Target type="ProtoUnit">Ce_Arc_Bowman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Ambiorix_C" type="Normal">
+		<DBID>7230</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="RangedAttack" amount="2.40" subtype="HitPercentDamageMultiplier" relativity ='Assign'>
+				<Target type="ProtoUnit">Ce_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="2.40" subtype="HitPercentDamageMultiplier" relativity ='Assign'>
+				<Target type="ProtoUnit">Ce_Arc_Bowman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="Advisor_Ormazdiyar_E" type="Normal">
+		<DBID>7231</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.4000" scaling="0.0000" subtype="ResearchPoints" relativity="Percent">
+				<Target type="TechAll"/>
+			</Effect>
+			<Effect type="Data" amount="1.1200" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="TechAll"/>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Ormazdiyar_R" type="Normal">
+		<DBID>7232</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="ResearchPoints" relativity="Percent">
+				<Target type="TechAll"/>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="TechAll"/>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Ormazdiyar_U" type="Normal">
+		<DBID>7233</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.6000" scaling="0.0000" subtype="ResearchPoints" relativity="Percent">
+				<Target type="TechAll"/>
+			</Effect>
+			<Effect type="Data" amount="1.0800" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="TechAll"/>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Ormazdiyar_C" type="Normal">
+		<DBID>7234</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="ResearchPoints" relativity="Percent">
+				<Target type="TechAll"/>
+			</Effect>
+			<Effect type="Data" amount="1.0600" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="TechAll"/>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="Advisor_Bardiya_E" type="Normal">
+		<DBID>7235</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.2000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechSparabara_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.2000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechSpearman_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.2000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechImmortal_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.2000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechBowman_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.2000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechTakabara_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.2000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechAsabara_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.2000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechMountedArcher_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.2000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechCataphract_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.2000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechBatteringRam_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.2000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechWarWagon_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.2000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechPalintonon_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.2000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechGalley_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.2000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechRamShip_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.2000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechMangonelGalley_Upgrade1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Bardiya_R" type="Normal">
+		<DBID>7236</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.3000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechSparabara_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.3000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechSpearman_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.3000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechImmortal_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.3000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechBowman_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.3000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechTakabara_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.3000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechAsabara_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.3000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechMountedArcher_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.3000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechCataphract_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.3000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechBatteringRam_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.3000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechWarWagon_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.3000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechPalintonon_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.3000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechGalley_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.3000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechRamShip_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.3000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechMangonelGalley_Upgrade1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Bardiya_U" type="Normal">
+		<DBID>7237</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.4000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechSparabara_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.4000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechSpearman_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.4000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechImmortal_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.4000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechBowman_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.4000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechTakabara_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.4000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechAsabara_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.4000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechMountedArcher_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.4000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechCataphract_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.4000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechBatteringRam_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.4000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechWarWagon_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.4000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechPalintonon_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.4000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechGalley_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.4000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechRamShip_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.4000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechMangonelGalley_Upgrade1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Bardiya_C" type="Normal">
+		<DBID>7238</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechSparabara_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechSpearman_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechImmortal_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechBowman_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechTakabara_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechAsabara_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechMountedArcher_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechCataphract_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechBatteringRam_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechWarWagon_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechPalintonon_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechGalley_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechRamShip_Upgrade1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">PersiaTechMangonelGalley_Upgrade1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="Advisor_Kaveh_E" type="Normal">
+		<DBID>7239</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.1000" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="0.1000" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Kaveh_R" type="Normal">
+		<DBID>7240</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.0800" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="0.0800" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Kaveh_U" type="Normal">
+		<DBID>7241</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.0600" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="0.0600" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Kaveh_C" type="Normal">
+		<DBID>7242</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.0400" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="0.0400" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="Advisor_Bahram_E" type="Normal">
+		<DBID>7243</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="TechStatus" status="obtainable">PersiaTechAdvisorBahram_E</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Bahram_R" type="Normal">
+		<DBID>7093</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="TechStatus" status="obtainable">PersiaTechAdvisorBahram_R</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Bahram_U" type="Normal">
+		<DBID>7244</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="TechStatus" status="obtainable">PersiaTechAdvisorBahram_U</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Bahram_C" type="Normal">
+		<DBID>7245</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="TechStatus" status="obtainable">PersiaTechAdvisorBahram_C</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PersiaTechAdvisorBahram_E" type="Normal">
+		<DBID>7246</DBID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
+		<ContentPack>6</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TypeCount unit="Pe_Bldg_Wonder" count="1.0000" state="aliveState" operator="gte"/>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PersiaTechAdvisorBahram_R" type="Normal">
+		<DBID>7247</DBID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
+		<ContentPack>6</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TypeCount unit="Pe_Bldg_Wonder" count="1.0000" state="aliveState" operator="gte"/>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1600" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1600" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8400" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8400" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PersiaTechAdvisorBahram_U" type="Normal">
+		<DBID>7248</DBID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
+		<ContentPack>6</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TypeCount unit="Pe_Bldg_Wonder" count="1.0000" state="aliveState" operator="gte"/>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1200" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1200" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PersiaTechAdvisorBahram_C" type="Normal">
+		<DBID>7249</DBID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
+		<ContentPack>6</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TypeCount unit="Pe_Bldg_Wonder" count="1.0000" state="aliveState" operator="gte"/>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0800" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0800" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.9200" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="0.9200" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="Advisor_Davcina_E" type="Normal">
+		<DBID>7250</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="Armor" damagetype="Hand" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
+			</Effect>
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
+			</Effect>
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="Armor" damagetype="Siege" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
+			</Effect>
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="AreaDamageReduction" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Davcina_R" type="Normal">
+		<DBID>7251</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Armor" damagetype="Hand" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Armor" damagetype="Siege" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="AreaDamageReduction" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Davcina_U" type="Normal">
+		<DBID>7252</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Armor" damagetype="Hand" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Armor" damagetype="Siege" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="AreaDamageReduction" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Davcina_C" type="Normal">
+		<DBID>7253</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Armor" damagetype="Hand" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Armor" damagetype="Siege" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="AreaDamageReduction" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="Advisor_Berosus_E" type="Normal">
+		<DBID>7254</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Bldg_Ziggurat</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="BuildingWorkRate" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Bldg_Ziggurat</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Berosus_R" type="Normal">
+		<DBID>7255</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.8400" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Bldg_Ziggurat</Target>
+			</Effect>
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="BuildingWorkRate" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Bldg_Ziggurat</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Berosus_U" type="Normal">
+		<DBID>7256</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Bldg_Ziggurat</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="BuildingWorkRate" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Bldg_Ziggurat</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Berosus_C" type="Normal">
+		<DBID>7257</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.9200" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Bldg_Ziggurat</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="BuildingWorkRate" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Bldg_Ziggurat</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="Advisor_Makru_E" type="Normal">
+		<DBID>7258</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Makru_R" type="Normal">
+		<DBID>7259</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Makru_U" type="Normal">
+		<DBID>7260</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Makru_C" type="Normal">
+		<DBID>7261</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="Advisor_Farzana_E" type="Normal">
+		<DBID>7262</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Sie_SiegeTower</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Sie_SiegeTower</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Farzana_R" type="Normal">
+		<DBID>7263</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="RangedAttack" amount="1.1600" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Sie_SiegeTower</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.1600" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Sie_SiegeTower</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Farzana_U" type="Normal">
+		<DBID>7264</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="RangedAttack" amount="1.1200" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Sie_SiegeTower</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.1200" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Sie_SiegeTower</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Farzana_C" type="Normal">
+		<DBID>7265</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="RangedAttack" amount="1.0800" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Sie_SiegeTower</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.0800" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Sie_SiegeTower</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="Advisor_Audun_E" type="Normal">
+		<DBID>7266</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="AutoGather" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">No_Bldg_House</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="1.0000" scaling="0.0000" subtype="WorkRate" unittype="Wood" relativity="Assign">
+				<Target type="ProtoUnit">No_Bldg_House</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Bldg_House</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Audun_R" type="Normal">
+		<DBID>7267</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="AutoGather" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">No_Bldg_House</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.7500" scaling="0.0000" subtype="WorkRate" unittype="Wood" relativity="Assign">
+				<Target type="ProtoUnit">No_Bldg_House</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Bldg_House</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Audun_U" type="Normal">
+		<DBID>7268</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="AutoGather" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">No_Bldg_House</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.5000" scaling="0.0000" subtype="WorkRate" unittype="Wood" relativity="Assign">
+				<Target type="ProtoUnit">No_Bldg_House</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Bldg_House</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Audun_C" type="Normal">
+		<DBID>7269</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="AutoGather" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">No_Bldg_House</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.2500" scaling="0.0000" subtype="WorkRate" unittype="Wood" relativity="Assign">
+				<Target type="ProtoUnit">No_Bldg_House</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Bldg_House</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="Advisor_Torhild_E" type="Normal">
+		<DBID>7270</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Bowman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Torhild_R" type="Normal">
+		<DBID>7271</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1200" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1200" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Bowman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Torhild_U" type="Normal">
+		<DBID>7272</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0900" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0900" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Bowman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Torhild_C" type="Normal">
+		<DBID>7273</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0600" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0600" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Bowman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="Advisor_Ingrid_E" type="Normal">
+		<DBID>7274</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="SelfHeal" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
+				<Target type="ProtoUnit">No_Cav_Raider</Target>
+			</Effect>
+			<Effect type="Data" action="SelfHeal" amount="3.0000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
+				<Target type="ProtoUnit">No_Cav_Raider</Target>
+			</Effect>
+			<Effect type="Data" action="MeleeAttack" amount="1.1000" scaling="0.0000" subtype="HitPercent" relativity="Percent">
+				<Target type="ProtoUnit">No_Cav_Raider</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Ingrid_R" type="Normal">
+		<DBID>7275</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="SelfHeal" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
+				<Target type="ProtoUnit">No_Cav_Raider</Target>
+			</Effect>
+			<Effect type="Data" action="SelfHeal" amount="2.7500" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
+				<Target type="ProtoUnit">No_Cav_Raider</Target>
+			</Effect>
+			<Effect type="Data" action="MeleeAttack" amount="1.0800" scaling="0.0000" subtype="HitPercent" relativity="Percent">
+				<Target type="ProtoUnit">No_Cav_Raider</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Ingrid_U" type="Normal">
+		<DBID>7276</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="SelfHeal" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
+				<Target type="ProtoUnit">No_Cav_Raider</Target>
+			</Effect>
+			<Effect type="Data" action="SelfHeal" amount="2.5000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
+				<Target type="ProtoUnit">No_Cav_Raider</Target>
+			</Effect>
+			<Effect type="Data" action="MeleeAttack" amount="1.0600" scaling="0.0000" subtype="HitPercent" relativity="Percent">
+				<Target type="ProtoUnit">No_Cav_Raider</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Ingrid_C" type="Normal">
+		<DBID>7277</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="SelfHeal" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
+				<Target type="ProtoUnit">No_Cav_Raider</Target>
+			</Effect>
+			<Effect type="Data" action="SelfHeal" amount="2.2500" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
+				<Target type="ProtoUnit">No_Cav_Raider</Target>
+			</Effect>
+			<Effect type="Data" action="MeleeAttack" amount="1.0400" scaling="0.0000" subtype="HitPercent" relativity="Percent">
+				<Target type="ProtoUnit">No_Cav_Raider</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="Advisor_Bjorn_E" type="Normal">
+		<DBID>7278</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Bjorn_R" type="Normal">
+		<DBID>7279</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Bjorn_U" type="Normal">
+		<DBID>7280</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Bjorn_C" type="Normal">
+		<DBID>7281</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="Advisor_Servilia_E" type="Normal">
+		<DBID>7282</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="Servilia_E" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_Millarium</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Servilia_R" type="Normal">
+		<DBID>7283</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="Servilia_R" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_Millarium</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Servilia_U" type="Normal">
+		<DBID>7284</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="Servilia_U" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_Millarium</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Servilia_C" type="Normal">
+		<DBID>7285</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="Servilia_C" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_Millarium</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="Advisor_Lucius_E" type="Normal">
+		<DBID>7286</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Eques</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Lucius_R" type="Normal">
+		<DBID>7287</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.1600" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Eques</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Lucius_U" type="Normal">
+		<DBID>7288</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.1200" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Eques</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Lucius_C" type="Normal">
+		<DBID>7289</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.0800" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Eques</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="Advisor_Atilius_E" type="Normal">
+		<DBID>7290</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="BuildingAttack" amount="1.2500" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Shp_Enneris</Target>
+			</Effect>
+			<Effect type="Data" action="MeleeAttack" amount="1.2500" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Shp_Enneris</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Atilius_R" type="Normal">
+		<DBID>7291</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="BuildingAttack" amount="1.2000" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Shp_Enneris</Target>
+			</Effect>
+			<Effect type="Data" action="MeleeAttack" amount="1.2000" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Shp_Enneris</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Atilius_U" type="Normal">
+		<DBID>7292</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="BuildingAttack" amount="1.1500" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Shp_Enneris</Target>
+			</Effect>
+			<Effect type="Data" action="MeleeAttack" amount="1.1500" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Shp_Enneris</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Atilius_C" type="Normal">
+		<DBID>7293</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="BuildingAttack" amount="1.1000" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Shp_Enneris</Target>
+			</Effect>
+			<Effect type="Data" action="MeleeAttack" amount="1.1000" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Shp_Enneris</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="Advisor_Vitruvius_E" type="Normal">
+		<DBID>7294</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Scorpio</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Scorpio</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Onager</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Onager</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Vitruvius_R" type="Normal">
+		<DBID>7295</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="RangedAttack" amount="1.1600" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Scorpio</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1600" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Scorpio</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.1600" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Onager</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1600" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Onager</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Vitruvius_U" type="Normal">
+		<DBID>7296</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="RangedAttack" amount="1.1200" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Scorpio</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1200" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Scorpio</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.1200" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Onager</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1200" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Onager</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Vitruvius_C" type="Normal">
+		<DBID>7297</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="RangedAttack" amount="1.0800" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Scorpio</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0800" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Scorpio</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.0800" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Onager</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0800" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Sie_Onager</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="Advisor_Shahriyar_E" type="Normal">
+		<DBID>7298</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">SheepBrown</Target>
+			</Effect>
+			<Effect type="Data" amount="20.0000" scaling="0.0000" subtype="Cost" resource="Food" relativity="Assign">
+				<Target type="ProtoUnit">SheepBrown</Target>
+			</Effect>
+			<Effect type="Data" amount="3.0000" scaling="0.0000" subtype="TrainPoints" relativity="Assign">
+				<Target type="ProtoUnit">SheepBrown</Target>
+			</Effect>
+			<Effect type="Data" amount="20.0000" scaling="0.0000" subtype="BuildLimit" relativity="Assign">
+				<Target type="ProtoUnit">SheepBrown</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.2500" scaling="0.0000" subtype="WorkRate" unittype="Herdable" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.2500" scaling="0.0000" subtype="Yield" unittype="Herdable" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Shahriyar_R" type="Normal">
+		<DBID>7299</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">SheepBrown</Target>
+			</Effect>
+			<Effect type="Data" amount="20.0000" scaling="0.0000" subtype="Cost" resource="Food" relativity="Assign">
+				<Target type="ProtoUnit">SheepBrown</Target>
+			</Effect>
+			<Effect type="Data" amount="4.0000" scaling="0.0000" subtype="TrainPoints" relativity="Assign">
+				<Target type="ProtoUnit">SheepBrown</Target>
+			</Effect>
+			<Effect type="Data" amount="20.0000" scaling="0.0000" subtype="BuildLimit" relativity="Assign">
+				<Target type="ProtoUnit">SheepBrown</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.2000" scaling="0.0000" subtype="WorkRate" unittype="Herdable" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.2000" scaling="0.0000" subtype="Yield" unittype="Herdable" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Shahriyar_U" type="Normal">
+		<DBID>7300</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">SheepBrown</Target>
+			</Effect>
+			<Effect type="Data" amount="20.0000" scaling="0.0000" subtype="Cost" resource="Food" relativity="Assign">
+				<Target type="ProtoUnit">SheepBrown</Target>
+			</Effect>
+			<Effect type="Data" amount="5.0000" scaling="0.0000" subtype="TrainPoints" relativity="Assign">
+				<Target type="ProtoUnit">SheepBrown</Target>
+			</Effect>
+			<Effect type="Data" amount="20.0000" scaling="0.0000" subtype="BuildLimit" relativity="Assign">
+				<Target type="ProtoUnit">SheepBrown</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.1500" scaling="0.0000" subtype="WorkRate" unittype="Herdable" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.1500" scaling="0.0000" subtype="Yield" unittype="Herdable" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Shahriyar_C" type="Normal">
+		<DBID>7301</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">SheepBrown</Target>
+			</Effect>
+			<Effect type="Data" amount="20.0000" scaling="0.0000" subtype="Cost" resource="Food" relativity="Assign">
+				<Target type="ProtoUnit">SheepBrown</Target>
+			</Effect>
+			<Effect type="Data" amount="6.0000" scaling="0.0000" subtype="TrainPoints" relativity="Assign">
+				<Target type="ProtoUnit">SheepBrown</Target>
+			</Effect>
+			<Effect type="Data" amount="20.0000" scaling="0.0000" subtype="BuildLimit" relativity="Assign">
+				<Target type="ProtoUnit">SheepBrown</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="Herdable" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.1000" scaling="0.0000" subtype="Yield" unittype="Herdable" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="Advisor_Titus_E" type="Normal">
+		<DBID>7302</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeSiegeRam1</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeSiegeRam1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Titus_R" type="Normal">
+		<DBID>7303</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.1600" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeSiegeRam1</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1600" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeSiegeRam1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Titus_U" type="Normal">
+		<DBID>7304</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.1200" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeSiegeRam1</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1200" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeSiegeRam1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Titus_C" type="Normal">
+		<DBID>7305</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.0800" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeSiegeRam1</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0800" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeSiegeRam1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="Advisor_Lohrasb_E" type="Normal">
+		<DBID>7306</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
+				<Target type="ProtoUnit">AbstractCavalry</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Lohrasb_R" type="Normal">
+		<DBID>7307</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
+				<Target type="ProtoUnit">AbstractCavalry</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Lohrasb_U" type="Normal">
+		<DBID>7308</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
+				<Target type="ProtoUnit">AbstractCavalry</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Lohrasb_C" type="Normal">
+		<DBID>7309</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
+				<Target type="ProtoUnit">AbstractCavalry</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_CeltTechDruidHPDamage" type="Normal">
+		<DBID>7310</DBID>
+		<DisplayNameID>59025</DisplayNameID>
+		<Cost resourcetype="Food">100.0000</Cost>
+		<Cost resourcetype="Gold">150.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\C03TechGiftofBalor_ua</Icon>
+		<RolloverTextID>110176</RolloverTextID>
+		<ContentPack>5</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Spc_Druid</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Spc_Druid</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Spc_Druid</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_EgyptTechChariotArcher_Upgrade1" type="Normal">
+		<DBID>7311</DBID>
+		<DisplayNameID>64557</DisplayNameID>
+		<Cost resourcetype="Gold">800.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\EgyptTechChariotArcherS_ua</Icon>
+		<RolloverTextID>110177</RolloverTextID>
+		<ContentPack>2</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Arc_ChariotArcher</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Arc_ChariotArcher</Target>
+			</Effect>
+			<Effect type="SetName" proto="Eg_Arc_ChariotArcher" culture="none" newName="64558"/>
 		</Effects>
 	</Tech>
 </TechTree>
