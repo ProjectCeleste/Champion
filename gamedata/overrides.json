@@ -374,7 +374,7 @@
                     "tech": "PVP_CeltTechDruidHPDamage",
                     "pos": {
                         "r": 2,
-                        "c": 21
+                        "c": 25
                     }
                 },
                 {
@@ -385,7 +385,7 @@
                     }
                 },
                 {
-                    "tech": "CeltTechDruidSacrifice2",
+                    "tech": "CeltTechDruidSacrifice4",
                     "pos": {
                         "r": 7,
                         "c": 29
