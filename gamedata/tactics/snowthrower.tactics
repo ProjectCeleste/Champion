@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<tactics>
+	<packsandunpacks>true</packsandunpacks>
+	<action>
+		<name stringid="58250">RangedAttack</name>
+		<type>Attack</type>
+		<attackaction>1</attackaction>
+		<rangedlogic>1</rangedlogic>
+		<anim>UnpackedRangedAttack</anim>
+		<reloadanim>Reload</reloadanim>
+		<idleanim>UnpackedIdle</idleanim>
+		<trackrating>0</trackrating>
+		<rate type="All">1.0 </rate>
+		<targetspeedboost>0.25</targetspeedboost>
+		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>
+		<hitpercent>1.0</hitpercent>
+		<hitpercenttype>CriticalAttack</hitpercenttype>
+		<targetground>1</targetground>
+		<maxspread>2.5</maxspread>
+		<spreadfactor>0.08</spreadfactor>
+	</action>
+	<action>
+		<name>Discover</name>
+		<type>Discover</type>
+		<anim>Idle</anim>
+		<maxrange>5.0</maxrange>
+		<rate type="AbstractNugget">0.1</rate>
+	</action>
+	<tactic>
+		Packed
+		<speedmodifier>1.0</speedmodifier>
+		<action>Discover</action>
+		<attacktype>LogicalTypeRangedUnitsAttack</attacktype>
+		<idleanim>Idle</idleanim>
+		<deathanim>Death</deathanim>
+		<walkanim>Walk</walkanim>
+		<joganim>Walk</joganim>
+		<transition>
+			<tactic>Volley</tactic>
+			<action>Limber</action>
+			<anim>Unpack</anim>
+			<length>2</length>
+			<exit>1</exit>
+			<commandautomatic>1</commandautomatic>
+			<automatic>1</automatic>
+		</transition>
+	</tactic>
+	<tactic>
+		Volley
+		<speedmodifier>0.0</speedmodifier>
+		<exclusive>1</exclusive>
+		<action priority="100">RangedAttack</action>
+		<attacktype>LogicalTypeRangedUnitsAttack</attacktype>
+		<autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype>
+		<attackresponsetype>LogicalTypeRangedUnitsAttack`</attackresponsetype>
+		<runaway>0</runaway>
+		<autoretarget>1</autoretarget>
+		<idleanim>UnpackedIdle</idleanim>
+		<deathanim>UnpackedDeath</deathanim>
+		<transition>
+			<tactic>Packed</tactic>
+			<action>Limber</action>
+			<anim>Pack</anim>
+			<length>6</length>
+			<commandautomatic>1</commandautomatic>
+			<exit>1</exit>
+		</transition>
+	</tactic>
+</tactics>
