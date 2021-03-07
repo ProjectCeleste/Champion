@@ -235,7 +235,7 @@
 	<Tech name="NorseTechBarracksUpgrade3">PVP_NorseTechBarracksUpgrade3</Tech>
 	<Tech name="NorseTechArcheryUpgrade1">PVP_NorseTechArcheryUpgrade1</Tech>
 	<Tech name="NorseTechArcheryUpgrade2">PVP_NorseTechArcheryUpgrade2</Tech>
-	<Tech name="NorseTechArcheryUpgrade3">PVP_NorseTechArcheryUpgrade3</Tech> -->
+	<Tech name="NorseTechArcheryUpgrade3">PVP_NorseTechArcheryUpgrade3</Tech>
 	<!-- RO -->
 	<Tech name="RomanCapAge3">PVP_RomanCapAge3</Tech>
 	<Tech name="RomanCapAge4">PVP_RomanCapAge4</Tech>
@@ -243,6 +243,13 @@
 	<Tech name="Ro_Ct_BldgDock1">PVP_Ro_Ct_BldgDock1</Tech>
 	<Tech name="RomanTechBatteringRam_Upgrade1">PVP_RomanTechBatteringRam_Upgrade1</Tech>
 	<Tech name="RomanTechPalintonon_Upgrade1">PVP_RomanTechPalintonon_Upgrade1</Tech>
+	<Tech name="RomanTechBarracksUpgrade1">PVP_RomanTechBarracksUpgrade1</Tech>
+	<Tech name="RomanTechBarracksUpgrade2">PVP_RomanTechBarracksUpgrade2</Tech>
+	<Tech name="RomanTechBarracksUpgrade3">PVP_RomanTechBarracksUpgrade3</Tech>
+	<Tech name="RomanTechAuxiliaCampUpgrade1">PVP_RomanTechAuxiliaCampUpgrade1</Tech>
+	<Tech name="RomanTechAuxiliaCampUpgrade2">PVP_RomanTechAuxiliaCampUpgrade2</Tech>
+	<Tech name="RomanTechAuxiliaCampUpgrade3">PVP_RomanTechAuxiliaCampUpgrade3</Tech>
+	<Tech name="RomanTechOfficerTentUpgrade1">PVP_RomanTechOfficerTentUpgrade1</Tech>
 	<!-- GLOBAL -->
 	<Tech name="TechCaravan1">PVP_TechCaravan1</Tech>
 </TechTreeOverrides>
