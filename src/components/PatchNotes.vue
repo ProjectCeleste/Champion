@@ -78,9 +78,9 @@ export default {
         "Patch2-20170705-2.webp",
         "Patch1-20170701.webp",
       ],
-    };
+    }
   },
-};
+}
 </script>
 <style scoped lang="scss">
 .patch-notes-container {

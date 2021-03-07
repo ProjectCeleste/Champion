@@ -25,54 +25,35 @@ export default {
     return {
       hover: false,
       clicked: false,
-    };
+    }
   },
   watch: {
     $route() {
-      this.$forceUpdate();
+      this.$forceUpdate()
     },
   },
   computed: {
     selected: function () {
-      return this.$route.path.endsWith(this.tab);
+      return this.$route.path.endsWith(this.tab)
     },
     tabBackground: function () {
       if (this.selected)
-        return require(`../assets/img/${this.C.tabs[this.tab].selected}`);
+        return require(`../assets/img/${this.C.tabs[this.tab].selected}`)
       else if (this.clicked)
-        return require(`../assets/img/${this.C.tabs[this.tab].clicked}`);
+        return require(`../assets/img/${this.C.tabs[this.tab].clicked}`)
       else if (this.hover)
-        return require(`../assets/img/${this.C.tabs[this.tab].hover}`);
-      else return require(`../assets/img/${this.C.tabs[this.tab].unselected}`);
+        return require(`../assets/img/${this.C.tabs[this.tab].hover}`)
+      else return require(`../assets/img/${this.C.tabs[this.tab].unselected}`)
     },
   },
   methods: {
     onClick: function (tab) {
       if (!this.selected) {
-        this.$router.push(tab);
+        this.$router.push(tab)
       }
     },
-  },
-  watch: {
-    $route() {
-      this.$forceUpdate();
-    },
-  },
-  computed: {
-    selected: function () {
-      return this.$route.path.endsWith(this.tab);
-    },
-    tabBackground: function () {
-      if (this.selected)
-        return require(`../assets/img/${this.C.tabs[this.tab].selected}`);
-      else if (this.clicked)
-        return require(`../assets/img/${this.C.tabs[this.tab].clicked}`);
-      else if (this.hover)
-        return require(`../assets/img/${this.C.tabs[this.tab].hover}`);
-      else return require(`../assets/img/${this.C.tabs[this.tab].unselected}`);
-    },
-  },
-};
+  }
+}
 </script>
 <style scoped lang="scss">
 .techtree-tab-selector {
