@@ -44,7 +44,8 @@
 		<type>Build</type>
 		<anim>Build</anim>
 		<maxrange>0.2</maxrange>
-		<rate type="Building">1.0</rate>
+		<rate type="Building">0.5</rate>
+		<!-- <rate type="Building">1.0</rate> -->
 	</action>
 	<action>
 		<name>Heal</name>
@@ -54,12 +55,20 @@
 		<rate type="LogicalTypeHealed">50.0 </rate>
 		<anim>Heal</anim>
 	</action>
-	<action>
+	<!-- <action>
 		<name stringid="57824">SelfHeal</name>
 		<type>Heal</type>
 		<active>0</active>
 		<maxrange>12</maxrange>
 		<rate type="LogicalTypeHealed">4.0 </rate>
+		<persistent>1</persistent>
+	</action> -->
+	<action>
+		<name stringid="57824">SelfHeal</name>
+		<type>Heal</type>
+		<active>0</active>
+		<maxrange>12</maxrange>
+		<rate type="LogicalTypeHealed">0.0 </rate>
 		<persistent>1</persistent>
 	</action>
 	<action>

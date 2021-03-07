@@ -108,6 +108,14 @@
 		<modelattachment>effects\units\flagbearer\smallbuff.xml</modelattachment>
 		<modelattachmentbone>grannyrootbone</modelattachmentbone>
 	</action>
+	<action>
+		<name stringid="57824">SelfHeal</name>
+		<type>Heal</type>
+		<active>0</active>
+		<maxrange>12</maxrange>
+		<rate type="LogicalTypeHealed">0.0 </rate>
+		<persistent>1</persistent>
+	</action>
 	<tactic>
 		Normal
 		<speedmodifier>1.0</speedmodifier>
@@ -122,6 +130,7 @@
 		<action priority="35">BuildingAttack</action>
 		<action priority="25">MeleeAttack</action>
 		<action priority="0">CallToArms</action>
+		<action>SelfHeal</action>
 		<attacktype>LogicalTypeVillagersAttack</attacktype>
 		<attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype>
 		<runaway>0</runaway>

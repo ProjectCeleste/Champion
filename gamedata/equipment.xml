@@ -4197,7 +4197,8 @@
 		<grantedatlevel>false</grantedatlevel>
 		<grantinglevel>0</grantinglevel>
 		<ranks>
-			<rank tech="Ce_Ct_BldgHouse1" cost="0" descid="700497"/>
+			<rank tech="Ce_Ct_BldgHouse1" cost="0" descid="701213"/>
+			<!-- <rank tech="Ce_Ct_BldgHouse1" cost="0" descid="700497"/> -->
 		</ranks>
 	</equipment>
 	<equipment version="0" id="355">
@@ -12779,5 +12780,2291 @@
 		<ranks>
 			<rank cost="0" descid="700492"/>
 		</ranks>
+	</equipment>
+	<!--================= Romans =================-->
+	<equipment version="0" id="1201">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>userinterface\capitaltech\ageupicon1active_ua</icon>
+		<largeicon>false</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>false</suppresseffects>
+		<displaynameid>700485</displaynameid>
+		<uipanel>0</uipanel>
+		<uirow>0</uirow>
+		<uicol>0</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>1</grantinglevel>
+		<ranks>
+			<rank cost="0" descid="700486"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1202">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>userinterface\capitaltech\ageupicon2active_ua</icon>
+		<largeicon>false</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700487</displaynameid>
+		<uipanel>0</uipanel>
+		<uirow>0</uirow>
+		<uicol>0</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank cost="0" descid="700488"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1203">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>userinterface\capitaltech\ageupicon3active_ua</icon>
+		<largeicon>false</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700489</displaynameid>
+		<uipanel>0</uipanel>
+		<uirow>0</uirow>
+		<uicol>0</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank cost="0" descid="700490"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1204">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>userinterface\capitaltech\ageupicon4active_ua</icon>
+		<largeicon>false</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700491</displaynameid>
+		<uipanel>0</uipanel>
+		<uirow>0</uirow>
+		<uicol>0</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>15</grantinglevel>
+		<ranks>
+			<rank cost="0" descid="700492"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1205">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\buildings\castellum_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>true</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703001</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>2</uirow>
+		<uicol>6</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_BldgBarracks1" cost="0" descid="703002"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1206">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_unitspearman</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>true</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700185</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>7</uirow>
+		<uicol>2</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_UnitSpearman1" cost="0" descid="700186"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1207">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_unittechspearmanchampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700193</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4</uirow>
+		<uicol>2</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechSpearman_Upgrade1" cost="1" descid="703003"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1208">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_unitlegionary</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703004</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4</uirow>
+		<uicol>6</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_UnitLegionary1" cost="0" descid="703005"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1209">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_unittechlegionarychampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703006</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4.5</uirow>
+		<uicol>6</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechLegionary_Upgrade1" cost="1" descid="703007"/>
+		</ranks>
+		<prereq>1208</prereq>
+	</equipment>
+	<equipment version="0" id="1210">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_unitstartechbellumromanum</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703008</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4.5</uirow>
+		<uicol>6</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechLegionary_Upgrade2" cost="0" descid="703009"/>
+		</ranks>
+		<prereq>1209</prereq>
+	</equipment>
+	<equipment version="0" id="1211">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_uniteques</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703010</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>6</uirow>
+		<uicol>2</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_UnitEques1" cost="0" descid="703011"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1212">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_unittechequeschampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703012</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4.5</uirow>
+		<uicol>2</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechEques_Upgrade1" cost="1" descid="703013"/>
+		</ranks>
+		<prereq>1211</prereq>
+	</equipment>
+	<equipment version="0" id="1213">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechconditioning</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703014</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4.5</uirow>
+		<uicol>10</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechBarracksUpgrade1" cost="0" descid="703015"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1214">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechcombinedarms</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703016</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4.5</uirow>
+		<uicol>10</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechBarracksUpgrade2" cost="0" descid="703017"/>
+		</ranks>
+		<prereq>1213</prereq>
+	</equipment>
+	<equipment version="0" id="1215">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechclosecombatexpertise</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703018</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4.5</uirow>
+		<uicol>10</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>15</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechBarracksUpgrade3" cost="0" descid="703019"/>
+		</ranks>
+		<prereq>1214</prereq>
+	</equipment>
+	<equipment version="0" id="1216">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_buildingtechpraesidium</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703020</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>2</uirow>
+		<uicol>2</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechPraesidium" cost="0" descid="703021"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1217">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\buildings\auxiliacamp_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703022</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>2</uirow>
+		<uicol>21</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_BldgAuxiliaCamp1" cost="0" descid="703023"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1218">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_unitbalearicslinger</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703024</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>7</uirow>
+		<uicol>17</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_UnitSlinger1" cost="0" descid="703025"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1219">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_unittechbalearicslingerchampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703026</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4</uirow>
+		<uicol>17</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechSlinger_Upgrade1" cost="1" descid="703027"/>
+		</ranks>
+		<prereq>1218</prereq>
+	</equipment>
+	<equipment version="0" id="1220">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_unitcretanbowman</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703028</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>3</uirow>
+		<uicol>21</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_UnitBowman1" cost="0" descid="703029"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1221">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_unittechcretanbowmanchampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703030</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4</uirow>
+		<uicol>21</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechBowman_Upgrade1" cost="1" descid="703031"/>
+		</ranks>
+		<prereq>1220</prereq>
+	</equipment>
+	<equipment version="0" id="1222">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_unitgallichorseman</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703032</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>2</uirow>
+		<uicol>17</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>15</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_UnitHorseman1" cost="0" descid="703033"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1223">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_unittechgallichorsemanchampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703034</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>6</uirow>
+		<uicol>17</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechHorseman_Upgrade1" cost="1" descid="703035"/>
+		</ranks>
+		<prereq>1222</prereq>
+	</equipment>
+	<equipment version="0" id="1224">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_buildingtechauxiliacampupgrade1</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703036</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>7</uirow>
+		<uicol>25</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechAuxiliaCampUpgrade1" cost="0" descid="703037"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1225">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_buildingtechauxiliacampupgrade2</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703038</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4.5</uirow>
+		<uicol>25</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechAuxiliaCampUpgrade2" cost="0" descid="703039"/>
+		</ranks>
+		<prereq>1213</prereq>
+	</equipment>
+	<equipment version="0" id="1226">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_buildingtechauxiliacampupgrade3</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703040</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4.5</uirow>
+		<uicol>25</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>15</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechAuxiliaCampUpgrade3" cost="0" descid="703041"/>
+		</ranks>
+		<prereq>1214</prereq>
+	</equipment>
+	<equipment version="0" id="1227">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\buildings\praetorium_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703042</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>2</uirow>
+		<uicol>36</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_BldgOfficerTent1" cost="0" descid="703043"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1228">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_unitaquilifer</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703044</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>6</uirow>
+		<uicol>40</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_UnitAquilifer1" cost="0" descid="703045"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1229">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_unitcenturion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703048</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>6</uirow>
+		<uicol>32</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_UnitCenturion1" cost="0" descid="703049"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1230">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_unitdecurion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703052</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>7</uirow>
+		<uicol>32</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_UnitDecurion1" cost="0" descid="703053"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1231">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_unitprimuspilus</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703056</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>2</uirow>
+		<uicol>36</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>15</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_UnitPrimusPilus1" cost="0" descid="703057"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1232">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_buildingtechromainvicta</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703112</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>6</uirow>
+		<uicol>40</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>15</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechOfficerTentUpgrade1" cost="0" descid="703113"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1233">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\buildings\siegeworkshop_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700128</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>2</uirow>
+		<uicol>51</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_BldgSiegeWorkshop1" cost="0" descid="700129"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1234">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_unitbatteringram</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700225</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>7</uirow>
+		<uicol>47</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_UnitBatteringRam1" cost="0" descid="700226"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1235">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\c04\c04_military_techtree\c04_unittechbatteringramchampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703062</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4</uirow>
+		<uicol>47</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechBatteringRam_Upgrade1" cost="1" descid="703063"/>
+		</ranks>
+		<prereq>1234</prereq>
+	</equipment>
+	<equipment version="0" id="1236">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_unitscorpio</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703064</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>7</uirow>
+		<uicol>51</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_UnitScorpio1" cost="0" descid="703065"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1237">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_unitstartechscorpiochampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703066</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4</uirow>
+		<uicol>51</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechScorpio_Upgrade1" cost="1" descid="703067"/>
+		</ranks>
+		<prereq>1236</prereq>
+	</equipment>
+	<equipment version="0" id="1238">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_unitonager</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703068</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>2</uirow>
+		<uicol>55</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>15</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_UnitOnager1" cost="0" descid="703069"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1239">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_unittechonagerchampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703070</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>6</uirow>
+		<uicol>55</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechOnager_Upgrade1" cost="1" descid="703071"/>
+		</ranks>
+		<prereq>1238</prereq>
+	</equipment>
+	<equipment version="0" id="1240">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\buildings\storehouse_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700008</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>2</uirow>
+		<uicol>7</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_BldgStorehouse1" cost="0" descid="700376"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1241">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechhuntingdogs</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700003</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>7</uirow>
+		<uicol>5</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechHunting1" cost="1" descid="700002"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1242">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechpickersgloves</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700009</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>7</uirow>
+		<uicol>10</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechGatherBerry1" cost="1" descid="700010"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1243">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\buildings\farm_tech</icon>
+		<largeicon>false</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>true</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700297</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>2</uirow>
+		<uicol>13</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_BldgFarm1" cost="0" descid="700298"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1244">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechplow</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700935</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>7</uirow>
+		<uicol>13</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechGatherFarm1" cost="1" descid="700023"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1245">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechirrigation</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700937</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>13</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechGatherFarm2" cost="1" descid="700023"/>
+		</ranks>
+		<prereq>1244</prereq>
+	</equipment>
+	<equipment version="0" id="1246">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechhandsaw</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700927</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>1</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechGatherWood1" cost="1" descid="700021"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1247">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\c02\c02_economy_techtree\c02_buildingstartechpullsaw</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700794</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>1</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechGatherWood2" cost="1" descid="700021"/>
+		</ranks>
+		<prereq>1246</prereq>
+	</equipment>
+	<!-- <equipment version="0" id="1248">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\c07\c07_economy_techtree\c07_buildingstartechtwomansaw</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700929</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>1</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechGatherWood3" cost="1" descid="700021"/>
+		</ranks>
+		<prereq>1247</prereq>
+	</equipment> -->
+	<equipment version="0" id="1249">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechpickaxe</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700930</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>5</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechGatherGold1" cost="1" descid="700025"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1250">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechplacermining</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700931</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>5</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechGatherGold2" cost="1" descid="700025"/>
+		</ranks>
+		<prereq>1249</prereq>
+	</equipment>
+	<equipment version="0" id="1251">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechchisel</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700932</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>9</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechGatherStone1" cost="1" descid="700027"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1252">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechstonesaw</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700963</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>9</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechGatherStone2" cost="1" descid="700027"/>
+		</ranks>
+		<prereq>1251</prereq>
+	</equipment>
+	<equipment version="0" id="1253">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechstonesplitting</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700934</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>9</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechGatherStone3" cost="1" descid="700027"/>
+		</ranks>
+		<prereq>1252</prereq>
+	</equipment>
+	<equipment version="0" id="1254">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\buildings\docks_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>true</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700028</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>2</uirow>
+		<uicol>24</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_BldgDock1" cost="0" descid="700029"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1255">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_economy_techtree\c05_unitfishingboat</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>true</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700253</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>7</uirow>
+		<uicol>20</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_UnitFishingBoat1" cost="0" descid="700254"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1256">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechnetlures</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700946</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>20</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechFishingBoat1" cost="1" descid="700031"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1257">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_economy_techtree\c05_unitliburnian</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703072</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>24</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_UnitLiburnian1" cost="0" descid="703073"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1258">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_economy_techtree\c05_unittechliburnianchampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703074</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>24</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechLiburnian_Upgrade1" cost="1" descid="703075"/>
+		</ranks>
+		<prereq>1257</prereq>
+	</equipment>
+	<equipment version="0" id="1259">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_economy_techtree\c05_unitmerchanttransport</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700044</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>28</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_UnitMerchantTransport1" cost="0" descid="700045"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1260">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_economy_techtree\c05_unitenneris</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703076</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>28</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_UnitEnneris1" cost="0" descid="703077"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1261">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_economy_techtree\c05_unittechennerischampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703078</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>28</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechEnneris_Upgrade1" cost="1" descid="703079"/>
+		</ranks>
+		<prereq>1260</prereq>
+	</equipment>
+	<equipment version="0" id="1262">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\buildings\house_tech</icon>
+		<largeicon>false</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>true</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700496</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>39</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_BldgHouse1" cost="0" descid="700497"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1263">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\buildings\market_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700136</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>2</uirow>
+		<uicol>39</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_BldgMarket1" cost="0" descid="700137"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1264">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_economy_techtree\c05_unitcaravan</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700138</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>7</uirow>
+		<uicol>35</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_UnitCaravan1" cost="0" descid="700139"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1265">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechsaddlebags</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700144</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>35</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechCaravan1" cost="1" descid="700145"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1266">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechroad</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703080</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>35</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechCaravan1" cost="1" descid="703081"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1267">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_economy_techtree\c05_buildingtechabacus</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703082</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>7</uirow>
+		<uicol>39</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechAbacus" cost="0" descid="703083"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1268">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechtraderoutes</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700142</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>7</uirow>
+		<uicol>43</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="TechMarketTribute1" cost="0" descid="700143"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1269">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechshippinglanes</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700264</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>43</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>15</grantinglevel>
+		<ranks>
+			<rank tech="TechMarketTribute2" cost="0" descid="700143"/>
+		</ranks>
+		<prereq>1077</prereq>
+	</equipment>
+	<equipment version="0" id="1270">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\buildings\towncenter_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>true</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700377</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>2</uirow>
+		<uicol>52</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_BldgTownCenter1" cost="0" descid="700378"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1271">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_economy_techtree\c05_unitvillager</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>true</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700379</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>7</uirow>
+		<uicol>50</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_UnitVillager1" cost="0" descid="700380"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1272">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_economy_techtree\c05_unitengineer</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>true</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703084</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>2</uirow>
+		<uicol>54</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_UnitEngineer1" cost="0" descid="703085"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1273">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_utility_techtree\c05_unitclinicus</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703088</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>7</uirow>
+		<uicol>23</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_UnitClinicus1" cost="0" descid="703089"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1274">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechloom</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700000</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>7</uirow>
+		<uicol>54</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechLoom1" cost="1" descid="700001"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1275">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechwheelbarrow</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700004</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>7</uirow>
+		<uicol>50</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechWheelbarrow1" cost="1" descid="700005"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1276">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechhandcart</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700006</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>50</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechWheelbarrow2" cost="1" descid="700655"/>
+		</ranks>
+		<prereq>1275</prereq>
+	</equipment>
+	<equipment version="0" id="1277">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechtownwatch</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700976</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>2</uirow>
+		<uicol>50</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechTownWatch1" cost="1" descid="700987"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1278">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\buildings\wonderroman_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700498</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>52</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>15</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_BldgWonder1" cost="0" descid="700499"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1279">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\buildings\armory_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700114</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>2</uirow>
+		<uicol>8</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_BldgArmory1" cost="0" descid="700115"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1280">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechbarbedarrows</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700938</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>7</uirow>
+		<uicol>2</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechPierceAttack1" cost="1" descid="700283"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1281">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechbroadheadarrows</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700939</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>2</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechPierceAttack2" cost="1" descid="700283"/>
+		</ranks>
+		<prereq>1280</prereq>
+	</equipment>
+	<equipment version="0" id="1282">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechbodkinarrows</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700943</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>2</uicol>
+		<agerequirement>4</agerequirement>
+		<offertype>eOfferCivBabylonian</offertype>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechPierceAttack3" cost="1" descid="700283"/>
+		</ranks>
+		<prereq>1281</prereq>
+	</equipment>
+	<equipment version="0" id="1283">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechtemper</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700950</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>7</uirow>
+		<uicol>6</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="TechMeleeAttack1" cost="0" descid="700279"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1284">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechironsmelting</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700940</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>6</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechMeleeAttack2" cost="1" descid="700279"/>
+		</ranks>
+		<prereq>1283</prereq>
+	</equipment>
+	<equipment version="0" id="1285">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechdamascussteel</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700941</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>6</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechMeleeAttack3" cost="1" descid="700279"/>
+		</ranks>
+		<prereq>1284</prereq>
+	</equipment>
+	<equipment version="0" id="1286">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechscalemail</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700949</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>7</uirow>
+		<uicol>10</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="TechMeleeArmor1" cost="0" descid="700975"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1287">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechchainmail</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700944</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>10</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechMeleeArmor2" cost="1" descid="700975"/>
+		</ranks>
+		<prereq>1286</prereq>
+	</equipment>
+	<equipment version="0" id="1288">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechlaminararmor</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700954</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>10</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechMeleeArmor3" cost="1" descid="700975"/>
+		</ranks>
+		<prereq>1287</prereq>
+	</equipment>
+	<equipment version="0" id="1289">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechshieldrim</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700951</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>7</uirow>
+		<uicol>14</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechPierceArmor1" cost="1" descid="700977"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1290">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechshieldtruss</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700952</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>14</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechPierceArmor2" cost="1" descid="700977"/>
+		</ranks>
+		<prereq>1289</prereq>
+	</equipment>
+	<equipment version="0" id="1291">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechshieldboss</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700956</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>14</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechPierceArmor3" cost="1" descid="700977"/>
+		</ranks>
+		<prereq>1290</prereq>
+	</equipment>
+	<equipment version="0" id="1292">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\buildings\forum_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703090</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>2</uirow>
+		<uicol>23</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_BldgForum1" cost="0" descid="703091"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1293">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_utility_techtree\c05_buildingtechspqr</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703092</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>7</uirow>
+		<uicol>23</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechSPQR" cost="0" descid="703093"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1294">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_utility_techtree\c05_buildingtecharchconstruction</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703094</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>2</uirow>
+		<uicol>21</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechArchConstruction" cost="1" descid="703095"/>
+		</ranks>
+	</equipment>
+	<!-- <equipment version="0" id="1295">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_utility_techtree\c05_buildingtechfortifications</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703096</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>2</uirow>
+		<uicol>21</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechFortifications" cost="1" descid="703097"/>
+		</ranks>
+		<prereq>1294</prereq>
+	</equipment> -->
+	<equipment version="0" id="1296">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_utility_techtree\c05_buildingtechaqueducts</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703098</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>2</uirow>
+		<uicol>21</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechAqueducts" cost="0" descid="703099"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1297">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_utility_techtree\c05_buildingtechbolster</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703100</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>2</uirow>
+		<uicol>25</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechBolster" cost="0" descid="703101"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1298">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_utility_techtree\c05_buildingtechmarianreformation</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703102</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>6</uirow>
+		<uicol>23</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechMarianReformation" cost="1" descid="703103"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1299">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\buildings\templum_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703104</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>2</uirow>
+		<uicol>32</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_BldgTemplum1" cost="0" descid="703105"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1300">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_utility_techtree\c05_unitpontifex</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703106</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>7</uirow>
+		<uicol>32</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_UnitPriest1" cost="0" descid="703107"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1301">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_utility_techtree\c05_unittechpriest_upgrade1</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703108</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>32</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechPriest1" cost="1" descid="703109"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1302">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\buildings\fortress_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700146</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>39</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_BldgFortress1" cost="0" descid="701212"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1303">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_utility_techtree\c05_unitpalintonon</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700148</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>2</uirow>
+		<uicol>39</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>15</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_UnitPalintonon1" cost="0" descid="700149"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1304">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\c01\c01_utility_techtree\c01_unittechpalintononchampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700293</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>6</uirow>
+		<uicol>39</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechPalintonon_Upgrade1" cost="1" descid="700294"/>
+		</ranks>
+		<prereq>1303</prereq>
+	</equipment>
+	<equipment version="0" id="1305">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\buildings\guardtower_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700050</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>46</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_BldgGuardTower1" cost="0" descid="700051"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1306">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechfortifiedtower</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700248</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>46</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechTower2" cost="1" descid="700251"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1307">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\c01\c01_utility_techtree\c01_unitstartechstrongholdtower</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700250</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>46</uicol>
+		<agerequirement>4</agerequirement>
+		<offertype>eOfferCivGreek</offertype>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechTower3" cost="1" descid="700251"/>
+		</ranks>
+		<prereq>1306</prereq>
+	</equipment>
+	<equipment version="0" id="1308">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\buildings\watchpost_tech</icon>
+		<largeicon>false</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700048</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>2</uirow>
+		<uicol>46</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_BldgWatchPost1" cost="0" descid="700049"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1309">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\buildings\wall_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700046</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>53</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>1</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_BldgWall1" cost="0" descid="700047"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1310">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechstonewall</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700244</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>53</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechArmorWall1" cost="1" descid="700053"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1311">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechreinforcedwall</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700245</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>53</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechArmorWall2" cost="1" descid="700053"/>
+		</ranks>
+		<prereq>1310</prereq>
+	</equipment>
+	<equipment version="0" id="1312">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_utility_techtree\c05_unitscout</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>true</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700500</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>7</uirow>
+		<uicol>46</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_UnitScout1" cost="0" descid="700501"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1313">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_economy_techtree\c05_buildingtechherbalmedicine</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703110</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>2</uirow>
+		<uicol>25</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechHerbalMedicine" cost="1" descid="703111"/>
+		</ranks>
+		<prereq>1273</prereq>
+	</equipment>
+	<equipment version="0" id="1314">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\buildings\millarium_tech</icon>
+		<largeicon>false</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703086</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>7</uirow>
+		<uicol>54</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="Ro_Ct_BldgMillarium1" cost="0" descid="703087"/>
+		</ranks>
+		<prereq>1272</prereq>
+	</equipment>
+	<equipment version="0" id="1315">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_unittechdecurionchampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703054</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>2</uirow>
+		<uicol>32</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechDecurion_Upgrade1" cost="1" descid="703055"/>
+		</ranks>
+		<prereq>1230</prereq>
+	</equipment>
+	<equipment version="0" id="1316">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_unitstartechcenturionchampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703050</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>2</uirow>
+		<uicol>32</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechCenturion_Upgrade1" cost="1" descid="703051"/>
+		</ranks>
+		<prereq>1229</prereq>
+	</equipment>
+	<equipment version="0" id="1317">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_unittechaquiliferchampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703046</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>2</uirow>
+		<uicol>40</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechAquilifer_Upgrade1" cost="1" descid="703047"/>
+		</ranks>
+		<prereq>1228</prereq>
+	</equipment>
+	<equipment version="0" id="1318">
+		<civ>Roman</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c05\c05_military_techtree\c05_unittechprimuspiluschampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>703058</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>6</uirow>
+		<uicol>36</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="RomanTechPrimusPilus_Upgrade1" cost="1" descid="703059"/>
+		</ranks>
+		<prereq>1231</prereq>
 	</equipment>
 </equipmentdata>

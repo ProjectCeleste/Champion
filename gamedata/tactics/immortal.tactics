@@ -21,6 +21,8 @@
 	<action>
 		<name stringid="58250">RangedAttack</name>
 		<type>Attack</type>
+		<active>1</active>
+		<!-- EDIT ADDED -->
 		<attackaction>1</attackaction>
 		<rangedlogic>1</rangedlogic>
 		<anim>RangedAttack</anim>

@@ -33,8 +33,8 @@ If the tech doesn't already exists, it's added as-is, so you should specify all 
     "title":"Hoplite",
     "type":"Infantry",
     "description":"Good all-around armored warrior",
-    "icon":"Art/UserInterface/Icons/techs/c01/c01_military_techtree/c01_unithoplite_Normal_ua.png",
-    "iconHover":"Art/UserInterface/Icons/Units/Hoplite64_ua.png",
+    "icon":"Art/UserInterface/Icons/techs/c01/c01_military_techtree/c01_unithoplite_Normal_ua.webp",
+    "iconHover":"Art/UserInterface/Icons/Units/Hoplite64_ua.webp",
     "position":{
         "row":4,
         "col":2
@@ -67,8 +67,8 @@ If the tech doesn't already exists, it's added as-is, so you should specify all 
     "tech":"TechMeleeAttack3",
     "title":"Damascus Steel",
     "description":"Increases melee damage for all Military units.",
-    "icon":"Art/UserInterface/Icons/techs/civshared/c00_buildingtechdamascussteel_Normal_ua.png",
-    "iconHover":"Art/UserInterface/Icons/Techs/TechInfAttack3_ua.png",
+    "icon":"Art/UserInterface/Icons/techs/civshared/c00_buildingtechdamascussteel_Normal_ua.webp",
+    "iconHover":"Art/UserInterface/Icons/Techs/TechInfAttack3_ua.webp",
     "position":{
         "row":4,
         "col":6

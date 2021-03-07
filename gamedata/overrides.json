@@ -595,5 +595,67 @@
             ],
             []
         ]
+    },
+    "roman": {
+        "military": [
+            [],
+            [],
+            [],
+            []
+        ],
+        "economy": [
+            [],
+            [
+                {
+                    "tech": "TechTownWatch1",
+                    "pos": {
+                        "r": 0,
+                        "c": 50
+                    }
+                },
+                {
+                    "tech": "PVP_TechScoutHPRegen1",
+                    "icon": "Celeste/UserInterface/Icons/techs/CapTechScoutHP.webp",
+                    "pos": {
+                        "r": 4,
+                        "c": 50
+                    }
+                }
+            ],
+            [
+                {
+                    "tech": "PVP_RomanTechCivilEngineering",
+                    "icon": "Celeste/UserInterface/Icons/techs/c05/c05_economy_techtree/c05_buildingtechcivilengineering_Normal_ua.webp",
+                    "pos": {
+                        "r": 4,
+                        "c": 54
+                    }
+                },
+                {
+                    "tech": "PVP_PersiaTechFishingBoat2",
+                    "icon": "UserInterface/Icons/techs/civshared/c00_buildingtechnetweights_Normal_ua.webp",
+                    "pos": {
+                        "r": 4,
+                        "c": 20
+                    }
+                }
+            ],
+            [
+                {
+                    "tech": "PVP_TechUtilityBoat_Upgrade1",
+                    "icon": "Celeste/UserInterface/Icons/techs/CapTechTradingContracts.webp",
+                    "pos": {
+                        "r": 4,
+                        "c": 24
+                    }
+                }
+            ]
+        ],
+        "utility": [
+            [],
+            [],
+            [],
+            []
+        ]
     }
 }

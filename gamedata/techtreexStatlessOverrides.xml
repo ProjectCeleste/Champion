@@ -92,6 +92,7 @@
 	<Tech name="Eg_Ct_UnitWarElephant1">PVP_Eg_Ct_UnitWarElephant1</Tech>
 	<Tech name="EgyptTechSlinger_Upgrade1">PVP_EgyptTechSlinger_Upgrade1</Tech>
 	<Tech name="EgyptTechChariotArcher_Upgrade1">PVP_EgyptTechChariotArcher_Upgrade1</Tech>
+	<Tech name="EgyptTechPriesSpeed1">PVP_EgyptTechPriesSpeed1</Tech>
 	<!-- PE -->
 	<Tech name="PersiaTechArcRange1">PVP_PersiaTechArcRange1</Tech>
 	<Tech name="PersiaTechBatteringRam_Upgrade1">PVP_PersiaTechBatteringRam_Upgrade1</Tech>
@@ -234,7 +235,14 @@
 	<Tech name="NorseTechBarracksUpgrade3">PVP_NorseTechBarracksUpgrade3</Tech>
 	<Tech name="NorseTechArcheryUpgrade1">PVP_NorseTechArcheryUpgrade1</Tech>
 	<Tech name="NorseTechArcheryUpgrade2">PVP_NorseTechArcheryUpgrade2</Tech>
-	<Tech name="NorseTechArcheryUpgrade3">PVP_NorseTechArcheryUpgrade3</Tech>
+	<Tech name="NorseTechArcheryUpgrade3">PVP_NorseTechArcheryUpgrade3</Tech> -->
+	<!-- RO -->
+	<Tech name="RomanCapAge3">PVP_RomanCapAge3</Tech>
+	<Tech name="RomanCapAge4">PVP_RomanCapAge4</Tech>
+	<Tech name="Ro_Ct_BldgTownCenter1">PVP_Ro_Ct_BldgTownCenter1</Tech>
+	<Tech name="Ro_Ct_BldgDock1">PVP_Ro_Ct_BldgDock1</Tech>
+	<Tech name="RomanTechBatteringRam_Upgrade1">PVP_RomanTechBatteringRam_Upgrade1</Tech>
+	<Tech name="RomanTechPalintonon_Upgrade1">PVP_RomanTechPalintonon_Upgrade1</Tech>
 	<!-- GLOBAL -->
 	<Tech name="TechCaravan1">PVP_TechCaravan1</Tech>
 </TechTreeOverrides>

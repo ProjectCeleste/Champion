@@ -1,36 +1,25 @@
-const fs          = require('fs')
-const parser      = require('fast-xml-parser')
-const helpers     = require('./helpers.js')
-const constants   = require('../src/constants.js')
-// const ProgressBar = require('./progress_bar.js')
-
-// let progress = new ProgressBar()
-// progress.init('Parsing game files', 14)
+const fs = require('fs')
+const parser = require('fast-xml-parser')
+const helpers = require('./helpers.js')
+const constants = require('../src/constants.js')
 
 const equipmentXML = fs.readFileSync('./gamedata/equipment.xml').toString()
-// progress.update(1)
-const protoXML     = fs.readFileSync('./gamedata/protoAge4.xml').toString()
-// progress.update(2)
-const stringsXML   = fs.readFileSync('./gamedata/stringtablex.xml').toString()
-// progress.update(3)
-const techtreeXML  = fs.readFileSync('./gamedata/techtreex.xml').toString()
-// progress.update(4)
+const protoXML = fs.readFileSync('./gamedata/protoAge4.xml').toString()
+const stringsXML = fs.readFileSync('./gamedata/stringtablex.xml').toString()
+const techtreeXML = fs.readFileSync('./gamedata/techtreex.xml').toString()
 const overridesXML = fs.readFileSync('./gamedata/techtreexStatlessOverrides.xml').toString()
-// progress.update(5)
 const protoOverridesXML = fs.readFileSync('./gamedata/protoAge4StatlessOverrides.xml').toString()
-// progress.update(6)
 const mapsXML = fs.readFileSync('./gamedata/Set_Multiplayer.set').toString()
-// progress.update(7)
 
 const options = {
-    attributeNamePrefix : "",
+    attributeNamePrefix: "",
     attrNodeName: "attr", //default is 'false'
-    textNodeName : "#text",
-    ignoreAttributes : false,
-    ignoreNameSpace : false,
-    allowBooleanAttributes : true,
-    parseNodeValue : true,
-    parseAttributeValue : true,
+    textNodeName: "#text",
+    ignoreAttributes: false,
+    ignoreNameSpace: false,
+    allowBooleanAttributes: true,
+    parseNodeValue: true,
+    parseAttributeValue: true,
     trimValues: true,
     cdataTagName: "__cdata", //default is 'false'
     cdataPositionChar: "\\c",
@@ -39,37 +28,23 @@ const options = {
 }
 
 const equipment = parser.parse(equipmentXML, options).equipmentdata.equipment
-// progress.update(8)
-const proto     = parser.parse(protoXML, options).Proto.Unit
-// progress.update(9)
-const language  = parser.parse(stringsXML, options).stringtable.language.string
-// progress.update(10)
-const techtree  = parser.parse(techtreeXML, options).TechTree.Tech
-// progress.update(11)
+const proto = parser.parse(protoXML, options).Proto.Unit
+const language = parser.parse(stringsXML, options).stringtable.language.string
+const techtree = parser.parse(techtreeXML, options).TechTree.Tech
 const pvpOverrides = parser.parse(overridesXML, options).TechTreeOverrides.Tech
-// progress.update(12)
 const mapsSrc = parser.parse(mapsXML, options).randomMaps.map
-// progress.update(13)
 const protoOverrides = parser.parse(protoOverridesXML, options).ProtoUnitOverrides.ProtoUnitOverride
-// progress.update(14)
 
-// progress = new ProgressBar()
-// progress.init('Generating highlighted words', language.length + 1)
-const highlightedWords = helpers.buildHighlightedWords(language/*, progress */)
+const highlightedWords = helpers.buildHighlightedWords(language)
 
-// progress = new ProgressBar()
-// progress.init('Importing maps', mapsSrc.length)
-const maps = helpers.buildMaps(mapsSrc/*, progress*/)
+const maps = helpers.buildMaps(mapsSrc)
 
 const overrides = require('../gamedata/overrides.json')
 const ageOverrides = require('../gamedata/ageOverrides.json')
 const tabOverrides = require('../gamedata/tabOverrides.json')
-// let index = 1
-// progress = new ProgressBar()
-// progress.init('Importing tech', equipment.length + helpers.getOverridesLength(overrides))
 const data = {}
 
-for(let key in constants.civs) {
+for (let key in constants.civs) {
     data[key] = {
         military: [],
         economy: [],
@@ -77,9 +52,9 @@ for(let key in constants.civs) {
     }
 
     // Split by age
-    for(let keyTab in data[key]) {
+    for (let keyTab in data[key]) {
         data[key][keyTab] = []
-        for(let i = 0 ; i < 4 ; i++) {
+        for (let i = 0; i < 4; i++) {
             data[key][keyTab][i] = []
         }
     }
@@ -89,7 +64,7 @@ function parseTech(e, tech, data) {
 
     const override = helpers.findByAttributeValue(pvpOverrides, 'name', tech)
 
-    if(override) {
+    if (override) {
         tech = override['#text']
     }
 
@@ -98,17 +73,17 @@ function parseTech(e, tech, data) {
 
     let age = e.agerequirement
 
-    if(info.Prereqs && info.Prereqs.SpecificAge && info.Icon != 'UserInterface\\Icons\\Techs\\GreekTrireme64_ua') {
+    if (info.Prereqs && info.Prereqs.SpecificAge && info.Icon != 'UserInterface\\Icons\\Techs\\GreekTrireme64_ua') {
         age = parseInt(info.Prereqs.SpecificAge.match(/\d$/)[0]) + 1
     }
 
-    if(ageOverrides[tech]) {
+    if (ageOverrides[tech]) {
         age = ageOverrides[tech]
     }
 
     let tab
 
-    switch(e.uipanel) {
+    switch (e.uipanel) {
         case 1:
             tab = 'military'
             break
@@ -120,13 +95,13 @@ function parseTech(e, tech, data) {
             break
     }
 
-    if(tabOverrides[tech]) {
+    if (tabOverrides[tech]) {
         tab = tabOverrides[tech]
     }
 
     // Exceptions (different name)
     let civ
-    switch(e.civ) {
+    switch (e.civ) {
         case 'Egyptian':
             civ = 'egypt'
             break
@@ -142,13 +117,13 @@ function parseTech(e, tech, data) {
         default: civ = e.civ
     }
 
-    if(helpers.findTech(data[civ.toLowerCase()][tab][age - 1], tech)) {
+    if (helpers.findTech(data[civ.toLowerCase()][tab][age - 1], tech)) {
         return
     }
 
-    if(info) {
+    if (info) {
         const upgrades = []
-        const stats    = {}
+        const stats = {}
 
         // Proto overrides
 
@@ -157,12 +132,12 @@ function parseTech(e, tech, data) {
         let isUpgrade = false
 
         const effect = info.Effects ? info.Effects.Effect : undefined
-        if(Array.isArray(effect)) {
-            for(let keyEffect in effect) {
+        if (Array.isArray(effect)) {
+            for (let keyEffect in effect) {
                 const ef = effect[keyEffect]
-                if(ef.attr.subtype == 'AllowedAge') {
+                if (ef.attr.subtype == 'AllowedAge') {
                     age += ef.attr.amount
-                } else if(ef.attr.type == 'TechStatus' && ef.attr.status == 'obtainable' && ef['#text'].startsWith('PVP_')) {
+                } else if (ef.attr.type == 'TechStatus' && ef.attr.status == 'obtainable' && ef['#text'].startsWith('PVP_')) {
                     parseTech(e, ef['#text'], data)
                 }
             }
@@ -174,16 +149,16 @@ function parseTech(e, tech, data) {
             wood  = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'Wood')
             gold  = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'Gold')
             stone = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'Stone')
-            time  = info.ResearchPoints
+            time = info.ResearchPoints
             const split = description['#text'].split('*')
             description = split[0].replace(/&lt;color=0\.32 0\.65 1\.0&gt;(.*?)&lt;\/color&gt;/g, "$1")
 
-            for(let i = 1 ; i < split.length ; i++) {
+            for (let i = 1; i < split.length; i++) {
                 upgrades.push(helpers.parseUpgrade(split[i]))
             }
         } else {
-            const e = Array.isArray(effect) ? effect[0] : effect 
-            if(e.attr.subtype != "Enable") {
+            const e = Array.isArray(effect) ? effect[0] : effect
+            if (e.attr.subtype != "Enable") {
                 return
             }
             const unitName = e.Target['#text']
@@ -192,46 +167,46 @@ function parseTech(e, tech, data) {
             description = helpers.findByAttributeValue(language, '_locid', unit.RolloverTextID)['#text']
             const override = helpers.findByAttributeValue(protoOverrides, 'name', unitName)
 
-            food  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Food')
-            wood  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Wood')
-            gold  = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Gold')
+            food = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Food')
+            wood = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Wood')
+            gold = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'Gold')
             stone = helpers.findByAttributeValue(unit.Cost, 'resourcetype', 'stone')
-            pop   = unit.PopulationCount
-            if(override && override.Cost) {
+            pop = unit.PopulationCount
+            if (override && override.Cost) {
                 const foodTmp = helpers.findByAttributeValue(override.Cost, 'resourcetype', 'Food')
-                if(foodTmp) {
+                if (foodTmp) {
                     food = foodTmp
                 }
 
                 const woodTmp = helpers.findByAttributeValue(override.Cost, 'resourcetype', 'Wood')
-                if(woodTmp) {
+                if (woodTmp) {
                     wood = woodTmp
                 }
 
                 const goldTmp = helpers.findByAttributeValue(override.Cost, 'resourcetype', 'Gold')
-                if(goldTmp) {
+                if (goldTmp) {
                     gold = goldTmp
                 }
 
                 const stoneTmp = helpers.findByAttributeValue(override.Cost, 'resourcetype', 'Stone')
-                if(stoneTmp) {
+                if (stoneTmp) {
                     stone = stoneTmp
                 }
             }
 
-            if(override && override.PopulationCount) {
+            if (override && override.PopulationCount) {
                 pop = override.PopulationCount
             }
 
             helpers.parseUnitStats(unit, stats)
 
-            if(override) {
+            if (override) {
                 helpers.parseUnitStats(override, stats)
             }
 
             // Priest of Set exception
             // Replace convert with chaos
-            if(unitName == 'Eg_Spc_PriestSet') {
+            if (unitName == 'Eg_Spc_PriestSet') {
                 stats['RateChaos'] = stats['RateStandardConvertable']
                 delete stats['RateStandardConvertable']
                 stats['MaxRangeChaos'] = stats['MaxRangeConvert']
@@ -243,19 +218,19 @@ function parseTech(e, tech, data) {
             }
 
             let tacticsFile = unit.Tactics
-            if(override && override.Tactics) {
+            if (override && override.Tactics) {
                 tacticsFile = override.Tactics
             }
 
             let tactics
-            if(tacticsFile) {
+            if (tacticsFile) {
                 tactics = parser.parse(fs.readFileSync('./gamedata/tactics/' + tacticsFile).toString(), options).tactics.action
 
-                for(let keyTactic in tactics) {
+                for (let keyTactic in tactics) {
                     const tactic = tactics[keyTactic]
-                    if(tactic.targetspeedboost && tactic.targetspeedboost < 1.0) {
+                    if (tactic.targetspeedboost && tactic.targetspeedboost < 1.0) {
                         stats['Snare'] = tactic.targetspeedboost.toFixed(2)
-                    } else if(tactic.name == 'Heal' && tactic.affectstargetsincombat == '') {
+                    } else if (tactic.name == 'Heal' && tactic.affectstargetsincombat == '') {
                         stats['RateHealInCombat'] = stats['RateHeal']
                         delete stats['RateHeal']
                     }
@@ -270,23 +245,23 @@ function parseTech(e, tech, data) {
 
         const cost = {}
 
-        if(food)  { cost.f = food['#text']  }
-        if(wood)  { cost.w = wood['#text']  }
-        if(gold)  { cost.g = gold['#text']  }
-        if(stone) { cost.s = stone['#text'] }
-        if(pop)   { cost.p = pop            }
-        if(time)  { cost.t = time           }
+        if (food) { cost.f = food['#text'] }
+        if (wood) { cost.w = wood['#text'] }
+        if (gold) { cost.g = gold['#text'] }
+        if (stone) { cost.s = stone['#text'] }
+        if (pop) { cost.p = pop }
+        if (time) { cost.t = time }
 
         const entry = {
             tech: tech,
             title: helpers.findByAttributeValue(language, '_locid', isUpgrade ? info.DisplayNameID : unit.DisplayNameID)['#text'].replace(/&apos;/g, '\''),
             type: type,
             desc: helpers.parseDescription(description),
-            icon: e.icon.replace(/\\/g, '/') + '_Normal_ua.png',
+            icon: e.icon.replace(/\\/g, '/') + '_Normal_ua.webp',
             iconHover: (isUpgrade ?
                             info.Icon.replace(/\\/g, '/').replace(/Techs/g, 'techs') :
                             unit.Icon.replace(/\\/g, '/')
-                        ) + '.png',
+                        ) + '.webp',
             pos: {
                 r: helpers.isFloat(e.uirow) ? helpers.convertFloat(e.uirow) : e.uirow,
                 c: helpers.isFloat(e.uicol) ? helpers.convertFloat(e.uicol) : e.uicol
@@ -294,43 +269,45 @@ function parseTech(e, tech, data) {
             cost: cost
         }
 
-        if(upgrades.length) {
+        if (upgrades.length) {
             entry.up = upgrades
         }
 
-        if(Object.entries(stats).length !== 0) {
+        if (Object.entries(stats).length !== 0) {
             entry.stats = stats
         }
+
+        helpers.placeHolderIfMissing(entry.icon)
+        helpers.placeHolderIfMissing(entry.iconHover)
 
         data[civ.toLowerCase()][tab][age - 1].push(entry)
     }
 }
 
-for(let key in equipment) {
+for (let key in equipment) {
     const e = equipment[key]
     let tech = Array.isArray(e.ranks.rank) ? helpers.findByAttribute(e.ranks.rank, 'tech') : e.ranks.rank.attr.tech
 
-    if(tech) {
+    if (tech) {
         parseTech(e, tech, data)
     }
 
-    // progress.update(index++)
 }
 
 const ignoredReq = ['EgyptCapStartCiv', 'GreekCivOld', 'Advisor_Aapep_R', 'Age1', 'PVP_NorseCapAge2']
 // Remove tech if override requirements are not met
-for(let keyCiv in data) {
+for (let keyCiv in data) {
     const civ = data[keyCiv]
-    for(let keyTab in civ) {
+    for (let keyTab in civ) {
         const tab = civ[keyTab]
-        for(let keyAge in tab) {
+        for (let keyAge in tab) {
             const age = tab[keyAge]
-            for(let i = age.length - 1 ; i >= 0 ; i--) {
+            for (let i = age.length - 1; i >= 0; i--) {
                 const tech = age[i]
                 const info = helpers.findByAttributeValue(techtree, 'name', tech.tech)
-                if(info.Prereqs && info.Prereqs.TechStatus) {
+                if (info.Prereqs && info.Prereqs.TechStatus) {
                     const req = info.Prereqs.TechStatus['#text']
-                    if(ignoredReq.indexOf(req) == -1 && !helpers.findTechInTab(tab, req)) {
+                    if (ignoredReq.indexOf(req) == -1 && !helpers.findTechInTab(tab, req)) {
                         age.splice(i, 1)
                     }
                 }
@@ -340,24 +317,24 @@ for(let keyCiv in data) {
 }
 
 // Overrides
-for(let keyCiv in overrides) {
+for (let keyCiv in overrides) {
     const civ = overrides[keyCiv]
-    for(let keyTab in civ) {
+    for (let keyTab in civ) {
         const tab = civ[keyTab]
-        for(let keyAge in tab) {
+        for (let keyAge in tab) {
             const age = tab[keyAge]
-            for(let keyTech in age) {
+            for (let keyTech in age) {
                 const tech = age[keyTech]
                 const originalAge = data[keyCiv][keyTab][keyAge]
                 const originalData = helpers.findTech(originalAge, tech.tech)
-                if(!originalData) {
+                if (!originalData) {
                     // PersiaTechBarracksUnlock1
                     // PVP_PersiaTechVillagerUnlock
                     originalAge.push(tech)
                 } else {
-                    for(let key in tech) {
-                        if(typeof tech[key] != 'string' && Object.entries(tech[key]).length !== 0) {
-                            for(let keySub in tech[key]) {
+                    for (let key in tech) {
+                        if (typeof tech[key] != 'string' && Object.entries(tech[key]).length !== 0) {
+                            for (let keySub in tech[key]) {
                                 originalData[key][keySub] = tech[key][keySub]
                             }
                         } else {
@@ -365,7 +342,6 @@ for(let keyCiv in overrides) {
                         }
                     }
                 }
-                // progress.update(index++)
             }
         }
     }
@@ -373,7 +349,6 @@ for(let keyCiv in overrides) {
 
 helpers.removeTechAttribute(data)
 
-// console.log('\nSaving...')
 helpers.save(highlightedWords, './src/highlight.json')
 helpers.save(data, './src/data.json')
 helpers.save(maps, './src/maps.json')

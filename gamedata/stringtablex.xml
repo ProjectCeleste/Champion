@@ -656,15 +656,18 @@
 		<string _locid="20848">Find Siege Workshop</string>
 		<string _locid="20851">Find Dock</string>
 		<string _locid="20853">Find House</string>
-		<string _locid="20857">Build Archery Range</string>
+		<string _locid="20857">Build Archery Range/Auxilia Camp</string>
+		<!-- <string _locid="20857">Build Archery Range</string> -->
 		<string _locid="20860">Find Stable</string>
 		<string _locid="20861">Find Town Center</string>
 		<string _locid="20868">Build Siege Workshop</string>
-		<string _locid="20869">Build Barracks</string>
+		<string _locid="20869">Build Barracks/Castellum</string>
+		<!-- <string _locid="20869">Build Barracks</string> -->
 		<string _locid="20870">Build Greek Temple</string>
 		<string _locid="20871">Build Dock</string>
 		<string _locid="20872">Build House</string>
-		<string _locid="20882">Build Stable</string>
+		<string _locid="20882">Build Stable/Praetorium</string>
+		<!-- <string _locid="20882">Build Stable</string> -->
 		<string _locid="20888">Build Town Center</string>
 		<string _locid="20932">Click this button to view the map that you just played on.</string>
 		<string _locid="20934" symbol="cStringScreenShotSavedToFile">Screen Shot Saved To: %s</string>
@@ -11514,7 +11517,8 @@
 		<string _locid="62380">King Minos</string>
 		<string _locid="62381">King Agamemnon</string>
 		<string _locid="62382">Darius</string>
-		<string _locid="62383">Barracks cost 15% less</string>
+		<string _locid="62383">Barracks and Castellums cost 15% less</string>
+		<!-- <string _locid="62383">Barracks cost 15% less</string> -->
 		<string _locid="62384">Cavalry units regenerate 3 health every second</string>
 		<!-- EDIT ORG <string _locid="62384">Cavalry units move 5% faster</string> -->
 		<string _locid="62385">Villagers and Caravans train in 15% less time</string>
@@ -15143,7 +15147,8 @@
 		<string _locid="66880">Decreases Fishing Boat cost by 20%.</string>
 		<string _locid="66881">Decreases Siege cost by 4%.</string>
 		<string _locid="66882">Increases Villager gathering rate from Stone Mines by 6%.</string>
-		<string _locid="66883">Decreases Barracks cost by 15%.</string>
+		<string _locid="66883">Decreases Barracks and Castellum cost by 15%.</string>
+		<!-- <string _locid="66883">Decreases Barracks cost by 15%.</string> -->
 		<string _locid="66884">Decreases Military training time by 3%.</string>
 		<string _locid="66885">Spear</string>
 		<string _locid="66886">Pro Babylonians</string>
@@ -16763,7 +16768,7 @@
 		<string _locid="68592">BuildingMovePoofSmall__</string>
 		<string _locid="68593">Building move poof</string>
 		<string _locid="68594">BuildingMovePoofSmall__</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- Custom Strings -->
 		<string _locid="68595">Persian General</string>
 		<string _locid="68596">General</string>
@@ -16771,7 +16776,7 @@
 		<string _locid="68598">FXObject_Env_Waterfall_Top2__</string>
 		<string _locid="68599">FXObject_Env_Waterfall_Middle2__</string>
 		<string _locid="68600">FXObject_Env_Waterfall_Bottom2__</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- PDLC ITEM -->
 		<string _locid="69000">Summer Grab Bag</string>
 		<string _locid="69001">Collect Your Summer Grab Bag from Marcus Pollux.</string>
@@ -16793,7 +16798,7 @@
 		<string _locid="69020">Windy&apos;s Wild Widgets</string>
 		<string _locid="69021">I have a special city blueprint to give you! Be sure to check out my Empire Bazaar. Perhaps you will find something else you need.</string>
 		<string _locid="69022">Windy&apos;s Wild Widgets (Gear Store)</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- Celeste Gear Pack -->
 		<string _locid="100000">Master Assassin&apos;s Gauntlets</string>
 		<string _locid="100001">Heavy Spear of Sacrifice</string>
@@ -16812,11 +16817,11 @@
 		<string _locid="100014">Divine Heavy Cedar Beams</string>
 		<string _locid="100015">Heavy Destroyer Weave</string>
 		<string _locid="100016">Blessed Dionysus&apos; Throwing Arm</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- CELESTE ISLAND -->
 		<string _locid="100017">Celeste Island</string>
 		<string _locid="100018">Under Construction</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- NEW ATHENS -->
 		<string _locid="100019">Athens</string>
 		<string _locid="100020">Athens is one of the biggest and oldest cities in all of Greece. The city itself is built around the Athenian Acropolis, a mountain plateau where temples to the gods stand tall. Due to its geographical position, Athens profits from the Aegean trade and has grown wealthy over the years, to the envy of many. Despite being several kilometers away from the coast, the Athenians built huge walls to connect their city with the port of Piraeus. \n \nUnlike the other Greek city-states, Athens is ruled through democracy. Every citizen of Athenian birth can participate in political affairs, with the Archons and the Strategos being the de-facto rulers of the city. \n \nThe most famous legend surrounding Athens&apos; founding was that of Theseus. According to the legend, king Aegeus&apos; son Theseus went to Crete to slay the minotaur so he could save his countrymen from a terrible fate. Unfortunately, Theseus forgot to hoist the white sails to indicate his victory, and Aegeus, seeing his black sails, cast himself from the Attic cliffs out of sorrow because he presumed Theseus had died. Theseus&apos; ship was preserved in the harbor for centuries thereafter.</string>
@@ -16831,7 +16836,7 @@
 		<string _locid="100028">Athenian Training Manual</string>
 		<!-- MAP Page Aegean Sea -->
 		<string _locid="100029">Aegean Sea</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- Celeste Gear Pack 2-->
 		<string _locid="100100">Amunet&apos;s Vest of Foresight</string>
 		<string _locid="100101">Theia&apos;s Exalted Xiphos</string>
@@ -16846,16 +16851,16 @@
 		<string _locid="100110">Heavy Spear of Siavash</string>
 		<string _locid="100111">Brann&apos;s Boar-Slaying Battle Axe</string>
 		<string _locid="100112">Breastplate of Alexander</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- Halloween Event 2018-->
 		<string _locid="100113">Zahhak&apos;s Sword of the Undying</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- Winter Event 2018-->
 		<string _locid="100114">Arrows of the Ice King</string>
 		<string _locid="100115">Axe of the Ice King</string>
 		<string _locid="100116">Staff of the Ice King</string>
 		<string _locid="100117">Sling of the Ice King</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- Legendary Craftables -->
 		<string _locid="100118">Xerxes&apos; Sun-Blotting Arrows</string>
 		<string _locid="100119">Alexander&apos;s Ornate Bow</string>
@@ -16870,7 +16875,7 @@
 		<string _locid="100128">Beorix&apos;s Finest Gauntlets</string>
 		<string _locid="100129">Ahapitep&apos;s Solid Gold Staff</string>
 		<string _locid="100130">Brennos&apos; Barbed Arrows</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- The Realms of the World Quest Pack Gear-->
 		<string _locid="100131">Ullr&apos;s All-Seeing Bow</string>
 		<string _locid="100132">Heimdal&apos;s Training Sword</string>
@@ -16878,7 +16883,7 @@
 		<string _locid="100134">Hadad&apos;s Remarkable Hull</string>
 		<string _locid="100135">Tyr&apos;s Magnificent Breastplate</string>
 		<string _locid="100136">Great Walls of Kronos</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- Summer Event 2019-->
 		<string _locid="100140">Set&apos;s Light Spear of the Solstice</string>
 		<string _locid="100141">Set&apos;s Sandals of the Solstice</string>
@@ -16905,8 +16910,8 @@
 		<string _locid="100161">An unknown item waits for you inside this chest!\n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
 		<string _locid="100162">Summer Large Chest</string>
 		<string _locid="100163">An unknown item waits for you inside this chest!\n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
-		<string _locid="100164">Sells items for coin and Summer Points</string>
-		<string _locid="100165">Sells items for coin and Summer Points</string>
+		<string _locid="100164">Sells items for Coin and Summer Points</string>
+		<string _locid="100165">Sells items for Coin and Summer Points</string>
 		<string _locid="100166">Rhakotis General Store</string>
 		<string _locid="100167">Gn_Cap_VanityStore07</string>
 		<!-- Nugget and Decoration Building -->
@@ -16978,7 +16983,7 @@
 		<string _locid="110054">War Hound</string>
 		<string _locid="110055">Farseer</string>
 		<string _locid="110056">Noble Rhapsode</string>
-		<string _locid="110057">Improves &lt;color=0.32 0.65 1.0&gt;Camel Rider&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+75% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;</string>
+		<string _locid="110057">Improves &lt;color=0.32 0.65 1.0&gt;Camel Rider&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;</string>
 		<string _locid="110058">Improves &lt;color=0.32 0.65 1.0&gt;Chariot Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-25% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;</string>
 		<string _locid="110059">Improves &lt;color=0.32 0.65 1.0&gt;War Elephant&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Conversion Resistance&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110060">Improves &lt;color=0.32 0.65 1.0&gt;Throwing Axeman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Ignore Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+30% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Attack Rate&lt;/color&gt;</string>
@@ -17027,7 +17032,7 @@
 		<string _locid="110103">Improves &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; units.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;</string>
 		<string _locid="110104">Improves &lt;color=0.32 0.65 1.0&gt;Chariot Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-1 Population Count&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-30% Health&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-30% Damage&lt;/color&gt;</string>
 		<string _locid="110105">Improves &lt;color=0.32 0.65 1.0&gt;Carpentom&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Area Damage&lt;/color&gt;</string>
-		<string _locid="110106">Improves &lt;color=0.32 0.65 1.0&gt;War Elephant&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Elephant Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-25% Training Time&lt;/color&gt;</string>
+		<string _locid="110106">Improves &lt;color=0.32 0.65 1.0&gt;War Elephant&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Elephant Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-25% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110107">Ptolemy&apos;s Might</string>
 		<string _locid="110108">Improves &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+0.25% Training Time Reduction&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+0.25% Research Time Reduction&lt;/color&gt;</string>
 		<string _locid="110109">Improves &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+0.25% Training Time Reduction&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+0.25% Research Time Reduction&lt;/color&gt;</string>
@@ -17056,15 +17061,13 @@
 		<string _locid="110132">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110133">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110134">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
-		<!-- TODO ROMANS -->
-		<string _locid="110135">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;</string>
-		<string _locid="110136">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;</string>
-		<string _locid="110137">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;</string>
-		<string _locid="110138">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;</string>
-		<string _locid="110139">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;</string>
-		<string _locid="110140">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;</string>
-		<string _locid="110141">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;</string>
-		<!-- TODO ROMANS END -->
+		<string _locid="110135">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Eques&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110136">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Eques&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110137">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Eques&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110138">Improves &lt;color=0.32 0.65 1.0&gt;Balearic Slinger&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Cretan Bowman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gallic Horseman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-10% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110139">Improves &lt;color=0.32 0.65 1.0&gt;Balearic Slinger&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Cretan Bowman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gallic Horseman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-10% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110140">Improves &lt;color=0.32 0.65 1.0&gt;Balearic Slinger&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Cretan Bowman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gallic Horseman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110141">Improves &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Centurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Aquilifer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Primus Pilus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+4&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+4&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Centurion&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+2&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Aquilifer&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110142">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Shield Bearer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Royal Guard&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110143">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Shield Bearer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Royal Guard&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110144">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Shield Bearer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Royal Guard&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
@@ -17103,6 +17106,10 @@
 		<string _locid="110177">Improves &lt;color=0.32 0.65 1.0&gt;Chariot Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;</string>
 		<string _locid="110178">Improves &lt;color=0.32 0.65 1.0&gt;Ballista&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110179">Long-range attack with small area damage, very effective against Buildings and Infantry</string>
+		<string _locid="110180">Reduces damage of nearby enemy units by 5%</string>
+		<string _locid="110181">Improves &lt;color=0.32 0.65 1.0&gt;Druid&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Augur&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Healing Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110182">Improves Egyptian &lt;color=0.32 0.65 1.0&gt;Priest&lt;/color&gt; units.*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110183">Boosts movement speed of nearby friendly military units by 5%</string>
 		<!-- ====================================================-->
 		<!-- Celeste New PvP Maps -->
 		<string _locid="130001" symbol="cStringMarshlands">Marshlands</string>
@@ -17135,7 +17142,7 @@
 		<string _locid="140015">Gn_SpartaSpecialStore01__</string>
 		<string _locid="140016">Sells items for Sparta Points</string>
 		<string _locid="140017">Sells items for Sparta Points</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- Vanity ShowCase Ultimate -->
 		<string _locid="140100">Heroic Babylonian Showcase</string>
 		<string _locid="140101">Gn_VanityShowCase_UltimateBabylon__</string>
@@ -17145,7 +17152,7 @@
 		<string _locid="140105">Gn_VanityShowCase_UltimateNorse__</string>
 		<string _locid="140106">Displays Available Vanity</string>
 		<string _locid="140107">Displays Available Vanity</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- Vanity BlackCat -->
 		<string _locid="140200">Black Cat Showcase</string>
 		<string _locid="140201">Gn_VanityShowCase_BlackCat__</string>
@@ -17158,20 +17165,20 @@
 		<string _locid="140208">Vanity Weapon</string>
 		<string _locid="140209">Black Cat Weapon</string>
 		<string _locid="140210">Black Cat</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- Gods and Fountains Vanity Store -->
 		<string _locid="140211">Sells decoration blueprints</string>
 		<string _locid="140212">Sells decoration blueprints</string>
 		<string _locid="140213">Gods and Fountains Blueprints</string>
 		<string _locid="140214">Gn_Cap_VanityStore06__GodsAndFountains</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- Bahram's Bulk Bundles -->
 		<string _locid="140215">Runs the weekly Lottery</string>
 		<string _locid="140216">Runs the weekly Lottery</string>
 		<string _locid="140217">Bahram&apos;s Bulk Bargains</string>
 		<string _locid="140218">Gn_Cap_LootStore09_BahramsBulkBundles</string>
 		<string _locid="140219">Bahram</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- Spartan Forge -->
 		<string _locid="140220">Reforges items with new statistics</string>
 		<string _locid="140221">Reforges items with new statistics</string>
@@ -17181,9 +17188,9 @@
 		<string _locid="140225" symbol="cStringReforgeNoLongerTradable">Do you want to reforge this item? It will no longer be tradeable.</string>
 		<string _locid="140226" symbol="cStringReforgeNotEnoughEmpirePoints">You have insufficient Empire Points to reforge this item.</string>
 		<string _locid="140227" symbol="cStringReforgeNotEnoughSpartaPoints">You have insufficient Sparta Points to reforge this item.</string>
-		<string _locid="140228">Drag and drop any Legendary Item of your choice to give it new statistics. All new statistics shall be within the ranges shown below. Once you reforge your item, it cannot be traded anymore.\n \nThe cost for reforging goes up every time you do it, so spend wisely! \nRemember, Store-bought Items and Event Legendary Gear cannot be reforged.</string>
+		<string _locid="140228">Drag and drop any Legendary Item of your choice to give it new statistics. All new statistics shall be within the ranges shown below. Once you reforge your item, it cannot be traded anymore.\n \nThe cost for reforging goes up every time you do it, so spend wisely! \nRemember, Store-bought Items, Questline Completion Rewards and Event Legendary Gear cannot be reforged.</string>
 		<string _locid="140229">Power Level</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- New PvP UI + New Empire Points Icon + Other UI replacements -->
 		<string _locid="140240">Empire Points</string>
 		<string _locid="140241">Select PvP Game Mode</string>
@@ -17195,7 +17202,7 @@
 		<string _locid="140247">Community</string>
 		<string _locid="140248">Visit our website for more information.</string>
 		<string _locid="140249">Ranked PvP matches are not allowed in LAN mode or with Hamachi.</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- Bahram's Lottery -->
 		<string _locid="140280">Bahram&apos;s Lottery</string>
 		<string _locid="140281">Welcome to Bahram&apos;s Lottery! Every week, one lucky ticket will win the Jackpot! \n\n\n The more tickets I sell, the more money you win! Soon you may be as rich as me! \n\n\n\n As a good friend once told me, we are the architects of our own fortune. If you do not play with Bahram, then you cannot win from Bahram!</string>
@@ -17223,13 +17230,13 @@
 		<string _locid="140303">You do not have enough Coin to make this purchase.</string>
 		<string _locid="140304">Time left for this week</string>
 		<string _locid="140305">Lottery Exclusive Item - Bahram&apos;s Brisk Boots</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- Bahram's Bulk Bundles Store -->
 		<string _locid="140390">Sells materials in bulk for coin</string>
 		<string _locid="140391">Sells materials in bulk for coin</string>
 		<string _locid="140392">Bahram&apos;s Bulk Bundles</string>
 		<string _locid="140393">Gn_Cap_VanityStore09__BahramsMaterials</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- Milestones Reset Button -->
 		<string _locid="140400">Reset your milestones. (only for this civilization)</string>
 		<string _locid="140401" symbol="cStringMilestoneResetNotEnough">You do not have enough Empire Points to reset your milestones.</string>
@@ -17435,7 +17442,7 @@
 		<string _locid="150149">Walls and Guard Towers can be upgraded an additional time, Guard Towers attack 15% faster</string>
 		<string _locid="150150">Walls and Guard Towers can be upgraded an additional time, Guard Towers attack 12% faster</string>
 		<string _locid="150151">Walls and Guard Towers can be upgraded an additional time, Guard Towers attack 9% faster</string>
-		<string _locid="150152">General Achichorius</string>
+		<string _locid="150152">General Acichorios</string>
 		<string _locid="150153">Long Swordsmen have 30% more health</string>
 		<string _locid="150154">Long Swordsmen have 25% more health</string>
 		<string _locid="150155">Long Swordsmen have 20% more health</string>
@@ -17577,10 +17584,10 @@
 		<string _locid="150293">Walls Cost 66% less, build in 40% less time and have 16% more health</string>
 		<string _locid="150294">Walls Cost 33% less, build in 30% less time and have 12% more health</string>
 		<string _locid="150295">Walls Cost 33% less, build in 20% less time and have 8% more health</string>
-		<string _locid="150296">Priestesses of Ra can empower at a 100% faster rate and heal 50% farther</string>
-		<string _locid="150297">Priestesses of Ra can empower at a 85% faster rate and heal 40% farther</string>
-		<string _locid="150298">Priestesses of Ra can empower at a 70% faster rate and heal 30% farther</string>
-		<string _locid="150299">Priestesses of Ra can empower at a 55% faster rate and heal 20% farther</string>
+		<string _locid="150296">Priestesses of Ra can empower at a 20% faster rate and heal 50% farther</string>
+		<string _locid="150297">Priestesses of Ra can empower at a 16% faster rate and heal 40% farther</string>
+		<string _locid="150298">Priestesses of Ra can empower at a 12% faster rate and heal 30% farther</string>
+		<string _locid="150299">Priestesses of Ra can empower at a 8% faster rate and heal 20% farther</string>
 		<string _locid="150300">Fortresses build in 35% less time and cost 15% less</string>
 		<string _locid="150301">Fortresses build in 30% less time and cost 12% less</string>
 		<string _locid="150302">Fortresses build in 25% less time and cost 9% less</string>
@@ -17589,7 +17596,7 @@
 		<string _locid="150305">Guard Towers build in 30% less time and cost 12% less</string>
 		<string _locid="150306">Guard Towers build in 25% less time and cost 9% less</string>
 		<string _locid="150307">Guard Towers build in 20% less time and cost 6% less</string>
-		<string _locid="150309">Harjars are able to poison enemy units on attack, dealing 90 additional damage over 4 seconds</string>
+		<string _locid="150309">Harjars are able to poison enemy units on attack, dealing 50 additional damage over 2 seconds</string>
 		<string _locid="150310">Walls and Guard Towers can be upgraded an additional time, Guard Towers attack 6% faster</string>
 		<!-- ====================================================-->
 		<!-- Celeste Material Stuff -->
@@ -17620,7 +17627,7 @@
 		<string _locid="151025">Essence of Ra</string>
 		<string _locid="151026">Purchase these tickets for a chance to win the weekly Lottery</string>
 		<string _locid="151027">Bahram&apos;s Ticket</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- Celeste Chat Channel -->
 		<string _locid="160121">PVP</string>
 		<string _locid="160122">DE</string>
@@ -17630,7 +17637,7 @@
 		<string _locid="160127">NL</string>
 		<string _locid="160126">PT</string>
 		<string _locid="160130">MULTI</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- Celeste Vendor Stuff -->
 		<string _locid="170001">Epic Treasure Chest</string>
 		<string _locid="170002">Classic Legendary Treasure Chest</string>
@@ -17648,7 +17655,7 @@
 		<string _locid="170014">An unknown item waits for you inside this chest!</string>
 		<string _locid="170015">Crete Large Chest</string>
 		<string _locid="170016">An unknown item waits for you inside this chest!</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- Celeste Winter Event Stuff -->
 		<string _locid="171000">Guarded Frost Fort</string>
 		<string _locid="171001">Nugget_Obj_Winter_BossCamp1__</string>
@@ -17705,7 +17712,7 @@
 		<!-- Celeste Winter Event QuestGiver -->
 		<string _locid="171090">Abominable Snowman</string>
 		<string _locid="171091">Hey, the work has been piling up around here! Can you help me out?</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- Celeste Halloween Event Stuff -->
 		<string _locid="171100">Guardian</string>
 		<string _locid="171101">Guardian</string>
@@ -17794,7 +17801,7 @@
 		<string _locid="171224">Zahhak&apos;s Heavy Spear of the Undying</string>
 		<string _locid="171225">Zahhak&apos;s Amulet of the Undying</string>
 		<string _locid="171226">Zahhak&apos;s Light Spear of the Undying</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- Celeste Winter Event Tree -->
 		<string _locid="171401">Winter Pine Tree</string>
 		<string _locid="171402">TreeWinterPine__</string>
@@ -17813,7 +17820,7 @@
 		<string _locid="171456">TreeHalloweenPine2x2__</string>
 		<string _locid="171457">A halloween pine tree. Source of Wood</string>
 		<string _locid="171458">A halloween pine tree. Source of Wood</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- Celeste Winter Event Vanity -->
 		<string _locid="171501">Large Gingerbread Residence</string>
 		<string _locid="171502">Gn_Cap_GingerbreadResident03__</string>
@@ -17889,7 +17896,7 @@
 		<string _locid="185122">Server maintenance will start in %1 %2, %3 %4</string>
 		<string _locid="185123">Server maintenance will start in %1 %2, %3 %4</string>
 		<string _locid="185131">Server maintenance will start now</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- Celeste MiniGameEvent -->
 		<string _locid="186001">Empire Points:</string>
 		<string _locid="186002">Sparta Points:</string>
@@ -17899,7 +17906,7 @@
 		<string _locid="186201">%1 begins now for %4 %5, %6 %7</string>
 		<string _locid="186202">%1 is currently active</string>
 		<string _locid="186299">%1 has now ended</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- CyprusTheGreat -->
 		<string _locid="190001">Guard Tower</string>
 		<string _locid="190002">Ba_Bldg_CyprusTheGreat__GuardTower__</string>
@@ -17911,7 +17918,7 @@
 		<string _locid="190008">Ce_Arc_CyprusTheGreat_GeneralArcher__</string>
 		<string _locid="190009">Holy Man Magus</string>
 		<string _locid="190010">SPC_CyrusPriest__</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- Sparta/Crete Dialog -->
 		<string _locid="191000">Earn rewards by playing %s!</string>
 		<string _locid="191001">%d games and %d wins left to qualify for rewards </string>
@@ -17934,6 +17941,7 @@
 		<string _locid="191018">(Not available in co-op) Enable and disable Skirmish Champion mode, which disables advisors, milestones and stats for gear. Enable this mode if you want to have a classic Age of Empires experience.</string>
 		<string _locid="191019" symbol="cStringYouWantToTravelSparta">Do you want to travel to Sparta now?</string>
 		<string _locid="191020">Low/None</string>
+		<!-- ==================================================== -->
 		<string _locid="191021">Losses</string>
 		<!-- ====================================================-->
 		<!-- NORSE PACK -->
@@ -18001,7 +18009,7 @@
 		<!-- Well of Urd Store + Gear -->
 		<string _locid="191400">Sells equipment and Advisors for coin</string>
 		<string _locid="191401">Sells equipment and Advisors for coin</string>
-		<string _locid="191402">Well of Urd Store</string>
+		<string _locid="191402">Well of Urd Supplies</string>
 		<string _locid="191403">Wu_Cap_BasicStore01</string>
 		<string _locid="191404">Working Tools of the North Winds</string>
 		<string _locid="191405">Vemundr&apos;s Woolen Tunic</string>
@@ -18010,14 +18018,14 @@
 		<string _locid="191408">Agnar&apos;s Sharpened Arrows</string>
 		<string _locid="191409">King Theode&apos;s Heinous Broad Axe</string>
 		<string _locid="191410">Sacred Rune of Odin</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- Pro Civ Notification -->
 		<string _locid="200000">This civilization starts at level 20 and is recommended for experienced players.</string>
 		<string _locid="200001">Play Offline</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- New Region Shortcuts -->
 		<string _locid="200100">Travel to the Tarsos region, where you can access Bahram&apos;s Lottery, plus high-level and Legendary quests.</string>
-		<string _locid="200101">City of Rome - Coming soon!</string>
+		<string _locid="200101">Travel to the City of Rome region, where you can access high-level and Legendary quests. (and more coming soon!)</string>
 		<string _locid="200102">Italy</string>
 		<!-- ====================================================-->
 		<!-- Skip Quest Button (200201-200300) -->
@@ -18050,10 +18058,51 @@
 		<string _locid="201012">Find Wood Gatherers (in group)</string>
 		<string _locid="201013">Find Gold Gatherers (in group)</string>
 		<string _locid="201014">Find Stone Gatherers (in group)</string>
+		<!-- === -->
+		<string _locid="201015">Find Forum</string>
+		<string _locid="201016">Find Roman Primus Pilus</string>
+		<string _locid="201017">Build Forum</string>
+		<!-- === -->
+		<string _locid="201018">Roman Castellum Hotkeys</string>
+		<string _locid="201019">Spearman</string>
+		<string _locid="201020">Legionary</string>
+		<string _locid="201021">Eques</string>
+		<!-- === -->
+		<string _locid="201022">Roman Auxilia Camp Hotkeys</string>
+		<string _locid="201023">Balearic Slinger</string>
+		<string _locid="201024">Cretan Bowman</string>
+		<string _locid="201025">Gallic Horseman</string>
+		<!-- === -->
+		<string _locid="201026">Roman Praetorium Hotkeys</string>
+		<string _locid="201027">Decurion</string>
+		<string _locid="201028">Centurion</string>
+		<string _locid="201029">Aquilifer</string>
+		<string _locid="201030">Primus Pilus</string>
+		<!-- === -->
+		<string _locid="201031">Roman Dock Hotkeys</string>
+		<string _locid="201032">Liburnian</string>
+		<string _locid="201033">Enneris</string>
+		<!-- === -->
+		<string _locid="201034">Roman Siege Workshop Hotkeys</string>
+		<string _locid="201035">Battering Ram</string>
+		<string _locid="201036">Scorpio</string>
+		<string _locid="201037">Onager</string>
+		<!-- === -->
+		<string _locid="201038">Roman Forum Hotkeys</string>
+		<string _locid="201039">Clinicus</string>
+		<!-- === -->
+		<string _locid="201040">Roman Templum Hotkeys</string>
+		<string _locid="201041">Pontifex</string>
+		<!-- === -->
+		<string _locid="201042">Roman Fortress Hotkeys</string>
+		<string _locid="201043">Find Roman Engineer</string>
+		<string _locid="201044">Build Millarium</string>
+		<string _locid="201045">Roman Engineer Hotkeys</string>
+		<!-- ==================================================== -->
 		<string _locid="201046">Norse Infantry Building Construction Hotkeys</string>
 		<!-- ====================================================-->
 		<!-- New Server Tooltips (202001-205000) -->
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- Winter Event 2018 -->
 		<string _locid="202001">Winter Event!</string>
 		<string _locid="202002">The Ice King!</string>
@@ -18097,7 +18146,7 @@
 		<string _locid="202036">Available for a limited time. \nGet them now. Hurry!</string>
 		<string _locid="202037">Visit Rhakotis</string>
 		<string _locid="202038">Are you sure you want to travel to the City of Rhakotis?</string>
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<!-- Treasures of the Nile Quest Pack -->
 		<string _locid="202039">Pirate Captain</string>
 		<string _locid="202040">Ahmose</string>
@@ -18270,7 +18319,7 @@
 		<string _locid="202218">Fast, heavy-hitting, effective against Ranged, Siege and Priests</string>
 		<!-- ====================================================-->
 		<!-- New Gaia (205001-207000) -->
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<string _locid="205001">Polar Bear</string>
 		<string _locid="205002">BearPolar_</string>
 		<string _locid="205003">WolfBlack_</string>
@@ -18565,7 +18614,7 @@
 		<string _locid="290043">Find The Skip Quest Button Here</string>
 		<!-- ====================================================-->
 		<!-- New cStrings (300001-400000) -->
-		<!-- ====================================================-->
+		<!-- ==================================================== -->
 		<string _locid="300001" symbol="cStringSelfHealEffectNoAction">Regen. Rate: %s%.1f Health Per Second</string>
 		<string _locid="300002" symbol="cStringHasteEffectNoAction">Attack Rate: %s%.1f%%</string>
 		<string _locid="300003" symbol="cStringAbstractNameFarm">Farm</string>
@@ -18598,9 +18647,701 @@
 		<string _locid="300030" symbol="cStringHealAreaIcon">&lt;icon=&quot;(16)(Celeste/UserInterface/Icons/UnitStats/US_HealArea_ua)&quot;&gt;</string>
 		<string _locid="300031" symbol="cStringSelfHealName">Regen. Rate</string>
 		<string _locid="300032" symbol="cStringSelfHealIcon">&lt;icon=&quot;(16)(Celeste/UserInterface/Icons/UnitStats/US_SelfHeal_ua)&quot;&gt;</string>
+		<string _locid="300033" symbol="cStringSpartaLocked">In order to play PvP, you need to unlock the Sparta region. Speak to the City Ambassador in your Capital City and complete the &quot;Sparta!&quot; quest.</string>
+		<!-- ====================================================-->
+		<!-- PDLC Store Fix (301000-301999) -->
+		<string _locid="301000">Exclusive Advisors</string>
+		<string _locid="301001">Head straight into battle at level 20</string>
+		<string _locid="301101">Greek Civilization Pack</string>
+		<string _locid="301102">The greater your power, the greater your empire!</string>
+		<string _locid="301103">Perfect for beginners</string>
+		<string _locid="301104">Balanced military, strong buildings</string>
+		<string _locid="301105">Command the mighty Greek Hoplites</string>
+		<string _locid="301106">Relive historic moments such as the siege of Troy in the Greek campaign</string>
+		<string _locid="301201">Egyptian Civilization Pack</string>
+		<string _locid="301202">Make all bow down to you, oh, great Pharaoh!</string>
+		<string _locid="301203">Powerful Elephants and strength in numbers</string>
+		<string _locid="301204">Many flexible and strong priest units</string>
+		<string _locid="301205">Build Temples to advance through the ages</string>
+		<string _locid="301206">Unite Egypt in the Egyptian campaign, with over 8 quest chains</string>
+		<string _locid="301301">Celtic Civilization Pack</string>
+		<string _locid="301302">Take charge with the Celtic infantry!</string>
+		<string _locid="301303">More than 80 unique quests, including multi-stage missions</string>
+		<string _locid="301304">Infantry-focused military, minimal siege units</string>
+		<string _locid="301305">Woad Raider and Champion units, mystical Druid and Augur healing units</string>
+		<string _locid="301306">Celt Exclusives! Build Gold Mines and use the Metalworking crafting school</string>
+		<string _locid="301401">Persian Civilization Pack</string>
+		<string _locid="301402">Step into the lore!</string>
+		<string _locid="301403">Command the legendary Persian Immortals</string>
+		<string _locid="301404">Versatile cavalry, lategame power</string>
+		<string _locid="301405">Cool units such as the Cataphract and the Mounted Archer</string>
+		<string _locid="301406">Rain destruction on the Persian Empire&apos;s foes with the powerful War Wagons</string>
+		<string _locid="301407">Access Toggle Techs: Technologies that can be turned on and off at a moment&apos;s notice</string>
+		<string _locid="301501">Roman Civilization Pack</string>
+		<string _locid="301502">Fortune favors the bold!</string>
+		<string _locid="301503">Lead the iconic Roman Legionaries into battle</string>
+		<string _locid="301504">Incredibly strong siege units, expensive military</string>
+		<string _locid="301505">Officer units: Powerful semi-heroic units that can quickly turn the tide of battle, but are very expensive</string>
+		<string _locid="301506">More than 65 unique quests, including mini-game and challenge missions</string>
+		<string _locid="301507">Quickly build structures with Engineers while your Villagers gather resources</string>
+		<string _locid="301601">Babylonian Civilization Pack</string>
+		<string _locid="301602">Command the masters of Mesopotamia!</string>
+		<string _locid="301603">Lancer Cavalry with charge upgrade and Siege Tower with garrison ability, giving it a Ranged Attack</string>
+		<string _locid="301604">Optimize your economy with the Ox Cart</string>
+		<string _locid="301605">Use Gardens to train units and research technologies faster and receive a trickle of food</string>
+		<string _locid="301606">Train both Slingers and Bowmen in the Bronze Age</string>
+		<string _locid="301607">Build Clay Walls that cost wood instead of stone</string>
+		<string _locid="301701">Norse Civilization Pack</string>
+		<string _locid="301702">Go on the offensive!</string>
+		<string _locid="301703">Infantry can build factories and defensive structures </string>
+		<string _locid="301704">Start with 2 Scouts </string>
+		<string _locid="301705">Longhouses provide +10 pop and garrison for Villagers</string>
+		<string _locid="301706">Use cool units such as the Throwing Axeman, Berserker, War Dog and Seer</string>
+		<string _locid="301707">Train the mighty Norse Chief to boost your units&apos; health</string>
+		<!-- ==================================================== -->
+		<!--- Roman Strings (400001-500000) -->
+		<!-- ==================================================== -->
+		<!-- ==================================================== -->
+		<!-- Buildings (400001-410000) -->
+		<!-- ==================================================== -->
+		<string _locid="400001">Ro_Bldg_House_</string>
+		<string _locid="400002">Ro_Bldg_Fortress_</string>
+		<string _locid="400003">Ro_Bldg_TownCenter_</string>
+		<string _locid="400004">Castellum</string>
+		<string _locid="400005">Ro_Bldg_Barracks_</string>
+		<string _locid="400006">Trains Infantry and Eques</string>
+		<string _locid="400007">Trains Infantry and Eques</string>
+		<string _locid="400008">Auxilia Camp</string>
+		<string _locid="400009">Ro_Bldg_AuxiliaCamp_</string>
+		<string _locid="400010">Praetorium</string>
+		<string _locid="400011">Ro_Bldg_OfficerTent_</string>
+		<string _locid="400012">Trains Decurions, Centurions, Aquilifers and Primus Pilus</string>
+		<string _locid="400013">Trains Decurions, Centurions, Aquilifers and Primus Pilus</string>
+		<string _locid="400014">Ro_Bldg_SiegeWorkshop_</string>
+		<string _locid="400015">Ro_Bldg_Armory_</string>
+		<string _locid="400016">Ro_Bldg_Farm_</string>
+		<string _locid="400017">Ro_Bldg_StoreHouse_</string>
+		<string _locid="400018">Forum</string>
+		<string _locid="400019">Ro_Bldg_Forum_</string>
+		<string _locid="400020">Trains Clinicus, researches advanced upgrades</string>
+		<string _locid="400021">Trains Clinicus, researches advanced upgrades</string>
+		<string _locid="400022">Ro_Bldg_Market_</string>
+		<string _locid="400023">Templum</string>
+		<string _locid="400024">Ro_Bldg_Templum_</string>
+		<string _locid="400025">Ro_Bldg_GuardTower_</string>
+		<string _locid="400026">Ro_WallConnector_</string>
+		<string _locid="400027">Ro_WallStraight1_</string>
+		<string _locid="400028">Ro_WallStraight2_</string>
+		<string _locid="400029">Ro_WallStraight5_</string>
+		<string _locid="400030">Ro_WallGate_</string>
+		<string _locid="400031">Ro_Bldg_Dock_</string>
+		<string _locid="400032">Ro_Bldg_LookoutTower_</string>
+		<string _locid="400033">Ro_Bldg_Wonder_</string>
+		<string _locid="400034">Colosseum, possessing one can lead to victory</string>
+		<string _locid="400035">Colosseum</string>
+		<string _locid="400036">Millarium</string>
+		<string _locid="400037">Ro_Bldg_Millarium_</string>
+		<string _locid="400038">Boosts movement speed of nearby friendly military units by 10%</string>
+		<string _locid="400039">Boosts movement speed of nearby friendly military units</string>
+		<string _locid="400040">Ro_Cap_AdvisorHall_</string>
+		<string _locid="400041">Ro_Cap_Arena_</string>
+		<string _locid="400042">Ro_Cap_BasicStore01_</string>
+		<string _locid="400043">Ro_Cap_BasicStoreRoman01__Recipe</string>
+		<string _locid="400044">Ro_Cap_BasicStoreRoman02__General</string>
+		<string _locid="400045">Ro_Cap_BasicStoreRoman05__Crafting</string>
+		<string _locid="400046">Ro_Cap_Caravan_</string>
+		<string _locid="400047">Ro_Cap_Citizen_</string>
+		<string _locid="400048">Ro_Cap_Courier_</string>
+		<string _locid="400049">Ro_Cap_Embassy_</string>
+		<string _locid="400050">Ro_Cap_FishingBoat_</string>
+		<string _locid="400051">Ro_Cap_Port_</string>
+		<string _locid="400052">Large Roman Residence</string>
+		<string _locid="400053">Ro_Cap_Resident01_Large_</string>
+		<string _locid="400054">Medium Roman Residence</string>
+		<string _locid="400055">Ro_Cap_Resident02_Medium_</string>
+		<string _locid="400056">Small Roman Residence</string>
+		<string _locid="400057">Ro_Cap_Resident03_Small_</string>
+		<string _locid="400058">Ro_Cap_SkillBuilding_</string>
+		<string _locid="400059">Roman Palace</string>
+		<string _locid="400060">Ro_Cap_Start_Bldg_</string>
+		<string _locid="400061">Ro_Cap_StoreStore01</string>
+		<string _locid="400062">Ro_Cap_TradeDock_</string>
+		<string _locid="400063">Ro_Cap_TravelCart_</string>
+		<string _locid="400064">Ro_Cap_Treasury_</string>
+		<string _locid="400065">Vault Versa</string>
+		<string _locid="400066">Ro_Cap_Warehouse01_</string>
+		<string _locid="400067">Praetorium Emporium</string>
+		<string _locid="400068">Ro_Cap_Warehouse02_</string>
+		<string _locid="400069">Add Nauseam</string>
+		<string _locid="400070">Ro_Cap_Warehouse03_</string>
+		<string _locid="400071">Ro_Cap_Warehouse03CivReward_</string>
+		<string _locid="400072">Ro_Cap_Warehouse03Starting_</string>
+		<string _locid="400073">Caesar&apos;s Palace</string>
+		<string _locid="400074">Ro_Cap_Warehouse04_</string>
+		<string _locid="400075">Ro_Cap_Warehouse04Starting_</string>
+		<string _locid="400076">Roman Grand Warehouse</string>
+		<string _locid="400077">Ro_Cap_Warehouse05_</string>
+		<string _locid="400078">Ro_Craft_Chooser_</string>
+		<string _locid="400079">Roman Wonder</string>
+		<string _locid="400080">Ro_Cap_Wonder_</string>
+		<string _locid="400081">Caesar Statue</string>
+		<string _locid="400082">Ro_Cap_JuliusCeasar_</string>
+		<string _locid="400083">A Statue of Caesar</string>
+		<string _locid="400084">Bonfire</string>
+		<string _locid="400085">Ro_PrimusPilusLion_</string>
+		<string _locid="400086">Bonfire</string>
+		<string _locid="400087">Env_Bonfire_</string>
+		<string _locid="400088">Roman Tent</string>
+		<string _locid="400089">Ro_Cap_Tent_</string>
+		<string _locid="400090">Stump</string>
+		<string _locid="400091">Env_Stump_</string>
+		<string _locid="400092">Bridge</string>
+		<string _locid="400093">Roman army camp building</string>
+		<string _locid="400094">Roman army camp building</string>
+		<string _locid="400095">Bridge</string>
+		<string _locid="400096">Env_Bridge_</string>
+		<string _locid="400097">Bridge segment that allows units to move over it</string>
+		<string _locid="400098">Bridge segment that allows units to move over it</string>
+		<string _locid="400099">Bridge Top</string>
+		<string _locid="400100">Env_Bridgetop_</string>
+		<string _locid="400101">Bridge Side</string>
+		<string _locid="400103">Env_Bridgeside1_</string>
+		<string _locid="400104">Env_Bridgeside2_</string>
+		<string _locid="400105">Well</string>
+		<string _locid="400106">Env_Well_</string>
+		<string _locid="400107">Mushroom</string>
+		<string _locid="400108">Env_Mushroom_</string>
+		<string _locid="400109">Aqueduct</string>
+		<string _locid="400110">Ro_Cap_Aqueduct_</string>
+		<string _locid="400111">Ro_Cap_AqueductEnd_</string>
+		<string _locid="400112">A watercourse constructed to carry water from a source to a distribution point far away</string>
+		<string _locid="400113">A watercourse constructed to carry water from a source to a distribution point far away</string>
+		<string _locid="400114">TreeRomanCypress2x2_</string>
+		<string _locid="400115">TreeRomanCypress_</string>
+		<string _locid="400116">Roman Fern</string>
+		<string _locid="400117">Env_RomanFern_</string>
+		<string _locid="400118">Roman Nettle</string>
+		<string _locid="400119">Env_RomanNettle_</string>
+		<string _locid="400120">Roman Dandelion</string>
+		<string _locid="400121">Env_RomanDandelion_</string>
+		<string _locid="400122">Roman Foxglove</string>
+		<string _locid="400123">Env_RomanFoxglove_</string>
+		<string _locid="400124">Roman Log</string>
+		<string _locid="400125">Env_RomanLog_</string>
+		<string _locid="400126">Pilum</string>
+		<string _locid="400127">Chicken</string>
+		<string _locid="400128">Chicken_</string>
+		<string _locid="400129">Roman Strategy Tent</string>
+		<string _locid="400130">Ro_Cap_StrategyTent</string>
+		<string _locid="400131">Roman Medic Tent</string>
+		<string _locid="400132">Ro_Cap_MedicTent_</string>
+		<string _locid="400133">Macaque</string>
+		<string _locid="400134">Macaque_</string>
+		<string _locid="400135">Ostrich</string>
+		<string _locid="400136">Ostrich_</string>
+		<string _locid="400137">Peacock</string>
+		<string _locid="400138">Peacock_</string>
+		<string _locid="400139">Roman Lookout Post</string>
+		<string _locid="400140">Ro_Cap_Post_</string>
+		<string _locid="400141">Roman Imperial Palace</string>
+		<string _locid="400142">Ro_Cap_Imperial_Palace_</string>
+		<string _locid="400143">Roman Flower</string>
+		<string _locid="400144">Env_RomanFlower_</string>
+		<string _locid="400145">Trains Pontifex</string>
+		<string _locid="400146">Trains Pontifex</string>
+		<string _locid="400147">TreeRomanSycamore_</string>
+		<string _locid="400148">TreeRomanSycamore2x2_</string>
+		<string _locid="400149">Roman Imperial Palace</string>
+		<string _locid="400150">Ro_Cap_ImperialPalace01_</string>
+		<string _locid="400151">Ro_Cap_ImperialPalace02_</string>
+		<string _locid="400152">Ro_Cap_ImperialPalace03_</string>
+		<string _locid="400153">An impressive Roman palace</string>
+		<string _locid="400154">Circus Maximus</string>
+		<string _locid="400155">Ro_Cap_CircusMaximus01_</string>
+		<string _locid="400156">Ro_Cap_CircusMaximus02_</string>
+		<string _locid="400157">An impressive Roman circus</string>
+		<string _locid="400158">Capua Recipe Store</string>
+		<string _locid="400159">Ro_Cap_BasicStoreCapua01__Recipe</string>
+		<string _locid="400160">Capua General Store</string>
+		<string _locid="400161">Ro_Cap_BasicStoreCapua02__General</string>
+		<string _locid="400162">Capua Weapon Store</string>
+		<string _locid="400163">Ro_Cap_BasicStoreCapua03__Weapon</string>
+		<string _locid="400164">Capua Armor Store</string>
+		<string _locid="400165">Ro_Cap_BasicStoreCapua04__Armor</string>
+		<string _locid="400166">Capua Crafting Store</string>
+		<string _locid="400167">Ro_Cap_BasicStoreCapua05__Crafting</string>
+		<string _locid="400168">Roman Pantheon</string>
+		<string _locid="400169">Ro_Cap_Pantheon_</string>
+		<string _locid="400170">The Roman Pantheon</string>
+		<string _locid="400171">Capitoline Wolf</string>
+		<string _locid="400172">Ro_Cap_CapitolineWolf_</string>
+		<string _locid="400173">A statue of Remus, Romolus and the Capitoline Wolf</string>
+		<string _locid="400174">Triumphal Arch</string>
+		<string _locid="400175">Ro_Cap_TriumphalArch_</string>
+		<string _locid="400176">A Roman Triumphal Arch</string>
+		<string _locid="400177">Army Camp General Store</string>
+		<string _locid="400178">Ro_Cap_BasicStoreArmyCamp01__General</string>
+		<string _locid="400179">Rome General Store</string>
+		<string _locid="400180">Ro_Cap_BasicStoreRome01__General</string>
+		<string _locid="400181">Rome Construction Store</string>
+		<string _locid="400182">Ro_Cap_BasicStoreRome02__Construction</string>
+		<string _locid="400183">Sells Legendary items for Coin</string>
+		<string _locid="400184">Rome Legendaries</string>
+		<string _locid="400185">Ro_Cap_BasicStoreRome03__Legendary</string>
+		<string _locid="400186">Sells Advisor invitations for Coin</string>
+		<string _locid="400187">Rome Advisor Store</string>
+		<string _locid="400188">Ro_Cap_BasicStoreRome04__Advisor</string>
+		<string _locid="400189">Breaks down items into Materials</string>
+		<string _locid="400190">Roman Forge</string>
+		<string _locid="400191">Ro_Cap_BasicStoreRome05__RomanForge</string>
+		<!-- ==================================================== -->
+		<!-- Units (410001-420000) -->
+		<!-- ==================================================== -->
+		<string _locid="410001">Ro_Civ_Villager_</string>
+		<string _locid="410002">Engineer</string>
+		<string _locid="410003">Ro_Civ_Engineer</string>
+		<string _locid="410004">Constructs and repairs Buildings at a faster rate than Villagers, constructs Millarium</string>
+		<string _locid="410005">Constructs and repairs Buildings at a faster rate than Villagers, constructs Millarium</string>
+		<string _locid="410006">Clinicus</string>
+		<string _locid="410007">Ro_Spc_Clinicus</string>
+		<string _locid="410008">Heals friendly units</string>
+		<string _locid="410009">Heals friendly units</string>
+		<string _locid="410010">Ro_Civ_Caravan_</string>
+		<string _locid="410011">Ro_Civ_FishingBoat_</string>
+		<string _locid="410012">Ro_Civ_UtilityBoat_</string>
+		<string _locid="410013">Liburnian</string>
+		<string _locid="410014">Ro_Shp_Liburnian_</string>
+		<string _locid="410015">Enneris</string>
+		<string _locid="410016">Ro_Shp_Enneris_</string>
+		<string _locid="410017">Ro_Inf_Spearman_</string>
+		<string _locid="410018">Legionary</string>
+		<string _locid="410019">Ro_Inf_Legionary_</string>
+		<string _locid="410020">Heavily armored warrior, effective against Infantry</string>
+		<string _locid="410021">Heavily armored warrior, effective against Infantry</string>
+		<string _locid="410022">Eques</string>
+		<string _locid="410023">Ro_Cav_Eques_</string>
+		<string _locid="410024">Balearic Slinger</string>
+		<string _locid="410025">Ro_Arc_Slinger_</string>
+		<string _locid="410026">Cretan Bowman</string>
+		<string _locid="410027">Ro_Arc_Bowman_</string>
+		<string _locid="410028">Gallic Horseman</string>
+		<string _locid="410029">Ro_Cav_Horseman_</string>
+		<string _locid="410030">Aquilifer</string>
+		<string _locid="410031">Ro_Inf_Aquilifer_</string>
+		<string _locid="410032">Boosts damage dealt by friendly units</string>
+		<string _locid="410033">Boosts damage dealt by friendly units by 10%</string>
+		<string _locid="410034">Centurion</string>
+		<string _locid="410035">Ro_Inf_Centurion_</string>
+		<string _locid="410036">Expensive, heavy-hitting armored warrior</string>
+		<string _locid="410037">Expensive, heavy-hitting armored warrior</string>
+		<string _locid="410038">Decurion</string>
+		<string _locid="410039">Ro_Cav_Decurion_</string>
+		<string _locid="410040">Mounted warrior, good at absorbing damage, slowly regenerates health</string>
+		<string _locid="410041">Mounted warrior, good at absorbing damage, slowly regenerates health</string>
+		<string _locid="410042">Primus Pilus</string>
+		<string _locid="410043">Ro_Cav_PrimusPilus_</string>
+		<string _locid="410044">Reduces damage of nearby enemy units</string>
+		<string _locid="410045">Reduces damage of nearby enemy units by 10%</string>
+		<string _locid="410046">Ro_Sie_BatteringRam_</string>
+		<string _locid="410047">Scorpio</string>
+		<string _locid="410048">Ro_Sie_Scorpio_</string>
+		<string _locid="410049">Ranged attack with small area damage, effective against Infantry</string>
+		<string _locid="410050">Ranged attack with small area damage, effective against Infantry</string>
+		<string _locid="410051">Onager</string>
+		<string _locid="410052">Ro_Sie_Onager_</string>
+		<string _locid="410053">Ro_Sie_Palintonon_</string>
+		<string _locid="410054">Pontifex</string>
+		<string _locid="410055">Ro_Spc_Priest_</string>
+		<string _locid="410056">Converts enemy units</string>
+		<string _locid="410057">Converts enemy units</string>
+		<string _locid="410058">Ro_Cav_Scout_</string>
+		<string _locid="410059">Primus Pilus</string>
+		<string _locid="410060">Ro_PrimusPilus_LastStand_</string>
+		<string _locid="410061">He&apos;s not done yet!</string>
+		<string _locid="410062">He&apos;s not done yet!</string>
+		<string _locid="410063">Pig</string>
+		<string _locid="410064">Pig_</string>
+		<string _locid="410065">Brave infantry hero of Rome</string>
+		<string _locid="410066">Horatius</string>
+		<string _locid="410067">Ro_QG_Horatius_</string>
+		<string _locid="410068">Brave infantry hero of Rome</string>
+		<string _locid="410069">Cincinnatus</string>
+		<string _locid="410070">Ro_QG_Cincinnatus_</string>
+		<string _locid="410071">Primus Pilus</string>
+		<string _locid="410072">Ro_Inf_PrimusPilus_LastStandFinalPhase_</string>
+		<string _locid="410073">He&apos;s not done yet!</string>
+		<string _locid="410074">He&apos;s not done yet!</string>
+		<string _locid="410075">Brave cavalry hero of Rome</string>
+		<string _locid="410076">Camillus</string>
+		<string _locid="410077">Ro_QG_Camillus_</string>
+		<!-- ==================================================== -->
+		<!-- Techs (420001-430000) -->
+		<!-- ==================================================== -->
+		<string _locid="420001">Copper Age</string>
+		<string _locid="420002">Bronze Age</string>
+		<string _locid="420003">Advances civilization to Bronze Age and improves &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Advance to Bronze Age&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Damage&lt;/color&gt;</string>
+		<string _locid="420004">Silver Age</string>
+		<string _locid="420005">Advances civilization to Silver Age and improves &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Advance to Silver Age&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Engineer&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;</string>
+		<string _locid="420006">Golden Age</string>
+		<string _locid="420007">Advances civilization to Golden Age and improves &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Advance to Golden Age&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+2&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Engineer&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;</string>
+		<string _locid="420008">Sacramentum</string>
+		<string _locid="420009">Improves &lt;color=0.32 0.65 1.0&gt;Balearic Slinger&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Cretan Bowman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gallic Horseman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-10% Cost&lt;/color&gt;</string>
+		<string _locid="420010">Patronage</string>
+		<string _locid="420011">Improves &lt;color=0.32 0.65 1.0&gt;Balearic Slinger&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Cretan Bowman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gallic Horseman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-10% Cost&lt;/color&gt;</string>
+		<string _locid="420012">Citizenship</string>
+		<string _locid="420013">Improves &lt;color=0.32 0.65 1.0&gt;Balearic Slinger&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Cretan Bowman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gallic Horseman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="420014">Conditioning</string>
+		<string _locid="420015">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Eques&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;</string>
+		<string _locid="420016">Combined Arms</string>
+		<string _locid="420017">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Eques&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;</string>
+		<string _locid="420018">Close Combat Expertise</string>
+		<string _locid="420019">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Eques&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;</string>
+		<string _locid="420020">Legionary Champion</string>
+		<string _locid="420021">Improves &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Damage&lt;/color&gt;</string>
+		<string _locid="420022">Bellum Romanum</string>
+		<string _locid="420023">Improves &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Charge&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;</string>
+		<string _locid="420024">Elite Legionary Champion</string>
+		<string _locid="420025">Eques Champion</string>
+		<string _locid="420026">Improves &lt;color=0.32 0.65 1.0&gt;Eques&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
+		<string _locid="420027">Balearic Slinger Champion</string>
+		<string _locid="420028">Improves &lt;color=0.32 0.65 1.0&gt;Balearic Slinger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Attack Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Line-of-Sight&lt;/color&gt;</string>
+		<string _locid="420029">Cretan Bowman Champion</string>
+		<string _locid="420030">Improves &lt;color=0.32 0.65 1.0&gt;Cretan Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Line-of-Sight&lt;/color&gt;</string>
+		<string _locid="420031">Gallic Horseman Champion</string>
+		<string _locid="420032">Improves &lt;color=0.32 0.65 1.0&gt;Gallic Horseman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Siege&lt;/color&gt;</string>
+		<string _locid="420033">Battering Ram Champion</string>
+		<string _locid="420034">Improves &lt;color=0.32 0.65 1.0&gt;Battering Ram&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Snare Immunity&lt;/color&gt;</string>
+		<string _locid="420035">Scorpio Champion</string>
+		<string _locid="420036">Improves &lt;color=0.32 0.65 1.0&gt;Scorpio&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Snare&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Removes Minimum Attack Range&lt;/color&gt;</string>
+		<string _locid="420037">Onager Champion</string>
+		<string _locid="420038">Improves &lt;color=0.32 0.65 1.0&gt;Onager&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
+		<string _locid="420039">Pax Deorum</string>
+		<string _locid="420040">Improves &lt;color=0.32 0.65 1.0&gt;Pontifex&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Conversion Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Conversion Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Line-of-Sight&lt;/color&gt;</string>
+		<string _locid="420041">Pontifex Maximus</string>
+		<string _locid="420042">Liburnian Champion</string>
+		<string _locid="420043">Improves &lt;color=0.32 0.65 1.0&gt;Liburnian&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;</string>
+		<string _locid="420044">Enneris Champion</string>
+		<string _locid="420045">Improves &lt;color=0.32 0.65 1.0&gt;Enneris&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Enables Special Attack vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Line-of-Sight&lt;/color&gt;</string>
+		<string _locid="420046">Roman Roads</string>
+		<string _locid="420047">Improves &lt;color=0.32 0.65 1.0&gt;Caravan&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;</string>
+		<string _locid="420048">Abacus</string>
+		<string _locid="420049">Greatly reduces &lt;color=0.32 0.65 1.0&gt;Market&lt;/color&gt; exchange rates.*&lt;color=0.0 1.0 0.0&gt;-70% Buy/Sell Penalty&lt;/color&gt;</string>
+		<string _locid="420050">S.P.Q.R.</string>
+		<string _locid="420051">Reduces &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; cost and training time.*&lt;color=0.0 1.0 0.0&gt;-10% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-10% Training Time&lt;/color&gt;</string>
+		<string _locid="420052">Aqueducts</string>
+		<string _locid="420053">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Engineer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+2 Health Regen. Per Second&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;</string>
+		<string _locid="420054">Arch Construction</string>
+		<string _locid="420055">Improves &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-35% Stone Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Crush Armor&lt;/color&gt;</string>
+		<string _locid="420056">Enhanced Fortifications</string>
+		<string _locid="420057">Improves &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Crush Armor&lt;/color&gt;</string>
+		<string _locid="420058">Bolster</string>
+		<string _locid="420059">Improves &lt;color=0.32 0.65 1.0&gt;Engineer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Buildings Construction Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+100% Siege Repair Rate&lt;/color&gt;</string>
+		<string _locid="420060">Marian Reformation</string>
+		<string _locid="420061">Reduces cost of &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Centurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Aquilifer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Primus Pilus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-50% Gold Cost&lt;/color&gt;</string>
+		<string _locid="420062">Roma Invicta</string>
+		<string _locid="420063">Improves &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Centurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Aquilifer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Primus Pilus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+4&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+4&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Centurion&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+2&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Aquilifer&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;</string>
+		<string _locid="420064">Herbal Medicine</string>
+		<string _locid="420065">Improves &lt;color=0.32 0.65 1.0&gt;Clinicus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Area Heal&lt;/color&gt;</string>
+		<string _locid="420066">Expert Clinicus</string>
+		<string _locid="420067">Decurion Champion</string>
+		<string _locid="420068">Improves &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage Protection&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Snare Resistance&lt;/color&gt;</string>
+		<string _locid="420069">Centurion Champion</string>
+		<string _locid="420070">Improves &lt;color=0.32 0.65 1.0&gt;Centurion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Melee-Infantry Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+60% Ignore Armor&lt;/color&gt;</string>
+		<string _locid="420071">Aquilifer Champion</string>
+		<string _locid="420072">Improves &lt;color=0.32 0.65 1.0&gt;Aquilifer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Movement Speed&lt;/color&gt;</string>
+		<string _locid="420073">Primus Pilus Champion</string>
+		<string _locid="420074">Improves &lt;color=0.32 0.65 1.0&gt;Primus Pilus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+75% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Damage&lt;/color&gt;</string>
+		<string _locid="420075">Praesidium</string>
+		<string _locid="420076">Improves &lt;color=0.32 0.65 1.0&gt;Castellum&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ranged Attack While Garrisoned&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ability to Garrison 10 &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;</string>
+		<!-- <string _locid="420076">Improves &lt;color=0.32 0.65 1.0&gt;Castellum&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ranged Attack While Garrisoned&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ability to Garrison 10 &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;+25% Cost&lt;/color&gt;</string> -->
+		<string _locid="420077">Spearman Champion</string>
+		<string _locid="420078">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Snare&lt;/color&gt;</string>
+		<string _locid="420079">Civil Engineering</string>
+		<string _locid="420080">Improves &lt;color=0.32 0.65 1.0&gt;Millarium&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Ability to Affect &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;</string>
+		<!-- Milestones -->
+		<string _locid="420081">Game Hunting</string>
+		<string _locid="420082">Increases Villager gathering rate from Huntables by 10%.</string>
+		<string _locid="420083">Fleet Footed</string>
+		<string _locid="420084">Increases Villager movement speed by 4%.</string>
+		<string _locid="420085">Drydock</string>
+		<string _locid="420086">Increases Ship health by 10%.</string>
+		<string _locid="420087">Reconnaissance</string>
+		<string _locid="420088">Increases Cavalry line-of-sight by 20%.</string>
+		<string _locid="420089">Conscription</string>
+		<string _locid="420090">Decreases Infantry cost by 4%.</string>
+		<string _locid="420091">Supply Lines</string>
+		<string _locid="420092">Decreases Storehouse cost by 20%.</string>
+		<string _locid="420093">Spotters</string>
+		<string _locid="420094">Increases Siege line-of-sight by 20%.</string>
+		<string _locid="420095">Equestrianism</string>
+		<string _locid="420096">Enables 2 health per second regen for Cavalry units.</string>
+		<string _locid="420097">Corbelled Arches</string>
+		<string _locid="420098">Decreases Building cost by 8%.</string>
+		<string _locid="420099">Siegecraft</string>
+		<string _locid="420100">Increases Siege damage by 5%.</string>
+		<!-- Advisors -->
+		<string _locid="420101">Legionaries move 20% faster, train in 30% less time and ignore 50% of the enemy&apos;s armor</string>
+		<string _locid="420102">Julius Caesar</string>
+		<string _locid="420103">All Military units are 30% more resistant to bonus damage and deal 10% more damage</string>
+		<string _locid="420104">Pompey The Great</string>
+		<string _locid="420105">Houses generate 1.5 gold per second and 4 additional can be built, Officer units cost one population</string>
+		<string _locid="420106">Crassus The Rich</string>
+		<string _locid="420107">Gallic Horsemen deal 20% more damage</string>
+		<string _locid="420108">Gallic Horsemen deal 16% more damage</string>
+		<string _locid="420109">Gallic Horsemen deal 12% more damage</string>
+		<string _locid="420110">Gallic Horsemen deal 8% more damage</string>
+		<string _locid="420111">Mark Antony</string>
+		<string _locid="420112">Auxilia Camp units cost 20% less and train in 20% less time</string>
+		<string _locid="420113">Auxilia Camp units cost 16% less and train in 16% less time</string>
+		<string _locid="420114">Auxilia Camp units cost 12% less and train in 12% less time</string>
+		<string _locid="420115">Auxilia Camp units cost 8% less and train in 8% less time</string>
+		<string _locid="420116">Senator Octavius</string>
+		<string _locid="420117">Scorpios deal 25% more damage and move 15% faster</string>
+		<string _locid="420118">Scorpios deal 20% more damage and move 12% faster</string>
+		<string _locid="420119">Scorpios deal 15% more damage and move 9% faster</string>
+		<string _locid="420120">Scorpios deal 10% more damage and move 6% faster</string>
+		<string _locid="420121">Gladius The Glorious</string>
+		<!-- ==================================================== -->
+		<!-- Other Strings (430001-440000) -->
+		<!-- ==================================================== -->
 		<!-- Roman Strings -->
 		<string _locid="430001" symbol="cStringCivNameRoman">Roman</string>
 		<string _locid="430002">The glorious Roman Empire marches triumphantly! At its height, Rome holds almost all of the known world under its yoke.\n \nTake command of Rome&apos;s Elite officers and lead your Legionaries to victory with the support of auxiliary troops conscripted from Rome&apos;s foreign provinces.\n \nEmploy Engineers to construct your empire and bolster your siege weapons. Expand Rome&apos;s influence through technological upgrades at the Forum.\n \nWage Bellum Romanum and conquer the world. Roma Invicta!\n \n \n</string>
 		<string _locid="430003">Fortune favors the bold!</string>
+		<string _locid="430004">Banner Equipment Slot - Assign equipment to your units to increase their abilities.</string>
+		<string _locid="430005">Banner</string>
+		<string _locid="430006">TreeRomanPine__</string>
+		<string _locid="430007">TreeRomanOak__</string>
+		<string _locid="430008">TreeRomanOak2x2__</string>
+		<!-- Roman Gods Statues -->
+		<string _locid="430009">Juno Statue</string>
+		<string _locid="430010">Ro_Cap_EP_Gods_Juno_</string>
+		<string _locid="430011">A statue of Juno</string>
+		<string _locid="430012">A statue of Juno</string>
+		<string _locid="430013">Jupiter Statue</string>
+		<string _locid="430014">Ro_Cap_EP_Gods_Jupiter_</string>
+		<string _locid="430015">A statue of Jupiter</string>
+		<string _locid="430016">A statue of Jupiter</string>
+		<string _locid="430017">Neptune Statue</string>
+		<string _locid="430018">Ro_Cap_EP_Gods_Neptune_</string>
+		<string _locid="430019">A statue of Neptune</string>
+		<string _locid="430020">A statue of Neptune</string>
+		<string _locid="430021">Apollo Statue</string>
+		<string _locid="430022">Ro_Cap_EP_Gods_Apollo_</string>
+		<string _locid="430023">A statue of Apollo</string>
+		<string _locid="430024">A statue of Apollo</string>
+		<string _locid="430025">Mercury Statue</string>
+		<string _locid="430026">Ro_Cap_EP_Gods_Mercury_</string>
+		<string _locid="430027">A statue of Mercury</string>
+		<string _locid="430028">A statue of Mercury</string>
+		<string _locid="430029">Venus Statue</string>
+		<string _locid="430030">Ro_Cap_EP_Gods_Venus_</string>
+		<string _locid="430031">A statue of Venus</string>
+		<string _locid="430032">A statue of Venus</string>
+		<string _locid="430033">Mars Statue</string>
+		<string _locid="430034">Ro_Cap_EP_Gods_Mars_</string>
+		<string _locid="430035">A statue of Mars</string>
+		<string _locid="430036">A statue of Mars</string>
+		<string _locid="430037">Vulcan Statue</string>
+		<string _locid="430038">Ro_Cap_EP_Gods_Vulcan_</string>
+		<string _locid="430039">A statue of Vulcan</string>
+		<string _locid="430040">A statue of Vulcan</string>
+		<string _locid="430041">Roman Flagpole</string>
+		<string _locid="430042">Van_Cap_Flagpole3__Roman</string>
+		<string _locid="430043">Fortified Tower</string>
+		<string _locid="430044">Ro_Cap_FortifiedTower_</string>
+		<string _locid="430045">A beautiful tower</string>
+		<string _locid="430046">Roman Baluster</string>
+		<string _locid="430047">Ro_Cap_Baluster_</string>
+		<string _locid="430048">A beautiful baluster</string>
+		<string _locid="430049">Large Roman Bush</string>
+		<string _locid="430050">Van_Cap_EP_RO_Bush1__</string>
+		<string _locid="430051">Small Roman Bush</string>
+		<string _locid="430052">Van_Cap_EP_RO_Bush2__</string>
+		<string _locid="430053">Roman Fountain</string>
+		<string _locid="430054">Van_Cap_EP_RO_Fountain__</string>
+		<string _locid="430055">Roman Pillar</string>
+		<string _locid="430056">Van_Cap_EP_RO_Pillar__</string>
+		<string _locid="430057">A statue of a Centurion</string>
+		<string _locid="430058">Centurion Statue</string>
+		<string _locid="430059">Van_Cap_EP_RO_Statue1__</string>
+		<string _locid="430060">A Legionary</string>
+		<string _locid="430061">Legionary</string>
+		<string _locid="430062">Van_Cap_EP_RO_MobileUnit1_</string>
+		<string _locid="430063">A Decurion</string>
+		<string _locid="430064">Decurion</string>
+		<string _locid="430065">Van_Cap_EP_RO_MobileUnit2_</string>
+		<string _locid="430066">An Onager</string>
+		<string _locid="430067">Onager</string>
+		<string _locid="430068">Van_Cap_EP_RO_MobileUnit3_</string>
+		<string _locid="430069">A Scorpio</string>
+		<string _locid="430070">Scorpio</string>
+		<string _locid="430071">Van_Cap_EP_RO_MobileUnit4_</string>
+		<string _locid="430072">A Liburnian</string>
+		<string _locid="430073">Liburnian</string>
+		<string _locid="430074">Van_Cap_EP_RO_MobileUnit5_</string>
+		<string _locid="430075">Roman Vases</string>
+		<string _locid="430076">Van_Cap_Vase9__Roman</string>
+		<string _locid="430077">Van_Cap_Vase10__Roman</string>
+		<string _locid="430078">Van_Cap_Vase11__Roman</string>
+		<string _locid="430079">Heroic Roman Showcase</string>
+		<string _locid="430080">Gn_VanityShowCase_UltimateRoman__</string>
+		<string _locid="430081">Gladiator Showcase</string>
+		<string _locid="430082">Gn_VanityShowCase_Gladiator__</string>
+		<!-- Banner Gear Names -->
+		<string _locid="430083">Pine Banner</string>
+		<string _locid="430084">Bronze Battle Flag</string>
+		<string _locid="430085">Cedar War Banner</string>
+		<string _locid="430086">Iron Battle Standard</string>
+		<string _locid="430087">Artisan Bronze Banner</string>
+		<string _locid="430088">Superior War Flag</string>
+		<string _locid="430089">Peerless Battle Standard</string>
+		<string _locid="430090">Tattered War Flag</string>
+		<string _locid="430091">Legion&apos;s Remarkable Standard</string>
+		<string _locid="430092">Centurion&apos;s Remarkable Banner</string>
+		<string _locid="430093">Blessed War Flag</string>
+		<string _locid="430094">Artificer&apos;s Silver War Flag</string>
+		<string _locid="430095">Banner of the Two Bulls</string>
+		<string _locid="430096">Banner of the Thunderbolt</string>
+		<string _locid="430097">Marker of Marcus</string>
+		<string _locid="430098">Banner of the Boar</string>
+		<string _locid="430099">Imperial Standard of the East</string>
+		<string _locid="430100">Banner of the Minotaur</string>
+		<string _locid="430101">Pluto&apos;s Blessed Banner</string>
+		<string _locid="430102">Lucius&apos; Battle Standard</string>
+		<string _locid="430103">Banner of the Fallen Soldier</string>
+		<string _locid="430104">Cincinnatus&apos; Banner of Bravery</string>
+		<string _locid="430105">Camillus&apos; War Banner of Glory</string>
+		<string _locid="430106">War Banner of the Long Night</string>
+		<string _locid="430107">Hadrian&apos;s Adorned Standard</string>
+		<string _locid="430108">Trajan&apos;s Banner of the Horse</string>
+		<string _locid="430109">Swift Banner of Spartacus</string>
+		<string _locid="430110">The Eagle Bearer&apos;s Standard</string>
+		<string _locid="430111">The Golden Eagle</string>
+		<string _locid="430112">Horatius&apos; Banner of Courage</string>
+		<string _locid="430113">Jupiter&apos;s War Banner of Divine Strength</string>
+		<string _locid="430114">Standard of Spurius Maelius</string>
+		<string _locid="430115">Caesar&apos;s Banner of the Lion</string>
+		<string _locid="430116">Pompey&apos;s Banner of the Eagle</string>
+		<!-- Wall of Honor Stuff -->
+		<string _locid="430117">Statue of Kevsoft</string>
+		<string _locid="430118">Van_Cap_EP_RO_Statue_Kevsoft_</string>
+		<string _locid="430119">A statue dedicated to Kevsoft</string>
+		<string _locid="430120">Statue of PF2K</string>
+		<string _locid="430121">Van_Cap_EP_RO_Statue_PF2K_</string>
+		<string _locid="430122">A statue dedicated to PF2K</string>
+		<string _locid="430123">Statue of Luciano</string>
+		<string _locid="430124">Van_Cap_EP_RO_Statue_Luciano_</string>
+		<string _locid="430125">A statue dedicated to Luciano</string>
+		<string _locid="430126">Statue of Kisonik</string>
+		<string _locid="430127">Van_Cap_EP_RO_Statue_Kisonik_</string>
+		<string _locid="430128">A statue dedicated to Kisonik</string>
+		<string _locid="430129">Statue of the Past</string>
+		<string _locid="430130">Van_Cap_EP_RO_Statue_Past_</string>
+		<string _locid="430131">A statue dedicated to a previous developer</string>
+		<string _locid="430132">The Wall of Honor</string>
+		<string _locid="430133">Van_Cap_EP_RO_Wall_of_Honor_</string>
+		<string _locid="430134">A wall dedicated to everyone who helped build Rome</string>
+		<!-- Heroic Roman and Gladiator Vanity -->
+		<string _locid="430135">Gladiator Helm</string>
+		<string _locid="430136">Gladiator Shield</string>
+		<string _locid="430137">Gladiator Weapon</string>
+		<string _locid="430138">Heroic Roman Helm</string>
+		<string _locid="430139">Heroic Roman Shield</string>
+		<string _locid="430140">Heroic Roman Weapon</string>
+		<string _locid="430141">Gladiator</string>
+		<string _locid="430142">Heroic Roman</string>
+		<string _locid="430143">A sacred sheep from Rome</string>
+		<string _locid="430144">A sacred sheep from Rome</string>
+		<string _locid="430145">Sheep from Rome</string>
+		<string _locid="430146">Van_Cap_RomeSheep</string>
+		<!-- ==================================================== -->
+		<!-- Campaign Strings (440001-450000) -->
+		<!-- ==================================================== -->
+		<string _locid="440001">It is good to see you. Rome has been overrun by Celtic Barbarians. \n \nOne day, we will gather our forces and strike back! But before then, let&apos;s make sure the surviving locals don&apos;t die to the invaders. Get out there and save our people!</string>
+		<!-- Capua Region -->
+		<string _locid="440002">Capua</string>
+		<string _locid="440003">Capua connects Rome to all of southern Italy with its central location along the Appian Way. Capua&apos;s beauty and wealth earn it the distinction as second in Italy only to Rome. Pompey the Great currently resides in Capua to keep one eye on the menacing Volsci and another eye on Rome.</string>
+		<!-- Army Camp Region -->
+		<string _locid="440004">Roman Army Camp</string>
+		<string _locid="440005">The Roman Army Camp is strategically positioned deep in northern Italy to give Mark Antony and his Roman legions leverage against both the greedy Etruscans and the invading Celts.</string>
+		<!-- Etruscan Faction Start -->
+		<string _locid="440006">NPC_Etruscan_Barracks_</string>
+		<string _locid="440007">NPC_Etruscan_House_</string>
+		<string _locid="440008">NPC_Etruscan_TownCenter_</string>
+		<string _locid="440009">NPC_Etruscan_Fortress_</string>
+		<string _locid="440010">NPC_Etruscan_Spearman_</string>
+		<string _locid="440011">NPC_Etruscan_Warrior_</string>
+		<string _locid="440012">NPC_Etruscan_Archer_</string>
+		<string _locid="440013">Etruscan Hoplite</string>
+		<string _locid="440014">Samnite Warrior</string>
+		<string _locid="440015">Trains Infantry and Bowmen</string>
+		<!-- Etruscan Faction End -->
+		<string _locid="440016">Combat units are trained at military buildings like the Castellum.</string>
+		<string _locid="440017">Special Unit: Engineer</string>
+		<string _locid="440018">These guys think they&apos;re too good to help Villagers with gathering resources. But at least they&apos;re pretty good at building stuff. I guess it&apos;s better than nothing. They also make Millariums, so there&apos;s that.</string>
+		<string _locid="440019">You have a special unit at your command on this quest, the Engineer.</string>
+		<string _locid="440020">Engineers are trained at the Town Center upon reaching Age II.</string>
+		<string _locid="440021">They cannot gather resources, but construct and repair buildings much faster than Villagers.</string>
+		<string _locid="440022">They also construct Millariums, which increase the movement speed of nearby Military Units.</string>
+		<string _locid="440023">Capuan Trader</string>
+		<!-- Capuan Store Items -->
+		<string _locid="440024">Capuan Forged Spear</string>
+		<string _locid="440025">Capuan Branded War Paint</string>
+		<string _locid="440026">Capuan Belly Bow</string>
+		<string _locid="440027">Capuan Tailored Banner</string>
+		<string _locid="440028">Capuan Support Covers</string>
+		<string _locid="440029">Capuan Battle Armor</string>
+		<string _locid="440030">Capuan War Shield</string>
+		<!-- Campaign Reward Gear -->
+		<string _locid="440031">Tarquinius&apos; Anguish</string>
+		<string _locid="440032">Tarquinius&apos; Golden Standard</string>
+		<string _locid="440033">Roman Engineer&apos;s Grand Hammer</string>
+		<string _locid="440034">Roman Citizen&apos;s Work Tools</string>
+		<string _locid="440035">Golden Gladius of Tolumnius</string>
+		<!-- Rome Region -->
+		<string _locid="440036">City of Rome</string>
+		<string _locid="440037">Rome is the dominant city of the Mediterranean. Founded by twins Romulus and Remus, Rome rose from a small town in Italy into an unconquerable metropolis. Rome&apos;s wars abroad protect its peace at home. The Eternal City welcomes into its gates all those willing to submit to its authority.</string>
+		<string _locid="440038">Tarquinius</string>
+		<string _locid="440039">Spurius Maelius</string>
+		<string _locid="440040">Tolumnius</string>
+		<!-- Roman Legendary Store Gear -->
+		<string _locid="440041">Shield of Aeneas</string>
+		<string _locid="440042">Light Spear of Aeneas</string>
+		<string _locid="440043">Toga of Romulus</string>
+		<string _locid="440044">Saturn&apos;s Thunderbolt</string>
+		<string _locid="440045">Gorget of Aeneas</string>
+		<string _locid="440046">Arrows of Germanicus</string>
+		<string _locid="440047">Trajan&apos;s Helm</string>
+		<string _locid="440048">Armor of Augustus</string>
+		<string _locid="440049">Scipio&apos;s Ram Head</string>
+		<string _locid="440050">Staff of the Haruspex</string>
+		<!-- Celtic Invasion of Rome -->
+		<string _locid="440051">Manlius Vulso</string>
+		<string _locid="440052">Quintus Fabius Ambustus</string>
+		<string _locid="440053">Duillius Longus</string>
+		<string _locid="440054">Pomponius Rufus</string>
+		<string _locid="440055">Sulpicius Camerinus Cornutus</string>
+		<string _locid="440056">Maelius Capitolinus</string>
+		<string _locid="440057">Gauntlets of Caesar</string>
+		<string _locid="440058">Gauntlets of Pompey</string>
+		<string _locid="440059">Gauntlets of Crassus</string>
+		<string _locid="440060">The wool of a sacred Roman Sheep. Pretty fluffy and glowy</string>
+		<string _locid="440061">Sacred Roman Sheep</string>
+		<string _locid="440062">Fleecius the Sacred Sheep</string>
+		<!-- Server Tip -->
+		<string _locid="440063">The Celtic Invasion</string>
+		<string _locid="440064">of Rome</string>
+		<string _locid="440065">\n \nHelp the Celtic King Brennos Sack the City of Rome!</string>
+		<string _locid="440066">Siege the Eternal City of Rome!</string>
+		<string _locid="440067">Battle the mighty Romans</string>
+		<string _locid="440068">Available in the City of Rome region for level 40 players. Woe to the Vanquished!</string>
+		<string _locid="440069">Visit Rome</string>
+		<string _locid="440070">Are you sure you want to travel to the City of Rome?</string>
+		<string _locid="440071">Chiton of the Wolf</string>
+		<!-- Rax, Stable and Archery Hotkeys -->
+		<string _locid="440072">Find Barracks/Castellum</string>
+		<string _locid="440073">Find Archery Range/Auxilia Camp</string>
+		<string _locid="440074">Find Stable/Praetorium</string>
 	</language>
 </stringtable>

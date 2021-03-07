@@ -63,15 +63,19 @@
 		<persistent>1</persistent>
 	</action>
 	<action>
-		<name>HealthAura</name>
+		<name>DebuffAura</name>
 		<type>AutoRangedModify</type>
-		<modifyexclusive>1</modifyexclusive>
+		<!-- Celeste Exclusive NoStack -->
+		<nostack>1</nostack>
+		<!-- <modifyexclusive>1</modifyexclusive> -->
+		<targetenemy>1</targetenemy>
 		<active>1</active>
 		<maxrange>24</maxrange>
 		<persistent>1</persistent>
-		<modifytype>MaxHP</modifytype>
-		<modifymultiplier>1.25</modifymultiplier>
-		<modelattachment>effects\gameplay\buffs\chief_unitbuff_01.xml</modelattachment>
+		<modifytype>Damage</modifytype>
+		<modifyabstracttype>Military</modifyabstracttype>
+		<modifymultiplier>0.90</modifymultiplier>
+		<modelattachment>celeste\effects\gameplay\buffs\primuspilus_unitdebuff_01.xml</modelattachment>
 		<modelattachmentbone>GRANNYROOTBONE</modelattachmentbone>
 	</action>
 	<action>
@@ -90,7 +94,7 @@
 		<action>Heal</action>
 		<action>Discover</action>
 		<action>SelfHeal</action>
-		<action>HealthAura</action>
+		<action>DebuffAura</action>
 		<speedmodifier>1.0</speedmodifier>
 		<attacktype>LogicalTypeHandUnitsAttack</attacktype>
 		<autoattacktype>LogicalTypeHandUnitsAutoAttack</autoattacktype>
