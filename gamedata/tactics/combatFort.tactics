@@ -11,7 +11,7 @@
 		<trackrating>24</trackrating>
 		<projectile>Proj_Arrow</projectile>
 		<rate type="Unit">1.0 </rate>
-		<hitpercentdamagemultiplier>3.0</hitpercentdamagemultiplier>
+		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>
 		<hitpercent>1.0</hitpercent>
 		<hitpercenttype>CriticalAttack</hitpercenttype>
 		<targetground>1</targetground>
@@ -32,7 +32,7 @@
 		<trackrating>24</trackrating>
 		<projectile>Proj_Arrow</projectile>
 		<rate type="All">1.0 </rate>
-		<hitpercentdamagemultiplier>3.0</hitpercentdamagemultiplier>
+		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>
 		<hitpercent>1.0</hitpercent>
 		<hitpercenttype>CriticalAttack</hitpercenttype>
 		<targetground>1</targetground>

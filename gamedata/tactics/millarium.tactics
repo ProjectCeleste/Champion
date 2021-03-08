@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<tactics>
+	<action>
+		<name>MovementSpeedAura</name>
+		<type>AutoRangedModify</type>
+		<!-- Celeste Exclusive NoStack -->
+		<nostack>1</nostack>
+		<!-- <modifyexclusive>1</modifyexclusive> -->
+		<active>1</active>
+		<maxrange>24</maxrange>
+		<persistent>1</persistent>
+		<modifytype>Speed</modifytype>
+		<modifymultiplier>1.10</modifymultiplier>
+		<modifyabstracttype>Military</modifyabstracttype>
+		<modelattachment>celeste\effects\gameplay\buffs\millarium_unitbuff_01.xml</modelattachment>
+		<modelattachmentbone>GRANNYROOTBONE</modelattachmentbone>
+	</action>
+	<action>
+		<name>MovementSpeedAuraVillager</name>
+		<type>AutoRangedModify</type>
+		<!-- Celeste Exclusive NoStack -->
+		<nostack>1</nostack>
+		<!-- <modifyexclusive>1</modifyexclusive> -->
+		<active>0</active>
+		<maxrange>24</maxrange>
+		<persistent>1</persistent>
+		<modifytype>Speed</modifytype>
+		<modifymultiplier>1.05</modifymultiplier>
+		<modifyabstracttype>UnitTypeVillager1</modifyabstracttype>
+		<modelattachment>celeste\effects\gameplay\buffs\millarium_unitbuff_01.xml</modelattachment>
+		<modelattachmentbone>GRANNYROOTBONE</modelattachmentbone>
+	</action>
+	<!-- EDIT ADDED FOR NEW ADVISOR -->
+	<action>
+		<name>Servilia_E</name>
+		<type>AutoRangedModify</type>
+		<!-- Celeste Exclusive NoStack -->
+		<nostack>1</nostack>
+		<!-- <modifyexclusive>1</modifyexclusive> -->
+		<active>0</active>
+		<maxrange>24</maxrange>
+		<persistent>1</persistent>
+		<modifytype>Speed</modifytype>
+		<modifymultiplier>1.10</modifymultiplier>
+		<modifyabstracttype>AbstractVillager</modifyabstracttype>
+		<modelattachment>celeste\effects\gameplay\buffs\millarium_unitbuff_01.xml</modelattachment>
+		<modelattachmentbone>GRANNYROOTBONE</modelattachmentbone>
+	</action>
+	<action>
+		<name>Servilia_R</name>
+		<type>AutoRangedModify</type>
+		<nostack>1</nostack>
+		<active>0</active>
+		<maxrange>24</maxrange>
+		<persistent>1</persistent>
+		<modifytype>Speed</modifytype>
+		<modifymultiplier>1.08</modifymultiplier>
+		<modifyabstracttype>AbstractVillager</modifyabstracttype>
+		<modelattachment>celeste\effects\gameplay\buffs\millarium_unitbuff_01.xml</modelattachment>
+		<modelattachmentbone>GRANNYROOTBONE</modelattachmentbone>
+	</action>
+	<action>
+		<name>Servilia_U</name>
+		<type>AutoRangedModify</type>
+		<nostack>1</nostack>
+		<active>0</active>
+		<maxrange>24</maxrange>
+		<persistent>1</persistent>
+		<modifytype>Speed</modifytype>
+		<modifymultiplier>1.06</modifymultiplier>
+		<modifyabstracttype>AbstractVillager</modifyabstracttype>
+		<modelattachment>celeste\effects\gameplay\buffs\millarium_unitbuff_01.xml</modelattachment>
+		<modelattachmentbone>GRANNYROOTBONE</modelattachmentbone>
+	</action>
+	<action>
+		<name>Servilia_C</name>
+		<type>AutoRangedModify</type>
+		<nostack>1</nostack>
+		<active>0</active>
+		<maxrange>24</maxrange>
+		<persistent>1</persistent>
+		<modifytype>Speed</modifytype>
+		<modifymultiplier>1.04</modifymultiplier>
+		<modifyabstracttype>AbstractVillager</modifyabstracttype>
+		<modelattachment>celeste\effects\gameplay\buffs\millarium_unitbuff_01.xml</modelattachment>
+		<modelattachmentbone>GRANNYROOTBONE</modelattachmentbone>
+	</action>
+	<tactic>
+		Normal
+		<speedmodifier>1.0</speedmodifier>
+		<action>MovementSpeedAura</action>
+		<action>MovementSpeedAuraVillager</action>
+		<action>Servilia_E</action>
+		<action>Servilia_R</action>
+		<action>Servilia_U</action>
+		<action>Servilia_C</action>
+		<idleanim>Idle</idleanim>
+		<moveanim/>
+		<deathanim>Death</deathanim>
+		<runaway>0</runaway>
+	</tactic>
+</tactics>

@@ -12,7 +12,7 @@
 		<idleanim>Idle</idleanim>
 		<trackrating>24</trackrating>
 		<rate type="All">1.0 </rate>
-		<hitpercentdamagemultiplier>3.0</hitpercentdamagemultiplier>
+		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>
 		<hitpercent>1.0</hitpercent>
 		<hitpercenttype>CriticalAttack</hitpercenttype>
 		<perfectaccuracy>1</perfectaccuracy>

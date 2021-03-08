@@ -32,11 +32,11 @@
 	<action>
 		<name>Charge</name>
 		<type>Charge</type>
-		<maxrange>20.0</maxrange>
+		<maxrange>24.0</maxrange>
 		<rate type="All">1.0</rate>
 		<timer>8.0</timer>
 		<damagebonus type="All">1.0</damagebonus>
-		<targetspeedboost>1.75</targetspeedboost>
+		<targetspeedboost>2.0</targetspeedboost>
 		<active>0</active>
 	</action>
 	<action>

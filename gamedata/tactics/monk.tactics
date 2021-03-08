@@ -61,6 +61,15 @@
 		<maxrange>5.0</maxrange>
 		<rate type="AbstractNugget">0.1</rate>
 	</action>
+	<action>
+		<name stringid="57824">SelfHeal</name>
+		<type>Heal</type>
+		<active>0</active>
+		<maxrange>12</maxrange>
+		<rate type="LogicalTypeHealed">0.0 </rate>
+		<persistent>1</persistent>
+	</action>
+	<!-- EDIT ADDED -->
 	<tactic>
 		Normal
 		<action>Sacrifice</action>
@@ -69,6 +78,8 @@
 		<action priority="0">Convert2</action>
 		<action priority="25">MeleeAttack</action>
 		<action>Discover</action>
+		<action>SelfHeal</action>
+		<!-- EDIT ADDED -->
 		<attacktype>LogicalTypeRangedUnitsAttack</attacktype>
 		<autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype>
 		<attackresponsetype>LogicalTypePriestUnitsAttack</attackresponsetype>

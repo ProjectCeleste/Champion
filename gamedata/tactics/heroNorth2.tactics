@@ -14,7 +14,7 @@
 		<impacteffect>effects\impacts\melee</impacteffect>
 		<basedamagecap>1</basedamagecap>
 		<targetspeedboost>1.0</targetspeedboost>
-		<hitpercentdamagemultiplier>3.0</hitpercentdamagemultiplier>
+		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>
 		<hitpercent>1.0</hitpercent>
 		<hitpercenttype>CriticalAttack</hitpercenttype>
 		<damageovertimerate>10.0</damageovertimerate>

@@ -30,16 +30,6 @@
 		<active>0</active>
 	</action>
 	<action>
-		<name>Charge</name>
-		<type>Charge</type>
-		<maxrange>22.0</maxrange>
-		<rate type="Military">1.0</rate>
-		<timer>10.0</timer>
-		<damagebonus type="Military">3.0</damagebonus>
-		<targetspeedboost>1.75</targetspeedboost>
-		<active>0</active>
-	</action>
-	<action>
 		<name>Build</name>
 		<type>Build</type>
 		<anim>Build</anim>
@@ -63,13 +53,6 @@
 		<persistent>1</persistent>
 	</action>
 	<action>
-		<name stringid="46491">Stealth</name>
-		<type>Stealth</type>
-		<maxrange>34.0</maxrange>
-		<active>0</active>
-		<persistent>1</persistent>
-	</action>
-	<action>
 		<name>Discover</name>
 		<type>Discover</type>
 		<anim>Idle</anim>
@@ -87,11 +70,11 @@
 		<idleanim>Idle</idleanim>
 		<trackrating>24</trackrating>
 		<rate type="Unit">1.0 </rate>
-		<hitpercentdamagemultiplier>1.0</hitpercentdamagemultiplier>
+		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>
 		<hitpercent>1.0</hitpercent>
 		<hitpercenttype>CriticalAttack</hitpercenttype>
-		<damageovertimerate>22.5</damageovertimerate>
-		<damageovertimeduration>4.0</damageovertimeduration>
+		<damageovertimerate>25.0</damageovertimerate>
+		<damageovertimeduration>2.0</damageovertimeduration>
 		<poison>1.0</poison>
 		<active>0</active>
 	</action>
@@ -100,7 +83,6 @@
 		<action priority="100">PoisonAttack</action>
 		<action priority="90">BuildingAttack</action>
 		<action priority="80">MeleeAttack</action>
-		<action>Charge</action>
 		<action>Build</action>
 		<action>Heal</action>
 		<action>Discover</action>
@@ -111,34 +93,6 @@
 		<attackresponsetype>LogicalTypeHandUnitsAttack</attackresponsetype>
 		<runaway>1</runaway>
 		<autoretarget>1</autoretarget>
-		<transition>
-			<tactic>Stealth</tactic>
-			<length>2</length>
-			<anim>Cover_In</anim>
-			<exit>1</exit>
-		</transition>
-		<idleanim>Idle</idleanim>
-		<boredanim>Bored</boredanim>
-		<deathanim>Death</deathanim>
-		<walkanim>Walk</walkanim>
-		<joganim>Jog</joganim>
-	</tactic>
-	<tactic>
-		Stealth
-		<action>Stealth</action>
-		<active>1</active>
-		<checkifcanstealth range="20.0">1</checkifcanstealth>
-		<speedmodifier>0.5</speedmodifier>
-		<attacktype>LogicalTypeHandUnitsAttack</attacktype>
-		<transition>
-			<tactic>Melee</tactic>
-			<length>0.8</length>
-			<anim>Cover_Out</anim>
-			<exit>1</exit>
-			<automatic>1</automatic>
-			<commandautomatic>1</commandautomatic>
-		</transition>
-		<autoretarget>0</autoretarget>
 		<idleanim>Idle</idleanim>
 		<boredanim>Bored</boredanim>
 		<deathanim>Death</deathanim>

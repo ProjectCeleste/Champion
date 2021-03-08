@@ -30,7 +30,9 @@
 	<action>
 		<name>DamageAura</name>
 		<type>AutoRangedModify</type>
-		<modifyexclusive>1</modifyexclusive>
+		<!-- Celeste Exclusive NoStack -->
+		<nostack>1</nostack>
+		<!-- <modifyexclusive>1</modifyexclusive> -->
 		<active>1</active>
 		<maxrange>12</maxrange>
 		<persistent>1</persistent>

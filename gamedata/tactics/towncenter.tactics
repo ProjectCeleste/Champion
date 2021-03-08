@@ -11,10 +11,24 @@
 		<trackrating>24</trackrating>
 		<projectile>Proj_Arrow</projectile>
 		<rate type="All">1.0 </rate>
-		<hitpercentdamagemultiplier>3.0</hitpercentdamagemultiplier>
+		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>
 		<hitpercent>1.0</hitpercent>
 		<hitpercenttype>CriticalAttack</hitpercenttype>
 		<perfectaccuracy>1</perfectaccuracy>
+	</action>
+	<!-- EDIT ADDED -->
+	<action>
+		<name>SpawnSheep</name>
+		<type>Maintain</type>
+		<MaintainEntry>
+		  <TrainCount>1</TrainCount>
+		  <UnitsOwned>1</UnitsOwned>
+		  <RateMultiplier>1.0</RateMultiplier>
+		  <TrainProtoUnit>SheepBrown</TrainProtoUnit>
+		</MaintainEntry>
+		<active>0</active>
+		<singleuse>0</singleuse>
+		<persistent>1</persistent>
 	</action>
 	<tactic>
 		Normal
@@ -22,5 +36,7 @@
 		<autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype>
 		<attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype>
 		<action priority="100">RangedAttack</action>
+		<!-- EDIT ADDED -->
+		<action>SpawnSheep</action>
 	</tactic>
 </tactics>

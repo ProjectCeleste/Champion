@@ -11,7 +11,10 @@
 	<action>
 		<name>Gather</name>
 		<type>Gather</type>
-		<maxrange>1.75</maxrange>
+		<minrange>2.30</minrange>
+		<!-- EDIT ADDED -->
+		<maxrange>2.45</maxrange>
+		<!-- EDIT ORG 1.75 -->
 		<rate type="AbstractFruit">0.0001</rate>
 		<rate type="AbstractFish">0.0001</rate>
 		<rate type="Tree">0.0001</rate>
@@ -20,10 +23,19 @@
 		<rate type="Gold">0.0001</rate>
 		<rate type="Stone">0.0001</rate>
 	</action>
+	<action>
+		<name stringid="57824">SelfHeal</name>
+		<type>Heal</type>
+		<active>0</active>
+		<maxrange>12</maxrange>
+		<rate type="LogicalTypeHealed">0.0 </rate>
+		<persistent>1</persistent>
+	</action>
 	<tactic>
 		Normal
 		<action>Gather</action>
 		<action>Discover</action>
+		<action>SelfHeal</action>
 		<autoretarget>1</autoretarget>
 	</tactic>
 </tactics>

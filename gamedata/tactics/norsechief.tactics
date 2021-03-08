@@ -44,7 +44,8 @@
 		<type>Build</type>
 		<anim>Build</anim>
 		<maxrange>0.2</maxrange>
-		<rate type="Building">1.0</rate>
+		<rate type="Building">0.5</rate>
+		<!-- <rate type="Building">1.0</rate> -->
 	</action>
 	<action>
 		<name>Heal</name>
@@ -65,7 +66,9 @@
 	<action>
 		<name>HealthAura</name>
 		<type>AutoRangedModify</type>
-		<modifyexclusive>1</modifyexclusive>
+		<!-- Celeste Exclusive NoStack -->
+		<nostack>1</nostack>
+		<!-- <modifyexclusive>1</modifyexclusive> -->
 		<active>1</active>
 		<maxrange>24</maxrange>
 		<persistent>1</persistent>

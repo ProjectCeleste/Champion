@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 
-<stringtable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" version="0" locstart="700000" locend="799999" loccurrent="701212">
+<stringtable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" version="0" locstart="700000" locend="799999" loccurrent="703113">
 	<language name="English">
 		<string _locid="700000">Loom</string>
 		<string _locid="700001">Increases &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; health.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;</string>
@@ -169,11 +169,11 @@
 		<string _locid="700431">War Academy</string>
 		<string _locid="700432">Temple of Ra</string>
 		<string _locid="700434">Temple of Set</string>
-		<string _locid="700435">Trains &lt;color=0.32 0.65 1.0&gt;Priest of Set&lt;/color&gt;. Advances civilization to the Silver Age.</string>
+		<string _locid="700435">Trains &lt;color=0.32 0.65 1.0&gt;Priest of Set&lt;/color&gt;. Advances civilization to the &lt;color=0.58 0.74 0.81&gt;Silver Age&lt;/color&gt;.</string>
 		<string _locid="700436">Temple of Ptah</string>
-		<string _locid="700437">Trains &lt;color=0.32 0.65 1.0&gt;Priest of Ptah&lt;/color&gt;. Advances civilization to the Golden Age.</string>
+		<string _locid="700437">Trains &lt;color=0.32 0.65 1.0&gt;Priest of Ptah&lt;/color&gt;. Advances civilization to the &lt;color=0.92 0.64 0.19&gt;Golden Age&lt;/color&gt;.</string>
 		<string _locid="700439">Able to heal friendly units, the Priestess of Ra also empowers buildings to give economic and training speed boosts.</string>
-		<string _locid="700441">Trains &lt;color=0.32 0.65 1.0&gt;Priestesses of Ra&lt;/color&gt;. Advances civilization to the Bronze Age.</string>
+		<string _locid="700441">Trains &lt;color=0.32 0.65 1.0&gt;Priestesses of Ra&lt;/color&gt;. Advances civilization to the &lt;color=0.94 0.51 0.23&gt;Bronze Age&lt;/color&gt;.</string>
 		<string _locid="700442">Priestess of Ra</string>
 		<string _locid="700444">Priest of Set</string>
 		<string _locid="700445">A harbinger of chaos, the Priest of Set inflicts chaos on enemy units, causing them to be hostile toward all other units.</string>
@@ -191,14 +191,14 @@
 		<string _locid="700457">Improves Egyptian &lt;color=0.32 0.65 1.0&gt;Priest&lt;/color&gt; units.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;</string>
 		<string _locid="700458">Divine Production</string>
 		<string _locid="700459">Reduces training time of Egyptian &lt;color=0.32 0.65 1.0&gt;Priest&lt;/color&gt; units.*&lt;color=0.0 1.0 0.0&gt;-40% Training Time&lt;/color&gt;</string>
-		<string _locid="700485">Copper Age Technologies</string>
+		<string _locid="700485">&lt;color=0.68 0.47 0.37&gt;Copper Age&lt;/color&gt; Technologies</string>
 		<string _locid="700486">Technologies unlocked in this row are immediately available during quests.</string>
-		<string _locid="700487">Bronze Age Technologies</string>
-		<string _locid="700488">Reaching the Bronze Age unlocks the technologies in this row.</string>
-		<string _locid="700489">Silver Age Technologies</string>
-		<string _locid="700490">Reaching the Silver Age unlocks the technologies in this row.</string>
-		<string _locid="700491">Golden Age Technologies</string>
-		<string _locid="700492">Reaching the Golden Age unlocks the technologies in this row.</string>
+		<string _locid="700487">&lt;color=0.94 0.51 0.23&gt;Bronze Age&lt;/color&gt; Technologies</string>
+		<string _locid="700488">Reaching the &lt;color=0.94 0.51 0.23&gt;Bronze Age&lt;/color&gt; unlocks the technologies in this row.</string>
+		<string _locid="700489">&lt;color=0.58 0.74 0.81&gt;Silver Age&lt;/color&gt; Technologies</string>
+		<string _locid="700490">Reaching the &lt;color=0.58 0.74 0.81&gt;Silver Age&lt;/color&gt; unlocks the technologies in this row.</string>
+		<string _locid="700491">&lt;color=0.92 0.64 0.19&gt;Golden Age&lt;/color&gt; Technologies</string>
+		<string _locid="700492">Reaching the &lt;color=0.92 0.64 0.19&gt;Golden Age&lt;/color&gt; unlocks the technologies in this row.</string>
 		<string _locid="700496">House</string>
 		<string _locid="700497">Increases population limit by 5.</string>
 		<string _locid="700498">Wonder</string>
@@ -280,7 +280,8 @@
 		<string _locid="700638">Feared for its mobility and power, the Woad Raider charges into battle with a devastating attack.</string>
 		<string _locid="700639">A strong defensive building. Trains &lt;color=0.32 0.65 1.0&gt;Rams&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Stone Throwers&lt;/color&gt;, and Advisor units.</string>
 		<string _locid="700640">Garrisons and protects &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt; for more efficient gathering of Gold.*&lt;color=0.0 1.0 0.0&gt;+50% Gold Conservation&lt;/color&gt;</string>
-		<string _locid="700641">Adept in both combat and healing, the Druid also boosts the damage of friendly injured units.</string>
+		<string _locid="700641">Adept in both combat and healing, the Druid also boosts the damage of friendly injured units. \n\n(Boosts the damage of nearby friendly units by 20% while healing them.)</string>
+		<!-- <string _locid="700641">Adept in both combat and healing, the Druid also boosts the damage of friendly injured units.</string> -->
 		<string _locid="700642">Researches &lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt; upgrades.</string>
 		<string _locid="700643">Trains &lt;color=0.32 0.65 1.0&gt;Priest&lt;/color&gt; units and &lt;color=0.32 0.65 1.0&gt;Sacred Deer&lt;/color&gt;.</string>
 		<string _locid="700644">Able to learn rites to sacrifice animals, the Augur also converts enemy units and heals friendly units out of combat.</string>
@@ -332,7 +333,7 @@
 		<string _locid="700715">Without Number</string>
 		<string _locid="700738">Improves &lt;color=0.32 0.65 1.0&gt;Magus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Conversion Rate&lt;/color&gt;</string>
 		<string _locid="700740">Bowman Champion</string>
-		<string _locid="700742">Grants &lt;color=0.32 0.65 1.0&gt;Storehouses&lt;/color&gt; the ability to heal nearby friendly units.</string>
+		<string _locid="700742">Grants &lt;color=0.32 0.65 1.0&gt;Storehouses&lt;/color&gt; the ability to heal nearby friendly units.*&lt;color=0.0 1.0 0.0&gt;+10 Health Regen. Per Second&lt;/color&gt;</string>
 		<string _locid="700745">Stone Thrower</string>
 		<string _locid="700759">Reduces training time of &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt;, but changes their cost to Gold.*&lt;color=0.0 1.0 0.0&gt;-45% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-40 Food Cost&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;+40 Gold Cost&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Can Be Toggled On/Off&lt;/color&gt;</string>
 		<string _locid="700761">Improves &lt;color=0.32 0.65 1.0&gt;Ram&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-40% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Snare Immunity&lt;/color&gt;</string>
@@ -343,7 +344,7 @@
 		<string _locid="700773">Reduces training time of &lt;color=0.32 0.65 1.0&gt;Immortal Camp&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Siege Workshop&lt;/color&gt;, and &lt;color=0.32 0.65 1.0&gt;Fortress units&lt;/color&gt;, but increases their cost.*&lt;color=0.0 1.0 0.0&gt;-60% Training Time&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;+30% Cost&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Can Be Toggled On/Off&lt;/color&gt;</string>
 		<string _locid="700779">A relatively fast and disposable Siege unit, the Ram shakes the foundation of any sturdy structure.</string>
 		<string _locid="700784">Asabara Champion</string>
-		<string _locid="700785">An all-around, versatile Cavalry unit,  the Asabara excels at raiding and focused attacks.</string>
+		<string _locid="700785">An all-around, versatile Cavalry unit, the Asabara excels at raiding and focused attacks.</string>
 		<string _locid="700786">A bowman mounted on horseback, the Mounted Archer easily counters other mounted Cavalry units.</string>
 		<string _locid="700787">Clad in heavy armor from head to toe, the Cataphract decimates any Infantry unit in its wake.</string>
 		<string _locid="700788">A mobile mini-fortress, the War Wagon showers its enemies with piercing arrows.</string>
@@ -517,7 +518,7 @@
 		<!-- <string _locid="701105">Empowers all &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-3% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-3% Research Time&lt;/color&gt;</string> -->
 		<string _locid="701106">Improves &lt;color=0.32 0.65 1.0&gt;Bireme&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;</string>
 		<string _locid="701107">Predecessor to the Trireme, the Bireme effectively battles in the open sea.</string>
-		<string _locid="701108">Trains &lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;. Researches advanced upgrades. Advances civilization to Bronze, Silver, and Golden Age.</string>
+		<string _locid="701108">Trains &lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;. Researches advanced upgrades. Advances civilization to &lt;color=0.94 0.51 0.23&gt;Bronze&lt;/color&gt; , &lt;color=0.58 0.74 0.81&gt;Silver&lt;/color&gt;, and &lt;color=0.92 0.64 0.19&gt;Golden Age&lt;/color&gt;.</string>
 		<string _locid="701109">Large Garden</string>
 		<string _locid="701110">Royal Garden</string>
 		<string _locid="701111">Improves &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+1% Training Time Reduction&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1% Research Time Reduction&lt;/color&gt;</string>
@@ -582,7 +583,8 @@
 		<string _locid="701170">Improves &lt;color=0.32 0.65 1.0&gt;War Dog&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+12 Build Limit&lt;/color&gt;</string>
 		<string _locid="701171">Capable of converting enemy units, the Seer also summons Ravens to fly around and gather critical information.</string>
 		<string _locid="701172">A talented musician and poet, the Rhapsode serenades its enemies and brings comfort and healing to large groups of friendly units out of combat.</string>
-		<string _locid="701173">A fearsome war leader, the Chief boosts the health and courage of all nearby friendly units.</string>
+		<string _locid="701173">A fearsome war leader, the Chief boosts the health and courage of all nearby friendly units. \n\n(Boosts the health of nearby friendly units by 20% in a large area.)</string>
+		<!-- <string _locid="701173">A fearsome war leader, the Chief boosts the health and courage of all nearby friendly units.</string> -->
 		<string _locid="701174">Burning Pitch</string>
 		<string _locid="701175">Improves &lt;color=0.32 0.65 1.0&gt;Fortress&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+80 Burning Damage Over 8 Seconds&lt;/color&gt;</string>
 		<string _locid="701176">Log Thrower</string>
@@ -601,5 +603,123 @@
 		<string _locid="701211">Trains &lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt; units.</string>
 		<string _locid="701212">A strong defensive building. Trains &lt;color=0.32 0.65 1.0&gt;Palintonons&lt;/color&gt;.</string>
 		<!-- EDIT ADDED FOR BABYLONIAN FORTRESS -->
+		<string _locid="701213">Increases population limit by 5. \n\nRequired for advancing civilization to Bronze, Silver and Golden Age. \n\nNumber of Houses required: \n\n- &lt;color=0.94 0.51 0.23&gt;Bronze Age&lt;/color&gt;: 3 \n\n- &lt;color=0.58 0.74 0.81&gt;Silver Age&lt;/color&gt;: 8 \n\n- &lt;color=0.92 0.64 0.19&gt;Golden Age&lt;/color&gt;: 20</string>
+		<!-- ====================================================-->
+		<!--  Roman Strings (703001-705000) -->
+		<!-- ====================================================-->
+		<string _locid="703001">Castellum</string>
+		<string _locid="703002">Trains &lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Eques&lt;/color&gt; units. Can be upgraded to have a Ranged Attack and provide garrison for &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;.</string>
+		<string _locid="703003">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Snare&lt;/color&gt;</string>
+		<string _locid="703004">Legionary</string>
+		<string _locid="703005">The backbone of the Roman army, the Legionary resists damage from Ranged units while effectively battling Infantry and Cavalry units.</string>
+		<string _locid="703006">Legionary Champion</string>
+		<string _locid="703007">Improves &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Damage&lt;/color&gt;</string>
+		<string _locid="703008">Bellum Romanum</string>
+		<string _locid="703009">Improves &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Charge&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;</string>
+		<string _locid="703010">Eques</string>
+		<string _locid="703011">Adept at mobility, the Eques excels at raiding and against Ranged and Cavalry units, but is vulnerable to attacks from Spearmen.</string>
+		<string _locid="703012">Eques Champion</string>
+		<string _locid="703013">Improves &lt;color=0.32 0.65 1.0&gt;Eques&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
+		<string _locid="703014">Conditioning</string>
+		<string _locid="703015">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Eques&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;</string>
+		<string _locid="703016">Combined Arms</string>
+		<string _locid="703017">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Eques&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;</string>
+		<string _locid="703018">Close Combat Expertise</string>
+		<string _locid="703019">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Eques&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;</string>
+		<string _locid="703020">Praesidium</string>
+		<string _locid="703021">Improves &lt;color=0.32 0.65 1.0&gt;Castellum&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ranged Attack While Garrisoned&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ability to Garrison 10 &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;</string>
+		<!-- <string _locid="703021">Improves &lt;color=0.32 0.65 1.0&gt;Castellum&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ranged Attack While Garrisoned&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ability to Garrison 10 &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;+25% Cost&lt;/color&gt;</string> -->
+		<string _locid="703022">Auxilia Camp</string>
+		<string _locid="703023">Trains &lt;color=0.32 0.65 1.0&gt;Balearic Slinger&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Cretan Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gallic Horseman&lt;/color&gt; units.</string>
+		<string _locid="703024">Balearic Slinger</string>
+		<string _locid="703025">Lightly armored and quick on its feet, the Balearic Slinger excels at taking out other Ranged units.</string>
+		<string _locid="703026">Balearic Slinger Champion</string>
+		<string _locid="703027">Improves &lt;color=0.32 0.65 1.0&gt;Balearic Slinger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Attack Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Line-of-Sight&lt;/color&gt;</string>
+		<string _locid="703028">Cretan Bowman</string>
+		<string _locid="703029">A basic archer, the Cretan Bowman deals massive amounts of damage from afar, especially when in large numbers.</string>
+		<string _locid="703030">Cretan Bowman Champion</string>
+		<string _locid="703031">Improves &lt;color=0.32 0.65 1.0&gt;Cretan Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Line-of-Sight&lt;/color&gt;</string>
+		<string _locid="703032">Gallic Horseman</string>
+		<string _locid="703033">A hearty mounted warrior, the Gallic Horseman easily defeats other Cavalry units.</string>
+		<string _locid="703034">Gallic Horseman Champion</string>
+		<string _locid="703035">Improves &lt;color=0.32 0.65 1.0&gt;Gallic Horseman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Siege&lt;/color&gt;</string>
+		<string _locid="703036">Sacramentum</string>
+		<string _locid="703037">Improves &lt;color=0.32 0.65 1.0&gt;Balearic Slinger&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Cretan Bowman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gallic Horseman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-10% Cost&lt;/color&gt;</string>
+		<string _locid="703038">Patronage</string>
+		<string _locid="703039">Improves &lt;color=0.32 0.65 1.0&gt;Balearic Slinger&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Cretan Bowman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gallic Horseman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-10% Cost&lt;/color&gt;</string>
+		<string _locid="703040">Citizenship</string>
+		<string _locid="703041">Improves &lt;color=0.32 0.65 1.0&gt;Balearic Slinger&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Cretan Bowman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gallic Horseman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="703042">Praetorium</string>
+		<string _locid="703043">Trains &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Centurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Aquilifer&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Primus Pilus&lt;/color&gt; units.</string>
+		<string _locid="703044">Aquilifer</string>
+		<string _locid="703045">An officer carrying the Roman standard into battle, the Aquilifer boosts the damage and courage of his nearby friendly units.</string>
+		<string _locid="703046">Aquilifer Champion</string>
+		<string _locid="703047">Improves &lt;color=0.32 0.65 1.0&gt;Aquilifer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Movement Speed&lt;/color&gt;</string>
+		<string _locid="703048">Centurion</string>
+		<string _locid="703049">An officer renowned for its valor, the Centurion possesses both melee and ranged weaponry.</string>
+		<string _locid="703050">Centurion Champion</string>
+		<string _locid="703051">Improves &lt;color=0.32 0.65 1.0&gt;Centurion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Melee-Infantry Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+60% Ignore Armor&lt;/color&gt;</string>
+		<string _locid="703052">Decurion</string>
+		<string _locid="703053">A powerful, mounted officer, the Decurion makes the perfect all-around Cavalry unit.</string>
+		<string _locid="703054">Decurion Champion</string>
+		<string _locid="703055">Improves &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage Protection&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Snare Resistance&lt;/color&gt;</string>
+		<string _locid="703056">Primus Pilus</string>
+		<string _locid="703057">The head officer of the Roman army, the Primus Pilus intimidates enemy units, reducing their damage.</string>
+		<string _locid="703058">Primus Pilus Champion</string>
+		<string _locid="703059">Improves &lt;color=0.32 0.65 1.0&gt;Primus Pilus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+75% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Damage&lt;/color&gt;</string>
+		<string _locid="703060">Roma Invicta</string>
+		<string _locid="703061">Improves &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Centurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Aquilifer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Primus Pilus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+4&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+4&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Centurion&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+2&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Aquilifer&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;</string>
+		<string _locid="703062">Battering Ram Champion</string>
+		<string _locid="703063">Improves &lt;color=0.32 0.65 1.0&gt;Battering Ram&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Snare Immunity&lt;/color&gt;</string>
+		<string _locid="703064">Scorpio</string>
+		<string _locid="703065">An ancient Roman siege engine, the Scorpio decimates any Infantry and Ranged unit with ease.</string>
+		<string _locid="703066">Scorpio Champion</string>
+		<string _locid="703067">Improves &lt;color=0.32 0.65 1.0&gt;Scorpio&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Snare&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Removes Minimum Attack Range&lt;/color&gt;</string>
+		<string _locid="703068">Onager</string>
+		<string _locid="703069">Hurling boulders across the battlefield, the Onager lays waste to both Ranged units and Buildings.</string>
+		<string _locid="703070">Onager Champion</string>
+		<string _locid="703071">Improves &lt;color=0.32 0.65 1.0&gt;Onager&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
+		<string _locid="703072">Liburnian</string>
+		<string _locid="703073">An early combat class vessel, the Liburnian effectively battles in the open sea.</string>
+		<string _locid="703074">Liburnian Champion</string>
+		<string _locid="703075">Improves &lt;color=0.32 0.65 1.0&gt;Liburnian&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;</string>
+		<string _locid="703076">Enneris</string>
+		<string _locid="703077">Combining both siege and naval capabilities, the Enneris rains terror on both enemy Ships and fortifications.</string>
+		<string _locid="703078">Enneris Champion</string>
+		<string _locid="703079">Improves &lt;color=0.32 0.65 1.0&gt;Enneris&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Enables Special Attack vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Line-of-Sight&lt;/color&gt;</string>
+		<string _locid="703080">Roman Roads</string>
+		<string _locid="703081">Improves &lt;color=0.32 0.65 1.0&gt;Caravan&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;</string>
+		<string _locid="703082">Abacus</string>
+		<string _locid="703083">Greatly reduces &lt;color=0.32 0.65 1.0&gt;Market&lt;/color&gt; exchange rates.*&lt;color=0.0 1.0 0.0&gt;-70% Buy/Sell Penalty&lt;/color&gt;</string>
+		<string _locid="703084">Engineer</string>
+		<string _locid="703085">A specialist worker unit, the Engineer quickly and efficiently builds and repairs &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Millarium&lt;/color&gt;.</string>
+		<string _locid="703086">Millarium</string>
+		<string _locid="703087">Increases movement speed of nearby friendly &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; units. Built by &lt;color=0.32 0.65 1.0&gt;Engineer&lt;/color&gt;.</string>
+		<string _locid="703088">Clinicus</string>
+		<string _locid="703089">Providing support in and out of combat, the Clinicus heals friendly units.</string>
+		<string _locid="703090">Forum</string>
+		<string _locid="703091">Trains &lt;color=0.32 0.65 1.0&gt;Clinicus&lt;/color&gt;. Researches advanced upgrades.</string>
+		<string _locid="703092">S.P.Q.R.</string>
+		<string _locid="703093">Reduces &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; cost and training time.*&lt;color=0.0 1.0 0.0&gt;-10% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-10% Training Time&lt;/color&gt;</string>
+		<string _locid="703094">Arch Construction</string>
+		<string _locid="703095">Improves &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-35% Stone Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Crush Armor&lt;/color&gt;</string>
+		<string _locid="703096">Enhanced Fortifications</string>
+		<string _locid="703097">Improves &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Crush Armor&lt;/color&gt;</string>
+		<string _locid="703098">Aqueducts</string>
+		<string _locid="703099">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Engineer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+2 Health Regen. Per Second&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;</string>
+		<string _locid="703100">Bolster</string>
+		<string _locid="703101">Improves &lt;color=0.32 0.65 1.0&gt;Engineer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Buildings Construction Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+100% Siege Repair Rate&lt;/color&gt;</string>
+		<string _locid="703102">Marian Reformation</string>
+		<string _locid="703103">Reduces cost of &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Centurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Aquilifer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Primus Pilus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-50% Gold Cost&lt;/color&gt;</string>
+		<string _locid="703104">Templum</string>
+		<string _locid="703105">Trains &lt;color=0.32 0.65 1.0&gt;Pontifex&lt;/color&gt;.</string>
+		<string _locid="703106">Pontifex</string>
+		<string _locid="703107">Providing support in combat, the Pontifex converts enemy units.</string>
+		<string _locid="703108">Pax Deorum</string>
+		<string _locid="703109">Improves &lt;color=0.32 0.65 1.0&gt;Pontifex&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Conversion Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Conversion Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Line-of-Sight&lt;/color&gt;</string>
+		<string _locid="703110">Herbal Medicine</string>
+		<string _locid="703111">Improves &lt;color=0.32 0.65 1.0&gt;Clinicus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Area Heal&lt;/color&gt;</string>
+		<string _locid="703112">Roma Invicta</string>
+		<string _locid="703113">Improves &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Centurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Aquilifer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Primus Pilus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+4&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+4&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Centurion&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+2&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Aquilifer&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;</string>
 	</language>
 </stringtable>

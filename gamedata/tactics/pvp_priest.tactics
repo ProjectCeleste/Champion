@@ -64,14 +64,13 @@
 	</action>
 	<tactic>
 		Normal
+		<action>MeleeAttack</action>
 		<action>Sacrifice</action>
-		<action priority="100">Heal</action>
-		<action priority="20">Convert</action>
-		<action priority="0">Convert2</action>
-		<action priority="10">MeleeAttack</action>
+		<action>Heal</action>
 		<action>Discover</action>
+		<action>Convert</action>
+		<action>Convert2</action>
 		<attacktype>LogicalTypeRangedUnitsAttack</attacktype>
-		<autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype>
 		<attackresponsetype>LogicalTypePriestUnitsAttack</attackresponsetype>
 		<runaway>0</runaway>
 		<autoretarget>1</autoretarget>

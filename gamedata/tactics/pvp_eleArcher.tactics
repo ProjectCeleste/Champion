@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 
 <tactics>
-	<action>
+	<!-- <action>
 		<name stringid="58250">RangedAttack</name>
 		<type>Attack</type>
 		<attackaction>1</attackaction>
@@ -16,6 +16,24 @@
 		<hitpercent>1.0</hitpercent>
 		<hitpercenttype>CriticalAttack</hitpercenttype>
 		<perfectaccuracy>1</perfectaccuracy>
+	</action> -->
+	<action>
+		<name stringid="58250">RangedAttack</name>
+		<type>Attack</type>
+		<attackaction>1</attackaction>
+		<rangedlogic>1</rangedlogic>
+		<anim>RangedAttack</anim>
+		<reloadanim>Reload</reloadanim>
+		<idleanim>Idle</idleanim>
+		<trackrating>10</trackrating>
+		<rate type="All">1.0 </rate>
+		<targetspeedboost>1.00</targetspeedboost>
+		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>
+		<hitpercent>1.0</hitpercent>
+		<hitpercenttype>CriticalAttack</hitpercenttype>
+		<targetground>1</targetground>
+		<maxspread>2.0</maxspread>
+		<spreadfactor>0.04</spreadfactor>
 	</action>
 	<action>
 		<name stringid="57824">SelfHeal</name>
