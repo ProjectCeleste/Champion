@@ -239,7 +239,7 @@ module.exports = {
             if (name == 'Heal') {
                 stats['Rate' + name] = action.Rate['#text']
                 stats['MaxRange' + name] = action.MaxRange
-            } else if (name != "MeleeAttack") {
+            } else if (name != "MeleeAttack" && name != "AreaHeal") {
                 stats.MaxRange = action.MaxRange
             }
         }

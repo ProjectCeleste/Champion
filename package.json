@@ -1,6 +1,6 @@
 {
   "name": "champion-mode-tech-tree",
-  "version": "1.1.0",
+  "version": "2.0.0",
   "private": true,
   "description": "AoEO's Champion Mode techs and unit stats, similar to how the in-game tech tree works, but for Champion Mode PvP.",
   "scripts": {
