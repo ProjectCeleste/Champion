@@ -660,6 +660,14 @@
 	<ProtoUnitOverride name="Ro_Cav_Decurion">
 		<MaxVelocity>8.5000</MaxVelocity>
 		<MaxRunVelocity>12.75000</MaxRunVelocity>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>24.000000</Damage>
+			<ROF>0.000000</ROF>
+			<DamageType>Cavalry</DamageType>
+			<ImpactEffect>effects\impacts\sword</ImpactEffect>
+			<DamageBonus type ='AbstractPriest'>2.000000</DamageBonus>
+		</ProtoAction>
 		<Tactics>pvp_decurion.tactics</Tactics>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Cav_PrimusPilus">
@@ -674,11 +682,27 @@
 		<Tactics>pvp_primuspilus.tactics</Tactics>
 		<RolloverTextID>110180</RolloverTextID>
 	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ro_Cav_Horseman">
+		<MaxVelocity>8.5000</MaxVelocity>
+		<MaxRunVelocity>12.75000</MaxRunVelocity>
+	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_Millarium">
 		<RolloverTextID>110183</RolloverTextID>
 		<BuildPoints>17.5000</BuildPoints>
 		<Cost resourcetype ='Wood'>20.0000</Cost>
 		<Tactics>pvp_millarium.tactics</Tactics>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ro_Sie_Scorpio">
+		<MaxVelocity>5.5000</MaxVelocity>
+		<MaxRunVelocity>8.2500</MaxRunVelocity>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ro_Inf_Centurion">
+		<MaxVelocity>6.5000</MaxVelocity>
+		<MaxRunVelocity>9.75000</MaxRunVelocity>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ro_Inf_Aquilifer">
+		<MaxVelocity>6.5000</MaxVelocity>
+		<MaxRunVelocity>9.75000</MaxRunVelocity>
 	</ProtoUnitOverride>
 	<!-- ===============================-->
 	<!-- Shared UNITS -->
@@ -1123,6 +1147,12 @@
 			<Rate type="ConvertableSiege">15.000000</Rate>
 			<!--edit org 16-->
 		</ProtoAction>
+		<MaxVelocity>7.0000</MaxVelocity>
+		<MaxRunVelocity>10.50000</MaxRunVelocity>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ro_Spc_Clinicus">
+		<MaxVelocity>7.0000</MaxVelocity>
+		<MaxRunVelocity>10.50000</MaxRunVelocity>
 	</ProtoUnitOverride>
 	<!-- ================-->
 	<!-- Rams -->
