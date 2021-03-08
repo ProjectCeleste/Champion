@@ -116,10 +116,11 @@ module.exports = {
 		'MaxRangeConvert': {text: 'Conversion Range', icon: 'US_WeaponRange_ua.webp'},
 		'MaxRangeChaos': {text: 'Chaos Range', icon: 'US_WeaponRange_ua.webp'},
 		'RateChaos': {text: 'Chaos Rate', icon: 'US_ChaosRate_ua.webp'},
-		'BuildLimit': {text: 'Build Limit', icon: 'BuildLimit.webp'}
+		'BuildLimit': {text: 'Build Limit', icon: 'BuildLimit.webp'},
+		'SelfHeal': {text: 'Regen. Rate', icon: 'Self_Heal.webp'}
 	},
 	statsOrder: {
-        MaxHitpoints: 0,
+        MaxHitpoints: 0, SelfHeal: 1,
         GatherAbstractFruit: 1, GatherHuntable: 2, GatherHerdable: 3, GatherAbstractFarm: 4, GatherTree: 5, GatherGold: 6, GatherStone: 7, GatherAbstractFish: 8, FishGather: 8,
         DamageHand: 9, DamageRanged: 9, DamageCavalry: 9, DamageSiege: 9,
         DamageBonusAbstractCavalry: 10, DamageBonusAbstractInfantry: 10, DamageBonusAbstractArcher: 10, DamageBonusBuilding: 10, DamageBonusUnitTypeBldgStorehouse: 10,

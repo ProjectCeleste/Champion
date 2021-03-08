@@ -233,6 +233,8 @@ function parseTech(e, tech, data) {
                     } else if (tactic.name == 'Heal' && tactic.affectstargetsincombat == '') {
                         stats['RateHealInCombat'] = stats['RateHeal']
                         delete stats['RateHeal']
+                    } else if (tactic.name && tactic.name['#text'] === 'SelfHeal' && tactic.rate['#text'] > 0 && tactic.active) {
+                        stats['SelfHeal'] = tactic.rate['#text']
                     }
                 }
             }
