@@ -367,27 +367,6 @@
                     }
                 },
                 {
-                    "tech": "PVP_CeltTechDruidHPDamage",
-                    "pos": {
-                        "r": 2,
-                        "c": 25
-                    }
-                },
-                {
-                    "tech": "CeltTechDruidSacrifice1",
-                    "pos": {
-                        "r": 7,
-                        "c": 25
-                    }
-                },
-                {
-                    "tech": "CeltTechDruidSacrifice4",
-                    "pos": {
-                        "r": 7,
-                        "c": 29
-                    }
-                },
-                {
                     "tech": "PVP_CeltTechArmorWall2",
                     "icon": "UserInterface/Icons/techs/civshared/c00_buildingtechreinforcedwall_Normal_ua.webp",
                     "iconHover": "UserInterface/Icons/techs/TechArmorWall2_ua.webp",
