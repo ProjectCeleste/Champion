@@ -250,6 +250,7 @@
 	<Tech name="RomanTechAuxiliaCampUpgrade2">PVP_RomanTechAuxiliaCampUpgrade2</Tech>
 	<Tech name="RomanTechAuxiliaCampUpgrade3">PVP_RomanTechAuxiliaCampUpgrade3</Tech>
 	<Tech name="RomanTechOfficerTentUpgrade1">PVP_RomanTechOfficerTentUpgrade1</Tech>
+	<Tech name="RomanTechEques_Upgrade1">PVP_RomanTechEques_Upgrade1</Tech>
 	<Tech name="RomanTechLegionary_Upgrade2">PVP_RomanTechLegionary_Upgrade2</Tech>
 	<!-- GLOBAL -->
 	<Tech name="TechCaravan1">PVP_TechCaravan1</Tech>
