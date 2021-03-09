@@ -466,7 +466,7 @@
 		<string _locid="701053">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Line-of-Sight&lt;/color&gt;</string>
 		<string _locid="701054">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;</string>
 		<string _locid="701055">Lancer</string>
-		<string _locid="701056">Champion Lancer</string>
+		<string _locid="701056">Lancer Champion</string>
 		<string _locid="701057">War Chariot</string>
 		<string _locid="701058">War Chariot Champion</string>
 		<string _locid="701059">Improves &lt;color=0.32 0.65 1.0&gt;Lancer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Mounted Archer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Chariot Archer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;War Chariot&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
@@ -615,7 +615,7 @@
 		<string _locid="703006">Legionary Champion</string>
 		<string _locid="703007">Improves &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Damage&lt;/color&gt;</string>
 		<string _locid="703008">Bellum Romanum</string>
-		<string _locid="703009">Improves &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Charge&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;</string>
+		<string _locid="703009">Improves &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Charge Attack\n(x3.0 Bonus Damage)&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;</string>
 		<string _locid="703010">Eques</string>
 		<string _locid="703011">Adept at mobility, the Eques excels at raiding and against Ranged and Cavalry units, but is vulnerable to attacks from Spearmen.</string>
 		<string _locid="703012">Eques Champion</string>

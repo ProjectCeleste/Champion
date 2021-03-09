@@ -357,6 +357,8 @@
 		</ProtoAction>
 		<Cost resourcetype="Gold">90.0000</Cost>
 		<RolloverTextID>110155</RolloverTextID>
+		<MaxVelocity>6.5000</MaxVelocity>
+		<MaxRunVelocity>9.75000</MaxRunVelocity>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Cav_Horseman">
 		<Cost resourcetype="Food">75.0000</Cost>
@@ -1057,8 +1059,8 @@
 		<Tactics>pvp_priest.tactics</Tactics>
 		<RolloverTextID>110174</RolloverTextID>
 		<ShortRolloverTextID>110173</ShortRolloverTextID>
-		<MaxVelocity>7.0000</MaxVelocity>
-		<MaxRunVelocity>10.50000</MaxRunVelocity>
+		<MaxVelocity>6.5000</MaxVelocity>
+		<MaxRunVelocity>9.75000</MaxRunVelocity>
 		<!--EDIT ADDED-->
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Spc_Priest">

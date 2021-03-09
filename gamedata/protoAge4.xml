@@ -115281,6 +115281,8 @@
 		<Flag>UseAlignedObstructionOnMinimap</Flag>
 		<Flag>ColonyBuilding</Flag>
 		<Flag>Tracked</Flag>
+		<Flag>PlaceAnywhere</Flag>
+		<!-- EDIT ADDED -->
 		<Command row ='0' page ='10' column ='1'>Delete</Command>
 	</Unit>
 	<Unit id ='1919' name ='Ro_Bldg_Dock'>
@@ -120093,7 +120095,7 @@
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
 		<Icon>Celeste\UserInterface\Icons\Buildings\Romans\RPraetorium64_ua</Icon>
 		<PortraitIcon>Celeste\UserInterface\Icons\Buildings\Romans\AvatarRPraetorium_ua</PortraitIcon>
-		<SoundFile>Env_GreekRocks</SoundFile>
+		<SoundFile>Van_Cap_Tent</SoundFile>
 		<UnitType>EmbellishmentClass</UnitType>
 		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
@@ -120459,7 +120461,7 @@
 		<ResourceSubType>grain</ResourceSubType>
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>1</AllowedAge>
-		<SoundFile>Gr_Bldg_Farm</SoundFile>
+		<SoundFile>Van_Cap_Tent</SoundFile>
 		<BuilderLimit>20</BuilderLimit>
 		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
 		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
@@ -121089,7 +121091,7 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>1</AllowedAge>
 		<InputContext>Ro_OfficerTentAccel</InputContext>
-		<SoundFile>Ba_Bldg_Stables</SoundFile>
+		<SoundFile>Van_Cap_Tent</SoundFile>
 		<BuilderLimit>20</BuilderLimit>
 		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
 		<UnitType>LogicalTypeFailQuest</UnitType>
@@ -121160,7 +121162,7 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>1</AllowedAge>
 		<InputContext>Ro_OfficerTentAccel</InputContext>
-		<SoundFile>Ba_Bldg_Stables</SoundFile>
+		<SoundFile>Van_Cap_Tent</SoundFile>
 		<BuilderLimit>20</BuilderLimit>
 		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
 		<UnitType>LogicalTypeFailQuest</UnitType>
@@ -123758,10 +123760,11 @@
 		<InitialResource resourcetype ='Food'>100.0000</InitialResource>
 		<ResourceSubType>meat</ResourceSubType>
 		<VisualScale>1.1500</VisualScale>
-		<SoundFile>Boar</SoundFile>
+		<SoundFile>Pig</SoundFile>
 		<GathererLimit>8</GathererLimit>
 		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
 		<UnitType>LogicalTypeHealed</UnitType>
+		<UnitType>LogicalTypeEasySelectAvoid</UnitType>
 		<UnitType>LogicalTypeGarrisonInShips</UnitType>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>Unit</UnitType>
@@ -124547,7 +124550,7 @@
 		<Cost resourcetype ='Gold'>15.0000</Cost>
 		<AllowedAge>0</AllowedAge>
 		<VisualScale>1.0000</VisualScale>
-		<SoundFile>Gr_Inf_Phalanx</SoundFile>
+		<SoundFile>Ro_Inf_Spearman</SoundFile>
 		<Decay delay ='0.2500' duration ='0.1500'/>
 		<UnitType>LogicalTypeAnimalsAttack</UnitType>
 		<UnitType>LogicalTypeFailQuest</UnitType>
@@ -124644,7 +124647,7 @@
 		<CarryCapacity resourcetype ='Food'>100.0000</CarryCapacity>
 		<AllowedAge>1</AllowedAge>
 		<VisualScale>1.0000</VisualScale>
-		<SoundFile>Gr_Inf_Pezhetairoi</SoundFile>
+		<SoundFile>Ro_Inf_Centurion</SoundFile>
 		<Decay delay ='0.2500' duration ='0.1500'/>
 		<UnitType>LogicalTypeAnimalsAttack</UnitType>
 		<UnitType>LogicalTypeFailQuest</UnitType>
@@ -124737,7 +124740,7 @@
 		<CarryCapacity resourcetype ='Food'>100.0000</CarryCapacity>
 		<AllowedAge>2</AllowedAge>
 		<VisualScale>1.0000</VisualScale>
-		<SoundFile>Con_Arc_MycenaeanBowman</SoundFile>
+		<SoundFile>Ro_Arc_Bowman</SoundFile>
 		<Decay delay ='0.2500' duration ='0.1500'/>
 		<UnitType>LogicalTypeAnimalsAttack</UnitType>
 		<UnitType>LogicalTypeFailQuest</UnitType>
