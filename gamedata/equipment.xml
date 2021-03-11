@@ -14633,8 +14633,8 @@
 		<uirow>2</uirow>
 		<uicol>21</uicol>
 		<agerequirement>3</agerequirement>
-		<grantedatlevel>false</grantedatlevel>
-		<grantinglevel>3</grantinglevel>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
 		<ranks>
 			<rank tech="RomanTechAqueducts" cost="0" descid="703099"/>
 		</ranks>
@@ -14652,8 +14652,8 @@
 		<uirow>2</uirow>
 		<uicol>25</uicol>
 		<agerequirement>3</agerequirement>
-		<grantedatlevel>false</grantedatlevel>
-		<grantinglevel>3</grantinglevel>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
 		<ranks>
 			<rank tech="RomanTechBolster" cost="0" descid="703101"/>
 		</ranks>

@@ -18650,6 +18650,8 @@
 		<string _locid="300031" symbol="cStringSelfHealName">Regen. Rate</string>
 		<string _locid="300032" symbol="cStringSelfHealIcon">&lt;icon=&quot;(16)(Celeste/UserInterface/Icons/UnitStats/US_SelfHeal_ua)&quot;&gt;</string>
 		<string _locid="300033" symbol="cStringSpartaLocked">In order to play PvP, you need to unlock the Sparta region. Speak to the City Ambassador in your Capital City and complete the &quot;Sparta!&quot; quest.</string>
+		<string _locid="300034" symbol="cStringSkirmishLocked">In order to play Skirmish, you need to unlock the Cyprus region. Speak to Marcus Pollux in your Capital City and complete the &quot;Skirmish Awaits!&quot; quest.</string>
+		<string _locid="300035" symbol="cStringCreteLocked">In order to play Defense of Crete Mode, you need to unlock the Crete region. Speak to Marcus Pollux in your Capital City and complete the &quot;King Minos Needs You!&quot; quest.</string>
 		<!-- ====================================================-->
 		<!-- PDLC Store Fix (301000-301999) -->
 		<string _locid="301000">Exclusive Advisors</string>
@@ -19031,13 +19033,13 @@
 		<string _locid="420050">S.P.Q.R.</string>
 		<string _locid="420051">Reduces &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; cost and training time.*&lt;color=0.0 1.0 0.0&gt;-10% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-10% Training Time&lt;/color&gt;</string>
 		<string _locid="420052">Aqueducts</string>
-		<string _locid="420053">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Engineer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+2 Health Regen. Per Second&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;</string>
+		<string _locid="420053">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Engineer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+3 Health Regen. Per Second&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Health&lt;/color&gt;</string>
 		<string _locid="420054">Arch Construction</string>
 		<string _locid="420055">Improves &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-35% Stone Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Crush Armor&lt;/color&gt;</string>
 		<string _locid="420056">Enhanced Fortifications</string>
 		<string _locid="420057">Improves &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Crush Armor&lt;/color&gt;</string>
 		<string _locid="420058">Bolster</string>
-		<string _locid="420059">Improves &lt;color=0.32 0.65 1.0&gt;Engineer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Buildings Construction Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+100% Siege Repair Rate&lt;/color&gt;</string>
+		<string _locid="420059">Improves &lt;color=0.32 0.65 1.0&gt;Engineer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Buildings Construction Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+100% Siege Repair Rate&lt;/color&gt;</string>
 		<string _locid="420060">Marian Reformation</string>
 		<string _locid="420061">Reduces cost of &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Centurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Aquilifer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Primus Pilus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-50% Gold Cost&lt;/color&gt;</string>
 		<string _locid="420062">Roma Invicta</string>
@@ -19257,6 +19259,14 @@
 		<string _locid="430144">A sacred sheep from Rome</string>
 		<string _locid="430145">Sheep from Rome</string>
 		<string _locid="430146">Van_Cap_RomeSheep</string>
+		<string _locid="430147">Dragon Slayer Showcase</string>
+		<string _locid="430148">Gn_VanityShowCase_DragonSlayer__</string>
+		<string _locid="430149">Pirate Showcase</string>
+		<string _locid="430150">Gn_VanityShowCase_Pirate__</string>
+		<string _locid="430151">Lunch-Knight Showcase</string>
+		<string _locid="430152">Gn_VanityShowCase_LunchKnight__</string>
+		<string _locid="430153">Wizard Showcase</string>
+		<string _locid="430154">Gn_VanityShowCase_Wizard__</string>
 		<!-- ==================================================== -->
 		<!-- Campaign Strings (440001-450000) -->
 		<!-- ==================================================== -->

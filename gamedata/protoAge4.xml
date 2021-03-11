@@ -4073,7 +4073,8 @@
 		<MaxRunVelocity>9.0000</MaxRunVelocity>
 		<MovementType>land</MovementType>
 		<TurnRate>18.0000</TurnRate>
-		<AnimFile>CivGreek\Units\Civilian\Villager\Villager.xml</AnimFile>
+		<AnimFile>Celeste\CivGreek\Units\Civilian\Villager\Villager.xml</AnimFile>
+		<!-- <AnimFile>CivGreek\Units\Civilian\Villager\Villager.xml</AnimFile> -->
 		<CorpseDecalTime>0.0000</CorpseDecalTime>
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
@@ -20018,7 +20019,8 @@
 		<MaxRunVelocity>9.0000</MaxRunVelocity>
 		<MovementType>land</MovementType>
 		<TurnRate>18.0000</TurnRate>
-		<AnimFile>CivEgyptian\Units\Civilian\Villager\Villager.xml</AnimFile>
+		<AnimFile>Celeste\CivEgyptian\Units\Civilian\Villager\Villager.xml</AnimFile>
+		<!-- <AnimFile>CivEgyptian\Units\Civilian\Villager\Villager.xml</AnimFile> -->
 		<CorpseDecalTime>0.0000</CorpseDecalTime>
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
@@ -31524,7 +31526,7 @@
 		<UnitType>AbstractDock</UnitType>
 		<UnitType>CountsTowardEconomicScore</UnitType>
 		<UnitType>ConvertsHerds</UnitType>
-		<UnitType>CapitolBldgGreek</UnitType>
+		<UnitType>CapitolBldgEgypt</UnitType>
 		<UnitType>QuestGiverBldg</UnitType>
 		<Armor type ='Ranged' value ='0.7500'/>
 		<Flag>CollidesWithProjectiles</Flag>
@@ -56241,7 +56243,8 @@
 		<MaxRunVelocity>9.0000</MaxRunVelocity>
 		<MovementType>land</MovementType>
 		<TurnRate>18.0000</TurnRate>
-		<AnimFile>CivPersian\Units\Civilian\Villager\Villager.xml</AnimFile>
+		<AnimFile>Celeste\CivPersian\Units\Civilian\Villager\Villager.xml</AnimFile>
+		<!-- <AnimFile>CivPersian\Units\Civilian\Villager\Villager.xml</AnimFile>-->
 		<CorpseDecalTime>0.0000</CorpseDecalTime>
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
@@ -83645,7 +83648,8 @@
 		<MaxRunVelocity>9.0000</MaxRunVelocity>
 		<MovementType>land</MovementType>
 		<TurnRate>18.0000</TurnRate>
-		<AnimFile>CivBabylonian/Units/Civilian/Villager/Villager.xml</AnimFile>
+		<AnimFile>Celeste/CivBabylonian/Units/Civilian/Villager/Villager.xml</AnimFile>
+		<!-- <AnimFile>CivBabylonian/Units/Civilian/Villager/Villager.xml</AnimFile> -->
 		<CorpseDecalTime>0.0000</CorpseDecalTime>
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
@@ -86899,7 +86903,8 @@
 		<MovementType>water</MovementType>
 		<TurnRate>3.0000</TurnRate>
 		<TurnRadius>0.0000</TurnRadius>
-		<AnimFile>CivBabylonian\Units\Ships\Bireme\Bireme.xml</AnimFile>
+		<AnimFile>Celeste\CivBabylonian\Units\Ships\Bireme\Bireme.xml</AnimFile>		
+		<!--<AnimFile>CivBabylonian\Units\Ships\Bireme\Bireme.xml</AnimFile>-->
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
 		<Icon>UserInterface\Icons\Units\BBireme64_ua</Icon>
@@ -91376,7 +91381,8 @@
 		<MaxRunVelocity>9.0000</MaxRunVelocity>
 		<MovementType>land</MovementType>
 		<TurnRate>18.0000</TurnRate>
-		<AnimFile>CivNorse\Units\Civilian\Villager\Villager.xml</AnimFile>
+		<AnimFile>Celeste\CivNorse\Units\Civilian\Villager\Villager.xml</AnimFile>
+		<!-- <AnimFile>CivNorse\Units\Civilian\Villager\Villager.xml</AnimFile> -->
 		<CorpseDecalTime>0.0000</CorpseDecalTime>
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
@@ -115725,14 +115731,16 @@
 		<ShortRolloverTextID>410005</ShortRolloverTextID>
 		<InitialHitpoints>200.0000</InitialHitpoints>
 		<MaxHitpoints>200.0000</MaxHitpoints>
-		<LOS>12.0000</LOS>
+		<LOS>16.0000</LOS>
 		<ProjectileProtoUnit>Proj_SpearVillager</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>10.0000</TrainPoints>
 		<!-- <BuildLimit>1</BuildLimit> -->
 		<Bounty>1.0000</Bounty>
-		<Cost resourcetype ='Food'>50.0000</Cost>
-		<Cost resourcetype ='Wood'>50.0000</Cost>
+		<Cost resourcetype ='Food'>35.0000</Cost>
+		<Cost resourcetype ='Wood'>35.0000</Cost>
+		<!-- <Cost resourcetype ='Food'>50.0000</Cost>
+		<Cost resourcetype ='Wood'>50.0000</Cost> -->
 		<AllowedAge>1</AllowedAge>
 		<VisualScale>1.1000</VisualScale>
 		<InputContext>RomanEngineerAccel</InputContext>
@@ -115800,7 +115808,8 @@
 		</ProtoAction>
 		<ProtoAction>
 			<Name>Build</Name>
-			<Rate type ='Building'>1.250000</Rate>
+			<Rate type ='Building'>1.350000</Rate>
+			<!-- <Rate type ='Building'>1.250000</Rate> -->
 		</ProtoAction>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
@@ -115821,9 +115830,11 @@
 		<!-- This is used for a special animation when attacking Siege units -->
 		<ProtoAction>
 			<Name>Repair</Name>
-			<Rate type ='Ship'>1.250000</Rate>
+			<Rate type ='Ship'>1.350000</Rate>
+			<!-- <Rate type ='Ship'>1.250000</Rate> -->
 			<Type>Repair</Type>
-			<Rate type ='ConvertableSiege'>1.250000</Rate>
+			<Rate type ='ConvertableSiege'>1.350000</Rate>
+			<!-- <Rate type ='ConvertableSiege'>1.250000</Rate> -->
 			<Type>Repair</Type>
 		</ProtoAction>
 	</Unit>
@@ -116311,11 +116322,11 @@
 		<MaxHitpoints>700.0000</MaxHitpoints>
 		<LOS>53.0000</LOS>
 		<UnitAIType>HandCombative</UnitAIType>
-		<TrainPoints>20.0000</TrainPoints>
+		<TrainPoints>23.0000</TrainPoints>
 		<RepairPoints>10.0000</RepairPoints>
 		<Bounty>4.0000</Bounty>
-		<Cost resourcetype ='Wood'>125.0000</Cost>
-		<Cost resourcetype ='Gold'>100.0000</Cost>
+		<Cost resourcetype ='Wood'>175.0000</Cost>
+		<Cost resourcetype ='Gold'>125.0000</Cost>
 		<CarryCapacity resourcetype ='Food'>100.0000</CarryCapacity>
 		<AllowedAge>2</AllowedAge>
 		<VisualScale>1.0000</VisualScale>
@@ -116364,7 +116375,7 @@
 			<MaxRange>26.000000</MaxRange>
 			<DamageArea>1.000000</DamageArea>
 			<DamageType>Siege</DamageType>
-			<Projectile>Proj_HelepolisArrow</Projectile>
+			<Projectile>Proj_ScorpioBolt</Projectile>
 			<MaxHeight>9.000000</MaxHeight>
 			<ImpactEffect>effects\impacts\ship</ImpactEffect>
 			<Accuracy>1.000000</Accuracy>
@@ -117060,8 +117071,8 @@
 		<PortraitIcon>Celeste\UserInterface\Icons\Units\Romans\AvatarRCenturion_ua</PortraitIcon>
 		<RolloverTextID>410036</RolloverTextID>
 		<ShortRolloverTextID>410037</ShortRolloverTextID>
-		<InitialHitpoints>600.0000</InitialHitpoints>
-		<MaxHitpoints>600.0000</MaxHitpoints>
+		<InitialHitpoints>650.0000</InitialHitpoints>
+		<MaxHitpoints>650.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
 		<ProjectileProtoUnit>Proj_Pilum</ProjectileProtoUnit>
 		<RechargeTime>15.0000</RechargeTime>
@@ -117121,7 +117132,7 @@
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<DamageBonus type ='AbstractPriest'>2.000000</DamageBonus>
-			<Damage>30.000000</Damage>
+			<Damage>40.000000</Damage>
 			<ROF>0.000000</ROF>
 			<DamageType>Hand</DamageType>
 			<ImpactEffect>effects\impacts\meleelite</ImpactEffect>
@@ -117244,7 +117255,6 @@
 		<Trait4>Gear</Trait4>
 		<Trait5>Banner</Trait5>
 		<VanTrait1>VanityWeapon</VanTrait1>
-		<VanTrait2>VanityShield</VanTrait2>
 		<VanTrait3>VanityHelm</VanTrait3>
 		<ObstructionRadiusX>0.9900</ObstructionRadiusX>
 		<ObstructionRadiusZ>0.9900</ObstructionRadiusZ>
@@ -117487,12 +117497,12 @@
 		<Command row ='0' page ='10' column ='0'>Stance1</Command>
 		<Command row ='0' page ='10' column ='2'>Stance3</Command>
 		<Command row ='0' page ='10' column ='1'>Delete</Command>
-		<Tactics>siege.tactics</Tactics>
+		<Tactics>scorpio.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>20.000000</Damage>
 			<ROF>0.000000</ROF>
-			<MinRange>3.000000</MinRange>
+			<MinRange>7.000000</MinRange>
 			<MaxRange>23.000000</MaxRange>
 			<DamageArea>1.000000</DamageArea>
 			<DamageFlags>Gaia Enemy</DamageFlags>
@@ -121503,7 +121513,8 @@
 		<Icon>Celeste\UserInterface\Icons\Buildings\Romans\RMillarium64_ua</Icon>
 		<PortraitIcon>Celeste\UserInterface\Icons\Buildings\Romans\AvatarRMillarium_ua</PortraitIcon>
 		<RolloverTextID>400038</RolloverTextID>
-		<ShortRolloverTextID>400039</ShortRolloverTextID>
+		<ShortRolloverTextID>400038</ShortRolloverTextID>
+		<!-- <ShortRolloverTextID>400039</ShortRolloverTextID> -->
 		<InitialHitpoints>250.0000</InitialHitpoints>
 		<MaxHitpoints>250.0000</MaxHitpoints>
 		<LOS>26.0000</LOS>
@@ -126122,5 +126133,286 @@
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
 		<Flag>Tracked</Flag>
 		<Command>Delete</Command>
+	</Unit>
+	<!-- Missing Vanity Display Stands -->
+	<Unit id ='2076' name ='Gn_VanityShowCase_DragonSlayer'>
+		<DBID>3911</DBID>
+		<DisplayNameID>430147</DisplayNameID>
+		<EditorNameID>430148</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>4.2000</ObstructionRadiusX>
+		<ObstructionRadiusZ>4.5000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste/Equipment/Vanity/VanityShowCase_DragonSlayer.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>UserInterface\Icons\Buildings\VendorFactionBlue_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Buildings\AvatarVendorFactionBlue_ua</PortraitIcon>
+		<RolloverTextID>65481</RolloverTextID>
+		<ShortRolloverTextID>65480</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>10.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Gn_VanityShowCase_Samurai</SoundFile>
+		<BuilderLimit>14</BuilderLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>Economic</UnitType>
+		<UnitType>CountsTowardEconomicScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>RewardDelivery</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>StartsAtFullEfficiency</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>PaintTextureWhenPlacing</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>StartingColonyBuilding</Flag>
+		<Flag>ColonyPlacementCenter</Flag>
+		<Flag>TileAlignPlacement</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>BringsUpQuestProTip</Flag>
+		<Flag>Tracked</Flag>
+		<Contain>AbstractVillager</Contain>
+		<Command row ='0' page ='10' column ='2'>Eject</Command>
+		<Command row ='0' page ='10' column ='3'>TownBell</Command>
+		<Command row ='0' page ='10' column ='3'>ReturnToWork</Command>
+		<Command row ='0' page ='10' column ='4'>Delete</Command>
+		<Command row ='0' page ='10' column ='0'>SetGatherPointEconomy</Command>
+		<Command row ='0' page ='10' column ='1'>SetGatherPointMilitary</Command>
+	</Unit>
+	<Unit id ='2077' name ='Gn_VanityShowCase_Pirate'>
+		<DBID>3912</DBID>
+		<DisplayNameID>430149</DisplayNameID>
+		<EditorNameID>430150</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>4.2000</ObstructionRadiusX>
+		<ObstructionRadiusZ>4.5000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste/Equipment/Vanity/VanityShowCase_Pirate.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>UserInterface\Icons\Buildings\VendorFactionBlue_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Buildings\AvatarVendorFactionBlue_ua</PortraitIcon>
+		<RolloverTextID>65481</RolloverTextID>
+		<ShortRolloverTextID>65480</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>10.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Gn_VanityShowCase_Samurai</SoundFile>
+		<BuilderLimit>14</BuilderLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>Economic</UnitType>
+		<UnitType>CountsTowardEconomicScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>RewardDelivery</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>StartsAtFullEfficiency</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>PaintTextureWhenPlacing</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>StartingColonyBuilding</Flag>
+		<Flag>ColonyPlacementCenter</Flag>
+		<Flag>TileAlignPlacement</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>BringsUpQuestProTip</Flag>
+		<Flag>Tracked</Flag>
+		<Contain>AbstractVillager</Contain>
+		<Command row ='0' page ='10' column ='2'>Eject</Command>
+		<Command row ='0' page ='10' column ='3'>TownBell</Command>
+		<Command row ='0' page ='10' column ='3'>ReturnToWork</Command>
+		<Command row ='0' page ='10' column ='4'>Delete</Command>
+		<Command row ='0' page ='10' column ='0'>SetGatherPointEconomy</Command>
+		<Command row ='0' page ='10' column ='1'>SetGatherPointMilitary</Command>
+	</Unit>
+	<Unit id ='2078' name ='Gn_VanityShowCase_LunchKnight'>
+		<DBID>3913</DBID>
+		<DisplayNameID>430151</DisplayNameID>
+		<EditorNameID>430152</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>4.2000</ObstructionRadiusX>
+		<ObstructionRadiusZ>4.5000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste/Equipment/Vanity/VanityShowCase_LunchKnight.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>UserInterface\Icons\Buildings\VendorFactionBlue_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Buildings\AvatarVendorFactionBlue_ua</PortraitIcon>
+		<RolloverTextID>65481</RolloverTextID>
+		<ShortRolloverTextID>65480</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>10.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Gn_VanityShowCase_Samurai</SoundFile>
+		<BuilderLimit>14</BuilderLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>Economic</UnitType>
+		<UnitType>CountsTowardEconomicScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>RewardDelivery</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>StartsAtFullEfficiency</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>PaintTextureWhenPlacing</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>StartingColonyBuilding</Flag>
+		<Flag>ColonyPlacementCenter</Flag>
+		<Flag>TileAlignPlacement</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>BringsUpQuestProTip</Flag>
+		<Flag>Tracked</Flag>
+		<Contain>AbstractVillager</Contain>
+		<Command row ='0' page ='10' column ='2'>Eject</Command>
+		<Command row ='0' page ='10' column ='3'>TownBell</Command>
+		<Command row ='0' page ='10' column ='3'>ReturnToWork</Command>
+		<Command row ='0' page ='10' column ='4'>Delete</Command>
+		<Command row ='0' page ='10' column ='0'>SetGatherPointEconomy</Command>
+		<Command row ='0' page ='10' column ='1'>SetGatherPointMilitary</Command>
+	</Unit>
+	<Unit id ='2079' name ='Gn_VanityShowCase_Wizard'>
+		<DBID>3914</DBID>
+		<DisplayNameID>430153</DisplayNameID>
+		<EditorNameID>430154</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>4.2000</ObstructionRadiusX>
+		<ObstructionRadiusZ>4.5000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste/Equipment/Vanity/VanityShowCase_Wizard.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>UserInterface\Icons\Buildings\VendorFactionBlue_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Buildings\AvatarVendorFactionBlue_ua</PortraitIcon>
+		<RolloverTextID>65481</RolloverTextID>
+		<ShortRolloverTextID>65480</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>10.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Gn_VanityShowCase_Samurai</SoundFile>
+		<BuilderLimit>14</BuilderLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>Economic</UnitType>
+		<UnitType>CountsTowardEconomicScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>RewardDelivery</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>StartsAtFullEfficiency</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>PaintTextureWhenPlacing</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>StartingColonyBuilding</Flag>
+		<Flag>ColonyPlacementCenter</Flag>
+		<Flag>TileAlignPlacement</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>BringsUpQuestProTip</Flag>
+		<Flag>Tracked</Flag>
+		<Contain>AbstractVillager</Contain>
+		<Command row ='0' page ='10' column ='2'>Eject</Command>
+		<Command row ='0' page ='10' column ='3'>TownBell</Command>
+		<Command row ='0' page ='10' column ='3'>ReturnToWork</Command>
+		<Command row ='0' page ='10' column ='4'>Delete</Command>
+		<Command row ='0' page ='10' column ='0'>SetGatherPointEconomy</Command>
+		<Command row ='0' page ='10' column ='1'>SetGatherPointMilitary</Command>
 	</Unit>
 </Proto>

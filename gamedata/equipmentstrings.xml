@@ -706,9 +706,9 @@
 		<string _locid="703096">Enhanced Fortifications</string>
 		<string _locid="703097">Improves &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Crush Armor&lt;/color&gt;</string>
 		<string _locid="703098">Aqueducts</string>
-		<string _locid="703099">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Engineer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+2 Health Regen. Per Second&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;</string>
+		<string _locid="703099">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Engineer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+3 Health Regen. Per Second&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Health&lt;/color&gt;</string>
 		<string _locid="703100">Bolster</string>
-		<string _locid="703101">Improves &lt;color=0.32 0.65 1.0&gt;Engineer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Buildings Construction Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+100% Siege Repair Rate&lt;/color&gt;</string>
+		<string _locid="703101">Improves &lt;color=0.32 0.65 1.0&gt;Engineer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Buildings Construction Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+100% Siege Repair Rate&lt;/color&gt;</string>
 		<string _locid="703102">Marian Reformation</string>
 		<string _locid="703103">Reduces cost of &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Centurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Aquilifer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Primus Pilus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-50% Gold Cost&lt;/color&gt;</string>
 		<string _locid="703104">Templum</string>

@@ -36564,7 +36564,7 @@
 		<Cost resourcetype="Food">1000.0000</Cost>
 		<Cost resourcetype="Wood">1000.0000</Cost>
 		<Cost resourcetype="Gold">1000.0000</Cost>
-		<Cost resourcetype="stone">600.0000</Cost>
+		<Cost resourcetype="Stone">600.0000</Cost>
 		<ResearchPoints>75.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
@@ -36938,6 +36938,9 @@
 			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
 				<Target type="ProtoUnit">Ro_Bldg_SiegeWorkshop</Target>
 			</Effect>
+			<!-- EDIT PUTTING THIS HERE AS FAILSAFE - PF -->
+			<Effect type="TechStatus" status="obtainable">RomanTechAqueducts</Effect>
+			<Effect type="TechStatus" status="obtainable">RomanTechBolster</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Ro_Ct_BldgForum1" type="Normal">
@@ -38039,8 +38042,8 @@
 	<Tech name="RomanTechSPQR" type="Normal">
 		<DBID>7069</DBID>
 		<DisplayNameID>420050</DisplayNameID>
-		<Cost resourcetype="Wood">250.0000</Cost>
-		<Cost resourcetype="Gold">250.0000</Cost>
+		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Gold">150.0000</Cost>
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C05TechSPQR_ua</Icon>
@@ -38062,8 +38065,8 @@
 	<Tech name="RomanTechAqueducts" type="Normal">
 		<DBID>7070</DBID>
 		<DisplayNameID>420052</DisplayNameID>
-		<Cost resourcetype="Food">150.0000</Cost>
-		<Cost resourcetype="Gold">150.0000</Cost>
+		<Cost resourcetype="Food">125.0000</Cost>
+		<Cost resourcetype="Gold">125.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C05TechAqueducts_ua</Icon>
@@ -38077,19 +38080,19 @@
 			<Effect type="Data" action="SelfHeal" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
 				<Target type="ProtoUnit">Ro_Civ_Villager</Target>
 			</Effect>
-			<Effect type="Data" action="SelfHeal" amount="2.0000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
+			<Effect type="Data" action="SelfHeal" amount="3.0000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
 				<Target type="ProtoUnit">Ro_Civ_Villager</Target>
 			</Effect>
-			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
-				<Target type="ProtoUnit">Ro_Civ_Villager</Target>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<Effect type="Data" action="SelfHeal" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
 				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
 			</Effect>
-			<Effect type="Data" action="SelfHeal" amount="2.0000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
+			<Effect type="Data" action="SelfHeal" amount="3.0000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
 				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
 			</Effect>
-			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
 			</Effect>
 			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="UpdateVisual" unittype="Ro_Bldg_Forum" relativity="Absolute">
@@ -38104,7 +38107,7 @@
 		<DBID>7071</DBID>
 		<DisplayNameID>420054</DisplayNameID>
 		<Cost resourcetype="Wood">300.0000</Cost>
-		<Cost resourcetype="stone">300.0000</Cost>
+		<Cost resourcetype="Stone">300.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C05TechArchConstruction_ua</Icon>
@@ -38127,7 +38130,7 @@
 		<DBID>7072</DBID>
 		<DisplayNameID>420056</DisplayNameID>
 		<Cost resourcetype="Wood">250.0000</Cost>
-		<Cost resourcetype="stone">250.0000</Cost>
+		<Cost resourcetype="Stone">250.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C05TechFortifications_ua</Icon>
@@ -38147,8 +38150,8 @@
 	<Tech name="RomanTechBolster" type="Normal">
 		<DBID>7073</DBID>
 		<DisplayNameID>420058</DisplayNameID>
-		<Cost resourcetype="Wood">250.0000</Cost>
-		<Cost resourcetype="Gold">250.0000</Cost>
+		<Cost resourcetype="Wood">125.0000</Cost>
+		<Cost resourcetype="Gold">125.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C05TechBolster_ua</Icon>
@@ -38165,7 +38168,7 @@
 			<!-- <Effect type="Data" action="AutoRepair" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
 				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
 			</Effect> -->
-			<Effect type="Data" action="Build" amount="1.4000" scaling="0.0000" subtype="WorkRate" unittype="Building" relativity="Percent">
+			<Effect type="Data" action="Build" amount="1.5000" scaling="0.0000" subtype="WorkRate" unittype="Building" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
 			</Effect>
 		</Effects>
@@ -38281,7 +38284,7 @@
 		<Cost resourcetype="Food">1000.0000</Cost>
 		<Cost resourcetype="Wood">1000.0000</Cost>
 		<Cost resourcetype="Gold">1000.0000</Cost>
-		<Cost resourcetype="stone">600.0000</Cost>
+		<Cost resourcetype="Stone">600.0000</Cost>
 		<ResearchPoints>75.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>

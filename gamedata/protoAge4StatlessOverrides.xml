@@ -689,18 +689,22 @@
 		<MaxRunVelocity>12.75000</MaxRunVelocity>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_Millarium">
-		<RolloverTextID>110183</RolloverTextID>
 		<BuildPoints>17.5000</BuildPoints>
 		<Cost resourcetype ='Wood'>20.0000</Cost>
-		<Tactics>pvp_millarium.tactics</Tactics>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Sie_Scorpio">
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<Damage>18.000000</Damage>
+			<DamageBonus type ='AbstractInfantry'>1.750000</DamageBonus>
+		</ProtoAction>
 		<MaxVelocity>5.5000</MaxVelocity>
 		<MaxRunVelocity>8.2500</MaxRunVelocity>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Inf_Centurion">
 		<MaxVelocity>6.5000</MaxVelocity>
 		<MaxRunVelocity>9.75000</MaxRunVelocity>
+		<Armor type="Siege" value="0.5000"/>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Inf_Aquilifer">
 		<MaxVelocity>6.5000</MaxVelocity>
