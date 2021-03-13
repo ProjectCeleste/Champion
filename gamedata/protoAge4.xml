@@ -115869,7 +115869,7 @@
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
-		<Cost resourcetype ='Gold'>100.0000</Cost>
+		<Cost resourcetype ='Gold'>120.0000</Cost>
 		<CarryCapacity resourcetype ='Food'>100.0000</CarryCapacity>
 		<AllowedAge>2</AllowedAge>
 		<VisualScale>1.2000</VisualScale>

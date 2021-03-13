@@ -38337,7 +38337,7 @@
 	<Tech name="RomanTechHerbalMedicine" type="Normal">
 		<DBID>7078</DBID>
 		<DisplayNameID>420064</DisplayNameID>
-		<Cost resourcetype="Gold">400.0000</Cost>
+		<Cost resourcetype="Gold">800.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C05TechHerbalMedicine_ua</Icon>

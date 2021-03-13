@@ -17938,15 +17938,16 @@
 		<string _locid="191011">Top 33%:</string>
 		<string _locid="191012">Top 66%:</string>
 		<string _locid="191013">Participation:</string>
-		<string _locid="191014">Rewards are sent to your Mail Box at the end of the season</string>
+		<string _locid="191014">Rewards are sent to your &lt;color=1.0 1.0 0.0&gt;Mail Box&lt;/color&gt; at the end of the Season.</string>
 		<string _locid="191015">Victories</string>
 		<string _locid="191016">Defeats</string>
 		<string _locid="191017">You need a score of at least %d to qualify for these rewards</string>
 		<string _locid="191018">(Not available in co-op) Enable and disable Skirmish Champion mode, which disables advisors, milestones and stats for gear. Enable this mode if you want to have a classic Age of Empires experience.</string>
 		<string _locid="191019" symbol="cStringYouWantToTravelSparta">Do you want to travel to Sparta now?</string>
 		<string _locid="191020">Low/None</string>
-		<!-- ==================================================== -->
 		<string _locid="191021">Losses</string>
+		<string _locid="191022">Extra Rewards</string>
+		<string _locid="191023">In addition to the rewards for Ranks 1 to 50, you will also get rewarded based on your placement in relation to every other player in each season. \n \nFor example, someone who finishes in Rank 6 will get rewards for both their Rank 6 placement, and the Extra Rewards from being in the Top 33%.</string>
 		<!-- ====================================================-->
 		<!-- NORSE PACK -->
 		<!-- REGION -->
