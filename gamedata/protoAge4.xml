@@ -92829,7 +92829,8 @@
 		<Icon>UserInterface\Icons\Units\NChief64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Units\AvatarNChief_ua</PortraitIcon>
 		<RolloverTextID>67095</RolloverTextID>
-		<ShortRolloverTextID>67094</ShortRolloverTextID>
+		<ShortRolloverTextID>67095</ShortRolloverTextID>
+		<!-- <ShortRolloverTextID>67094</ShortRolloverTextID> -->
 		<InitialHitpoints>1200.0000</InitialHitpoints>
 		<MaxHitpoints>1200.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
@@ -116977,7 +116978,7 @@
 		<Icon>Celeste\UserInterface\Icons\Units\Romans\RAquilifer64_ua</Icon>
 		<PortraitIcon>Celeste\UserInterface\Icons\Units\Romans\AvatarRAquilifer_ua</PortraitIcon>
 		<RolloverTextID>410033</RolloverTextID>
-		<ShortRolloverTextID>410032</ShortRolloverTextID>
+		<ShortRolloverTextID>410033</ShortRolloverTextID>
 		<InitialHitpoints>360.0000</InitialHitpoints>
 		<MaxHitpoints>360.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
@@ -117105,7 +117106,7 @@
 		<UnitType>LogicalTypeLandPickerTarget</UnitType>
 		<UnitType>LogicalTypeExplorer</UnitType>
 		<UnitType>LogicalTypeMinimapFilterMilitary</UnitType>
-		<!-- <UnitType>ConvertableInfantry</UnitType> -->
+		<UnitType>ConvertableInfantry</UnitType>
 		<UnitType>UnitTypeInfantryHeavy1</UnitType>
 		<UnitType>Unit</UnitType>
 		<UnitType>UnitClass</UnitType>
@@ -117216,7 +117217,7 @@
 		<UnitType>AbstractHandCavalry</UnitType>
 		<UnitType>AbstractTransportable</UnitType>
 		<UnitType>UnitTypeCavalryBasic1</UnitType>
-		<!-- <UnitType>ConvertableCavalry</UnitType> -->
+		<UnitType>ConvertableCavalry</UnitType>
 		<UnitType>EquipmentFilterMilitary</UnitType>
 		<Armor type ='Ranged' value ='0.5000'/>
 		<Armor type ='Siege' value ='0.5000'/>
@@ -117264,13 +117265,13 @@
 		<MovementType>land</MovementType>
 		<TurnRate>10.0000</TurnRate>
 		<AnimFile>Celeste\CivRoman\Units\Officer\PrimusPilus\PrimusPilus.xml</AnimFile>
-		<DeadReplacement>Ro_Inf_PrimusPilus_Transition</DeadReplacement>
+		<DeadReplacement>Ro_Inf_PrimusPilus_LastStand</DeadReplacement>
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
 		<Icon>Celeste\UserInterface\Icons\Units\Romans\RPrimusPilus64_ua</Icon>
 		<PortraitIcon>Celeste\UserInterface\Icons\Units\Romans\AvatarRPrimusPilus_ua</PortraitIcon>
 		<RolloverTextID>410045</RolloverTextID>
-		<ShortRolloverTextID>410044</ShortRolloverTextID>
+		<ShortRolloverTextID>410045</ShortRolloverTextID>
 		<InitialHitpoints>1500.0000</InitialHitpoints>
 		<MaxHitpoints>1500.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
@@ -117509,7 +117510,7 @@
 			<DamageType>Siege</DamageType>
 			<Projectile>Proj_ScorpioBolt</Projectile>
 			<MaxHeight>0.800000</MaxHeight>
-			<ImpactEffect>effects\impacts\siege1</ImpactEffect>
+			<ImpactEffect>effects\impacts\siege4</ImpactEffect>
 			<DamageBonus type ='AbstractInfantry'>1.500000</DamageBonus>
 		</ProtoAction>
 	</Unit>

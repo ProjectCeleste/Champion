@@ -1061,6 +1061,7 @@
 			<ROF>0.000000</ROF>
 		</ProtoAction>
 		<Tactics>pvp_priest.tactics</Tactics>
+		<Cost resourcetype="Gold">110.0000</Cost>
 		<RolloverTextID>110174</RolloverTextID>
 		<ShortRolloverTextID>110173</ShortRolloverTextID>
 		<MaxVelocity>6.5000</MaxVelocity>

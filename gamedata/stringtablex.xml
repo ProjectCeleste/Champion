@@ -15360,8 +15360,8 @@
 		<string _locid="67091">Fast, effective against Ranged and Cavalry</string>
 		<string _locid="67092">Ulfheðinn</string>
 		<string _locid="67093">No_Inf_Ulfhednar__Ulfhedinn</string>
-		<string _locid="67094">Boosts health of nearby friendly units</string>
-		<string _locid="67095">Boosts health of nearby friendly units by 20%</string>
+		<string _locid="67094">Boosts health of nearby friendly units, Immune to Conversion</string>
+		<string _locid="67095">Boosts health of nearby friendly units by 20%, Immune to Conversion</string>
 		<string _locid="67096">Chief</string>
 		<string _locid="67097">No_Inf_Chief__</string>
 		<string _locid="67098">Effective against Infantry</string>
@@ -17111,7 +17111,9 @@
 		<string _locid="110182">Improves Egyptian &lt;color=0.32 0.65 1.0&gt;Priest&lt;/color&gt; units.*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110183">Boosts movement speed of nearby friendly military units by 5%</string>
 		<string _locid="110184">Improves &lt;color=0.32 0.65 1.0&gt;Eques&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Snare Resistance &lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Pierce Armor&lt;/color&gt;</string>
-		<string _locid="110185">Improves &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Charge Attack\n(x3.0 Bonus Damage)&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110185">Improves &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Charge Attack\n(x2.25 Bonus Damage)&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110186">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;</string>
+		<string _locid="110187">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Snare&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;</string>
 		<!-- ====================================================-->
 		<!-- Celeste New PvP Maps -->
 		<string _locid="130001" symbol="cStringMarshlands">Marshlands</string>
@@ -18932,8 +18934,8 @@
 		<string _locid="410029">Ro_Cav_Horseman_</string>
 		<string _locid="410030">Aquilifer</string>
 		<string _locid="410031">Ro_Inf_Aquilifer_</string>
-		<string _locid="410032">Boosts damage dealt by friendly units</string>
-		<string _locid="410033">Boosts damage dealt by friendly units by 10%</string>
+		<string _locid="410032">Boosts damage dealt by friendly units, Immune to Conversion</string>
+		<string _locid="410033">Boosts damage dealt by friendly units by 10%, Immune to Conversion</string>
 		<string _locid="410034">Centurion</string>
 		<string _locid="410035">Ro_Inf_Centurion_</string>
 		<string _locid="410036">Expensive, heavy-hitting armored warrior</string>
@@ -18944,8 +18946,8 @@
 		<string _locid="410041">Mounted warrior, good at absorbing damage, slowly regenerates health</string>
 		<string _locid="410042">Primus Pilus</string>
 		<string _locid="410043">Ro_Cav_PrimusPilus_</string>
-		<string _locid="410044">Reduces damage of nearby enemy units</string>
-		<string _locid="410045">Reduces damage of nearby enemy units by 10%</string>
+		<string _locid="410044">Reduces damage of nearby enemy units, Immune to Conversion</string>
+		<string _locid="410045">Reduces damage of nearby enemy units by 10%, Immune to Conversion</string>
 		<string _locid="410046">Ro_Sie_BatteringRam_</string>
 		<string _locid="410047">Scorpio</string>
 		<string _locid="410048">Ro_Sie_Scorpio_</string>
@@ -19003,7 +19005,7 @@
 		<string _locid="420020">Legionary Champion</string>
 		<string _locid="420021">Improves &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Damage&lt;/color&gt;</string>
 		<string _locid="420022">Bellum Romanum</string>
-		<string _locid="420023">Improves &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Charge Attack\n(x3.0 Bonus Damage)&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;</string>
+		<string _locid="420023">Improves &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Charge Attack\n(x2.25 Bonus Damage)&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
 		<string _locid="420024">Elite Legionary Champion</string>
 		<string _locid="420025">Eques Champion</string>
 		<string _locid="420026">Improves &lt;color=0.32 0.65 1.0&gt;Eques&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>

@@ -33741,11 +33741,11 @@
 	<Tech name="PVP_NorseTechBowman_Upgrade1" type="Normal">
 		<DBID>5779</DBID>
 		<DisplayNameID>67532</DisplayNameID>
-		<Cost resourcetype="Gold">600.0000</Cost>
+		<Cost resourcetype="Gold">800.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C07TechBowmanChampion_ua</Icon>
-		<RolloverTextID>67531</RolloverTextID>
+		<RolloverTextID>110187</RolloverTextID>
 		<ContentPack>24</ContentPack>
 		<Flag>IsAward</Flag>
 		<Prereqs>
@@ -33754,6 +33754,10 @@
 		<Effects>
 			<Effect type="SetName" proto="No_Arc_Bowman" culture="none" newName="67533"/>
 			<Effect type="Data" action="RangedAttack" amount="0.8000" scaling="0.0000" subtype="TargetSpeedBoost" relativity="Percent">
+				<Target type="ProtoUnit">No_Arc_Bowman</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">No_Arc_Bowman</Target>
 			</Effect>
 		</Effects>
@@ -33811,7 +33815,7 @@
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C03TechBowmanChampion_ua</Icon>
-		<RolloverTextID>64647</RolloverTextID>
+		<RolloverTextID>110186</RolloverTextID>
 		<ContentPack>5</ContentPack>
 		<Flag>IsAward</Flag>
 		<Prereqs>
@@ -33822,6 +33826,10 @@
 				<Target type="ProtoUnit">Ce_Arc_Bowman</Target>
 			</Effect>
 			<Effect type="SetName" proto="Ce_Arc_Bowman" culture="none" newName="64649"/>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Bowman</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="PVP_GreekTechBallista_Upgrade1" type="Normal">
@@ -37112,6 +37120,9 @@
 			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
 				<Target type="ProtoUnit">Ro_Inf_Centurion</Target>
 			</Effect>
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="ConvertResist" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Centurion</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Ro_Ct_UnitDecurion1" type="Normal">
@@ -37129,6 +37140,9 @@
 		</Prereqs>
 		<Effects>
 			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
+			</Effect>
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="ConvertResist" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
 			</Effect>
 		</Effects>
@@ -37697,7 +37711,7 @@
 			<Effect type="Data" action="Charge" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
 				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
 			</Effect>
 		</Effects>
@@ -37723,7 +37737,7 @@
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Cav_Eques</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Cav_Eques</Target>
 			</Effect>
 		</Effects>
@@ -43459,13 +43473,13 @@
 		</Prereqs>
 		<Effects>
 			<Effect type="SetName" proto="Ro_Cav_Eques" culture="none" newName="420025"/>
-			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Cav_Eques</Target>
 			</Effect>
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Cav_Eques</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Cav_Eques</Target>
 			</Effect>
 		</Effects>
