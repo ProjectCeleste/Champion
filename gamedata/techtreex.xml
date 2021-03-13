@@ -33822,12 +33822,12 @@
 			<SpecificAge>Age3</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.1000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Arc_Bowman</Target>
 			</Effect>
 			<Effect type="SetName" proto="Ce_Arc_Bowman" culture="none" newName="64649"/>
 			<!-- EDIT ADDED -->
-			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Arc_Bowman</Target>
 			</Effect>
 		</Effects>
@@ -37373,6 +37373,9 @@
 			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
 				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
 			</Effect>
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Ro_Ct_UnitClinicus1" type="Normal">
@@ -38381,6 +38384,9 @@
 			<Effect type="TechStatus" status="obtainable">PVP_RomanTechCivilEngineering</Effect>
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
 			</Effect>
 		</Effects>
 	</Tech>

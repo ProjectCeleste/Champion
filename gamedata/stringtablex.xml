@@ -17112,7 +17112,7 @@
 		<string _locid="110183">Boosts movement speed of nearby friendly military units by 5%</string>
 		<string _locid="110184">Improves &lt;color=0.32 0.65 1.0&gt;Eques&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Snare Resistance &lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Pierce Armor&lt;/color&gt;</string>
 		<string _locid="110185">Improves &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Charge Attack\n(x2.25 Bonus Damage)&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110186">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;</string>
+		<string _locid="110186">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;</string>
 		<string _locid="110187">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Snare&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;</string>
 		<!-- ====================================================-->
 		<!-- Celeste New PvP Maps -->
@@ -17938,16 +17938,15 @@
 		<string _locid="191011">Top 33%:</string>
 		<string _locid="191012">Top 66%:</string>
 		<string _locid="191013">Participation:</string>
-		<string _locid="191014">Rewards are sent to your &lt;color=1.0 1.0 0.0&gt;Mail Box&lt;/color&gt; at the end of the Season.</string>
+		<string _locid="191014">Rewards are sent to your Mail Box at the end of the season</string>
 		<string _locid="191015">Victories</string>
 		<string _locid="191016">Defeats</string>
 		<string _locid="191017">You need a score of at least %d to qualify for these rewards</string>
 		<string _locid="191018">(Not available in co-op) Enable and disable Skirmish Champion mode, which disables advisors, milestones and stats for gear. Enable this mode if you want to have a classic Age of Empires experience.</string>
 		<string _locid="191019" symbol="cStringYouWantToTravelSparta">Do you want to travel to Sparta now?</string>
 		<string _locid="191020">Low/None</string>
+		<!-- ==================================================== -->
 		<string _locid="191021">Losses</string>
-		<string _locid="191022">Extra Rewards</string>
-		<string _locid="191023">In addition to the rewards for Ranks 1 to 50, you will also get rewarded based on your placement in relation to every other player in each season. \n \nFor example, someone who finishes in Rank 6 will get rewards for both their Rank 6 placement, and the Extra Rewards from being in the Top 33%.</string>
 		<!-- ====================================================-->
 		<!-- NORSE PACK -->
 		<!-- REGION -->
