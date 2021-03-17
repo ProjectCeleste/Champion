@@ -617,6 +617,19 @@
                         "r": 4,
                         "c": 20
                     }
+                },
+                {
+                    "tech": "Ro_Ct_UnitEnneris1",
+                    "icon": "Celeste/UserInterface/Icons/techs/c05/c05_economy_techtree/c05_unitenneris_Normal_ua.webp",
+                    "pos": {
+                        "r": 4,
+                        "c": 28
+                    },
+                    "stats": {
+                        "MaxRangeBuilding": 48,
+                        "DamageSiege": 27,
+                        "DamageSiegeEnneris": 23
+                    }
                 }
             ],
             [
