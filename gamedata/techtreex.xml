@@ -30737,9 +30737,12 @@
 			<SpecificAge>Age0</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" action="SelfHeal" amount="15.0000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
+			<Effect type="Data" action="SelfHeal" amount="10.0000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
 				<Target type="ProtoUnit">NPC_NorthernHero01</Target>
 			</Effect>
+			<!-- <Effect type="Data" action="SelfHeal" amount="15.0000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
+				<Target type="ProtoUnit">NPC_NorthernHero01</Target>
+			</Effect> -->
 			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">NPC_NorthernHero01</Target>
 			</Effect>
@@ -35898,6 +35901,10 @@
 			<Effect type="Data" action="Heal" amount="1.2000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Percent">
 				<Target type="ProtoUnit">AbstractPriest</Target>
 			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" action="AreaHeal" amount="1.2000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Percent">
+				<Target type="ProtoUnit">AbstractPriest</Target>
+			</Effect>
 			<Effect type="Data" action="Convert" amount="0.8000" scaling="0.0000" subtype="WorkRate" unittype="StandardConvertable" relativity="Percent">
 				<Target type="ProtoUnit">AbstractPriest</Target>
 			</Effect>
@@ -35919,6 +35926,10 @@
 		<ContentPack>1</ContentPack>
 		<Effects>
 			<Effect type="Data" action="Heal" amount="1.1600" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Percent">
+				<Target type="ProtoUnit">AbstractPriest</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" action="AreaHeal" amount="1.1600" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Percent">
 				<Target type="ProtoUnit">AbstractPriest</Target>
 			</Effect>
 			<Effect type="Data" action="Convert" amount="0.8400" scaling="0.0000" subtype="WorkRate" unittype="StandardConvertable" relativity="Percent">
@@ -35944,6 +35955,10 @@
 			<Effect type="Data" action="Heal" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Percent">
 				<Target type="ProtoUnit">AbstractPriest</Target>
 			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" action="AreaHeal" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Percent">
+				<Target type="ProtoUnit">AbstractPriest</Target>
+			</Effect>
 			<Effect type="Data" action="Convert" amount="0.8800" scaling="0.0000" subtype="WorkRate" unittype="StandardConvertable" relativity="Percent">
 				<Target type="ProtoUnit">AbstractPriest</Target>
 			</Effect>
@@ -35965,6 +35980,10 @@
 		<ContentPack>1</ContentPack>
 		<Effects>
 			<Effect type="Data" action="Heal" amount="1.0800" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Percent">
+				<Target type="ProtoUnit">AbstractPriest</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" action="AreaHeal" amount="1.0800" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Percent">
 				<Target type="ProtoUnit">AbstractPriest</Target>
 			</Effect>
 			<Effect type="Data" action="Convert" amount="0.9200" scaling="0.0000" subtype="WorkRate" unittype="StandardConvertable" relativity="Percent">
@@ -40696,13 +40715,13 @@
 			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
 			</Effect>
-			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
 			</Effect>
-			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
 			</Effect>
-			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
 			</Effect>
 		</Effects>

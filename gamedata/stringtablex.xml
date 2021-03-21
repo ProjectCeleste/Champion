@@ -17066,7 +17066,7 @@
 		<string _locid="110137">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Eques&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110138">Improves &lt;color=0.32 0.65 1.0&gt;Balearic Slinger&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Cretan Bowman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gallic Horseman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-10% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110139">Improves &lt;color=0.32 0.65 1.0&gt;Balearic Slinger&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Cretan Bowman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gallic Horseman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-10% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110140">Improves &lt;color=0.32 0.65 1.0&gt;Balearic Slinger&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Cretan Bowman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gallic Horseman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110140">Improves &lt;color=0.32 0.65 1.0&gt;Balearic Slinger&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Cretan Bowman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gallic Horseman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110141">Improves &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Centurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Aquilifer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Primus Pilus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+4&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+4&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Centurion&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+2&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Aquilifer&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110142">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Shield Bearer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Royal Guard&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-15% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110143">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Shield Bearer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Royal Guard&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
@@ -17129,6 +17129,8 @@
 		<string _locid="130011" symbol="cStringTundra">Tundra</string>
 		<string _locid="130012" symbol="cStringCompetitiveRandom">Competitive Random</string>
 		<string _locid="130013" symbol="cStringSpartaMapPool">Ranked Map Pool</string>
+		<string _locid="130014" symbol="cStringTiny">Tiny</string>
+		<string _locid="130015" symbol="cStringConnectedRivers">Connected Rivers</string>
 		<!-- ====================================================-->
 		<!-- Heroic Spartan Vanity -->
 		<string _locid="140001">Vanity Shield</string>
@@ -17938,15 +17940,22 @@
 		<string _locid="191011">Top 33%:</string>
 		<string _locid="191012">Top 66%:</string>
 		<string _locid="191013">Participation:</string>
-		<string _locid="191014">Rewards are sent to your Mail Box at the end of the season</string>
+		<string _locid="191014">Rewards are sent to your &lt;color=1.0 1.0 0.0&gt;Mail Box&lt;/color&gt; at the end of the Season.</string>
 		<string _locid="191015">Victories</string>
 		<string _locid="191016">Defeats</string>
 		<string _locid="191017">You need a score of at least %d to qualify for these rewards</string>
 		<string _locid="191018">(Not available in co-op) Enable and disable Skirmish Champion mode, which disables advisors, milestones and stats for gear. Enable this mode if you want to have a classic Age of Empires experience.</string>
 		<string _locid="191019" symbol="cStringYouWantToTravelSparta">Do you want to travel to Sparta now?</string>
 		<string _locid="191020">Low/None</string>
-		<!-- ==================================================== -->
 		<string _locid="191021">Losses</string>
+		<string _locid="191022">Extra Rewards</string>
+		<string _locid="191023">In addition to the rewards for Ranks 1 to 50, you will also get rewarded based on your placement in relation to every other player in each season. \n \nFor example, someone who finishes in Rank 6 will get rewards for both their Rank 6 placement, and the Extra Rewards from being in the Top 33%.</string>
+		<string _locid="191025">Random &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; item</string>
+		<string _locid="191026">Random &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; or &lt;color=0.80 0.32 1.0&gt;Epic&lt;/color&gt; item</string>
+		<string _locid="191027">Random &lt;color=0.80 0.32 1.0&gt;Epic&lt;/color&gt; item</string>
+		<string _locid="191028">In addition to the rewards for Ranks 1 to 25, you will also get rewarded based on your placement in relation to every other player in each season. \n \nFor example, someone who finishes in Rank 6 will get rewards for both their Rank 6 placement, and the Extra Rewards from being in the Top 33%.</string>
+		<!-- Friends List -->
+		<string _locid="191050">You can add new friends via the &lt;color=1.0 1.0 0.0&gt;Friends&lt;/color&gt; menu in the &lt;color=1.0 1.0 0.0&gt;Launcher&lt;/color&gt;.</string>
 		<!-- ====================================================-->
 		<!-- NORSE PACK -->
 		<!-- REGION -->
@@ -18654,6 +18663,7 @@
 		<string _locid="300033" symbol="cStringSpartaLocked">In order to play PvP, you need to unlock the Sparta region. Speak to the City Ambassador in your Capital City and complete the &quot;Sparta!&quot; quest.</string>
 		<string _locid="300034" symbol="cStringSkirmishLocked">In order to play Skirmish, you need to unlock the Cyprus region. Speak to Marcus Pollux in your Capital City and complete the &quot;Skirmish Awaits!&quot; quest.</string>
 		<string _locid="300035" symbol="cStringCreteLocked">In order to play Defense of Crete Mode, you need to unlock the Crete region. Speak to Marcus Pollux in your Capital City and complete the &quot;King Minos Needs You!&quot; quest.</string>
+		<string _locid="300036" symbol="cStringNoReforge">You cannot reforge this item. Non-Legendary items, store-bought items, Event items and Questline completion reward items cannot be reforged.</string>
 		<!-- ====================================================-->
 		<!-- PDLC Store Fix (301000-301999) -->
 		<string _locid="301000">Exclusive Advisors</string>
@@ -18881,7 +18891,7 @@
 		<string _locid="400170">The Roman Pantheon</string>
 		<string _locid="400171">Capitoline Wolf</string>
 		<string _locid="400172">Ro_Cap_CapitolineWolf_</string>
-		<string _locid="400173">A statue of Remus, Romolus and the Capitoline Wolf</string>
+		<string _locid="400173">A statue of Remus, Romulus and the Capitoline Wolf</string>
 		<string _locid="400174">Triumphal Arch</string>
 		<string _locid="400175">Ro_Cap_TriumphalArch_</string>
 		<string _locid="400176">A Roman Triumphal Arch</string>

@@ -86667,6 +86667,8 @@
 		<Contain>AbstractHandCavalry</Contain>
 		<Contain>UnitTypeVillager1</Contain>
 		<Contain>AbstractPriest</Contain>
+		<!-- EDIT ADDED -->
+		<Contain>Ro_Civ_Engineer</Contain>
 		<Command row ='0' page ='10' column ='1'>Eject</Command>
 		<Command row ='0' page ='10' column ='0'>Stance1</Command>
 		<Command row ='0' page ='10' column ='2'>Stance3</Command>
@@ -115848,7 +115850,6 @@
 		<Trait1>Staffs2H</Trait1>
 		<Trait3>ArmorCloth</Trait3>
 		<Trait4>GearPriest</Trait4>
-		<VanTrait3>VanityHelm</VanTrait3>
 		<ObstructionRadiusX>0.4900</ObstructionRadiusX>
 		<ObstructionRadiusZ>0.4900</ObstructionRadiusZ>
 		<FormationCategory>Ranged</FormationCategory>
@@ -115869,7 +115870,7 @@
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
-		<Cost resourcetype ='Gold'>120.0000</Cost>
+		<Cost resourcetype ='Gold'>100.0000</Cost>
 		<CarryCapacity resourcetype ='Food'>100.0000</CarryCapacity>
 		<AllowedAge>2</AllowedAge>
 		<VisualScale>1.2000</VisualScale>
@@ -117512,6 +117513,7 @@
 			<MaxHeight>0.800000</MaxHeight>
 			<ImpactEffect>effects\impacts\siege4</ImpactEffect>
 			<DamageBonus type ='AbstractInfantry'>1.500000</DamageBonus>
+			<DamageBonus type="AbstractArcher">1.250000</DamageBonus>
 		</ProtoAction>
 	</Unit>
 	<Unit id ='1942' name ='Ro_Sie_Onager'>

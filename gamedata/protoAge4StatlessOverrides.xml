@@ -696,7 +696,8 @@
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>18.000000</Damage>
-			<DamageBonus type ='AbstractInfantry'>1.750000</DamageBonus>
+			<DamageBonus type ='AbstractInfantry'>2.000000</DamageBonus>
+			<DamageBonus type="AbstractArcher">1.500000</DamageBonus>
 		</ProtoAction>
 		<MaxVelocity>5.5000</MaxVelocity>
 		<MaxRunVelocity>8.2500</MaxRunVelocity>
