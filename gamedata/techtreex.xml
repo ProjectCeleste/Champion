@@ -38064,10 +38064,10 @@
 			<Effect type="Data" amount="-0.8000" scaling="0.0000" subtype="Market" component="BuyDelta" relativity="Absolute">
 				<Target type="Player"/>
 			</Effect>
-			<Effect type="Data" amount="-0.1000" scaling="0.0000" subtype="Market" component="BuyFactor" relativity="Absolute">
+			<Effect type="Data" amount="-0.1750" scaling="0.0000" subtype="Market" component="BuyFactor" relativity="Absolute">
 				<Target type="Player"/>
 			</Effect>
-			<Effect type="Data" amount="0.1000" scaling="0.0000" subtype="Market" component="SellFactor" relativity="Absolute">
+			<Effect type="Data" amount="0.1750" scaling="0.0000" subtype="Market" component="SellFactor" relativity="Absolute">
 				<Target type="Player"/>
 			</Effect>
 			<!--<Effect type="Data" amount="-0.1000" scaling="0.0000" subtype="TributePenalty" relativity="Absolute">
@@ -43464,7 +43464,7 @@
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\EgyptTechPriestSpeed1_ua</Icon>
-		<RolloverTextID>56366</RolloverTextID>
+		<RolloverTextID>110182</RolloverTextID>
 		<ContentPack>2</ContentPack>
 		<Flag>IsAward</Flag>
 		<Prereqs>
@@ -43512,7 +43512,7 @@
 	<Tech name="PVP_RomanTechLegionary_Upgrade2" type="Normal">
 		<DBID>7314</DBID>
 		<DisplayNameID>420022</DisplayNameID>
-		<Cost resourcetype="Gold">1000.0000</Cost>
+		<Cost resourcetype="Gold">800.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C05TechBellumRomanum_ua</Icon>

@@ -57793,6 +57793,8 @@
 		<Armor type ='Ranged' value ='0.8000'/>
 		<Train row ='0' page ='0' column ='1'>UnitTypeSiegeCatapult1</Train>
 		<Train row ='0' page ='0' column ='0'>UnitTypeSiegeRam1</Train>
+		<!-- Added for Persian Coercion -->
+		<Train row ='0' page ='0' column ='2'>UnitTypeSiegeBallista1</Train>
 		<Tech row ='1' column ='0'>PersiaTechBatteringRam1_Shadow</Tech>
 		<Tech row ='1' column ='0'>PersiaTechBatteringRam2_Shadow</Tech>
 		<Tech row ='1' column ='0'>PersiaTechBatteringRam3</Tech>
@@ -76311,7 +76313,7 @@
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
 		<Flag>TieAnimTimeToBuildPercent</Flag>
-		<Flag>BringsUpAllianceDialog</Flag>
+		<!-- <Flag>BringsUpAllianceDialog</Flag> -->
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
 	</Unit>
@@ -76490,7 +76492,7 @@
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
 		<Flag>TieAnimTimeToBuildPercent</Flag>
-		<Flag>BringsUpAllianceDialog</Flag>
+		<!-- <Flag>BringsUpAllianceDialog</Flag> -->
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
 	</Unit>
@@ -77165,7 +77167,7 @@
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
 		<Flag>TieAnimTimeToBuildPercent</Flag>
-		<Flag>BringsUpAllianceDialog</Flag>
+		<!-- <Flag>BringsUpAllianceDialog</Flag> -->
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
 	</Unit>
@@ -116383,6 +116385,7 @@
 			<Accuracy>1.000000</Accuracy>
 			<TrackRating>16.000000</TrackRating>
 		</ProtoAction>
+		<!-- This is actually the anti-building attack -->
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<Damage>23.000000</Damage>

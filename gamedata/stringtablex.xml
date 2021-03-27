@@ -2805,7 +2805,7 @@
 		<string _locid="52134">Hippikons gain a 6% chance to deal a critical strike</string>
 		<!-- EDIT ORG <string _locid="52134">Hippikons gain a 2% chance to deal a critical strike</string>-->
 		<string _locid="52135">Leather-Worker Ptolemais</string>
-		<string _locid="52136">Toxotai and Gastraphetes deal 15% bonus damage against Infantry and Siege units and have 20% more armor against splash damage</string>
+		<string _locid="52136">Toxotai and Gastraphetes deal 15% bonus damage against Infantry and Siege units and are 20% more resistant to splash damage</string>
 		<!-- <string _locid="52136">Toxotai and Gastraphetes have 15% more armor against Infantry units</string> -->
 		<string _locid="52137">Bolt-Carrier Seleucus</string>
 		<string _locid="52138">Ballistas deal 15% more damage.</string>
@@ -7095,9 +7095,9 @@
 		<!-- EDIT ORG <string _locid="57154">Hippikons gain a 3% chance to deal a critical strike</string>
 		<string _locid="57155">Hippikons gain a 4% chance to deal a critical strike</string>
 		<string _locid="57156">Hippikons gain a 5% chance to deal a critical strike</string>-->
-		<string _locid="57157">Toxotai and Gastraphetes deal 20% bonus damage against Infantry and Siege units and have 30% more armor against splash damage</string>
-		<string _locid="57158">Toxotai and Gastraphetes deal 25% bonus damage against Infantry and Siege units and have 40% more armor against splash damage</string>
-		<string _locid="57159">Toxotai and Gastraphetes deal 30% bonus damage against Infantry and Siege units and have 50% more armor against splash damage</string>
+		<string _locid="57157">Toxotai and Gastraphetes deal 20% bonus damage against Infantry and Siege units and are 30% more resistant to splash damage</string>
+		<string _locid="57158">Toxotai and Gastraphetes deal 25% bonus damage against Infantry and Siege units and are 40% more resistant to splash damage</string>
+		<string _locid="57159">Toxotai and Gastraphetes deal 30% bonus damage against Infantry and Siege units and are 50% more resistant to splash damage</string>
 		<!-- <string _locid="57157">Toxotai and Gastraphetes have 20% more armor against Infantry units</string>
 		<string _locid="57158">Toxotai and Gastraphetes have 25% more armor against Infantry units</string>
 		<string _locid="57159">Toxotai and Gastraphetes have 30% more armor against Infantry units</string> -->
@@ -7405,7 +7405,7 @@
 		<string _locid="57480" symbol="cStringCantCloseTab">You cannot remove this tab.</string>
 		<string _locid="57481" symbol="cStringCantMakeTab">You cannot create another tab.</string>
 		<string _locid="57482" symbol="cStringMailErrorItemNotSendable">This item cannot be sent in the mail.</string>
-		<string _locid="57483">Good ol&apos; Peepaw needs fresh Maple Sap to make his yummy maple syrup. No one tells him he&apos;s the only one who likes it.</string>
+		<string _locid="57483">Good ol&apos; Peepaw needs fresh Maple Sap to make his yummy maple syrup. No one tells him he&apos;s the only one who likes it. \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10&lt;/color&gt;</string>
 		<!-- ORG <string _locid="57483">Good ol&apos; Peepaw needs fresh Maple Sap to make his yummy maple syrup. No one tells him he&apos;s the only one who likes it. Used to craft items and construct city buildings.</string> -->
 		<string _locid="57484">Only good ol&apos; Peepaw can gather Maple Sap from these trees for his syrup</string>
 		<string _locid="57485">Only good ol&apos; Peepaw can gather Maple Sap from these trees for his syrup</string>
@@ -12227,7 +12227,7 @@
 		<string _locid="63842">Bonus</string>
 		<string _locid="63843">Points</string>
 		<string _locid="63844">Total</string>
-		<string _locid="63845">Empire Points are used to purchase many things within the world of Age of Empires Online. They can be earned in-game by playing Quests. You also receive Empire Points by logging into the game daily. You can find your daily login rewards in your in-game mail.</string>
+		<string _locid="63845">Empire Points are used to purchase many things within the world of Age of Empires Online. They can be earned in-game by playing Quests. You also receive Empire Points as part of the Daily Login Rewards.</string>
 		<string _locid="63846">Empire Points are associated with your account, so they can be used with any civilization.</string>
 		<string _locid="63847">Additionally, you can earn Empire points by participating on the Sparta PvP or Crete competitive seasons.</string>
 		<string _locid="63848">Empire Points can also be earned by participating in Community Events. Visit the Forums and Discord for more info!</string>
@@ -14602,7 +14602,7 @@
 		<string _locid="66325">Show Quest Tracker</string>
 		<string _locid="66326">Hide Quest Tracker</string>
 		<string _locid="66327">Verdant Aloe</string>
-		<string _locid="66328">This Ticket can be turned in for a random piece of Vanity gear, visit Vanity Island and speak to Monty</string>
+		<string _locid="66328">This Ticket can be turned in for a random piece of Vanity gear, visit Vanity Island and speak to Monty \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10&lt;/color&gt;</string>
 		<string _locid="66329">Improves &lt;color=0.32 0.65 1.0&gt;Ox Cart&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;</string>
 		<string _locid="66330">Reinforced Cart</string>
 		<string _locid="66331">Improves &lt;color=0.32 0.65 1.0&gt;Ox Cart&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Ability to Garrison 8 &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;</string>
@@ -15022,7 +15022,7 @@
 		<string _locid="66745" symbol="cStringEmpireVaultSlotPurchaseFailed">Slot purchase failed</string>
 		<string _locid="66746">Copper Age</string>
 		<string _locid="66747">Town Center upgrade 1</string>
-		<string _locid="66748">This Ticket can be turned in for a random selection of level-appropriate gear (up to 30), speak to Marcus Pollux in your Capital City</string>
+		<string _locid="66748">This Ticket can be turned in for a random selection of level-appropriate gear (up to 30), speak to Marcus Pollux in your Capital City \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10&lt;/color&gt;</string>
 		<string _locid="66749">Enraged minion of King Tusk</string>
 		<string _locid="66750">Enraged minion of King Tusk</string>
 		<string _locid="66751">Enraged Boar</string>
@@ -15079,12 +15079,12 @@
 		<string _locid="66802">Melee and ranged warrior, effective against Infantry</string>
 		<string _locid="66803">Assassin</string>
 		<string _locid="66804">NPC_SH_HeroicImmortal__</string>
-		<string _locid="66805">Green fungus and various mushrooms</string>
-		<string _locid="66806">Golden urn overflowing with sesame seeds</string>
-		<string _locid="66807">Cinnamon and other piles of spices</string>
-		<string _locid="66808">A glass flagon of honey</string>
-		<string _locid="66809">A small vial containing a glowing elixir</string>
-		<string _locid="66810">Tiny little umbrellas you put in drinks</string>
+		<string _locid="66805">Green fungus and various mushrooms \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10&lt;/color&gt;</string>
+		<string _locid="66806">Golden urn overflowing with sesame seeds \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10&lt;/color&gt;</string>
+		<string _locid="66807">Cinnamon and other piles of spices \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10&lt;/color&gt;</string>
+		<string _locid="66808">A glass flagon of honey \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10&lt;/color&gt;</string>
+		<string _locid="66809">A small vial containing a glowing elixir \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10&lt;/color&gt;</string>
+		<string _locid="66810">Tiny little umbrellas you put in drinks \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10&lt;/color&gt;</string>
 		<string _locid="66811" symbol="cStringHelpStringWorkRate">Work Rate</string>
 		<string _locid="66812">Angry, angry hippo</string>
 		<string _locid="66813">Angry, angry hippo</string>
@@ -16836,6 +16836,7 @@
 		<string _locid="100028">Athenian Training Manual</string>
 		<!-- MAP Page Aegean Sea -->
 		<string _locid="100029">Aegean Sea</string>
+		<string _locid="100030">Greece</string>
 		<!-- ==================================================== -->
 		<!-- Celeste Gear Pack 2-->
 		<string _locid="100100">Amunet&apos;s Vest of Foresight</string>
@@ -17608,28 +17609,28 @@
 		<!-- Celeste Material Stuff -->
 		<string _locid="151001">This Token can be redeemed for various rewards. Speak to the War Commander in Sparta</string>
 		<string _locid="151002">Sack of Empire Points</string>
-		<string _locid="151003">Sell this to a Vendor to add Empire Points to your account.</string>
-		<string _locid="151004">A finely cut Emerald</string>
+		<string _locid="151003">Sell this to a vendor to add Empire Points to your account. \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;5000&lt;/color&gt;</string>
+		<string _locid="151004">A finely cut Emerald \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;1000&lt;/color&gt;</string>
 		<string _locid="151005">Flawless Emerald</string>
-		<string _locid="151006">A Persian Immortal&apos;s soul lies inside this bottle</string>
+		<string _locid="151006">A Persian Immortal&apos;s soul lies inside this bottle \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;1000&lt;/color&gt;</string>
 		<string _locid="151007">Undying Soul</string>
-		<string _locid="151008">This wood reflects no light, even when directly under the Sun</string>
+		<string _locid="151008">This wood reflects no light, even when directly under the Sun \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;7500&lt;/color&gt;</string>
 		<string _locid="151009">Blackwood</string>
-		<string _locid="151010">Oddly dark Iron</string>
+		<string _locid="151010">Oddly dark Iron \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;7500&lt;/color&gt;</string>
 		<string _locid="151011">Meteoric Iron</string>
-		<string _locid="151012">Cold as Ice!</string>
+		<string _locid="151012">Cold as Ice! \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10&lt;/color&gt;</string>
 		<string _locid="151013">Ice King&apos;s Heart</string>
-		<string _locid="151014">So cold it burns</string>
+		<string _locid="151014">So cold it burns \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;250&lt;/color&gt;</string>
 		<string _locid="151015">Ice King&apos;s Heart Shard</string>
-		<string _locid="151016">Dye from the finest weaveries of Egypt</string>
+		<string _locid="151016">Dye from the finest weaveries of Egypt \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;100&lt;/color&gt;</string>
 		<string _locid="151017">Egyptian Dye</string>
-		<string _locid="151018">Burning hot Iron</string>
+		<string _locid="151018">Burning hot Iron \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;100&lt;/color&gt;</string>
 		<string _locid="151019">Melting Iron</string>
-		<string _locid="151020">Don&apos;t stare directly</string>
+		<string _locid="151020">Don&apos;t stare directly \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;100&lt;/color&gt;</string>
 		<string _locid="151021">Sun Shard</string>
-		<string _locid="151022">One drop from this poison can send anyone to their demise</string>
+		<string _locid="151022">One drop from this poison can send anyone to their demise \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;100&lt;/color&gt;</string>
 		<string _locid="151023">King Cobra Venom</string>
-		<string _locid="151024">A stone blessed by the Sun God himself</string>
+		<string _locid="151024">A stone blessed by the Sun God himself \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;100&lt;/color&gt;</string>
 		<string _locid="151025">Essence of Ra</string>
 		<string _locid="151026">Purchase these tickets for a chance to win the weekly Lottery</string>
 		<string _locid="151027">Bahram&apos;s Ticket</string>
@@ -18384,6 +18385,52 @@
 		<string _locid="208017">Click to travel to &lt;color=0.32 0.65 1.0&gt;Crete&lt;/color&gt; and play this mode.</string>
 		<string _locid="208018">Click to travel to &lt;color=0.32 0.65 1.0&gt;Cyprus&lt;/color&gt; and play this mode.</string>
 		<!-- ====================================================-->
+		<!-- Player Progression UI Elements (208051-208999) -->
+		<string _locid="208051">View Stats and Progression</string>
+		<string _locid="208052">Stats and Progression</string>
+		<string _locid="208053">Daily Login Rewards</string>
+		<string _locid="208054">Quest Completion Stats</string>
+		<string _locid="208055">Quest Line Progress</string>
+		<string _locid="208056">Featured Quests (Coming Soon)</string>
+		<string _locid="208057">Achievements (Coming Soon)</string>
+		<!-- Section 1 - Daily Login Rewards -->
+		<string _locid="208101">Earn various rewards for each consecutive day of logging in!\n \nThe progress bar below shows your current reward track for this week. Your rewards will be determined by your highest level civilization, so it does not matter which civilization you&apos;re using to redeem the rewards. \n \nIf you miss a day of logging in, you will still get the next reward on the progress bar.\n \nSo for example, if you log in on days 2, 3 and 5, you will get the rewards for days 1, 2 and 3.\n \nThe reward sets reset every week so make sure to log in as soon as you can!</string>
+		<string _locid="208102">Rewards Collected:</string>
+		<string _locid="208103">Time left before you can claim your next reward.</string>
+		<string _locid="208111">1,000 &lt;color=1.0 1.0 0.0&gt;Coin&lt;/color&gt;</string>
+		<string _locid="208112">10,000 &lt;color=1.0 1.0 0.0&gt;Coin&lt;/color&gt;</string>
+		<string _locid="208113">30 &lt;color=1.0 1.0 0.0&gt;Empire Points&lt;/color&gt;</string>
+		<string _locid="208114">100 &lt;color=1.0 1.0 0.0&gt;Empire Points&lt;/color&gt;</string>
+		<string _locid="208115">Random &lt;color=1.0 1.0 0.0&gt;Treasure Chest&lt;/color&gt;</string>
+		<string _locid="208116">Random &lt;color=1.0 0.66 0.25&gt;Classic Legendary Treasure Chest&lt;/color&gt;</string>
+		<string _locid="208117">Random &lt;color=1.0 0.66 0.25&gt;Celeste Legendary Treasure Chest&lt;/color&gt;</string>
+		<string _locid="208118">Random &lt;color=1.0 1.0 0.0&gt;Vanity Item&lt;/color&gt;</string>
+		<string _locid="208119">Random &lt;color=0.80 0.32 1.0&gt;Epic&lt;/color&gt; Advisor</string>
+		<!-- Section 2 - Player Stats -->
+		<string _locid="208201">Quests Completed:</string>
+		<string _locid="208202">Legendary</string>
+		<string _locid="208203">Elite</string>
+		<string _locid="208204">Repeatable</string>
+		<string _locid="208205">Favorite Co-op Partner:</string>
+		<!-- Section 3 - Quest Line Completion -->
+		<string _locid="208301">Classic</string>
+		<string _locid="208302">Celeste</string>
+		<string _locid="208303">Celeste Legendary</string>
+		<string _locid="208304">The Twelve Kingdoms</string>
+		<string _locid="208305">Argos</string>
+		<string _locid="208306">The Northern Invasion</string>
+		<string _locid="208307">The Fertile Crescent</string>
+		<string _locid="208308">The Greek Revolt</string>
+		<string _locid="208309">Brennos and Comontorios</string>
+		<string _locid="208310">Conquest of the Nine Realms</string>
+		<string _locid="208311">Helping Cyrus The Great</string>
+		<string _locid="208312">The Persian Prince</string>
+		<string _locid="208313">Treasures of The Nile</string>
+		<string _locid="208314">General Zu&apos;s Glory Days</string>
+		<string _locid="208315">Celtic Invasion of Rome</string>
+		<string _locid="208316">Rostam in Persia</string>
+		<string _locid="208317">Placeholder Name Blah Blah</string>
+		<!-- ====================================================-->
 		<!-- PvP Ranked Guide (209000-209500) -->
 		<string _locid="209000">PvP Guide</string>
 		<string _locid="209001">PvP Combat Guide</string>
@@ -18572,6 +18619,13 @@
 		<string _locid="209861">The Celeste Set</string>
 		<string _locid="209862">This Set contains newer items that were added in Project Celeste, and it is the Set that continues to receive new items. \n \nAvailable only after reaching level 40 (and also in Event Quests, regardless of level), Chests from this Set have every item from the Classic Set in them, with the newer items also included in their loot table. \n \nYou can see which Quests have Treasure Chests from the Celeste Set by looking in the rewards section of Quest description. \n \nYou can also search for Celeste items using the Search Tool on our website and searching for “celeste”. Click on the button below to open the Search Tool!</string>
 		<string _locid="209863">Item Sets</string>
+		<!-- Stack Size Info Tooltips (210001-210500) -->
+		<string _locid="210001">Sack of Coin</string>
+		<string _locid="210002">Used to craft items and construct city buildings \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10&lt;/color&gt;</string>
+		<string _locid="210003">Used to craft items and construct city buildings \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;100&lt;/color&gt;</string>
+		<string _locid="210004">Used to craft items and construct city buildings \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;250&lt;/color&gt;</string>
+		<string _locid="210005">Used to craft items and construct city buildings \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;500&lt;/color&gt;</string>
+		<string _locid="210006">Used to craft items and construct city buildings \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;1000&lt;/color&gt;</string>
 		<!-- ====================================================-->
 		<!-- New Loading Screens (290001-299999) -->
 		<!-- ====================================================-->
@@ -18625,6 +18679,20 @@
 		<string _locid="290041">Available only for level 40 civilizations</string>
 		<string _locid="290042">Only non-repeatable quests can be skipped</string>
 		<string _locid="290043">Find The Skip Quest Button Here</string>
+		<!-- Daily Rewards -->
+		<string _locid="290044">Daily Login Rewards!</string>
+		<string _locid="290045">Get awesome rewards for logging in every day.</string>
+		<string _locid="290046">Coin, Empire Points, Advisors, and more!</string>
+		<string _locid="290047">Available for all players, regardless of level.</string>
+		<string _locid="290048">Rewards are bound to your account, not your civilizations.</string>
+		<string _locid="290049">Find The Daily Rewards Menu Here</string>
+		<!-- Questline Completion Rewards -->
+		<string _locid="290050">Quest Line Completion Rewards!</string>
+		<string _locid="290051">Are you a completionist? Love Achievements?</string>
+		<string _locid="290052">You&apos;re in the right place!</string>
+		<string _locid="290053">Achievements are tracked for each civilization separately.</string>
+		<string _locid="290054">Unlock an achievement for finishing each quest line!</string>
+		<string _locid="290055">Find The Quest Line Completion Rewards Menu Here</string>
 		<!-- ====================================================-->
 		<!-- New cStrings (300001-400000) -->
 		<!-- ==================================================== -->
@@ -19350,7 +19418,7 @@
 		<string _locid="440057">Gauntlets of Caesar</string>
 		<string _locid="440058">Gauntlets of Pompey</string>
 		<string _locid="440059">Gauntlets of Crassus</string>
-		<string _locid="440060">The wool of a sacred Roman Sheep. Pretty fluffy and glowy</string>
+		<string _locid="440060">The wool of a sacred Roman Sheep. Pretty fluffy and glowy \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10&lt;/color&gt;</string>
 		<string _locid="440061">Sacred Roman Sheep</string>
 		<string _locid="440062">Fleecius the Sacred Sheep</string>
 		<!-- Server Tip -->
