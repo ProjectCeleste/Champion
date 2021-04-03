@@ -117466,7 +117466,7 @@
 		<LOS>25.0000</LOS>
 		<ProjectileProtoUnit>Proj_ScorpioBolt</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
-		<TrainPoints>24.0000</TrainPoints>
+		<TrainPoints>21.0000</TrainPoints>
 		<RepairPoints>10.0000</RepairPoints>
 		<Bounty>6.0000</Bounty>
 		<Cost resourcetype ='Wood'>120.0000</Cost>

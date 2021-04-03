@@ -14,7 +14,7 @@
 		<PopulationCount>4</PopulationCount>
 		<Cost resourcetype="Wood">280.0000</Cost>
 		<Cost resourcetype="Gold">140.0000</Cost>
-		<TrainPoints>28.0000</TrainPoints>
+		<TrainPoints>27.0000</TrainPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Inf_Hypaspist">
 		<TrainPoints>12.0000</TrainPoints>
@@ -606,7 +606,7 @@
 	<ProtoUnitOverride name="Ro_Sie_Onager">
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>23.000000</Damage>
+			<Damage>24.000000</Damage>
 			<DamageBonus type="Building">2.000000</DamageBonus>
 		</ProtoAction>
 		<PopulationCount>3</PopulationCount>
@@ -661,8 +661,8 @@
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>18.000000</Damage>
-			<DamageBonus type ='AbstractInfantry'>2.000000</DamageBonus>
-			<DamageBonus type="AbstractArcher">1.500000</DamageBonus>
+			<DamageBonus type ='AbstractInfantry'>2.250000</DamageBonus>
+			<DamageBonus type="AbstractArcher">2.000000</DamageBonus>
 		</ProtoAction>
 		<MaxVelocity>5.5000</MaxVelocity>
 		<MaxRunVelocity>8.2500</MaxRunVelocity>
