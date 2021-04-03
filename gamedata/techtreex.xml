@@ -35660,7 +35660,7 @@
 				<Target type="ProtoUnit">No_Cav_WarDog</Target>
 			</Effect>
 			<!-- EDIT ORG 12 -->
-			<Effect type="Data" amount="4.5000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+			<Effect type="Data" amount="4.0000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">No_Cav_WarDog</Target>
 			</Effect>
 			<!-- EDIT ORG 2.5 -->
@@ -38265,16 +38265,16 @@
 			<Effect type="Data" amount="4.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
 				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
 			</Effect>
-			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Inf_Aquilifer</Target>
 			</Effect>
-			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Inf_Centurion</Target>
 			</Effect>
-			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
 			</Effect>
-			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Cav_PrimusPilus</Target>
 			</Effect>
 		</Effects>
@@ -40750,16 +40750,16 @@
 			<Effect type="Data" amount="4.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
 				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
 			</Effect>
-			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Inf_Aquilifer</Target>
 			</Effect>
-			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Inf_Centurion</Target>
 			</Effect>
-			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
 			</Effect>
-			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Cav_PrimusPilus</Target>
 			</Effect>
 			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">

@@ -7578,6 +7578,7 @@
 		<string _locid="57661">Merchant Cart</string>
 		<string _locid="57662">Helice merchant&apos;s cart</string>
 		<string _locid="57663">Build Storehouse</string>
+		<string _locid="57664">Temple of Troy</string>
 		<string _locid="57665">Hector</string>
 		<string _locid="57666">Elite Guard</string>
 		<string _locid="57667">Greek Hero</string>
@@ -17115,6 +17116,7 @@
 		<string _locid="110185">Improves &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Charge Attack\n(x2.25 Bonus Damage)&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110186">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;</string>
 		<string _locid="110187">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Snare&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;</string>
+		<string _locid="110188">Boosts health of nearby friendly units by 10%, Immune to Conversion</string>
 		<!-- ====================================================-->
 		<!-- Celeste New PvP Maps -->
 		<string _locid="130001" symbol="cStringMarshlands">Marshlands</string>
@@ -17182,7 +17184,7 @@
 		<!-- Bahram's Bulk Bundles -->
 		<string _locid="140215">Runs the weekly Lottery</string>
 		<string _locid="140216">Runs the weekly Lottery</string>
-		<string _locid="140217">Bahram&apos;s Bulk Bargains</string>
+		<string _locid="140217">Bahram&apos;s Bulk Bundles</string>
 		<string _locid="140218">Gn_Cap_LootStore09_BahramsBulkBundles</string>
 		<string _locid="140219">Bahram</string>
 		<!-- ==================================================== -->
@@ -17609,14 +17611,14 @@
 		<!-- Celeste Material Stuff -->
 		<string _locid="151001">This Token can be redeemed for various rewards. Speak to the War Commander in Sparta</string>
 		<string _locid="151002">Sack of Empire Points</string>
-		<string _locid="151003">Sell this to a vendor to add Empire Points to your account. \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;5000&lt;/color&gt;</string>
+		<string _locid="151003">Sell this to a vendor to add Empire Points to your account. \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;20000&lt;/color&gt;</string>
 		<string _locid="151004">A finely cut Emerald \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;1000&lt;/color&gt;</string>
 		<string _locid="151005">Flawless Emerald</string>
 		<string _locid="151006">A Persian Immortal&apos;s soul lies inside this bottle \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;1000&lt;/color&gt;</string>
 		<string _locid="151007">Undying Soul</string>
-		<string _locid="151008">This wood reflects no light, even when directly under the Sun \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;7500&lt;/color&gt;</string>
+		<string _locid="151008">This wood reflects no light, even when directly under the Sun \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10000&lt;/color&gt;</string>
 		<string _locid="151009">Blackwood</string>
-		<string _locid="151010">Oddly dark Iron \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;7500&lt;/color&gt;</string>
+		<string _locid="151010">Oddly dark Iron \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10000&lt;/color&gt;</string>
 		<string _locid="151011">Meteoric Iron</string>
 		<string _locid="151012">Cold as Ice! \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10&lt;/color&gt;</string>
 		<string _locid="151013">Ice King&apos;s Heart</string>
@@ -19437,5 +19439,12 @@
 		<string _locid="440074">Find Stable/Praetorium</string>
 		<string _locid="440075">Big Bad White Wolf</string>
 		<string _locid="440076">Sinister Druid</string>
+		<!-- Alliance Gear Rebalancing -->
+		<string _locid="440077">Delian Archon&apos;s Wheels</string>
+		<string _locid="440078">Delian Archon&apos;s Hood</string>
+		<string _locid="440079">Council Overseer&apos;s Sword</string>
+		<string _locid="440080">Council Overseer&apos;s Shield</string>
+		<string _locid="440081">Legion Warlord&apos;s Oil Flask</string>
+		<string _locid="440082">Legion Warlord&apos;s Sandals</string>
 	</language>
 </stringtable>

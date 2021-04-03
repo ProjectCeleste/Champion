@@ -43218,7 +43218,9 @@
 		<MaxRunVelocity>13.5000</MaxRunVelocity>
 		<MovementType>land</MovementType>
 		<TurnRate>30.0000</TurnRate>
-		<AnimFile>CivCelt\Units\Infantry\WoadRaider\WoadRaider.xml</AnimFile>
+		<!-- <AnimFile>CivCelt\Units\Infantry\WoadRaider\WoadRaider.xml</AnimFile> -->
+		<!-- EDIT FIX WAR PAINT -->
+		<AnimFile>Celeste\CivCelt\Units\Infantry\WoadRaider\WoadRaider.xml</AnimFile>
 		<CorpseDecalTime>0.0000</CorpseDecalTime>
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
@@ -64728,8 +64730,7 @@
 		<Flag>ObscuredByUnits</Flag>
 		<Flag>DieAtZeroResources</Flag>
 		<Flag>DoNotValidateResourceInventory</Flag>
-		<!-- <Flag>NonSolid</Flag> -->
-		<!-- EDIT REMOVED FOR BETTER PATHING -->
+		<Flag>NonSolid</Flag>
 		<Flag>DoNotDieAtZeroHitpoints</Flag>
 		<Flag>NotDeleteable</Flag>
 		<Flag>Doppled</Flag>
@@ -116968,8 +116969,10 @@
 		<Trait4>Gear</Trait4>
 		<Trait5>Banner</Trait5>
 		<VanTrait1>VanityWeapon</VanTrait1>
-		<ObstructionRadiusX>0.4900</ObstructionRadiusX>
-		<ObstructionRadiusZ>0.4900</ObstructionRadiusZ>
+		<ObstructionRadiusX>0.4500</ObstructionRadiusX>
+		<!-- EDIT ORG 0.49 -->
+		<ObstructionRadiusZ>0.4500</ObstructionRadiusZ>
+		<!-- EDIT ORG 0.49 -->
 		<FormationCategory>Body</FormationCategory>
 		<MaxVelocity>6.0000</MaxVelocity>
 		<MaxRunVelocity>9.0000</MaxRunVelocity>
@@ -117121,6 +117124,7 @@
 		<UnitType>AbstractTransportable</UnitType>
 		<UnitType>UnitTypeCounter</UnitType>
 		<UnitType>EquipmentFilterMilitary</UnitType>
+		<Armor type ='Hand' value ='0.2000'/>
 		<Armor type ='Ranged' value ='0.4000'/>
 		<Armor type ='Siege' value ='0.3000'/>
 		<Flag>CollidesWithProjectiles</Flag>
@@ -117167,8 +117171,10 @@
 		<VanTrait1>VanityWeapon</VanTrait1>
 		<VanTrait2>VanityShield</VanTrait2>
 		<VanTrait3>VanityHelm</VanTrait3>
-		<ObstructionRadiusX>0.6900</ObstructionRadiusX>
-		<ObstructionRadiusZ>0.6900</ObstructionRadiusZ>
+		<ObstructionRadiusX>0.6200</ObstructionRadiusX>
+		<!-- EDIT ORG 0.69 -->
+		<ObstructionRadiusZ>0.6200</ObstructionRadiusZ>
+		<!-- EDIT ORG 0.69 -->
 		<FormationCategory>Body</FormationCategory>
 		<MaxVelocity>9.0000</MaxVelocity>
 		<MaxRunVelocity>13.5000</MaxRunVelocity>
@@ -117261,8 +117267,10 @@
 		<Trait5>Banner</Trait5>
 		<VanTrait1>VanityWeapon</VanTrait1>
 		<VanTrait3>VanityHelm</VanTrait3>
-		<ObstructionRadiusX>0.9900</ObstructionRadiusX>
-		<ObstructionRadiusZ>0.9900</ObstructionRadiusZ>
+		<ObstructionRadiusX>0.7900</ObstructionRadiusX>
+		<!-- EDIT ORG 0.99 -->
+		<ObstructionRadiusZ>0.7900</ObstructionRadiusZ>
+		<!-- EDIT ORG 0.99 -->
 		<FormationCategory>Body</FormationCategory>
 		<MaxVelocity>8.0000</MaxVelocity>
 		<MaxRunVelocity>12.0000</MaxRunVelocity>
@@ -117451,8 +117459,10 @@
 		<PortraitIcon>Celeste\UserInterface\Icons\Units\Romans\AvatarRScorpio_ua</PortraitIcon>
 		<RolloverTextID>410049</RolloverTextID>
 		<ShortRolloverTextID>410050</ShortRolloverTextID>
-		<InitialHitpoints>150.0000</InitialHitpoints>
-		<MaxHitpoints>150.0000</MaxHitpoints>
+		<InitialHitpoints>190.0000</InitialHitpoints>
+		<MaxHitpoints>190.0000</MaxHitpoints>
+		<!-- <InitialHitpoints>150.0000</InitialHitpoints>
+		<MaxHitpoints>150.0000</MaxHitpoints> -->
 		<LOS>25.0000</LOS>
 		<ProjectileProtoUnit>Proj_ScorpioBolt</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
@@ -117491,6 +117501,7 @@
 		<UnitType>ConvertableSiege</UnitType>
 		<UnitType>EquipmentFilterMilitary</UnitType>
 		<Armor type ='Ranged' value ='0.8500'/>
+		<Armor type ='Hand' value ='0.2000'/>
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>ObscuredByUnits</Flag>
 		<Flag>VisibleUnderFogIfGaia</Flag>
@@ -117513,10 +117524,10 @@
 			<DamageFlags>Gaia Enemy</DamageFlags>
 			<DamageType>Siege</DamageType>
 			<Projectile>Proj_ScorpioBolt</Projectile>
-			<MaxHeight>0.800000</MaxHeight>
+			<MaxHeight>2.000000</MaxHeight>
 			<ImpactEffect>effects\impacts\siege4</ImpactEffect>
-			<DamageBonus type ='AbstractInfantry'>1.500000</DamageBonus>
-			<DamageBonus type="AbstractArcher">1.250000</DamageBonus>
+			<DamageBonus type ='AbstractInfantry'>1.750000</DamageBonus>
+			<DamageBonus type="AbstractArcher">1.500000</DamageBonus>
 		</ProtoAction>
 	</Unit>
 	<Unit id ='1942' name ='Ro_Sie_Onager'>
@@ -125101,12 +125112,12 @@
 		<DisplayNameID>410071</DisplayNameID>
 		<ObstructionRadiusX>0.1000</ObstructionRadiusX>
 		<ObstructionRadiusZ>0.1000</ObstructionRadiusZ>
-		<MaxVelocity>45.0000</MaxVelocity>
+		<MaxVelocity>50.0000</MaxVelocity>
 		<MovementType>air</MovementType>
 		<AnimFile>Equipment\Generic\Projectile_ScorpioBolt.xml</AnimFile>
 		<Lifespan>3.0000</Lifespan>
 		<LOS>0.0000</LOS>
-		<VisualScale>1.0000</VisualScale>
+		<VisualScale>1.0500</VisualScale>
 		<SoundFile>Proj_Bolt</SoundFile>
 		<UnitType>EmbellishmentClass</UnitType>
 		<UnitType>Projectile</UnitType>
