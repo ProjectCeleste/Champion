@@ -230,9 +230,14 @@ function parseTech(e, tech, data) {
                     const tactic = tactics[keyTactic]
                     if (tactic.targetspeedboost && tactic.targetspeedboost < 1.0) {
                         stats['Snare'] = tactic.targetspeedboost.toFixed(2)
-                    } else if (tactic.name == 'Heal' && tactic.affectstargetsincombat == '') {
-                        stats['RateHealInCombat'] = stats['RateHeal']
-                        delete stats['RateHeal']
+                    } else if (tactic.name == 'Heal') {
+                        if (tactic.affectstargetsincombat == '') {
+                            stats['RateHealInCombat'] = stats['RateHeal']
+                            delete stats['RateHeal']
+                        }
+                        if (tactic.aoehealradius !== undefined && tactic.aoehealradius != '') {
+                            stats['HealingArea'] = tactic.aoehealradius.toFixed(0)
+                        }
                     } else if (tactic.name && tactic.name['#text'] === 'SelfHeal' && tactic.rate['#text'] > 0 && tactic.active) {
                         stats['SelfHeal'] = tactic.rate['#text']
                     }

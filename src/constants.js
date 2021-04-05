@@ -89,6 +89,7 @@ module.exports = {
 		'DamageSiege': {text: 'Crush DPS', icon: 'US_CrushDPS_ua.webp'},
 		'DamageSiegeEnneris': {text: 'Crush DPS vs. Buildings', icon: 'US_CrushDPS_ua.webp'},
 		'DamageArea': {text: 'Damage Area', icon: 'US_AreaDamage_ua.webp'},
+		'HealingArea': {text: 'Healing Area', icon: 'HealArea.webp'},
 		'DamageBonusShip': {text: 'Bonus vs. Ships', icon: 'US_BonusDamagevsShip_ua.webp'},
 		'GatherAbstractFish': {text: 'Fish Gather Rate', icon: 'US_FoodGatherRate_ua.webp'},
 		'MaxRangeHeal': {text: 'Healing Range', icon: 'US_WeaponRange_ua.webp'},
@@ -131,7 +132,7 @@ module.exports = {
         Snare: 11, MaxRange: 12, MaxRangeBuilding: 13,
         RateStandardConvertable: 16, RateConvertableCavalry: 16, RateConvertableInfantry: 16, RateConvertableSiege: 16, RateChaos: 16,
         MaxRangeConvert: 17, MaxRangeChaos: 17,
-        RateHeal: 12, RateHealInCombat: 12, MaxRangeHeal: 13,
+        RateHeal: 12, RateHealInCombat: 12, HealingArea: 13, MaxRangeHeal: 14,
         DamageArea: 18,
         ArmorHand: 19, ArmorRanged: 20, ArmorCavalry: 21, ArmorSiege: 22,
         LOS: 23, MaxVelocity: 24, BuildLimit: 25, TrainPoints: 26, BuildPoints: 27
