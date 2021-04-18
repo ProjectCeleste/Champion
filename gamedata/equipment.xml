@@ -1577,7 +1577,8 @@
 	<equipment version="0" id="154">
 		<civ>Egyptian</civ>
 		<maxrank>1</maxrank>
-		<icon>UserInterface\Icons\buildings\barracks_tech</icon>
+		<icon>Celeste\UserInterface\Icons\buildings\egyptbarracks_tech</icon>
+		<!-- <icon>UserInterface\Icons\buildings\barracks_tech</icon> -->
 		<largeicon>true</largeicon>
 		<bldorunit>true</bldorunit>
 		<questreward>true</questreward>
@@ -9203,7 +9204,8 @@
 		<grantedatlevel>false</grantedatlevel>
 		<grantinglevel>0</grantinglevel>
 		<ranks>
-			<rank tech="Ba_Ct_BldgTownCenter1" cost="0" descid="700378"/>
+			<rank tech="Ba_Ct_BldgTownCenter1" cost="0" descid="701216"/>
+			<!-- <rank tech="Ba_Ct_BldgTownCenter1" cost="0" descid="700378"/> -->
 		</ranks>
 	</equipment>
 	<equipment version="0" id="934">
@@ -12781,6 +12783,26 @@
 			<rank cost="0" descid="700492"/>
 		</ranks>
 	</equipment>
+	<!-- EDIT ADDED -->
+	<equipment version="0" id="1122">
+		<civ>Norse</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c07\c07_utility_techtree\c07_unitravenactive_ua</icon>
+		<largeicon>false</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>701214</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>7</uirow>
+		<uicol>25</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>1</grantinglevel>
+		<ranks>
+			<rank cost="0" descid="701215"/>
+		</ranks>
+	</equipment>
 	<!--================= Romans =================-->
 	<equipment version="0" id="1201">
 		<civ>Roman</civ>
@@ -14131,7 +14153,7 @@
 		<grantedatlevel>false</grantedatlevel>
 		<grantinglevel>0</grantinglevel>
 		<ranks>
-			<rank tech="Ro_Ct_BldgTownCenter1" cost="0" descid="700378"/>
+			<rank tech="Ro_Ct_BldgTownCenter1" cost="0" descid="703114"/>
 		</ranks>
 	</equipment>
 	<equipment version="0" id="1271">

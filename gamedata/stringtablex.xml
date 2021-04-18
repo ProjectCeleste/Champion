@@ -6269,35 +6269,49 @@
 		<string _locid="56321">Builds a Bandit Tower in a target location.</string>
 		<string _locid="56322">Light Spear Equipment Slot - Assign equipment to your units to increase their abilities.</string>
 		<string _locid="56323">Heavy Spear Equipment Slot - Assign equipment to your units to increase their abilities.</string>
-		<string _locid="56324">Priest Staff Equipment Slot - Assign equipment to your units to increase their abilities.</string>
+		<string _locid="56324">Holy Staff Equipment Slot - Assign equipment to your units to increase their abilities.</string>
+		<!-- <string _locid="56324">Priest Staff Equipment Slot - Assign equipment to your units to increase their abilities.</string> -->
 		<string _locid="56325">Sword Equipment Slot - Assign equipment to your units to increase their abilities.</string>
-		<string _locid="56326">Tool Equipment Slot - Assign equipment to your units to increase their abilities.</string>
+		<string _locid="56326">Work Tools Equipment Slot - Assign equipment to your units to increase their abilities.</string>
+		<!-- <string _locid="56326">Tool Equipment Slot - Assign equipment to your units to increase their abilities.</string> -->
 		<string _locid="56327">Sling Equipment Slot - Assign equipment to your units to increase their abilities.</string>
 		<string _locid="56328">Shield Equipment Slot - Assign equipment to your units to increase their abilities.</string>
 		<string _locid="56329">Scout Special Equipment Slot - Assign equipment to your units to increase their abilities.</string>
-		<string _locid="56330">Priestess of Ra Scepter Slot - Assign equipment to your units to increase their abilities.</string>
+		<string _locid="56330">Scepter Slot - Assign equipment to your units to increase their abilities.</string>
+		<!-- <string _locid="56330">Priestess of Ra Scepter Slot - Assign equipment to your units to increase their abilities.</string> -->
 		<string _locid="56331">Ram Head Equipment Slot - Assign equipment to your units to increase their abilities.</string>
 		<string _locid="56332">Javelin Equipment Slot - Assign equipment to your units to increase their abilities.</string>
 		<string _locid="56333">Merchant Log Equipment Slot - Assign equipment to your units to increase their abilities.</string>
 		<string _locid="56334">Great Axe Equipment Slot - Assign equipment to your units to increase their abilities.</string>
-		<string _locid="56335">Laborer Equipment Slot - Assign equipment to your units to increase their abilities.</string>
-		<string _locid="56336">Siege Accessory Equipment Slot - Assign equipment to your units to increase their abilities.</string>
-		<string _locid="56337">Priest Accessory Equipment Slot - Assign equipment to your units to increase their abilities.</string>
-		<string _locid="56338">Boat Accessory Equipment Slot - Assign equipment to your units to increase their abilities.</string>
-		<string _locid="56339">Construction Accessory Equipment Slot - Assign equipment to your units to increase their abilities.</string>
+		<string _locid="56335">Laborer Gear Equipment Slot - Assign equipment to your units to increase their abilities.</string>
+		<!-- <string _locid="56335">Laborer Equipment Slot - Assign equipment to your units to increase their abilities.</string> -->
+		<string _locid="56336">Engineering Accessory Equipment Slot - Assign equipment to your units to increase their abilities.</string>
+		<!-- <string _locid="56336">Siege Accessory Equipment Slot - Assign equipment to your units to increase their abilities.</string> -->
+		<string _locid="56337">Religious Item Equipment Slot - Assign equipment to your units to increase their abilities.</string>
+		<!-- <string _locid="56337">Priest Accessory Equipment Slot - Assign equipment to your units to increase their abilities.</string> -->
+		<string _locid="56338">Ship Accessory Equipment Slot - Assign equipment to your units to increase their abilities.</string>
+		<!-- <string _locid="56338">Boat Accessory Equipment Slot - Assign equipment to your units to increase their abilities.</string> -->
+		<string _locid="56339">Construction Addition Equipment Slot - Assign equipment to your units to increase their abilities.</string>
+		<!-- <string _locid="56339">Construction Accessory Equipment Slot - Assign equipment to your units to increase their abilities.</string> -->
 		<string _locid="56340">Soldiers&apos; Gear Equipment Slot - Assign equipment to your units to increase their abilities.</string>
-		<string _locid="56341">Fishing Equipment Slot - Assign equipment to your units to increase their abilities.</string>
-		<string _locid="56342">Fire Thrower Equipment Slot - Assign equipment to your units to increase their abilities.</string>
+		<string _locid="56341">Fishing Nets Equipment Slot - Assign equipment to your units to increase their abilities.</string>
+		<!-- <string _locid="56341">Fishing Equipment Slot - Assign equipment to your units to increase their abilities.</string> -->
+		<string _locid="56342">Fire Pot Equipment Slot - Assign equipment to your units to increase their abilities.</string>
+		<!-- <string _locid="56342">Fire Thrower Equipment Slot - Assign equipment to your units to increase their abilities.</string> -->
 		<string _locid="56343">Heavy Club Equipment Slot - Assign equipment to your units to increase their abilities.</string>
 		<string _locid="56344">Bow Equipment Slot - Assign equipment to your units to increase their abilities.</string>
 		<string _locid="56345">Belly Bow Equipment Slot - Assign equipment to your units to increase their abilities.</string>
-		<string _locid="56346">Siege Throwing Arm Equipment Slot - Assign equipment to your units to increase their abilities.</string>
-		<string _locid="56347">Siege and Boat Armor Equipment Slot - Assign equipment to your units to increase their abilities.</string>
+		<string _locid="56346">Throwing Arm Equipment Slot - Assign equipment to your units to increase their abilities.</string>
+		<!-- <string _locid="56346">Siege Throwing Arm Equipment Slot - Assign equipment to your units to increase their abilities.</string> -->
+		<string _locid="56347">Armor Plating Equipment Slot - Assign equipment to your units to increase their abilities.</string>
+		<!-- <string _locid="56347">Siege and Boat Armor Equipment Slot - Assign equipment to your units to increase their abilities.</string> -->
 		<string _locid="56348">Arrows Equipment Slot - Assign equipment to your units to increase their abilities.</string>
-		<string _locid="56349">Infantry Armor Equipment Slot - Assign equipment to your units to increase their abilities.</string>
+		<string _locid="56349">Medium Armor Equipment Slot - Assign equipment to your units to increase their abilities.</string>
+		<!-- <string _locid="56349">Infantry Armor Equipment Slot - Assign equipment to your units to increase their abilities.</string> -->
 		<string _locid="56350">Light Armor Equipment Slot - Assign equipment to your units to increase their abilities.</string>
 		<string _locid="56351">Cloth Armor Equipment Slot - Assign equipment to your units to increase their abilities.</string>
-		<string _locid="56352">Building Construction Equipment Slot - Assign equipment to your units to increase their abilities.</string>
+		<string _locid="56352">Reinforced Construction Equipment Slot - Assign equipment to your units to increase their abilities.</string>
+		<!-- <string _locid="56352">Building Construction Equipment Slot - Assign equipment to your units to increase their abilities.</string> -->
 		<string _locid="56353" symbol="cStringUIStateCapCityMoveBuilding2">Click on the new location. Press ESC to cancel.</string>
 		<string _locid="56354">Really upset Villager</string>
 		<string _locid="56355">Really upset Villager</string>
@@ -12502,7 +12516,8 @@
 		<string _locid="64156">Travel to the Sparta region, where you can battle against other players in Champion PvP.</string>
 		<!-- <string _locid="64156">Travel to the Sparta region, where you can battle against other players in Standard and Champion PvP.</string> -->
 		<string _locid="64157">Travel to the Cyprus region, where you can access the Skirmish Hall Booster, plus high-level and Legendary quests.</string>
-		<string _locid="64158">Travel to the Crete region, where you can access the Defense of Crete Booster and its demo.</string>
+		<string _locid="64158">Travel to the Crete region, where you can access the Defense of Crete Booster.</string>
+		<!-- <string _locid="64158">Travel to the Crete region, where you can access the Defense of Crete Booster and its demo.</string> -->
 		<string _locid="64161">Production</string>
 		<string _locid="64162">Sells vanity for Empire Points</string>
 		<string _locid="64163">Sells vanity for Empire Points</string>
@@ -16396,7 +16411,8 @@
 		<string _locid="68136">Start with 2 Scouts </string>
 		<string _locid="68137">Longhouses provide +10 pop and garrison</string>
 		<string _locid="68138">Flagship units: Throwing Axeman, Berserker, War Dog, Seer</string>
-		<string _locid="68139">Go on the offensive with the mighty Norse!\n \nThis civilization from the north excels at controlling the map and launching powerful attacks through their unique ability to construct Buildings with their Infantry.\n \nTheir aggressive play-style is further reinforced by their powerful scouting tools, including two Scouts and Seers that can summon Ravens to temporarily fly around the map and scout the enemy&apos;s base.\n \nHead straight into battle at level 20 with other units like the Throwing Axemen, Berserker, and War Dog.\n \nGet immediate access to Rare and Epic gear, Advisors, and Champion PvP; increase your Capital City warehouse storage; get more Workshops; and receive Coin when other players buy from your stores.\n \nPerfect for PvPers and those who want to rush to the Alliance Wars.</string>
+		<string _locid="68139">Go on the offensive with the mighty Norse!\n \nThis civilization from the north excels at controlling the map and launching powerful attacks through their unique ability to construct Buildings with their Infantry.\n \nTheir aggressive play-style is further reinforced by their powerful scouting tools, including two Scouts and Seers that can summon Ravens to fly around the map and scout the enemy&apos;s base.\n \nHead straight into battle at level 20 with other units like the Throwing Axemen, Berserker, and War Dog.</string>
+		<!-- <string _locid="68139">Go on the offensive with the mighty Norse!\n \nThis civilization from the north excels at controlling the map and launching powerful attacks through their unique ability to construct Buildings with their Infantry.\n \nTheir aggressive play-style is further reinforced by their powerful scouting tools, including two Scouts and Seers that can summon Ravens to temporarily fly around the map and scout the enemy&apos;s base.\n \nHead straight into battle at level 20 with other units like the Throwing Axemen, Berserker, and War Dog.\n \nGet immediate access to Rare and Epic gear, Advisors, and Champion PvP; increase your Capital City warehouse storage; get more Workshops; and receive Coin when other players buy from your stores.\n \nPerfect for PvPers and those who want to rush to the Alliance Wars.</string> -->
 		<string _locid="68140">Go on the offensive!</string>
 		<string _locid="68141">Find Ox-Cart</string>
 		<string _locid="68142">Find War Academy</string>
@@ -17117,6 +17133,7 @@
 		<string _locid="110186">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;</string>
 		<string _locid="110187">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Snare&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;</string>
 		<string _locid="110188">Boosts health of nearby friendly units by 10%, Immune to Conversion</string>
+		<string _locid="110189">Improves &lt;color=0.32 0.65 1.0&gt;Farbjoðr&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Snare Resistance&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ability to Attack Mobile Units&lt;/color&gt;</string>
 		<!-- ====================================================-->
 		<!-- Celeste New PvP Maps -->
 		<string _locid="130001" symbol="cStringMarshlands">Marshlands</string>
@@ -18043,6 +18060,8 @@
 		<string _locid="200100">Travel to the Tarsos region, where you can access Bahram&apos;s Lottery, plus high-level and Legendary quests.</string>
 		<string _locid="200101">Travel to the City of Rome region, where you can access high-level and Legendary quests. (and more coming soon!)</string>
 		<string _locid="200102">Italy</string>
+		<string _locid="200103">India</string>
+		<string _locid="200104">Celtica</string>
 		<!-- ====================================================-->
 		<!-- Skip Quest Button (200201-200300) -->
 		<string _locid="200201">Skip</string>
@@ -18333,6 +18352,8 @@
 		<string _locid="202216">Javelin of the Ice King</string>
 		<string _locid="202217">Fast, heavy-hitting, effective against Ranged, Siege and Priests</string>
 		<string _locid="202218">Fast, heavy-hitting, effective against Ranged, Siege and Priests</string>
+		<string _locid="202219">Trains Villagers and Ox Carts, resource drop site</string>
+		<string _locid="202220">Trains Villagers and Ox Carts, resource drop site, increases population limit by 20</string>
 		<!-- ====================================================-->
 		<!-- New Gaia (205001-207000) -->
 		<!-- ==================================================== -->
@@ -18432,6 +18453,28 @@
 		<string _locid="208315">Celtic Invasion of Rome</string>
 		<string _locid="208316">Rostam in Persia</string>
 		<string _locid="208317">Placeholder Name Blah Blah</string>
+		<string _locid="208318">Available Reward Types</string>
+		<string _locid="208319">Random Epic Advisor</string>
+		<string _locid="208320">Random Vanity Gear</string>
+		<string _locid="208321">Random Treasure Chest</string>
+		<string _locid="208322">Classic Legendary Chest</string>
+		<string _locid="208323">Celeste Legendary Chest</string>
+		<string _locid="208324">(Legendary Item Not Guaranteed)</string>
+		<string _locid="208325">Every week, the rewards set will be chosen at random. The rewards are the same for all players and you will receive rewards based on your highest level civilization.</string>
+		<string _locid="208326">Click on the icons to claim your daily reward (if it is unlocked).</string>
+		<string _locid="208327">(Will be bound to the civilization you claim this in.)</string>
+		<!-- Questline Achievement Info -->
+		<string _locid="208328">Complete the quest &lt;color=1.0 1.0 0.0&gt;The Twelve Kingdoms&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   Defense of Arsinoe&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;29&lt;/color&gt;</string>
+		<string _locid="208329">Complete the quest &lt;color=1.0 1.0 0.0&gt;Cataclysm&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   Emissary to Argos&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Starting Quest Requirements: \n \n Complete the following quests: \n  Defend Mycenae! (Greeks) \n  Defend Egypt! (Egyptians) \n  Defend Massalia! (Celts) \n  Defend Capua! (Romans) \n \n - Other civilizations have this quest unlocked by default.</string>
+		<string _locid="208330">Complete the quest &lt;color=1.0 1.0 0.0&gt;Kicking The Hornets&apos; Nest&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   The Fertile Crescent Booster Pack&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;20&lt;/color&gt;</string>
+		<string _locid="208331">Complete the quest &lt;color=1.0 1.0 0.0&gt;The Cauldron of War&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   Northern Invasion Booster Pack&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;20&lt;/color&gt;</string>
+		<string _locid="208332">Complete the quest &lt;color=1.0 1.0 0.0&gt;Mileto: Desperate Escape&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   The Greek Revolt&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;30&lt;/color&gt;</string>
+		<string _locid="208333">Complete the quest &lt;color=1.0 1.0 0.0&gt;Conquest of the 9 Realms&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   Rumors in the North&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;29&lt;/color&gt;</string>
+		<string _locid="208334">Complete the quest &lt;color=1.0 1.0 0.0&gt;Assist Persia&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   Helping Cyrus The Great&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;20&lt;/color&gt;</string>
+		<string _locid="208335">Complete the quest &lt;color=1.0 1.0 0.0&gt;The Forgotten Bow&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   The Adventures of Brennos and Comontorios&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;35&lt;/color&gt;</string>
+		<string _locid="208336">Complete the quest &lt;color=1.0 1.0 0.0&gt;Setredet&apos;s Sacrificial Arrows&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   Treasures of the Nile&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;40&lt;/color&gt;</string>
+		<string _locid="208337">Complete the quest &lt;color=1.0 1.0 0.0&gt;The Good Old Days&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   General Zu&apos;s Glory Days&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;40&lt;/color&gt;</string>
+		<string _locid="208338">Complete the quest &lt;color=1.0 1.0 0.0&gt;Stolen Roman Gauntlets&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   The Celtic Invasion of Rome&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;40&lt;/color&gt;</string>
 		<!-- ====================================================-->
 		<!-- PvP Ranked Guide (209000-209500) -->
 		<string _locid="209000">PvP Guide</string>
@@ -18734,6 +18777,8 @@
 		<string _locid="300034" symbol="cStringSkirmishLocked">In order to play Skirmish, you need to unlock the Cyprus region. Speak to Marcus Pollux in your Capital City and complete the &quot;Skirmish Awaits!&quot; quest.</string>
 		<string _locid="300035" symbol="cStringCreteLocked">In order to play Defense of Crete Mode, you need to unlock the Crete region. Speak to Marcus Pollux in your Capital City and complete the &quot;King Minos Needs You!&quot; quest.</string>
 		<string _locid="300036" symbol="cStringNoReforge">You cannot reforge this item. Non-Legendary items, store-bought items, Event items and Questline completion reward items cannot be reforged.</string>
+		<string _locid="300037" symbol="cStringConvertMaxRange">Conversion Maximum Range:</string>
+		<string _locid="300038" symbol="cStringHealMaxRange">Healing Maximum Range:</string>
 		<!-- ====================================================-->
 		<!-- PDLC Store Fix (301000-301999) -->
 		<string _locid="301000">Exclusive Advisors</string>
@@ -18980,6 +19025,8 @@
 		<string _locid="400189">Breaks down items into Materials</string>
 		<string _locid="400190">Roman Forge</string>
 		<string _locid="400191">Ro_Cap_BasicStoreRome05__RomanForge</string>
+		<string _locid="400192">Trains Villagers and Engineers, resource drop site</string>
+		<string _locid="400193">Trains Villagers and Engineers, resource drop site, increases population limit by 20</string>
 		<!-- ==================================================== -->
 		<!-- Units (410001-420000) -->
 		<!-- ==================================================== -->

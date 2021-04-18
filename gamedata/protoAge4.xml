@@ -1163,7 +1163,8 @@
 		<DisplayNameID>52987</DisplayNameID>
 		<ObstructionRadiusX>0.1000</ObstructionRadiusX>
 		<ObstructionRadiusZ>0.1000</ObstructionRadiusZ>
-		<MaxVelocity>15.0000</MaxVelocity>
+		<MaxVelocity>25.0000</MaxVelocity>
+		<!-- <MaxVelocity>15.0000</MaxVelocity> -->
 		<MovementType>air</MovementType>
 		<AnimFile>Equipment\Generic\Projectile_FirePots.xml</AnimFile>
 		<Lifespan>3.0000</Lifespan>
@@ -84854,8 +84855,10 @@
 		<Icon>UserInterface\Icons\Buildings\TownCenter64_ua</Icon>
 		<MinimapIcon>ui\minimap\towncenter</MinimapIcon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarTownCenter_ua</PortraitIcon>
-		<RolloverTextID>65983</RolloverTextID>
-		<ShortRolloverTextID>65982</ShortRolloverTextID>
+		<RolloverTextID>202220</RolloverTextID>
+		<ShortRolloverTextID>202219</ShortRolloverTextID>
+		<!-- <RolloverTextID>65983</RolloverTextID>
+		<ShortRolloverTextID>65982</ShortRolloverTextID> -->
 		<InitialHitpoints>5000.0000</InitialHitpoints>
 		<MaxHitpoints>5000.0000</MaxHitpoints>
 		<LOS>34.0000</LOS>
@@ -113941,8 +113944,8 @@
 		<Icon>UserInterface\Icons\Buildings\TownCenter64_ua</Icon>
 		<MinimapIcon>ui\minimap\towncenter</MinimapIcon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarTownCenter_ua</PortraitIcon>
-		<RolloverTextID>65983</RolloverTextID>
-		<ShortRolloverTextID>65982</ShortRolloverTextID>
+		<RolloverTextID>400193</RolloverTextID>
+		<ShortRolloverTextID>400192</ShortRolloverTextID>
 		<InitialHitpoints>5000.0000</InitialHitpoints>
 		<MaxHitpoints>5000.0000</MaxHitpoints>
 		<LOS>34.0000</LOS>
@@ -116326,6 +116329,7 @@
 		<InitialHitpoints>700.0000</InitialHitpoints>
 		<MaxHitpoints>700.0000</MaxHitpoints>
 		<LOS>53.0000</LOS>
+		<ProjectileProtoUnit>Proj_BoltClusterLarge</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>23.0000</TrainPoints>
 		<RepairPoints>10.0000</RepairPoints>
@@ -116380,7 +116384,7 @@
 			<MaxRange>26.000000</MaxRange>
 			<DamageArea>1.000000</DamageArea>
 			<DamageType>Siege</DamageType>
-			<Projectile>Proj_ScorpioBolt</Projectile>
+			<Projectile>Proj_BoltClusterLarge</Projectile>
 			<MaxHeight>9.000000</MaxHeight>
 			<ImpactEffect>effects\impacts\ship</ImpactEffect>
 			<Accuracy>1.000000</Accuracy>
@@ -116389,7 +116393,22 @@
 		<!-- This is actually the anti-building attack -->
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<Damage>23.000000</Damage>
+			<Damage>27.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MaxRange>48.000000</MaxRange>
+			<DamageArea>3.000000</DamageArea>
+			<DamageFlags>Gaia Enemy</DamageFlags>
+			<DamageBonus type ='Building'>2.500000</DamageBonus>
+			<DamageType>Siege</DamageType>
+			<Projectile>Proj_Bolt</Projectile>
+			<MaxHeight>15.000000</MaxHeight>
+			<ImpactEffect>effects\impacts\siege1</ImpactEffect>
+			<Active>0</Active>
+		</ProtoAction>
+		<!-- Fix for Gear -->
+		<ProtoAction>
+			<Name>RangedAttack2</Name>
+			<Damage>27.000000</Damage>
 			<ROF>0.000000</ROF>
 			<MaxRange>48.000000</MaxRange>
 			<DamageArea>3.000000</DamageArea>
@@ -126431,5 +126450,38 @@
 		<Command row ='0' page ='10' column ='4'>Delete</Command>
 		<Command row ='0' page ='10' column ='0'>SetGatherPointEconomy</Command>
 		<Command row ='0' page ='10' column ='1'>SetGatherPointMilitary</Command>
+	</Unit>
+	<Unit id ='2080' name ='Proj_BoltClusterLarge'>
+		<DBID>3945</DBID>
+		<DisplayNameID>52989</DisplayNameID>
+		<ObstructionRadiusX>0.1000</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.1000</ObstructionRadiusZ>
+		<MaxVelocity>30.0000</MaxVelocity>
+		<MovementType>air</MovementType>
+		<AnimFile>Celeste\Equipment\Generic\Projectile_ArrowVolleyBig.xml</AnimFile>
+		<Lifespan>3.0000</Lifespan>
+		<LOS>0.0000</LOS>
+		<VisualScale>1.7000</VisualScale>
+		<SoundFile>Proj_BoltCluster</SoundFile>
+		<UnitType>EmbellishmentClass</UnitType>
+		<UnitType>Projectile</UnitType>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>DoNotDieAtZeroHitpoints</Flag>
+		<Flag>DoNotCreateUnitGroupAutomatically</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>DoNotShowOnMiniMap</Flag>
+		<Flag>NoTieToGround</Flag>
+		<Flag>NotPlayerPlaceable</Flag>
+		<Flag>NotSearchable</Flag>
+		<Flag>NotSelectable</Flag>
+		<Flag>Projectile</Flag>
+		<Flag>NonCollideable</Flag>
+		<Flag>NoUnitAI</Flag>
+		<Flag>DestroyProjectile</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>AdjustPositionOnTerrainCollision</Flag>
+		<Flag>Invulnerable</Flag>
 	</Unit>
 </Proto>

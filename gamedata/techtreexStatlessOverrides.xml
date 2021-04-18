@@ -236,6 +236,7 @@
 	<Tech name="NorseTechArcheryUpgrade1">PVP_NorseTechArcheryUpgrade1</Tech>
 	<Tech name="NorseTechArcheryUpgrade2">PVP_NorseTechArcheryUpgrade2</Tech>
 	<Tech name="NorseTechArcheryUpgrade3">PVP_NorseTechArcheryUpgrade3</Tech>
+	<Tech name="NorseTechRam_Upgrade1">PVP_NorseTechRam_Upgrade1</Tech>
 	<!-- RO -->
 	<Tech name="RomanCapAge3">PVP_RomanCapAge3</Tech>
 	<Tech name="RomanCapAge4">PVP_RomanCapAge4</Tech>
