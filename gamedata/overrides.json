@@ -570,6 +570,16 @@
                         "r": 3,
                         "c": 6
                     }
+                },
+                {
+                    "tech": "No_Ct_UnitRaven1",
+                    "pos": {
+                        "r": 7,
+                        "c": 25
+                    },
+                    "stats": {
+                        "TrainPoints": null
+                    }
                 }
             ],
             []

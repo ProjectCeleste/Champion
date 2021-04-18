@@ -294,6 +294,30 @@ function parseTech(e, tech, data) {
 for (let key in equipment) {
     const e = equipment[key]
     let tech = Array.isArray(e.ranks.rank) ? helpers.findByAttribute(e.ranks.rank, 'tech') : e.ranks.rank.attr.tech
+    if (e.attr.id === 1122) {
+        const ravenTech = {
+            attr: {
+                name: "No_Ct_UnitRaven1"
+            },
+            Effects: {
+                Effect: {
+                    attr: {
+                        subtype: "Enable"
+                    },
+                    Target: {
+                        attr: {
+                            type: "ProtoUnit",
+                        },
+                        "#text": "No_Raven"
+                    }
+                }
+            }
+        }
+        
+        techtree.push(ravenTech)
+        tech = "No_Ct_UnitRaven1"
+    }
+
 
     if (tech) {
         parseTech(e, tech, data)

@@ -111,7 +111,7 @@ export default {
     orderedStatsKeys: function() {
       return Object.keys(this.stats).sort((a, b) => {
         return this.C.statsOrder[a] - this.C.statsOrder[b]
-      })
+      }).filter(k => this.stats[k] != null)
     }
   }
 }
