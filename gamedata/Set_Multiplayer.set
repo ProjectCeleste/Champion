@@ -2,29 +2,29 @@
 <randomMaps displayNameID="19836" imagepath = "ui\random_map\all_maps" helpTextID="18609" cannotReplace="true">
 	<!-- This is the Sparta Map Pool. There can be only 10 maps active at a time during a season. Pick a map from the list below and put it in the slots - PF 2021/02/03 -->
 	<!-- Map 1 -->
-	<map displayNameID="62843">Core\Skirmish\EqualFooting</map>
-	<!-- Map 2 -->
 	<map displayNameID="62845">Core\Skirmish\TreasureIsland</map>
+	<!-- Map 2 -->
+	<map displayNameID="62847">Core\Skirmish\SwampPass</map>
 	<!-- Map 3 -->
-	<map displayNameID="57844">Core\Skirmish\Oasis</map>
-	<!-- Map 4 -->
 	<map displayNameID="57845">Core\Skirmish\ShelteredPass</map>
+	<!-- Map 4 -->
+	<map displayNameID="57842">Core\Skirmish\Coastal</map>
 	<!-- Map 5 -->
-	<map displayNameID="62853">Core\Skirmish\BanditCanyon</map>
+	<map displayNameID="57844">Core\Skirmish\Oasis</map>
 	<!-- Map 6 -->
 	<map displayNameID="62846">Core\Skirmish\MountainCrossing</map>
 	<!-- Map 7 -->
-	<map displayNameID="130006">Core\Skirmish\NewInland</map>
+	<map displayNameID="130008">Core\Skirmish\LowlandGroves</map>
 	<!-- Map 8 -->
-	<map displayNameID="130010">Core\Skirmish\GhostLake</map>
+	<map displayNameID="62853">Core\Skirmish\BanditCanyon</map>
 	<!-- Map 9 -->
 	<map displayNameID="130009">Core\Skirmish\WateringHole</map>
 	<!-- Map 10 -->
-	<map displayNameID="57838">Core\Skirmish\Arabia</map>
+	<map displayNameID="62843">Core\Skirmish\EqualFooting</map>
 	<!-- ====== -->
-	<!-- ======================================================== -->
-	<!-- Classic Maps -->
-	<!--
+<!-- ======================================================== -->
+<!-- Classic Maps -->
+<!--
 	<map displayNameID="57838">Core\Skirmish\Arabia</map>
 	<map displayNameID="57839">Core\Skirmish\BigIsland</map>
 	<map displayNameID="57840">Core\Skirmish\BlackForest</map>
@@ -41,8 +41,8 @@
 	<map displayNameID="62852">Core\Skirmish\Wetlands</map>
 	<map displayNameID="66652">Core\Skirmish\GreatLake</map>
 	-->
-	<!-- Celeste -->
-	<!--
+<!-- Celeste -->
+<!--
 	<map displayNameID="130001">Core\Skirmish\Marshlands</map>
 	<map displayNameID="130002">Core\Skirmish\PersianQuarries</map>
 	<map displayNameID="130003">Core\Skirmish\Wildwoods</map>

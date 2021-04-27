@@ -16690,8 +16690,8 @@
 		<string _locid="68414">A statue of War Leader Beorix</string>
 		<string _locid="68415">Flawless Conquest</string>
 		<string _locid="68416">Van_Cap_Nh_WarLeader__</string>
-		<string _locid="68417">A statue of Chief Vermundr</string>
-		<string _locid="68418">A statue of Chief Vermundr</string>
+		<string _locid="68417">A statue of Chief Vemundr</string>
+		<string _locid="68418">A statue of Chief Vemundr</string>
 		<string _locid="68419">Defender of the Universe</string>
 		<string _locid="68420">Van_Cap_Nh_Chief__</string>
 		<string _locid="68421" symbol="cStringGFWLUnavailable">Games for Windows Live is currently unavailable.</string>
@@ -16715,9 +16715,9 @@
 		<string _locid="68439">Stone Total</string>
 		<string _locid="68440">Unlock Champion PvP in Sparta!</string>
 		<string _locid="68441">View Quest Stats</string>
-		<string _locid="68442">Improves &lt;color=0.32 0.65 1.0&gt;Guard Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;</string>
+		<string _locid="68442">Improves &lt;color=0.32 0.65 1.0&gt;Guard Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Maximum Range&lt;/color&gt;</string>
 		<string _locid="68443">Fortified Tower</string>
-		<string _locid="68444">Improves &lt;color=0.32 0.65 1.0&gt;Guard Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;</string>
+		<string _locid="68444">Improves &lt;color=0.32 0.65 1.0&gt;Guard Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Maximum Range&lt;/color&gt;</string>
 		<string _locid="68445">Stronghold Tower</string>
 		<string _locid="68446">Improves &lt;color=0.32 0.65 1.0&gt;Wall&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;</string>
 		<string _locid="68447">Stone Wall</string>
@@ -18471,7 +18471,7 @@
 		<string _locid="208332">Complete the quest &lt;color=1.0 1.0 0.0&gt;Mileto: Desperate Escape&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   The Greek Revolt&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;30&lt;/color&gt;</string>
 		<string _locid="208333">Complete the quest &lt;color=1.0 1.0 0.0&gt;Conquest of the 9 Realms&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   Rumors in the North&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;29&lt;/color&gt;</string>
 		<string _locid="208334">Complete the quest &lt;color=1.0 1.0 0.0&gt;Assist Persia&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   Helping Cyrus The Great&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;20&lt;/color&gt;</string>
-		<string _locid="208335">Complete the quest &lt;color=1.0 1.0 0.0&gt;The Forgotten Bow&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   The Adventures of Brennos and Comontorios&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;35&lt;/color&gt;</string>
+		<string _locid="208335">Complete the quest &lt;color=1.0 1.0 0.0&gt;Aiding King Brennos&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   The Adventures of Brennos and Comontorios&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;35&lt;/color&gt;</string>
 		<string _locid="208336">Complete the quest &lt;color=1.0 1.0 0.0&gt;Setredet&apos;s Sacrificial Arrows&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   Treasures of the Nile&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;40&lt;/color&gt;</string>
 		<string _locid="208337">Complete the quest &lt;color=1.0 1.0 0.0&gt;The Good Old Days&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   General Zu&apos;s Glory Days&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;40&lt;/color&gt;</string>
 		<string _locid="208338">Complete the quest &lt;color=1.0 1.0 0.0&gt;Stolen Roman Gauntlets&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   The Celtic Invasion of Rome&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;40&lt;/color&gt;</string>
@@ -18829,6 +18829,23 @@
 		<string _locid="301705">Longhouses provide +10 pop and garrison for Villagers</string>
 		<string _locid="301706">Use cool units such as the Throwing Axeman, Berserker, War Dog and Seer</string>
 		<string _locid="301707">Train the mighty Norse Chief to boost your units&apos; health</string>
+		<!-- Recon Man Consumables Fix (304000-304099) -->
+		<string _locid="304000">Greek Recon Man</string>
+		<string _locid="304001">Summons a Greek Scout</string>
+		<string _locid="304002">Egyptian Recon Man</string>
+		<string _locid="304003">Summons an Egyptian Scout</string>
+		<string _locid="304004">Celtic Recon Man</string>
+		<string _locid="304005">Summons a Celtic Scout</string>
+		<string _locid="304006">Persian Recon Man</string>
+		<string _locid="304007">Summons a Persian Scout</string>
+		<string _locid="304008">Roman Recon Man</string>
+		<string _locid="304009">Summons a Roman Scout</string>
+		<string _locid="304010">Babylonian Recon Man</string>
+		<string _locid="304011">Summons a Babylonian Scout</string>
+		<string _locid="304012">Norse Recon Men</string>
+		<string _locid="304013">Summons a Norse Melee Scout and a Norse Ranged Scout</string>
+		<string _locid="304014">Indian Recon Man</string>
+		<string _locid="304015">Summons an Indian Scout</string>
 		<!-- ==================================================== -->
 		<!--- Roman Strings (400001-500000) -->
 		<!-- ==================================================== -->
@@ -18872,7 +18889,7 @@
 		<string _locid="400035">Colosseum</string>
 		<string _locid="400036">Millarium</string>
 		<string _locid="400037">Ro_Bldg_Millarium_</string>
-		<string _locid="400038">Boosts movement speed of nearby friendly military units by 10%</string>
+		<string _locid="400038">Boosts movement speed of nearby friendly military units by 15%</string>
 		<string _locid="400039">Boosts movement speed of nearby friendly military units</string>
 		<string _locid="400040">Ro_Cap_AdvisorHall_</string>
 		<string _locid="400041">Ro_Cap_Arena_</string>
@@ -19177,7 +19194,7 @@
 		<string _locid="420065">Improves &lt;color=0.32 0.65 1.0&gt;Clinicus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Area Heal&lt;/color&gt;</string>
 		<string _locid="420066">Expert Clinicus</string>
 		<string _locid="420067">Decurion Champion</string>
-		<string _locid="420068">Improves &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage Protection&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Snare Resistance&lt;/color&gt;</string>
+		<string _locid="420068">Improves &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage Protection&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Snare Resistance&lt;/color&gt;</string>
 		<string _locid="420069">Centurion Champion</string>
 		<string _locid="420070">Improves &lt;color=0.32 0.65 1.0&gt;Centurion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Melee-Infantry Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+60% Ignore Armor&lt;/color&gt;</string>
 		<string _locid="420071">Aquilifer Champion</string>

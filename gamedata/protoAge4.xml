@@ -84010,7 +84010,8 @@
 		<MaxRunVelocity>9.0000</MaxRunVelocity>
 		<MovementType>water</MovementType>
 		<TurnRate>3.0000</TurnRate>
-		<AnimFile>CivBabylonian\Units\Ships\TransportShip\TransportShip.xml</AnimFile>
+		<AnimFile>Celeste\CivBabylonian\Units\Ships\TransportShip\TransportShip.xml</AnimFile>
+		<!-- ORG <CivBabylonian\Units\Ships\TransportShip\TransportShip.xml</AnimFile> -->		
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
 		<Icon>UserInterface\Icons\Units\BMerchantTransport64_ua</Icon>
@@ -84201,7 +84202,8 @@
 		<MaxRunVelocity>9.0000</MaxRunVelocity>
 		<MovementType>land</MovementType>
 		<TurnRate>30.0000</TurnRate>
-		<AnimFile>CivBabylonian/Units/Infantry/Spearman/Spearman.xml</AnimFile>
+		<AnimFile>Celeste/CivBabylonian/Units/Infantry/Spearman/Spearman.xml</AnimFile>
+		<!-- <AnimFile>CivBabylonian/Units/Infantry/Spearman/Spearman.xml</AnimFile> -->		
 		<CorpseDecalTime>0.0000</CorpseDecalTime>
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
@@ -115922,12 +115924,12 @@
 		<Tactics>clinicus.tactics</Tactics>
 		<ProtoAction>
 			<Name>Heal</Name>
-			<Rate type ='LogicalTypeHealed'>18.000000</Rate>
+			<Rate type ='LogicalTypeHealed'>30.000000</Rate>
 			<MaxRange>27.000000</MaxRange>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>AreaHeal</Name>
-			<Rate type ='LogicalTypeHealed'>18.000000</Rate>
+			<Rate type ='LogicalTypeHealed'>30.000000</Rate>
 			<MaxRange>27.000000</MaxRange>
 			<Active>0</Active>
 		</ProtoAction>
@@ -116873,7 +116875,7 @@
 		<Tactics>ranged.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>10.000000</Damage>
+			<Damage>11.000000</Damage>
 			<ROF>0.000000</ROF>
 			<MaxRange>18.000000</MaxRange>
 			<DamageType>Ranged</DamageType>
@@ -117062,7 +117064,7 @@
 		<Tactics>aquilifer.tactics</Tactics>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<DamageBonus type ='AbstractPriest'>2.000000</DamageBonus>
+			<DamageBonus type ='AbstractPriest'>2.500000</DamageBonus>
 			<Damage>18.000000</Damage>
 			<ROF>0.000000</ROF>
 			<DamageType>Hand</DamageType>
@@ -117100,11 +117102,11 @@
 		<ShortRolloverTextID>410037</ShortRolloverTextID>
 		<InitialHitpoints>650.0000</InitialHitpoints>
 		<MaxHitpoints>650.0000</MaxHitpoints>
-		<LOS>20.0000</LOS>
+		<LOS>22.0000</LOS>
 		<ProjectileProtoUnit>Proj_Pilum</ProjectileProtoUnit>
 		<RechargeTime>15.0000</RechargeTime>
 		<UnitAIType>HandCombative</UnitAIType>
-		<TrainPoints>25.0000</TrainPoints>
+		<TrainPoints>19.0000</TrainPoints>
 		<BuildLimit>8</BuildLimit>
 		<Bounty>1.0000</Bounty>
 		<Cost resourcetype ='Food'>80.0000</Cost>
@@ -117159,7 +117161,7 @@
 		<Tactics>centurion.tactics</Tactics>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<DamageBonus type ='AbstractPriest'>2.000000</DamageBonus>
+			<DamageBonus type ='AbstractPriest'>2.500000</DamageBonus>
 			<Damage>40.000000</Damage>
 			<ROF>0.000000</ROF>
 			<DamageType>Hand</DamageType>
@@ -117167,11 +117169,11 @@
 		</ProtoAction>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<DamageBonus type ='AbstractPriest'>2.000000</DamageBonus>
-			<Damage>50.000000</Damage>
+			<DamageBonus type ='AbstractPriest'>2.500000</DamageBonus>
+			<Damage>60.000000</Damage>
 			<ROF>0.000000</ROF>
 			<MinRange>10.000000</MinRange>
-			<MaxRange>15.000000</MaxRange>
+			<MaxRange>22.000000</MaxRange>
 			<DamageType>Ranged</DamageType>
 			<MaxHeight>2.000000</MaxHeight>
 			<ImpactEffect>effects\impacts\meleelite</ImpactEffect>
@@ -117210,8 +117212,8 @@
 		<MaxHitpoints>800.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
 		<UnitAIType>HandCombative</UnitAIType>
-		<TrainPoints>23.0000</TrainPoints>
-		<BuildLimit>8</BuildLimit>
+		<TrainPoints>20.0000</TrainPoints>
+		<BuildLimit>10</BuildLimit>
 		<Bounty>2.0000</Bounty>
 		<Cost resourcetype ='Food'>80.0000</Cost>
 		<Cost resourcetype ='Gold'>100.0000</Cost>
@@ -117269,7 +117271,7 @@
 			<ROF>0.000000</ROF>
 			<DamageType>Cavalry</DamageType>
 			<ImpactEffect>effects\impacts\sword</ImpactEffect>
-			<DamageBonus type ='AbstractPriest'>2.000000</DamageBonus>
+			<DamageBonus type ='AbstractPriest'>2.500000</DamageBonus>
 		</ProtoAction>
 	</Unit>
 	<Unit id ='1939' name ='Ro_Cav_PrimusPilus'>
@@ -117366,7 +117368,7 @@
 			<ROF>0.000000</ROF>
 			<DamageType>Cavalry</DamageType>
 			<ImpactEffect>effects\impacts\sword</ImpactEffect>
-			<DamageBonus type ='AbstractPriest'>2.000000</DamageBonus>
+			<DamageBonus type ='AbstractPriest'>2.500000</DamageBonus>
 		</ProtoAction>
 	</Unit>
 	<Unit id ='1940' name ='Ro_Sie_BatteringRam'>
@@ -126461,7 +126463,7 @@
 		<AnimFile>Celeste\Equipment\Generic\Projectile_ArrowVolleyBig.xml</AnimFile>
 		<Lifespan>3.0000</Lifespan>
 		<LOS>0.0000</LOS>
-		<VisualScale>1.7000</VisualScale>
+		<VisualScale>1.3300</VisualScale>
 		<SoundFile>Proj_BoltCluster</SoundFile>
 		<UnitType>EmbellishmentClass</UnitType>
 		<UnitType>Projectile</UnitType>

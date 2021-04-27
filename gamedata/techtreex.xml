@@ -4930,6 +4930,10 @@
 			<Effect type="Data" action="RangedAttack" amount="1.1000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
 				<Target type="ProtoUnit">Ship</Target>
 			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" action="RangedAttack2" amount="1.1000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Shp_Enneris</Target>
+			</Effect>
 			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="LOS" relativity="Percent">
 				<Target type="ProtoUnit">Ship</Target>
 			</Effect>
@@ -10832,6 +10836,10 @@
 			<Effect type="Data" action="RangedAttack" amount="1.1300" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
 				<Target type="ProtoUnit">Ship</Target>
 			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" action="RangedAttack2" amount="1.1300" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Shp_Enneris</Target>
+			</Effect>
 			<Effect type="Data" amount="1.1300" scaling="0.0000" subtype="LOS" relativity="Percent">
 				<Target type="ProtoUnit">Ship</Target>
 			</Effect>
@@ -10846,6 +10854,10 @@
 			<Effect type="Data" action="RangedAttack" amount="1.1600" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
 				<Target type="ProtoUnit">Ship</Target>
 			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" action="RangedAttack2" amount="1.1600" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Shp_Enneris</Target>
+			</Effect>
 			<Effect type="Data" amount="1.1600" scaling="0.0000" subtype="LOS" relativity="Percent">
 				<Target type="ProtoUnit">Ship</Target>
 			</Effect>
@@ -10859,6 +10871,10 @@
 		<Effects>
 			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
 				<Target type="ProtoUnit">Ship</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" action="RangedAttack2" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Shp_Enneris</Target>
 			</Effect>
 			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="LOS" relativity="Percent">
 				<Target type="ProtoUnit">Ship</Target>
@@ -32054,8 +32070,10 @@
 	<Tech name="PVP_TechTower2" type="Normal">
 		<DBID>5698</DBID>
 		<DisplayNameID>68443</DisplayNameID>
-		<Cost resourcetype="Wood">300.0000</Cost>
-		<Cost resourcetype="Stone">100.0000</Cost>
+		<Cost resourcetype="Wood">175.0000</Cost>
+		<Cost resourcetype="Stone">75.0000</Cost>
+		<!-- <Cost resourcetype="Wood">300.0000</Cost>
+		<Cost resourcetype="Stone">100.0000</Cost> -->
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechTower2_ua</Icon>
@@ -32066,19 +32084,27 @@
 			<SpecificAge>Age2</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
 			</Effect>
-			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+			<!-- EDIT ORG 1.15 -->
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
 			</Effect>
+			<!-- EDIT ORG 1.15 -->
+			<Effect type="Data" action="RangedAttack" amount="1.1000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
 		</Effects>
 	</Tech>
 	<Tech name="PVP_TechTower3" type="Normal">
 		<DBID>5699</DBID>
 		<DisplayNameID>68445</DisplayNameID>
-		<Cost resourcetype="Wood">500.0000</Cost>
-		<Cost resourcetype="Stone">150.0000</Cost>
+		<Cost resourcetype="Wood">300.0000</Cost>
+		<Cost resourcetype="Stone">100.0000</Cost>
+		<!-- <Cost resourcetype="Wood">500.0000</Cost>
+		<Cost resourcetype="Stone">150.0000</Cost> -->
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechTower3_ua</Icon>
@@ -32090,12 +32116,18 @@
 			<TechStatus status="Active">PVP_TechTower2</TechStatus>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
 			</Effect>
-			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+			<!-- EDIT ORG 1.15 -->
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
 			</Effect>
+			<!-- EDIT ORG 1.15 -->
+			<Effect type="Data" action="RangedAttack" amount="1.1000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
 		</Effects>
 	</Tech>
 	<Tech name="PVP_TechArmorWall1" type="Normal">
@@ -34166,9 +34198,9 @@
 			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
 				<Target type="ProtoUnit">Pe_Bldg_WarAcademy</Target>
 			</Effect>
-			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="AllowedAge" relativity="Absolute">
+			<!-- <Effect type="Data" amount="1.0000" scaling="0.0000" subtype="AllowedAge" relativity="Absolute">
 				<Target type="ProtoUnit">Pe_Bldg_WarAcademy</Target>
-			</Effect>
+			</Effect> -->
 		</Effects>
 	</Tech>
 	<Tech name="PVP_Ba_Ct_UnitRoyalGuard1" type="Normal">
@@ -34566,6 +34598,7 @@
 			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_TownCenter</Target>
 			</Effect>
+			<Effect type="TechStatus" status="obtainable">TechGatherStone2</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechScoutHPRegen1</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_BabylonTechAge2_Shadow</Effect>
 			<!-- Garden Rework -->
@@ -36478,12 +36511,18 @@
 			<TechStatus status="Active">PVP_TechTower2</TechStatus>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
 			</Effect>
-			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+			<!-- EDIT ORG 1.15 -->
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
 			</Effect>
+			<!-- EDIT ORG 1.15 -->
+			<Effect type="Data" action="RangedAttack" amount="1.1000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
 		</Effects>
 	</Tech>
 	<Tech name="PVP_CeltTechCarpentom_Upgrade1" type="Normal">
@@ -38078,8 +38117,8 @@
 	<Tech name="RomanTechSPQR" type="Normal">
 		<DBID>7069</DBID>
 		<DisplayNameID>420050</DisplayNameID>
-		<Cost resourcetype="Wood">150.0000</Cost>
-		<Cost resourcetype="Gold">150.0000</Cost>
+		<Cost resourcetype="Wood">100.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C05TechSPQR_ua</Icon>
@@ -38448,10 +38487,10 @@
 		</Prereqs>
 		<Effects>
 			<Effect type="SetName" proto="Ro_Cav_Decurion" culture="none" newName="420067"/>
-			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonusReduction" relativity="Percent">
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonusReduction" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
 			</Effect>
-			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
 			</Effect>
 		</Effects>
@@ -43072,10 +43111,10 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" action="BuildingAttack" amount="1.2500" scaling="0.0000" subtype="Haste" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.2500" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Shp_Enneris</Target>
 			</Effect>
-			<Effect type="Data" action="MeleeAttack" amount="1.2500" scaling="0.0000" subtype="Haste" relativity="Percent">
+			<Effect type="Data" action="RangedAttack2" amount="1.2500" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Shp_Enneris</Target>
 			</Effect>
 		</Effects>
@@ -43086,10 +43125,10 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" action="BuildingAttack" amount="1.2000" scaling="0.0000" subtype="Haste" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Shp_Enneris</Target>
 			</Effect>
-			<Effect type="Data" action="MeleeAttack" amount="1.2000" scaling="0.0000" subtype="Haste" relativity="Percent">
+			<Effect type="Data" action="RangedAttack2" amount="1.2000" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Shp_Enneris</Target>
 			</Effect>
 		</Effects>
@@ -43100,10 +43139,10 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" action="BuildingAttack" amount="1.1500" scaling="0.0000" subtype="Haste" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.1500" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Shp_Enneris</Target>
 			</Effect>
-			<Effect type="Data" action="MeleeAttack" amount="1.1500" scaling="0.0000" subtype="Haste" relativity="Percent">
+			<Effect type="Data" action="RangedAttack2" amount="1.1500" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Shp_Enneris</Target>
 			</Effect>
 		</Effects>
@@ -43114,10 +43153,10 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" action="BuildingAttack" amount="1.1000" scaling="0.0000" subtype="Haste" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.1000" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Shp_Enneris</Target>
 			</Effect>
-			<Effect type="Data" action="MeleeAttack" amount="1.1000" scaling="0.0000" subtype="Haste" relativity="Percent">
+			<Effect type="Data" action="RangedAttack2" amount="1.1000" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Shp_Enneris</Target>
 			</Effect>
 		</Effects>

@@ -101,6 +101,7 @@
 		<MaxRunVelocity>8.2500</MaxRunVelocity>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Bldg_Academy">
+		<Cost resourcetype="Wood">150.0000</Cost>
 		<BuildPoints>30.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<!-- ===============================-->
@@ -263,6 +264,7 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Bldg_WarAcademy">
 		<BuildPoints>30.0000</BuildPoints>
+		<Cost resourcetype="Wood">150.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Sie_WarWagon">
 		<PopulationCount>4</PopulationCount>
@@ -299,7 +301,7 @@
 		<MaxRunVelocity>12.0000</MaxRunVelocity>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Bldg_GoldMine">
-		<Cost resourcetype="Wood">175.0000</Cost>
+		<Cost resourcetype="Wood">100.0000</Cost>
 		<Cost resourcetype="Stone">0.0000</Cost>
 		<RolloverTextID>110156</RolloverTextID>
 	</ProtoUnitOverride>
@@ -571,7 +573,7 @@
 	<ProtoUnitOverride name="No_Raven">
 		<MaxVelocity>16.0000</MaxVelocity>
 		<MaxRunVelocity>24.0000</MaxRunVelocity>
-		<LOS>36.0000</LOS>
+		<LOS>44.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Cav_WarDog">
 		<Cost resourcetype="Food">20.0000</Cost>
@@ -620,6 +622,10 @@
 		<Cost resourcetype="Wood">150.0000</Cost>
 		<BuildPoints>30.0000</BuildPoints>
 	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ro_Bldg_Forum">
+		<Cost resourcetype="Wood">150.0000</Cost>
+		<BuildPoints>30.0000</BuildPoints>
+	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Cav_Eques">
 		<MaxVelocity>9.5000</MaxVelocity>
 		<MaxRunVelocity>14.25000</MaxRunVelocity>
@@ -654,8 +660,8 @@
 		<MaxRunVelocity>12.75000</MaxRunVelocity>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_Millarium">
-		<BuildPoints>17.5000</BuildPoints>
-		<Cost resourcetype ='Wood'>20.0000</Cost>
+		<BuildPoints>13.6000</BuildPoints>
+		<Cost resourcetype ='Wood'>15.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Sie_Scorpio">
 		<ProtoAction>
@@ -666,17 +672,26 @@
 		</ProtoAction>
 		<MaxVelocity>5.5000</MaxVelocity>
 		<MaxRunVelocity>8.2500</MaxRunVelocity>
+		<Cost resourcetype ='Wood'>140.0000</Cost>
+		<Cost resourcetype="Gold">70.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Inf_Centurion">
 		<MaxVelocity>6.5000</MaxVelocity>
 		<MaxRunVelocity>9.75000</MaxRunVelocity>
 		<Armor type="Siege" value="0.5000"/>
 		<Armor type ='Hand' value ='0.4000'/>
-		<Cost resourcetype="Gold">130.0000</Cost>
+		<Cost resourcetype="Food">70.0000</Cost>
+		<Cost resourcetype="Gold">110.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Inf_Aquilifer">
 		<MaxVelocity>6.5000</MaxVelocity>
 		<MaxRunVelocity>9.75000</MaxRunVelocity>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ro_Inf_Legionary">
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<DamageBonus type ='AbstractInfantry'>1.750000</DamageBonus>
+		</ProtoAction>
 	</ProtoUnitOverride>
 	<!-- ===============================-->
 	<!-- Shared UNITS -->
@@ -1015,8 +1030,8 @@
 		<MaxRunVelocity>10.50000</MaxRunVelocity>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Spc_Seer">
-		<LOS>34.0000</LOS>
-		<Cost resourcetype="Gold">80.0000</Cost>
+		<LOS>40.0000</LOS>
+		<Cost resourcetype="Gold">60.0000</Cost>
 		<ProtoAction>
 			<Name>Convert</Name>
 			<MaxRange>22.000000</MaxRange>&gt;<Rate type="StandardConvertable">15.000000</Rate>
@@ -1024,8 +1039,8 @@
 			<Rate type="ConvertableInfantry">15.000000</Rate>
 			<Rate type="ConvertableSiege">15.000000</Rate>
 		</ProtoAction>
-		<MaxVelocity>7.0000</MaxVelocity>
-		<MaxRunVelocity>10.50000</MaxRunVelocity>
+		<MaxVelocity>8.0000</MaxVelocity>
+		<MaxRunVelocity>12.00000</MaxRunVelocity>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Spc_Bard">
 		<ProtoAction>
@@ -1123,6 +1138,8 @@
 	<ProtoUnitOverride name="Ba_Sie_SiegeTower">
 		<Armor type="Cavalry" value="0.0000"/>
 		<MaxHitpoints>530.0000</MaxHitpoints>
+		<PopulationCount>4</PopulationCount>
+		<TrainPoints>31.0000</TrainPoints>
 		<Cost resourcetype="Wood">240.0000</Cost>
 		<Armor type="Hand" value="0.0000"/>
 		<ProtoAction>
@@ -1467,30 +1484,37 @@
 	<ProtoUnitOverride name="Gr_Bldg_GuardTower">
 		<Cost resourcetype="Wood">100.0000</Cost>
 		<Cost resourcetype="Stone">50.0000</Cost>
+		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Bldg_GuardTower">
 		<Cost resourcetype="Wood">100.0000</Cost>
 		<Cost resourcetype="Stone">50.0000</Cost>
+		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Bldg_GuardTower">
 		<Cost resourcetype="Wood">100.0000</Cost>
 		<Cost resourcetype="Stone">50.0000</Cost>
+		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Bldg_GuardTower">
 		<Cost resourcetype="Wood">100.0000</Cost>
 		<Cost resourcetype="Stone">50.0000</Cost>
+		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Bldg_GuardTower">
 		<Cost resourcetype="Wood">100.0000</Cost>
 		<Cost resourcetype="Stone">50.0000</Cost>
+		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Bldg_GuardTower">
 		<Cost resourcetype="Wood">50.0000</Cost>
 		<Cost resourcetype="Stone">100.0000</Cost>
+		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_GuardTower">
 		<Cost resourcetype="Wood">100.0000</Cost>
 		<Cost resourcetype="Stone">50.0000</Cost>
+		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<!-- ================-->
 	<!-- Town Centers -->
