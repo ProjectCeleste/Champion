@@ -137,7 +137,8 @@ function parseTech(e, tech, data) {
                 const ef = effect[keyEffect]
                 if (ef.attr.subtype == 'AllowedAge') {
                     age += ef.attr.amount
-                } else if (ef.attr.type == 'TechStatus' && ef.attr.status == 'obtainable' && ef['#text'].startsWith('PVP_')) {
+                } else if (ef.attr.type == 'TechStatus' && ef.attr.status == 'obtainable') {
+                    console.log(ef['#text'])
                     parseTech(e, ef['#text'], data)
                 }
             }
@@ -259,9 +260,14 @@ function parseTech(e, tech, data) {
         if (pop) { cost.p = pop }
         if (time) { cost.t = time }
 
+        const locid = helpers.findByAttributeValue(language, '_locid', isUpgrade ? info.DisplayNameID : unit.DisplayNameID)
+        if (locid === null) {
+            return
+        }
+
         const entry = {
             tech: tech,
-            title: helpers.findByAttributeValue(language, '_locid', isUpgrade ? info.DisplayNameID : unit.DisplayNameID)['#text'].replace(/&apos;/g, '\''),
+            title: locid['#text'].replace(/&apos;/g, '\''),
             type: type,
             desc: helpers.parseDescription(description),
             icon: e.icon.replace(/\\/g, '/') + '_Normal_ua.webp',
