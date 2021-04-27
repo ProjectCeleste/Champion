@@ -138,7 +138,6 @@ function parseTech(e, tech, data) {
                 if (ef.attr.subtype == 'AllowedAge') {
                     age += ef.attr.amount
                 } else if (ef.attr.type == 'TechStatus' && ef.attr.status == 'obtainable') {
-                    console.log(ef['#text'])
                     parseTech(e, ef['#text'], data)
                 }
             }
