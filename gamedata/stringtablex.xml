@@ -12171,8 +12171,8 @@
 		<string _locid="63747" symbol="cStringTechTreePointCost">Point Cost:</string>
 		<string _locid="63748" symbol="cStringTechTreeUpgrade">Upgrade: </string>
 		<string _locid="63765" symbol="cStringPartyMatchingPlayerLimit">You need to be in a Party with %d players before you can start matchmaking.</string>
-		<string _locid="63766">2v2 (Random Teams)</string>
-		<!-- <string _locid="63766">2v2 (Party or Random)</string> ORG -->
+		<!-- <string _locid="63766">2v2 (Random Teams)</string> -->
+		<string _locid="63766">2v2 (Party or Random)</string>
 		<string _locid="63767" symbol="cStringNonPartyLeaderMatchingNoStart">Only the party leader can start matchmaking.</string>
 		<string _locid="63768">Click &quot;Begin Quest&quot; to start your journey into world domination.</string>
 		<string _locid="63769">Talk to the Quest Giver to receive your first quest and start your journey into world domination.</string>
@@ -16974,7 +16974,7 @@
 		<!-- Celeste PVP Balance Changes -->
 		<string _locid="110028">Improves &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110029">Improves &lt;color=0.32 0.65 1.0&gt;Lancer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Charge Attack\n(x2.5 Bonus Damage)&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110030">Improves &lt;color=0.32 0.65 1.0&gt;Siege Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Maxiumum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-1 Population Count&lt;/color&gt;</string>
+		<string _locid="110030">Improves &lt;color=0.32 0.65 1.0&gt;Siege Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Maxiumum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Snare Immunity&lt;/color&gt;</string>
 		<string _locid="110031">Improves &lt;color=0.32 0.65 1.0&gt;Champion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;</string>
 		<string _locid="110032">Freyja&apos;s Blessing</string>
 		<string _locid="110033">Improves &lt;color=0.32 0.65 1.0&gt;Guard Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;</string>
@@ -17130,7 +17130,7 @@
 		<string _locid="110183">Boosts movement speed of nearby friendly military units by 5%</string>
 		<string _locid="110184">Improves &lt;color=0.32 0.65 1.0&gt;Eques&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Snare Resistance &lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Pierce Armor&lt;/color&gt;</string>
 		<string _locid="110185">Improves &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Charge Attack\n(x2.25 Bonus Damage)&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110186">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;</string>
+		<string _locid="110186">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+30% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;</string>
 		<string _locid="110187">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Snare&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;</string>
 		<string _locid="110188">Boosts health of nearby friendly units by 10%, Immune to Conversion</string>
 		<string _locid="110189">Improves &lt;color=0.32 0.65 1.0&gt;Farbjoðr&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Snare Resistance&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ability to Attack Mobile Units&lt;/color&gt;</string>
@@ -19044,6 +19044,14 @@
 		<string _locid="400191">Ro_Cap_BasicStoreRome05__RomanForge</string>
 		<string _locid="400192">Trains Villagers and Engineers, resource drop site</string>
 		<string _locid="400193">Trains Villagers and Engineers, resource drop site, increases population limit by 20</string>
+		<string _locid="400194">Env_PersiaRocks__</string>
+		<string _locid="400195">Persian Flagpole</string>
+		<string _locid="400196">Van_Cap_Flagpole4__Persian</string>
+		<string _locid="400197">Persian Baluster</string>
+		<string _locid="400198">Pe_Cap_Baluster_</string>
+		<string _locid="400199">A beautiful Persian carpet</string>
+		<string _locid="400200">Persian Carpet</string>
+		<string _locid="400201">Env_PersianCarpets_</string>
 		<!-- ==================================================== -->
 		<!-- Units (410001-420000) -->
 		<!-- ==================================================== -->
@@ -19510,5 +19518,16 @@
 		<string _locid="440080">Council Overseer&apos;s Shield</string>
 		<string _locid="440081">Legion Warlord&apos;s Oil Flask</string>
 		<string _locid="440082">Legion Warlord&apos;s Sandals</string>
+		<!-- Improved Workshop Tooltips -->
+		<string _locid="440083">Produces Pine Planks, &lt;color=&quot;0.27 1.0 0.36&quot;&gt;Oak Planks&lt;/color&gt;, &lt;color=&quot;0.24 0.60 1.0&quot;&gt;Ebony Planks&lt;/color&gt; and &lt;color=0.80 0.32 1.0&gt;Guayacan Planks&lt;/color&gt;</string>
+		<string _locid="440084">Produces Stone Blocks, &lt;color=&quot;0.27 1.0 0.36&quot;&gt;Granite Blocks&lt;/color&gt;, &lt;color=&quot;0.24 0.60 1.0&quot;&gt;Concrete Blocks&lt;/color&gt; and &lt;color=0.80 0.32 1.0&gt;Obsidian Blocks&lt;/color&gt;</string>
+		<string _locid="440085">Produces Animal Hides, &lt;color=&quot;0.27 1.0 0.36&quot;&gt;Leather&lt;/color&gt;, &lt;color=&quot;0.24 0.60 1.0&quot;&gt;Fine Leather&lt;/color&gt; and &lt;color=0.80 0.32 1.0&gt;Arctic Fox Furs&lt;/color&gt;</string>
+		<string _locid="440086">Produces Copper Ingots, &lt;color=&quot;0.27 1.0 0.36&quot;&gt;Bronze Ingots&lt;/color&gt;, &lt;color=&quot;0.24 0.60 1.0&quot;&gt;Iron Ingots&lt;/color&gt; and &lt;color=0.80 0.32 1.0&gt;Pure Gold Ingots&lt;/color&gt;</string>
+		<string _locid="440087">Produces Grain, &lt;color=&quot;0.27 1.0 0.36&quot;&gt;Olive Oil&lt;/color&gt;, &lt;color=&quot;0.24 0.60 1.0&quot;&gt;Spices&lt;/color&gt; and &lt;color=0.80 0.32 1.0&gt;White Honey&lt;/color&gt;</string>
+		<string _locid="440088">Produces &lt;color=&quot;0.27 1.0 0.36&quot;&gt;Garnets&lt;/color&gt;, &lt;color=&quot;0.24 0.60 1.0&quot;&gt;Gemstones&lt;/color&gt; and &lt;color=0.80 0.32 1.0&gt;Flawless Diamonds&lt;/color&gt;</string>
+		<string _locid="440089">Produces &lt;color=&quot;0.27 1.0 0.36&quot;&gt;Work Tools&lt;/color&gt;, &lt;color=&quot;0.24 0.60 1.0&quot;&gt;Precision Tools&lt;/color&gt; and &lt;color=0.80 0.32 1.0&gt;Archimedes&apos; Tools&lt;/color&gt;</string>
+		<string _locid="440090">Produces &lt;color=&quot;0.27 1.0 0.36&quot;&gt;Resin Vials&lt;/color&gt;, &lt;color=&quot;0.24 0.60 1.0&quot;&gt;Bitumen Glue&lt;/color&gt; and &lt;color=0.80 0.32 1.0&gt;Philosopher&apos;s Stones&lt;/color&gt;</string>
+		<string _locid="440091">Produces &lt;color=&quot;0.27 1.0 0.36&quot;&gt;Wool Cloth&lt;/color&gt;, &lt;color=&quot;0.24 0.60 1.0&quot;&gt;Cotton Cloth&lt;/color&gt; and &lt;color=0.80 0.32 1.0&gt;Silk Cloth&lt;/color&gt;</string>
+		<string _locid="440092">Produces &lt;color=&quot;0.27 1.0 0.36&quot;&gt;Scrolls of Lore&lt;/color&gt;, &lt;color=&quot;0.24 0.60 1.0&quot;&gt;Vellum Scripts&lt;/color&gt; and &lt;color=0.80 0.32 1.0&gt;Illuminated Codexes&lt;/color&gt;</string>
 	</language>
 </stringtable>

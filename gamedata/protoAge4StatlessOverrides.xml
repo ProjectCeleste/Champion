@@ -144,6 +144,7 @@
 		<Armor type="Cavalry" value="0.2000"/>
 		<MaxVelocity>9.5000</MaxVelocity>
 		<MaxRunVelocity>14.25000</MaxRunVelocity>
+		<TrainPoints>15.5000</TrainPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Cav_WarElephant">
 		<Armor type="Ranged" value="0.3000"/>
@@ -158,7 +159,7 @@
 		<Tactics>pvp_eleArcher.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>50.000000</Damage>
+			<Damage>52.000000</Damage>
 			<ROF>0.000000</ROF>
 			<MaxRange>27.000000</MaxRange>
 			<DamageArea>1.000000</DamageArea>
@@ -166,20 +167,31 @@
 			<DamageType>Ranged</DamageType>
 			<ImpactEffect>effects\impacts\arrow</ImpactEffect>
 		</ProtoAction>
-		<Cost resourcetype="Wood">225.0000</Cost>
+		<Cost resourcetype="Wood">200.0000</Cost>
 		<Cost resourcetype="Food">0.0000</Cost>
 		<MaxVelocity>6.5000</MaxVelocity>
 		<MaxRunVelocity>9.7500</MaxRunVelocity>
+		<TrainPoints>22.0000</TrainPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Arc_Slinger">
 		<Cost resourcetype="Wood">20.0000</Cost>
 		<Cost resourcetype="Gold">25.0000</Cost>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<MaxRange>20.000000</MaxRange>
+		</ProtoAction>
+		<LOS>22.0000</LOS>
 		<TrainPoints>11.0000</TrainPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Spc_PriestRa">
 		<TrainPoints>20.0000</TrainPoints>
 		<MaxVelocity>6.5000</MaxVelocity>
 		<MaxRunVelocity>9.75000</MaxRunVelocity>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Eg_Arc_ChariotArcher">
+		<TrainPoints>22.0000</TrainPoints>
+		<Cost resourcetype="Wood">85.0000</Cost>
+		<Cost resourcetype="Gold">85.0000</Cost>
 	</ProtoUnitOverride>
 	<!-- ===============================-->
 	<!-- Non-shared Persians - PE -->
@@ -244,6 +256,7 @@
 			<DamageBonus type="AbstractArcher">2.500000</DamageBonus>
 			<MaxRange>20.000000</MaxRange>
 		</ProtoAction>
+		<LOS>22.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Inf_Immortal">
 		<MaxHitpoints>260.0000</MaxHitpoints>
@@ -286,6 +299,7 @@
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<Damage>15.000000</Damage>
+			<DamageBonus type ='AbstractPriest'>1.750000</DamageBonus>
 		</ProtoAction>
 		<MaxVelocity>8.0000</MaxVelocity>
 		<MaxRunVelocity>12.00000</MaxRunVelocity>
@@ -304,6 +318,7 @@
 		<Cost resourcetype="Wood">100.0000</Cost>
 		<Cost resourcetype="Stone">0.0000</Cost>
 		<RolloverTextID>110156</RolloverTextID>
+		<BuildPoints>20.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Inf_Champion">
 		<MaxHitpoints>450.0000</MaxHitpoints>
@@ -402,6 +417,13 @@
 			<DamageBonus type ='AbstractInfantry'>2.250000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ba_Arc_Slinger">
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<MaxRange>20.000000</MaxRange>
+		</ProtoAction>
+		<LOS>22.0000</LOS>
+	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Inf_Sapper">
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
@@ -440,6 +462,7 @@
 			<MaxHeight>0.200000</MaxHeight>
 			<DamageBonus type="AbstractCavalry">3.250000</DamageBonus>
 		</ProtoAction>
+		<TrainPoints>19.5000</TrainPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Arc_ChariotArcher">
 		<MaxVelocity>8.0000</MaxVelocity>
@@ -449,6 +472,8 @@
 			<DamageBonus type="AbstractPriest">1.500000</DamageBonus>
 		</ProtoAction>
 		<LOS>24.0000</LOS>
+		<Cost resourcetype="Wood">70.0000</Cost>
+		<TrainPoints>20.0000</TrainPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Arc_WarChariot">
 		<MaxHitpoints>700.0000</MaxHitpoints>
@@ -471,6 +496,13 @@
 	<ProtoUnitOverride name="Ba_Inf_ShieldBearer">
 		<MaxHitpoints>210.0000</MaxHitpoints>
 		<Armor type="Hand" value="0.2000"/>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ba_Bldg_Dock">
+		<Cost resourcetype="Wood">175.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ba_Shp_Bireme">
+		<Cost resourcetype="Wood">100.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
 	</ProtoUnitOverride>
 	<!-- ===============================-->
 	<!-- Non-shared Norse - NO -->
@@ -497,7 +529,8 @@
 			<ImpactEffect>effects\impacts\sword</ImpactEffect>
 		</ProtoAction>
 		<Tactics>pvp_berserker.tactics</Tactics>
-		<Cost resourcetype ='Gold'>120.0000</Cost>
+		<Cost resourcetype ='Food'>75.0000</Cost>
+		<Cost resourcetype ='Gold'>105.0000</Cost>
 		<TrainPoints>20.0000</TrainPoints>
 		<Armor type="Ranged" value="0.4000"/>
 		<Armor type="Siege" value="0.5000"/>
@@ -562,6 +595,7 @@
 			<DamageBonus type="AbstractArcher">3.500000</DamageBonus>
 		</ProtoAction>
 		<LOS>22.0000</LOS>
+		<TrainPoints>9.5000</TrainPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Arc_Bowman">
 		<MaxHitpoints>140.0000</MaxHitpoints>
@@ -601,6 +635,7 @@
 	<ProtoUnitOverride name="No_Cav_Raider">
 		<MaxVelocity>9.5000</MaxVelocity>
 		<MaxRunVelocity>14.25000</MaxRunVelocity>
+		<TrainPoints>14.5000</TrainPoints>
 	</ProtoUnitOverride>
 	<!-- ===============================-->
 	<!-- Non-shared Romans - RO -->
@@ -692,6 +727,16 @@
 			<Name>MeleeAttack</Name>
 			<DamageBonus type ='AbstractInfantry'>1.750000</DamageBonus>
 		</ProtoAction>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ro_Bldg_Dock">
+		<Cost resourcetype="Wood">175.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ro_Shp_Liburnian">
+		<Cost resourcetype="Wood">100.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ro_Arc_Slinger">
+		<LOS>22.0000</LOS>
 	</ProtoUnitOverride>
 	<!-- ===============================-->
 	<!-- Shared UNITS -->
@@ -889,18 +934,19 @@
 	<!-- ================-->
 	<!-- Priests -->
 	<ProtoUnitOverride name="Gr_Spc_Priest">
+		<MaxHitpoints>150.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>Convert</Name>
-			<MaxRange>22.000000</MaxRange>
-			<Rate type="StandardConvertable">15.000000</Rate>
-			<Rate type="ConvertableCavalry">15.000000</Rate>
-			<Rate type="ConvertableInfantry">15.000000</Rate>
-			<Rate type="ConvertableSiege">15.000000</Rate>
+			<MaxRange>27.000000</MaxRange>
+			<Rate type="StandardConvertable">12.000000</Rate>
+			<Rate type="ConvertableCavalry">12.000000</Rate>
+			<Rate type="ConvertableInfantry">12.000000</Rate>
+			<Rate type="ConvertableSiege">12.000000</Rate>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>Heal</Name>
 			<Rate type="LogicalTypeHealed">25.000000</Rate>
-			<MaxRange>16.000000</MaxRange>
+			<MaxRange>12.000000</MaxRange>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
@@ -926,14 +972,14 @@
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Spc_PriestSet">
-		<Cost resourcetype="Gold">80.0000</Cost>
+		<Cost resourcetype="Gold">70.0000</Cost>
 		<ProtoAction>
 			<Name>Convert</Name>
 			<MaxRange>28.000000</MaxRange>
-			<Rate type="StandardConvertable">13.000000</Rate>
-			<Rate type="ConvertableCavalry">13.000000</Rate>
-			<Rate type="ConvertableInfantry">13.000000</Rate>
-			<Rate type="ConvertableSiege">13.000000</Rate>
+			<Rate type="StandardConvertable">11.000000</Rate>
+			<Rate type="ConvertableCavalry">11.000000</Rate>
+			<Rate type="ConvertableInfantry">11.000000</Rate>
+			<Rate type="ConvertableSiege">11.000000</Rate>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
@@ -950,19 +996,19 @@
 		<ShortRolloverTextID>110172</ShortRolloverTextID>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Spc_Magus">
-		<MaxHitpoints>140.0000</MaxHitpoints>
+		<MaxHitpoints>150.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>Convert</Name>
-			<MaxRange>22.000000</MaxRange>
-			<Rate type="StandardConvertable">15.000000</Rate>
-			<Rate type="ConvertableCavalry">15.000000</Rate>
-			<Rate type="ConvertableInfantry">15.000000</Rate>
-			<Rate type="ConvertableSiege">15.000000</Rate>
+			<MaxRange>27.000000</MaxRange>
+			<Rate type="StandardConvertable">12.000000</Rate>
+			<Rate type="ConvertableCavalry">12.000000</Rate>
+			<Rate type="ConvertableInfantry">12.000000</Rate>
+			<Rate type="ConvertableSiege">12.000000</Rate>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>Heal</Name>
 			<Rate type="LogicalTypeHealed">25.000000</Rate>
-			<MaxRange>16.000000</MaxRange>
+			<MaxRange>12.000000</MaxRange>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
@@ -977,18 +1023,19 @@
 		<MaxRunVelocity>10.50000</MaxRunVelocity>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Spc_DruidAugur">
+		<MaxHitpoints>150.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>Convert</Name>
-			<MaxRange>22.000000</MaxRange>
-			<Rate type="StandardConvertable">15.000000</Rate>
-			<Rate type="ConvertableCavalry">15.000000</Rate>
-			<Rate type="ConvertableInfantry">15.000000</Rate>
-			<Rate type="ConvertableSiege">15.000000</Rate>
+			<MaxRange>27.000000</MaxRange>
+			<Rate type="StandardConvertable">12.000000</Rate>
+			<Rate type="ConvertableCavalry">12.000000</Rate>
+			<Rate type="ConvertableInfantry">12.000000</Rate>
+			<Rate type="ConvertableSiege">12.000000</Rate>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>Heal</Name>
 			<Rate type="LogicalTypeHealed">25.000000</Rate>
-			<MaxRange>16.000000</MaxRange>
+			<MaxRange>12.000000</MaxRange>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
@@ -1004,18 +1051,19 @@
 		<MaxRunVelocity>9.75000</MaxRunVelocity>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Spc_Priest">
+		<MaxHitpoints>150.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>Convert</Name>
-			<MaxRange>22.000000</MaxRange>
-			<Rate type="StandardConvertable">15.000000</Rate>
-			<Rate type="ConvertableCavalry">15.000000</Rate>
-			<Rate type="ConvertableInfantry">15.000000</Rate>
-			<Rate type="ConvertableSiege">15.000000</Rate>
+			<MaxRange>27.000000</MaxRange>
+			<Rate type="StandardConvertable">12.000000</Rate>
+			<Rate type="ConvertableCavalry">12.000000</Rate>
+			<Rate type="ConvertableInfantry">12.000000</Rate>
+			<Rate type="ConvertableSiege">12.000000</Rate>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>Heal</Name>
 			<Rate type="LogicalTypeHealed">25.000000</Rate>
-			<MaxRange>16.000000</MaxRange>
+			<MaxRange>12.000000</MaxRange>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
@@ -1030,14 +1078,16 @@
 		<MaxRunVelocity>10.50000</MaxRunVelocity>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Spc_Seer">
+		<MaxHitpoints>150.0000</MaxHitpoints>
 		<LOS>40.0000</LOS>
 		<Cost resourcetype="Gold">60.0000</Cost>
 		<ProtoAction>
 			<Name>Convert</Name>
-			<MaxRange>22.000000</MaxRange>&gt;<Rate type="StandardConvertable">15.000000</Rate>
-			<Rate type="ConvertableCavalry">15.000000</Rate>
-			<Rate type="ConvertableInfantry">15.000000</Rate>
-			<Rate type="ConvertableSiege">15.000000</Rate>
+			<MaxRange>30.000000</MaxRange>
+			<Rate type="StandardConvertable">10.000000</Rate>
+			<Rate type="ConvertableCavalry">10.000000</Rate>
+			<Rate type="ConvertableInfantry">10.000000</Rate>
+			<Rate type="ConvertableSiege">10.000000</Rate>
 		</ProtoAction>
 		<MaxVelocity>8.0000</MaxVelocity>
 		<MaxRunVelocity>12.00000</MaxRunVelocity>
@@ -1045,34 +1095,38 @@
 	<ProtoUnitOverride name="No_Spc_Bard">
 		<ProtoAction>
 			<Name>Convert</Name>
-			<MaxRange>22.000000</MaxRange>&gt;<Rate type="StandardConvertable">15.000000</Rate>
-			<Rate type="ConvertableCavalry">15.000000</Rate>
-			<Rate type="ConvertableInfantry">15.000000</Rate>
-			<Rate type="ConvertableSiege">15.000000</Rate>
+			<MaxRange>27.000000</MaxRange>
+			<Rate type="StandardConvertable">12.000000</Rate>
+			<Rate type="ConvertableCavalry">12.000000</Rate>
+			<Rate type="ConvertableInfantry">12.000000</Rate>
+			<Rate type="ConvertableSiege">12.000000</Rate>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>Heal</Name>
 			<Rate type ='LogicalTypeHealed'>15.000000</Rate>
-			<MaxRange>16.000000</MaxRange>
+			<MaxRange>12.000000</MaxRange>
 		</ProtoAction>
 		<Tactics>pvp_bard.tactics</Tactics>
 		<MaxVelocity>7.0000</MaxVelocity>
 		<MaxRunVelocity>10.50000</MaxRunVelocity>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Spc_Priest">
+		<MaxHitpoints>150.0000</MaxHitpoints>
 		<LOS>34.0000</LOS>
-		<Cost resourcetype="Gold">80.0000</Cost>
+		<Cost resourcetype="Gold">70.0000</Cost>
 		<ProtoAction>
 			<Name>Convert</Name>
-			<MaxRange>26.000000</MaxRange>&gt;<Rate type="StandardConvertable">15.000000</Rate>
-			<Rate type="ConvertableCavalry">15.000000</Rate>
-			<Rate type="ConvertableInfantry">15.000000</Rate>
-			<Rate type="ConvertableSiege">15.000000</Rate>
+			<MaxRange>30.000000</MaxRange>
+			<Rate type="StandardConvertable">12.000000</Rate>
+			<Rate type="ConvertableCavalry">12.000000</Rate>
+			<Rate type="ConvertableInfantry">12.000000</Rate>
+			<Rate type="ConvertableSiege">12.000000</Rate>
 		</ProtoAction>
 		<MaxVelocity>7.0000</MaxVelocity>
 		<MaxRunVelocity>10.50000</MaxRunVelocity>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Spc_Clinicus">
+		<MaxHitpoints>150.0000</MaxHitpoints>
 		<MaxVelocity>7.0000</MaxVelocity>
 		<MaxRunVelocity>10.50000</MaxRunVelocity>
 		<Tactics>pvp_clinicus.tactics</Tactics>

@@ -14311,8 +14311,10 @@
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Factory64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarFactory_ua</PortraitIcon>
-		<RolloverTextID>52494</RolloverTextID>
-		<ShortRolloverTextID>52493</ShortRolloverTextID>
+		<RolloverTextID>440084</RolloverTextID>
+		<ShortRolloverTextID>440084</ShortRolloverTextID>
+		<!-- <RolloverTextID>52494</RolloverTextID>
+		<ShortRolloverTextID>52493</ShortRolloverTextID> -->
 		<InitialHitpoints>4000.0000</InitialHitpoints>
 		<MaxHitpoints>4000.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
@@ -14388,8 +14390,10 @@
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Factory64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarFactory_ua</PortraitIcon>
-		<RolloverTextID>52498</RolloverTextID>
-		<ShortRolloverTextID>52497</ShortRolloverTextID>
+		<RolloverTextID>440083</RolloverTextID>
+		<ShortRolloverTextID>440083</ShortRolloverTextID>
+		<!-- <RolloverTextID>52498</RolloverTextID>
+		<ShortRolloverTextID>52497</ShortRolloverTextID> -->
 		<InitialHitpoints>4000.0000</InitialHitpoints>
 		<MaxHitpoints>4000.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
@@ -14465,8 +14469,10 @@
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Factory64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarFactory_ua</PortraitIcon>
-		<RolloverTextID>52502</RolloverTextID>
-		<ShortRolloverTextID>52501</ShortRolloverTextID>
+		<RolloverTextID>440086</RolloverTextID>
+		<ShortRolloverTextID>440086</ShortRolloverTextID>
+		<!-- <RolloverTextID>52502</RolloverTextID>
+		<ShortRolloverTextID>52501</ShortRolloverTextID> -->
 		<InitialHitpoints>4000.0000</InitialHitpoints>
 		<MaxHitpoints>4000.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
@@ -14542,8 +14548,10 @@
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Factory64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarFactory_ua</PortraitIcon>
-		<RolloverTextID>52506</RolloverTextID>
-		<ShortRolloverTextID>52505</ShortRolloverTextID>
+		<RolloverTextID>440085</RolloverTextID>
+		<ShortRolloverTextID>440085</ShortRolloverTextID>
+		<!-- <RolloverTextID>52506</RolloverTextID>
+		<ShortRolloverTextID>52505</ShortRolloverTextID> -->
 		<InitialHitpoints>4000.0000</InitialHitpoints>
 		<MaxHitpoints>4000.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
@@ -14619,8 +14627,10 @@
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Factory64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarFactory_ua</PortraitIcon>
-		<RolloverTextID>52510</RolloverTextID>
-		<ShortRolloverTextID>52509</ShortRolloverTextID>
+		<RolloverTextID>440087</RolloverTextID>
+		<ShortRolloverTextID>440087</ShortRolloverTextID>
+		<!-- <RolloverTextID>52510</RolloverTextID>
+		<ShortRolloverTextID>52509</ShortRolloverTextID> -->
 		<InitialHitpoints>4000.0000</InitialHitpoints>
 		<MaxHitpoints>4000.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
@@ -14696,8 +14706,10 @@
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Factory64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarFactory_ua</PortraitIcon>
-		<RolloverTextID>52514</RolloverTextID>
-		<ShortRolloverTextID>52513</ShortRolloverTextID>
+		<RolloverTextID>440088</RolloverTextID>
+		<ShortRolloverTextID>440088</ShortRolloverTextID>
+		<!-- <RolloverTextID>52514</RolloverTextID>
+		<ShortRolloverTextID>52513</ShortRolloverTextID> -->
 		<InitialHitpoints>4000.0000</InitialHitpoints>
 		<MaxHitpoints>4000.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
@@ -14849,8 +14861,10 @@
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Factory64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarFactory_ua</PortraitIcon>
-		<RolloverTextID>52522</RolloverTextID>
-		<ShortRolloverTextID>52521</ShortRolloverTextID>
+		<RolloverTextID>440090</RolloverTextID>
+		<ShortRolloverTextID>440090</ShortRolloverTextID>
+		<!-- <RolloverTextID>52522</RolloverTextID>
+		<ShortRolloverTextID>52521</ShortRolloverTextID> -->
 		<InitialHitpoints>4000.0000</InitialHitpoints>
 		<MaxHitpoints>4000.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
@@ -14926,8 +14940,10 @@
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Factory64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarFactory_ua</PortraitIcon>
-		<RolloverTextID>52526</RolloverTextID>
-		<ShortRolloverTextID>52525</ShortRolloverTextID>
+		<RolloverTextID>440091</RolloverTextID>
+		<ShortRolloverTextID>440091</ShortRolloverTextID>
+		<!-- <RolloverTextID>52526</RolloverTextID>
+		<ShortRolloverTextID>52525</ShortRolloverTextID> -->
 		<InitialHitpoints>4000.0000</InitialHitpoints>
 		<MaxHitpoints>4000.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
@@ -15003,8 +15019,10 @@
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Factory64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarFactory_ua</PortraitIcon>
-		<RolloverTextID>52530</RolloverTextID>
-		<ShortRolloverTextID>52529</ShortRolloverTextID>
+		<RolloverTextID>440092</RolloverTextID>
+		<ShortRolloverTextID>440092</ShortRolloverTextID>
+		<!-- <RolloverTextID>52530</RolloverTextID>
+		<ShortRolloverTextID>52529</ShortRolloverTextID> -->
 		<InitialHitpoints>4000.0000</InitialHitpoints>
 		<MaxHitpoints>4000.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
@@ -23669,8 +23687,10 @@
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Factory64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarFactory_ua</PortraitIcon>
-		<RolloverTextID>55344</RolloverTextID>
-		<ShortRolloverTextID>55343</ShortRolloverTextID>
+		<RolloverTextID>440089</RolloverTextID>
+		<ShortRolloverTextID>440089</ShortRolloverTextID>
+		<!-- <RolloverTextID>55344</RolloverTextID>
+		<ShortRolloverTextID>55343</ShortRolloverTextID> -->
 		<InitialHitpoints>4000.0000</InitialHitpoints>
 		<MaxHitpoints>4000.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
@@ -91567,7 +91587,8 @@
 		<MaxRunVelocity>12.0000</MaxRunVelocity>
 		<MovementType>water</MovementType>
 		<TurnRate>3.0000</TurnRate>
-		<AnimFile>CivNorse/Units/Ships/FishingBoat/FishingBoat.xml</AnimFile>
+		<AnimFile>Celeste/CivNorse/Units/Ships/FishingBoat/FishingBoat.xml</AnimFile>
+		<!-- <AnimFile>CivNorse/Units/Ships/FishingBoat/FishingBoat.xml</AnimFile> -->				
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
 		<Icon>UserInterface\Icons\Units\NFishingBoat64_ua</Icon>
@@ -96409,7 +96430,8 @@
 		<MaxRunVelocity>12.0000</MaxRunVelocity>
 		<MovementType>water</MovementType>
 		<TurnRate>3.0000</TurnRate>
-		<AnimFile>CivNorse/Units/Ships/FishingBoat/FishingBoat.xml</AnimFile>
+		<AnimFile>Celeste/CivNorse/Units/Ships/FishingBoat/FishingBoat.xml</AnimFile>
+		<!-- <AnimFile>CivNorse/Units/Ships/FishingBoat/FishingBoat.xml</AnimFile> -->		
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
 		<Icon>UserInterface\Icons\Units\PFishingBoat64_ua</Icon>
@@ -117756,8 +117778,8 @@
 		<PortraitIcon>Celeste\UserInterface\Icons\Units\Romans\AvatarRPriest_ua</PortraitIcon>
 		<RolloverTextID>410056</RolloverTextID>
 		<ShortRolloverTextID>410057</ShortRolloverTextID>
-		<InitialHitpoints>120.0000</InitialHitpoints>
-		<MaxHitpoints>120.0000</MaxHitpoints>
+		<InitialHitpoints>140.0000</InitialHitpoints>
+		<MaxHitpoints>140.0000</MaxHitpoints>
 		<LOS>34.0000</LOS>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
@@ -121050,65 +121072,63 @@
 		<Flag>DontRotateObstruction</Flag>
 		<Flag>AdjustPositionOnTerrainCollision</Flag>
 		<Flag>Invulnerable</Flag>
-	</Unit>
-	<Unit id ='1999' name ='Chicken'>
+	</Unit>	
+	<Unit id ='1999' name ='Van_Cap_Flagpole4'>
 		<DBID>3834</DBID>
-		<DisplayNameID>400127</DisplayNameID>
-		<EditorNameID>400128</EditorNameID>
-		<ObstructionRadiusX>0.4900</ObstructionRadiusX>
-		<ObstructionRadiusZ>0.4900</ObstructionRadiusZ>
-		<IdleTimeout>5.0000</IdleTimeout>
-		<MaxVelocity>4.0000</MaxVelocity>
-		<MaxRunVelocity>6.0000</MaxRunVelocity>
+		<DisplayNameID>400195</DisplayNameID>
+		<EditorNameID>400196</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>1.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
-		<TurnRate>18.0000</TurnRate>
-		<WanderDistance>4</WanderDistance>
-		<AnimFile>Celeste\World\Animals\Chicken\Chicken.xml</AnimFile>
-		<ImpactType>Animal</ImpactType>
-		<Icon>Celeste\UserInterface\Icons\Units\Gaia\Chicken64_ua</Icon>
-		<PortraitIcon>Celeste\UserInterface\Icons\Units\Gaia\AvatarChicken_ua</PortraitIcon>
-		<RolloverTextID>55848</RolloverTextID>
-		<ShortRolloverTextID>55847</ShortRolloverTextID>
-		<InitialHitpoints>10.0000</InitialHitpoints>
-		<MaxHitpoints>10.0000</MaxHitpoints>
-		<LOS>18.0000</LOS>
-		<UnitAIType>Passive</UnitAIType>
-		<Bounty>0.0000</Bounty>
-		<InitialResource resourcetype ='Food'>75.0000</InitialResource>
-		<ResourceSubType>meat</ResourceSubType>
-		<VisualScale>0.0030</VisualScale>
-		<SoundFile>Deer</SoundFile>
-		<MinimapColor red ='0.5000' blue ='0.2500' green ='0.2000'/>
-		<GathererLimit>8</GathererLimit>
-		<UnitType>LogicalTypePriestUnitsAttack</UnitType>
-		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
-		<UnitType>LogicalTypeHealed</UnitType>
+		<AnimFile>Celeste\CivPersian\Buildings\Capital\Decorations\Flags\FlagPole.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>UserInterface\Icons\Vanity\Flagpole_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Vanity\AvatarFlagpole_ua</PortraitIcon>
+		<RolloverTextID>56855</RolloverTextID>
+		<ShortRolloverTextID>56854</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>5.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Van_Cap_Flagpole</SoundFile>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
-		<UnitType>LogicalTypeGarrisonInShips</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
 		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
-		<UnitType>Huntable</UnitType>
-		<UnitType>Unit</UnitType>
-		<UnitType>Resource</UnitType>
-		<UnitType>HuntedResource</UnitType>
-		<UnitType>AnimalPrey</UnitType>
-		<UnitType>Food</UnitType>
-		<UnitType>NatureClass</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
-		<Flag>ObscuredByUnits</Flag>
-		<Flag>DieAtZeroResources</Flag>
-		<Flag>DoNotValidateResourceInventory</Flag>
-		<Flag>DoNotDieAtZeroHitpoints</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>NoHPBar</Flag>
 		<Flag>Doppled</Flag>
-		<Flag>ForceToGaia</Flag>
-		<Flag>Wanders</Flag>
-		<Flag>OrientUnitWithGround</Flag>
-		<Flag>ConstrainOrientation</Flag>
-		<Flag>DontRotateObstruction</Flag>
+		<Flag>SelectWithObstruction</Flag>
 		<Flag>RMCanRotate</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>RotateInPlace</Flag>
+		<Flag>Invulnerable</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
+		<Command>Delete</Command>
 	</Unit>
 	<Unit id ='2000' name ='Ro_Cap_StrategyTent'>
 		<DBID>3835</DBID>
@@ -121252,195 +121272,152 @@
 		<Flag>Tracked</Flag>
 		<Command row ='0' page ='10' column ='2'>Delete</Command>
 	</Unit>
-	<Unit id ='2002' name ='Macaque'>
+	<Unit id ='2002' name ='Env_PersiaRocks'>
 		<DBID>3837</DBID>
-		<DisplayNameID>400133</DisplayNameID>
-		<EditorNameID>400134</EditorNameID>
+		<DisplayNameID>52718</DisplayNameID>
+		<EditorNameID>400194</EditorNameID>
 		<ObstructionRadiusX>0.0500</ObstructionRadiusX>
 		<ObstructionRadiusZ>0.0500</ObstructionRadiusZ>
-		<IdleTimeout>5.0000</IdleTimeout>
-		<FormationCategory>Body</FormationCategory>
-		<MaxVelocity>4.0000</MaxVelocity>
-		<MaxRunVelocity>10.0000</MaxRunVelocity>
 		<MovementType>land</MovementType>
 		<TurnRate>10.0000</TurnRate>
 		<WanderDistance>6</WanderDistance>
-		<AnimFile>Celeste\World\Animals\Macaque\Macaque.xml</AnimFile>
-		<ImpactType>Animal</ImpactType>
-		<Icon>UserInterface\Icons\Units\Gaia\Crocodile64_ua</Icon>
-		<PortraitIcon>UserInterface\Icons\Units\Gaia\AvatarCrocodile_ua</PortraitIcon>
-		<RolloverTextID>56145</RolloverTextID>
-		<ShortRolloverTextID>56144</ShortRolloverTextID>
-		<InitialHitpoints>30.0000</InitialHitpoints>
-		<MaxHitpoints>30.0000</MaxHitpoints>
-		<LOS>10.0000</LOS>
-		<UnitAIType>Passive</UnitAIType>
-		<InitialUnitAIStance>Defensive</InitialUnitAIStance>
-		<InitialResource resourcetype ='Food'>150.0000</InitialResource>
-		<ResourceSubType>meat</ResourceSubType>
-		<VisualScale>1.2000</VisualScale>
-		<SoundFile>Crocodile</SoundFile>
-		<MinimapColor red ='0.5000' blue ='0.2500' green ='0.2000'/>
-		<UnitType>LogicalTypePriestUnitsAttack</UnitType>
-		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
-		<UnitType>LogicalTypeFailQuest</UnitType>
-		<UnitType>LogicalTypeHealed</UnitType>
-		<UnitType>LogicalTypeValidSharpshoot</UnitType>
-		<UnitType>LogicalTypeNeededForVictory</UnitType>
-		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
-		<UnitType>LogicalTypeValidSPCUnitsDeadCondition</UnitType>
-		<UnitType>LogicalTypeGarrisonInShips</UnitType>
-		<UnitType>LogicalTypeVillagersAttack</UnitType>
-		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
-		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
-		<UnitType>LogicalTypeMinimapFilterMilitary</UnitType>
-		<UnitType>Huntable</UnitType>
-		<UnitType>Unit</UnitType>
-		<UnitType>Resource</UnitType>
-		<UnitType>HuntedResource</UnitType>
-		<UnitType>Food</UnitType>
-		<UnitType>NatureClass</UnitType>
-		<UnitType>Military</UnitType>
-		<Armor type ='Ranged' value ='0.0000'/>
-		<Flag>CollidesWithProjectiles</Flag>
+		<AnimFile>World\CivEgyptian\GroundClutter\Rocks\Rocks.xml</AnimFile>
+		<Icon>ui\Buildings\house_icon</Icon>
+		<PortraitIcon>ui\Buildings\house_portrait</PortraitIcon>
+		<SoundFile>Env_EgyptRocks</SoundFile>
+		<UnitType>EmbellishmentClass</UnitType>
 		<Flag>NonAutoFormedUnit</Flag>
-		<Flag>ObscuredByUnits</Flag>
-		<Flag>DieAtZeroResources</Flag>
-		<Flag>DoNotValidateResourceInventory</Flag>
-		<Flag>DoNotDieAtZeroHitpoints</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>DoNotCreateUnitGroupAutomatically</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>VisibleUnderFog</Flag>
+		<Flag>NoHPBar</Flag>
 		<Flag>ForceToGaia</Flag>
-		<Flag>Wanders</Flag>
+		<Flag>DoNotShowOnMiniMap</Flag>
+		<Flag>NotSelectable</Flag>
+		<Flag>NonCollideable</Flag>
 		<Flag>OrientUnitWithGround</Flag>
-		<Flag>ConstrainOrientation</Flag>
-		<Flag>DontRotateObstruction</Flag>
-		<Flag>VisibleUnderFogOnlyAfterSeen</Flag>
+		<Flag>NotCommandable</Flag>
+		<Flag>NoUnitAI</Flag>
+		<Flag>PlaceAnywhere</Flag>
+		<Flag>StartOnNoUpdate</Flag>
+		<Flag>DestroyUnderBuilding</Flag>
 		<Flag>RMCanRotate</Flag>
-		<Flag>Tracked</Flag>
-		<Tactics>nugget_melee.tactics</Tactics>
-		<ProtoAction>
-			<Name>MeleeAttack</Name>
-			<Damage>10.000000</Damage>
-			<ROF>0.000000</ROF>
-			<DamageType>Hand</DamageType>
-		</ProtoAction>
+		<Flag>Invulnerable</Flag>
 	</Unit>
-	<Unit id ='2003' name ='Ostrich'>
+	<Unit id ='2003' name ='Env_PersianCarpets'>
 		<DBID>3838</DBID>
-		<DisplayNameID>400135</DisplayNameID>
-		<EditorNameID>400136</EditorNameID>
-		<ObstructionRadiusX>0.4900</ObstructionRadiusX>
-		<ObstructionRadiusZ>0.4900</ObstructionRadiusZ>
-		<IdleTimeout>5.0000</IdleTimeout>
-		<MaxVelocity>4.0000</MaxVelocity>
-		<MaxRunVelocity>6.0000</MaxRunVelocity>
+		<DisplayNameID>400200</DisplayNameID>
+		<EditorNameID>400201</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>1.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
-		<TurnRate>18.0000</TurnRate>
-		<WanderDistance>4</WanderDistance>
-		<AnimFile>Celeste\World\Animals\Ostrich\Ostrich.xml</AnimFile>
-		<ImpactType>Animal</ImpactType>
-		<Icon>UserInterface\Icons\Units\Gaia\Deer64_ua</Icon>
-		<PortraitIcon>UserInterface\Icons\Units\Gaia\AvatarDeer_ua</PortraitIcon>
-		<RolloverTextID>26177</RolloverTextID>
-		<ShortRolloverTextID>26176</ShortRolloverTextID>
-		<InitialHitpoints>10.0000</InitialHitpoints>
-		<MaxHitpoints>10.0000</MaxHitpoints>
-		<LOS>18.0000</LOS>
-		<UnitAIType>Passive</UnitAIType>
-		<Bounty>0.0000</Bounty>
-		<InitialResource resourcetype ='Food'>150.0000</InitialResource>
-		<ResourceSubType>meat</ResourceSubType>
-		<VisualScale>1.4000</VisualScale>
-		<SoundFile>Deer</SoundFile>
-		<MinimapColor red ='0.5000' blue ='0.2500' green ='0.2000'/>
-		<GathererLimit>8</GathererLimit>
-		<UnitType>LogicalTypePriestUnitsAttack</UnitType>
-		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
-		<UnitType>LogicalTypeHealed</UnitType>
+		<AnimFile>CivEgyptian\Buildings\Capital\Decoration\Vases\VaseV3.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>Celeste\UserInterface\Icons\Vanity\PersianCarpets_ua</Icon>
+		<PortraitIcon>Celeste\UserInterface\Icons\Vanity\AvatarPersianCarpets_ua</PortraitIcon>
+		<RolloverTextID>400199</RolloverTextID>
+		<ShortRolloverTextID>400199</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>0.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Van_Cap_Vase</SoundFile>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
-		<UnitType>LogicalTypeGarrisonInShips</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
 		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
-		<UnitType>Huntable</UnitType>
-		<UnitType>Unit</UnitType>
-		<UnitType>Resource</UnitType>
-		<UnitType>HuntedResource</UnitType>
-		<UnitType>AnimalPrey</UnitType>
-		<UnitType>Food</UnitType>
-		<UnitType>NatureClass</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
-		<Flag>ObscuredByUnits</Flag>
-		<Flag>DieAtZeroResources</Flag>
-		<Flag>DoNotValidateResourceInventory</Flag>
-		<Flag>DoNotDieAtZeroHitpoints</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>NoHPBar</Flag>
 		<Flag>Doppled</Flag>
-		<Flag>ForceToGaia</Flag>
-		<Flag>Wanders</Flag>
-		<Flag>OrientUnitWithGround</Flag>
-		<Flag>ConstrainOrientation</Flag>
-		<Flag>DontRotateObstruction</Flag>
+		<Flag>SelectWithObstruction</Flag>
 		<Flag>RMCanRotate</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>RotateInPlace</Flag>
+		<Flag>Invulnerable</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
+		<Command>Delete</Command>
 	</Unit>
-	<Unit id ='2004' name ='Peacock'>
+	<Unit id ='2004' name ='Pe_Cap_Baluster'>
 		<DBID>3839</DBID>
-		<DisplayNameID>400137</DisplayNameID>
-		<EditorNameID>400138</EditorNameID>
-		<ObstructionRadiusX>0.4900</ObstructionRadiusX>
-		<ObstructionRadiusZ>0.4900</ObstructionRadiusZ>
-		<IdleTimeout>5.0000</IdleTimeout>
-		<MaxVelocity>4.0000</MaxVelocity>
-		<MaxRunVelocity>6.0000</MaxRunVelocity>
+		<DisplayNameID>400197</DisplayNameID>
+		<EditorNameID>400198</EditorNameID>
+		<ObstructionRadiusX>1.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
-		<TurnRate>18.0000</TurnRate>
-		<WanderDistance>4</WanderDistance>
-		<AnimFile>Celeste\World\Animals\Peacock\Peacock.xml</AnimFile>
-		<ImpactType>Animal</ImpactType>
-		<Icon>UserInterface\Icons\Units\Gaia\Deer64_ua</Icon>
-		<PortraitIcon>UserInterface\Icons\Units\Gaia\AvatarDeer_ua</PortraitIcon>
-		<RolloverTextID>26177</RolloverTextID>
-		<ShortRolloverTextID>26176</ShortRolloverTextID>
-		<InitialHitpoints>10.0000</InitialHitpoints>
-		<MaxHitpoints>10.0000</MaxHitpoints>
-		<LOS>18.0000</LOS>
-		<UnitAIType>Passive</UnitAIType>
-		<Bounty>0.0000</Bounty>
-		<InitialResource resourcetype ='Food'>150.0000</InitialResource>
-		<ResourceSubType>meat</ResourceSubType>
-		<VisualScale>1.1000</VisualScale>
-		<SoundFile>Deer</SoundFile>
-		<MinimapColor red ='0.5000' blue ='0.2500' green ='0.2000'/>
-		<GathererLimit>8</GathererLimit>
-		<UnitType>LogicalTypePriestUnitsAttack</UnitType>
-		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
-		<UnitType>LogicalTypeHealed</UnitType>
+		<AnimFile>Celeste\CivPersian\Buildings\Capital\Decorations\Baluster\Baluster.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>Celeste\UserInterface\Icons\Vanity\PersianBaluster_ua</Icon>
+		<PortraitIcon>Celeste\UserInterface\Icons\Vanity\AvatarPersianBaluster_ua</PortraitIcon>
+		<RolloverTextID>430048</RolloverTextID>
+		<ShortRolloverTextID>430048</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>0.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Van_Cap_Vase</SoundFile>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
-		<UnitType>LogicalTypeGarrisonInShips</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
 		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
-		<UnitType>Huntable</UnitType>
-		<UnitType>Unit</UnitType>
-		<UnitType>Resource</UnitType>
-		<UnitType>HuntedResource</UnitType>
-		<UnitType>AnimalPrey</UnitType>
-		<UnitType>Food</UnitType>
-		<UnitType>NatureClass</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
-		<Flag>ObscuredByUnits</Flag>
-		<Flag>DieAtZeroResources</Flag>
-		<Flag>DoNotValidateResourceInventory</Flag>
-		<Flag>DoNotDieAtZeroHitpoints</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>NoHPBar</Flag>
 		<Flag>Doppled</Flag>
-		<Flag>ForceToGaia</Flag>
-		<Flag>Wanders</Flag>
-		<Flag>OrientUnitWithGround</Flag>
-		<Flag>ConstrainOrientation</Flag>
-		<Flag>DontRotateObstruction</Flag>
+		<Flag>SelectWithObstruction</Flag>
 		<Flag>RMCanRotate</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>RotateInPlace</Flag>
+		<Flag>Invulnerable</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
+		<Command>Delete</Command>
 	</Unit>
 	<Unit id ='2005' name ='Ro_Cap_Post'>
 		<DBID>3840</DBID>

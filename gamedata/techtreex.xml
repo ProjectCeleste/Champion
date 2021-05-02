@@ -32421,7 +32421,7 @@
 		</Prereqs>
 		<Effects>
 			<Effect type="SetName" proto="Ba_Sie_SiegeTower" culture="none" newName="66230"/>
-			<Effect type="Data" amount="-1.0000" scaling="0.0000" subtype="PopulationCount" relativity="Absolute">
+			<Effect type="Data" amount="1000.0000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Sie_SiegeTower</Target>
 			</Effect>
 			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
@@ -33862,7 +33862,7 @@
 			</Effect>
 			<Effect type="SetName" proto="Ce_Arc_Bowman" culture="none" newName="64649"/>
 			<!-- EDIT ADDED -->
-			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Arc_Bowman</Target>
 			</Effect>
 		</Effects>
