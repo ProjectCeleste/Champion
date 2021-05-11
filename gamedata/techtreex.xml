@@ -32390,7 +32390,7 @@
 	<Tech name="PVP_BabylonTechLancer_Upgrade1" type="Normal">
 		<DBID>5727</DBID>
 		<DisplayNameID>66167</DisplayNameID>
-		<Cost resourcetype="Gold">450.0000</Cost>
+		<Cost resourcetype="Gold">400.0000</Cost>
 		<ResearchPoints>40.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C06TechLancerChampion_ua</Icon>
