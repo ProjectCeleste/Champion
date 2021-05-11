@@ -578,7 +578,7 @@
                 {
                     "tech": "PVP_RomanTechPraesidium",
                     "pos": {
-                        "r": 1,
+                        "r": 0.5,
                         "c": 10
                     }
                 }
