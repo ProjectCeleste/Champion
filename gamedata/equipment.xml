@@ -12966,7 +12966,7 @@
 		<suppresseffects>true</suppresseffects>
 		<displaynameid>703006</displaynameid>
 		<uipanel>1</uipanel>
-		<uirow>4.5</uirow>
+		<uirow>4</uirow>
 		<uicol>6</uicol>
 		<agerequirement>3</agerequirement>
 		<grantedatlevel>false</grantedatlevel>
@@ -12986,7 +12986,7 @@
 		<suppresseffects>true</suppresseffects>
 		<displaynameid>703008</displaynameid>
 		<uipanel>1</uipanel>
-		<uirow>4.5</uirow>
+		<uirow>4</uirow>
 		<uicol>6</uicol>
 		<agerequirement>4</agerequirement>
 		<grantedatlevel>false</grantedatlevel>
@@ -13025,7 +13025,7 @@
 		<suppresseffects>true</suppresseffects>
 		<displaynameid>703012</displaynameid>
 		<uipanel>1</uipanel>
-		<uirow>4.5</uirow>
+		<uirow>4</uirow>
 		<uicol>2</uicol>
 		<agerequirement>4</agerequirement>
 		<grantedatlevel>false</grantedatlevel>
@@ -13045,7 +13045,7 @@
 		<suppresseffects>true</suppresseffects>
 		<displaynameid>703014</displaynameid>
 		<uipanel>1</uipanel>
-		<uirow>4.5</uirow>
+		<uirow>4</uirow>
 		<uicol>10</uicol>
 		<agerequirement>2</agerequirement>
 		<grantedatlevel>true</grantedatlevel>
@@ -13064,7 +13064,7 @@
 		<suppresseffects>true</suppresseffects>
 		<displaynameid>703016</displaynameid>
 		<uipanel>1</uipanel>
-		<uirow>4.5</uirow>
+		<uirow>4</uirow>
 		<uicol>10</uicol>
 		<agerequirement>3</agerequirement>
 		<grantedatlevel>true</grantedatlevel>
@@ -13084,7 +13084,7 @@
 		<suppresseffects>true</suppresseffects>
 		<displaynameid>703018</displaynameid>
 		<uipanel>1</uipanel>
-		<uirow>4.5</uirow>
+		<uirow>4</uirow>
 		<uicol>10</uicol>
 		<agerequirement>4</agerequirement>
 		<grantedatlevel>true</grantedatlevel>
@@ -13181,7 +13181,7 @@
 		<suppresseffects>true</suppresseffects>
 		<displaynameid>703028</displaynameid>
 		<uipanel>1</uipanel>
-		<uirow>3</uirow>
+		<uirow>4</uirow>
 		<uicol>21</uicol>
 		<agerequirement>3</agerequirement>
 		<grantedatlevel>true</grantedatlevel>
@@ -13278,7 +13278,7 @@
 		<suppresseffects>true</suppresseffects>
 		<displaynameid>703038</displaynameid>
 		<uipanel>1</uipanel>
-		<uirow>4.5</uirow>
+		<uirow>4</uirow>
 		<uicol>25</uicol>
 		<agerequirement>3</agerequirement>
 		<grantedatlevel>true</grantedatlevel>
@@ -13298,7 +13298,7 @@
 		<suppresseffects>true</suppresseffects>
 		<displaynameid>703040</displaynameid>
 		<uipanel>1</uipanel>
-		<uirow>4.5</uirow>
+		<uirow>4</uirow>
 		<uicol>25</uicol>
 		<agerequirement>4</agerequirement>
 		<grantedatlevel>true</grantedatlevel>

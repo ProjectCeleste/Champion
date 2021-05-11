@@ -266,11 +266,13 @@
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<Damage>18.000000</Damage>
+			<DamageType>Hand</DamageType>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>14.000000</Damage>
 			<MaxRange>15.000000</MaxRange>
+			<DamageType>Ranged</DamageType>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Bldg_ImmortalCamp">
