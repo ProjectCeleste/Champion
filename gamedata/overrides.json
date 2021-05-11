@@ -379,7 +379,7 @@
             [],
             [
                 {
-                    "tech": "BabylonTechShieldBearer_Upgrade1",
+                    "tech": "PVP_BabylonTechShieldBearer_Upgrade1",
                     "pos": {
                         "r": 2,
                         "c": 6
@@ -574,8 +574,23 @@
     "roman": {
         "military": [
             [],
-            [],
-            [],
+            [
+                {
+                    "tech": "PVP_RomanTechPraesidium",
+                    "pos": {
+                        "r": 4,
+                        "c": 10
+                    }
+                },
+            ],
+            [
+                {
+                    "tech": "Ro_Ct_UnitEques1",
+                    "pos": {
+                        "r": 4
+                    }
+                },
+            ],
             []
         ],
         "economy": [
