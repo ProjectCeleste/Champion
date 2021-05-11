@@ -74,7 +74,7 @@
 		<persistent>1</persistent>
 		<modifytype>Damage</modifytype>
 		<modifyabstracttype>Military</modifyabstracttype>
-		<modifymultiplier>0.95</modifymultiplier>
+		<modifymultiplier>0.90</modifymultiplier>
 		<modelattachment>celeste\effects\gameplay\buffs\primuspilus_unitdebuff_01.xml</modelattachment>
 		<modelattachmentbone>GRANNYROOTBONE</modelattachmentbone>
 	</action>

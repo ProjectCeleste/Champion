@@ -113,7 +113,7 @@
 		<type>Heal</type>
 		<active>0</active>
 		<maxrange>12</maxrange>
-		<rate type="LogicalTypeHealed">1.0 </rate>
+		<rate type="LogicalTypeHealed">0.0 </rate>
 		<persistent>1</persistent>
 	</action>
 	<tactic>

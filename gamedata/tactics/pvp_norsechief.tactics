@@ -72,7 +72,7 @@
 		<maxrange>18</maxrange>
 		<persistent>1</persistent>
 		<modifytype>MaxHP</modifytype>
-		<modifymultiplier>1.2</modifymultiplier>
+		<modifymultiplier>1.1</modifymultiplier>
 		<modelattachment>effects\gameplay\buffs\chief_unitbuff_01.xml</modelattachment>
 		<modelattachmentbone>GRANNYROOTBONE</modelattachmentbone>
 	</action>

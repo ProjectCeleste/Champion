@@ -7925,9 +7925,10 @@
 		<string _locid="58157">Sells rare items</string>
 		<string _locid="58158">Windy&apos;s Wild Widgets</string>
 		<string _locid="58159">Gn_Cap_RetailStore01__</string>
-		<string _locid="58160">Reduces training time of &lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Calvary&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-25% Training Time&lt;/color&gt;</string>
+		<string _locid="58160">Reduces training time of &lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-25% Training Time&lt;/color&gt;</string>
 		<string _locid="58161">Agoge Discipline</string>
-		<string _locid="58162">Reduces upgrade research time at &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-40% Research Time&lt;/color&gt;</string>
+		<string _locid="58162">Reduces research time for all upgrades.*&lt;color=0.0 1.0 0.0&gt;-40% Research Time&lt;/color&gt;</string>
+		<!-- <string _locid="58162">Reduces upgrade research time at &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-40% Research Time&lt;/color&gt;</string> -->
 		<string _locid="58163">Philosophy</string>
 		<string _locid="58164">Improves &lt;color=0.32 0.65 1.0&gt;Toxotes&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gastraphetes&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Siege&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ships&lt;/color&gt;</string>
 		<string _locid="58165">Greek Fire</string>
@@ -12922,7 +12923,7 @@
 		<string _locid="64571">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-100% Gold Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-50% Training Time&lt;/color&gt;</string>
 		<string _locid="64572">Spearman Champion</string>
 		<string _locid="64573">Spearman Champion</string>
-		<string _locid="64574">Improves &lt;color=0.32 0.65 1.0&gt;Palintonon&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Maxiumum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;</string>
+		<string _locid="64574">Improves &lt;color=0.32 0.65 1.0&gt;Palintonon&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;</string>
 		<string _locid="64575">Palintonon Champion</string>
 		<string _locid="64576">Palintonon Champion</string>
 		<string _locid="64577">Improves &lt;color=0.32 0.65 1.0&gt;Trireme&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;</string>
@@ -12963,7 +12964,7 @@
 		<string _locid="64618">Improves &lt;color=0.32 0.65 1.0&gt;Mounted Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-50% Gold Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;</string>
 		<string _locid="64619">Mounted Archer Champion</string>
 		<string _locid="64620">Mounted Archer Champion</string>
-		<string _locid="64621">Improves &lt;color=0.32 0.65 1.0&gt;Palintonon&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Maxiumum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;</string>
+		<string _locid="64621">Improves &lt;color=0.32 0.65 1.0&gt;Palintonon&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;</string>
 		<string _locid="64622">Palintonon Champion</string>
 		<string _locid="64623">Palintonon Champion</string>
 		<string _locid="64624">Defend your Celts! Get the newest civilization and hone your defensive skills at the same time with the Celt Premium Civilization and the Defense of Crete booster pack! \n \nItems will automatically appear in your game. Be sure to not repurchase items included in the Celtic Defense bundle.\n \n*Broadband Internet required; service fees may apply.</string>
@@ -14482,7 +14483,7 @@
 		<string _locid="66189">Improves &lt;color=0.32 0.65 1.0&gt;Mounted Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Snare&lt;/color&gt;</string>
 		<string _locid="66190">Mounted Archer Champion</string>
 		<string _locid="66191">Mounted Archer Champion</string>
-		<string _locid="66192">Improves &lt;color=0.32 0.65 1.0&gt;Palintonon&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Maxiumum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;</string>
+		<string _locid="66192">Improves &lt;color=0.32 0.65 1.0&gt;Palintonon&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;</string>
 		<string _locid="66193">Palintonon Champion</string>
 		<string _locid="66194">Palintonon Champion</string>
 		<string _locid="66195">Improves &lt;color=0.32 0.65 1.0&gt;Ram Ship&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;</string>
@@ -15171,7 +15172,7 @@
 		<string _locid="66887">Command the masters of Mesopotamia!</string>
 		<string _locid="66888">Optimize your economy with the Ox Cart</string>
 		<string _locid="66889">New units: Lancer Cavalry with charge upgrade, Garden, and Siege Tower with garrison</string>
-		<string _locid="66890">Command the masters of Mesopotamia!\n \nTravel to the fertile plains between the Tigris and Euphrates rivers and take command of the mighty Babylonian Civilization. \n \nHead straight into battle at level 20 with unique units like the mighty Lancer Calvary, with its Charge upgrade. Construct a Garden or Ziggurat to empower your troops and advance through the Ages. Garrison your units in your mobile Siege Tower and fire barrages of arrows at your enemy. \n \nGet immediate access to Rare and Epic gear, Advisors, and Ranked PvP; increase your Capital City warehouse storage; get more Workshops; and receive Coin when other players buy from your stores.\n \nPerfect for PvPers and those who want to rush to the Alliance Wars.</string>
+		<string _locid="66890">Command the masters of Mesopotamia!\n \nTravel to the fertile plains between the Tigris and Euphrates rivers and take command of the mighty Babylonian Civilization. \n \nHead straight into battle at level 20 with unique units like the mighty Lancer Cavalry, with its Charge upgrade. Construct a Garden or Ziggurat to empower your troops and advance through the Ages. Garrison your units in your mobile Siege Tower and fire barrages of arrows at your enemy. \n \nGet immediate access to Rare and Epic gear, Advisors, and Ranked PvP; increase your Capital City warehouse storage; get more Workshops; and receive Coin when other players buy from your stores.\n \nPerfect for PvPers and those who want to rush to the Alliance Wars.</string>
 		<string _locid="66891">The Fertile Crescent</string>
 		<string _locid="66892">Travel to ancient Mesopotamia!</string>
 		<string _locid="66893">Over 30 all-new quests for levels 20 and above</string>
@@ -15654,7 +15655,7 @@
 		<string _locid="67369">Kaboom.</string>
 		<string _locid="67370">Fireworks Stand</string>
 		<string _locid="67371">Gn_Cap_FireworksGuy__</string>
-		<string _locid="67372">Babylon is the heart of Mesopotamia. Located in the fertile lands between the Tigris and Euphrates rivers, Babylon&apos;s legendary Hanging Gardens were constructed under the watchful eyes of King Nebuchadnezzar II as a gift to his homesick wife, Amytis of Media.\n \n Their civilzation is the stuff of legend. Control their mighty Lancer Calvary! Construct a Ziggurat to empower your troops and advance through the Ages, and garrison your units in your mobile Siege Tower to fire barrages of arrows at your enemy. \n \nThe masters of Mesopotamia await your command today!\n \n</string>
+		<string _locid="67372">Babylon is the heart of Mesopotamia. Located in the fertile lands between the Tigris and Euphrates rivers, Babylon&apos;s legendary Hanging Gardens were constructed under the watchful eyes of King Nebuchadnezzar II as a gift to his homesick wife, Amytis of Media.\n \n Their civilzation is the stuff of legend. Control their mighty Lancer Cavalry! Construct a Ziggurat to empower your troops and advance through the Ages, and garrison your units in your mobile Siege Tower to fire barrages of arrows at your enemy. \n \nThe masters of Mesopotamia await your command today!\n \n</string>
 		<string _locid="67373">Choose Crafting Schools at the Crafting Hall</string>
 		<string _locid="67374">Choose Crafting Schools at the Crafting Hall</string>
 		<string _locid="67375">Crafting Hall</string>
@@ -16974,7 +16975,7 @@
 		<!-- Celeste PVP Balance Changes -->
 		<string _locid="110028">Improves &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110029">Improves &lt;color=0.32 0.65 1.0&gt;Lancer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Charge Attack\n(x2.5 Bonus Damage)&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110030">Improves &lt;color=0.32 0.65 1.0&gt;Siege Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Maxiumum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Snare Immunity&lt;/color&gt;</string>
+		<string _locid="110030">Improves &lt;color=0.32 0.65 1.0&gt;Siege Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Snare Immunity&lt;/color&gt;</string>
 		<string _locid="110031">Improves &lt;color=0.32 0.65 1.0&gt;Champion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;</string>
 		<string _locid="110032">Freyja&apos;s Blessing</string>
 		<string _locid="110033">Improves &lt;color=0.32 0.65 1.0&gt;Guard Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;</string>
@@ -17005,7 +17006,7 @@
 		<string _locid="110058">Improves &lt;color=0.32 0.65 1.0&gt;Chariot Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-25% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;</string>
 		<string _locid="110059">Improves &lt;color=0.32 0.65 1.0&gt;War Elephant&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Conversion Resistance&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110060">Improves &lt;color=0.32 0.65 1.0&gt;Throwing Axeman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Ignore Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+30% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Attack Rate&lt;/color&gt;</string>
-		<string _locid="110061">Improves &lt;color=0.32 0.65 1.0&gt;Palintonon&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Maxiumum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Line-of-Sight&lt;/color&gt;</string>
+		<string _locid="110061">Improves &lt;color=0.32 0.65 1.0&gt;Palintonon&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Line-of-Sight&lt;/color&gt;</string>
 		<string _locid="110062">Improves &lt;color=0.32 0.65 1.0&gt;Horseman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Snare&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Splash Damage Protection&lt;/color&gt;</string>
 		<string _locid="110063">Improves &lt;color=0.32 0.65 1.0&gt;Hypaspist&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;</string>
 		<string _locid="110064">Improves &lt;color=0.32 0.65 1.0&gt;Immortal&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-1 Population Count&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-20 Hitpoints&lt;/color&gt;</string>
@@ -17013,7 +17014,7 @@
 		<string _locid="110066">Improves &lt;color=0.32 0.65 1.0&gt;Axeman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Area Damage&lt;/color&gt;</string>
 		<string _locid="110067">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-10% Training Time&lt;/color&gt;</string>
 		<string _locid="110068">Improves &lt;color=0.32 0.65 1.0&gt;Immortal&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;</string>
-		<string _locid="110069">Improves &lt;color=0.32 0.65 1.0&gt;Immortal&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110069">Improves &lt;color=0.32 0.65 1.0&gt;Immortal&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110070">Improves &lt;color=0.32 0.65 1.0&gt;Ox Cart&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Ability to Garrison 15 &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-50% Training Time&lt;/color&gt;</string>
 		<string _locid="110071">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; Food gathering from &lt;color=0.32 0.65 1.0&gt;Huntable&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Herdable&lt;/color&gt; animals.*&lt;color=0.0 1.0 0.0&gt;+10% Gathering Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Huntables&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Conservation&lt;/color&gt;</string>
 		<string _locid="110072">Increases &lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt; movement speed.*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
@@ -17134,6 +17135,17 @@
 		<string _locid="110187">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Snare&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;</string>
 		<string _locid="110188">Boosts health of nearby friendly units by 10%, Immune to Conversion</string>
 		<string _locid="110189">Improves &lt;color=0.32 0.65 1.0&gt;Farbjoðr&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Snare Resistance&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ability to Attack Mobile Units&lt;/color&gt;</string>
+		<string _locid="110190">Improves &lt;color=0.32 0.65 1.0&gt;Castellum&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ranged Attack&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ability to Garrison 5 &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;\n(Garrisoned &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;&lt;color=0.0 1.0 0.0&gt; Increase Ranged Attack Damage and Maximum Range)&lt;/color&gt;</string>
+		<string _locid="110191">Gift of Morrigan</string>
+		<string _locid="110192">Improves &lt;color=0.32 0.65 1.0&gt;Druid&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Damage Boost While Healing&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Larger Area Heal&lt;/color&gt;</string>
+		<string _locid="110193">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-100% Gold Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Attack Rate&lt;/color&gt;</string>
+		<string _locid="110194">Improves &lt;color=0.32 0.65 1.0&gt;Shield Bearer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Crush Armor&lt;/color&gt;</string>
+		<string _locid="110195">Increases attack range of &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;, but decreases their health.*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-10% Health&lt;/color&gt;</string>
+		<string _locid="110196">Improves &lt;color=0.32 0.65 1.0&gt;Priest&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Healing Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Conversion Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;</string>
+		<string _locid="110197">Improves &lt;color=0.32 0.65 1.0&gt;Ox Cart&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ability to Garrison 8 &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;</string>
+		<string _locid="110198">Improves &lt;color=0.32 0.65 1.0&gt;Ox Cart&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+4 Transport Capacity&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110199">Improves &lt;color=0.32 0.65 1.0&gt;Hoplite&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Snare&lt;/color&gt;</string>
+		<string _locid="110200">Improves &lt;color=0.32 0.65 1.0&gt;Ulfheðinn&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Snare&lt;/color&gt;</string>
 		<!-- ====================================================-->
 		<!-- Celeste New PvP Maps -->
 		<string _locid="130001" symbol="cStringMarshlands">Marshlands</string>
@@ -18135,6 +18147,25 @@
 		<string _locid="201045">Roman Engineer Hotkeys</string>
 		<!-- ==================================================== -->
 		<string _locid="201046">Norse Infantry Building Construction Hotkeys</string>
+		<string _locid="201047">Build Barracks</string>
+		<string _locid="201048">Build Archery Range</string>
+		<string _locid="201049">Build Stable</string>
+		<!-- === -->
+		<string _locid="201050">Storehouse Hotkeys</string>
+		<string _locid="201051">Research Picker&apos;s Gloves</string>
+		<string _locid="201052">Research Hunting Dogs</string>
+		<string _locid="201053">Research Aid Tent (Persia)</string>
+		<string _locid="201054">Research Wood Gathering Upgrades</string>
+		<string _locid="201055">Research Gold Gathering Upgrades</string>
+		<string _locid="201056">Research Stone Gathering Upgrades</string>
+		<string _locid="201057">Research Farm Gathering Upgrades</string>
+		<string _locid="201058">Armory Hotkeys</string>
+		<string _locid="201059">Research Pierce Damage Upgrades</string>
+		<string _locid="201060">Research Melee Damage Upgrades</string>
+		<string _locid="201061">Research Melee Armor Upgrades</string>
+		<string _locid="201062">Research Pierce Armor Upgrades</string>
+		<string _locid="201063">Research Armor Upgrades (Egypt)</string>
+		<string _locid="201064">Ox Cart Hotkeys</string>
 		<!-- ====================================================-->
 		<!-- New Server Tooltips (202001-205000) -->
 		<!-- ==================================================== -->

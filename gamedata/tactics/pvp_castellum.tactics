@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<tactics>
+	<action>
+		<name stringid="58250">RangedAttack</name>
+		<type>Attack</type>
+		<attackaction>1</attackaction>
+		<rangedlogic>1</rangedlogic>
+		<anim>RangedAttack</anim>
+		<maxheight>0</maxheight>
+		<trackrating>24</trackrating>
+		<projectile>Proj_Arrow</projectile>
+		<rate type="All">1.0 </rate>
+		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>
+		<hitpercent>1.0</hitpercent>
+		<hitpercenttype>CriticalAttack</hitpercenttype>
+		<perfectaccuracy>1</perfectaccuracy>
+		<active>0</active>
+	</action>
+	<action>
+		<!-- This is the attack that is used when Villagers are garrisoned inside. -->
+		<name stringid="58251">MeleeAttack</name>
+		<type>Attack</type>
+		<attackaction>1</attackaction>
+		<rangedlogic>1</rangedlogic>
+		<anim>RangedAttack</anim>
+		<maxheight>0</maxheight>
+		<trackrating>24</trackrating>
+		<projectile>Proj_Arrow</projectile>
+		<rate type="All">1.0 </rate>
+		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>
+		<hitpercent>1.0</hitpercent>
+		<hitpercenttype>CriticalAttack</hitpercenttype>
+		<perfectaccuracy>1</perfectaccuracy>
+		<activeifcontainsunits>1</activeifcontainsunits>
+		<damagefactorcap>5</damagefactorcap>
+		<scalebycontainedunits>1</scalebycontainedunits>
+		<active>0</active>
+	</action>
+	<tactic>
+		Normal
+		<action priority="100">MeleeAttack</action>
+		<action priority="80">RangedAttack</action>
+		<attacktype>LogicalTypeRangedUnitsAttack</attacktype>
+		<autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype>
+		<attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype>
+	</tactic>
+</tactics>

@@ -2,23 +2,26 @@
 
 <tactics>
 	<action>
-		<name stringid="58251">RangedAttack</name>
+		<name stringid="58250">RangedAttack</name>
 		<type>Attack</type>
 		<attackaction>1</attackaction>
 		<rangedlogic>1</rangedlogic>
 		<maxheight>0</maxheight>
 		<anim>RangedAttack</anim>
 		<trackrating>12</trackrating>
-		<projectile>Proj_HelepolisArrow</projectile>
+		<projectile>Proj_ScorpioBolt</projectile>
 		<rate type="All">1.0 </rate>
 		<doesnotneedtofacetarget>1</doesnotneedtofacetarget>
 		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>
 		<hitpercent>1.0</hitpercent>
 		<hitpercenttype>CriticalAttack</hitpercenttype>
-		<perfectaccuracy>1</perfectaccuracy>
+		<targetground>1</targetground>
+		<maxspread>2.0</maxspread>
+		<spreadfactor>0.075</spreadfactor>
 	</action>
 	<action>
-		<name stringid="58250">MeleeAttack</name>
+		<!-- This is actually the anti-building attack -->
+		<name stringid="58252">RangedAttack2</name>
 		<type>Attack</type>
 		<attackaction>1</attackaction>
 		<rangedlogic>1</rangedlogic>
@@ -34,6 +37,24 @@
 		<hitpercenttype>CriticalAttack</hitpercenttype>
 		<active>0</active>
 	</action>
+	<!-- <action>
+		//This is actually the anti-building attack
+		<name stringid="58252">MeleeAttack</name>
+		<type>Attack</type>
+		<attackaction>1</attackaction>
+		<rangedlogic>1</rangedlogic>
+		<maxheight>0</maxheight>
+		<anim>MeleeAttack</anim>
+		<reloadanim>MeleeAttack</reloadanim>
+		<trackrating>12</trackrating>
+		<projectile>Proj_Bolt</projectile>
+		<rate type="Building">1.0 </rate>
+		<doesnotneedtofacetarget>0</doesnotneedtofacetarget>
+		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>
+		<hitpercent>1.0</hitpercent>
+		<hitpercenttype>CriticalAttack</hitpercenttype>
+		<active>0</active>
+	</action> -->
 	<action>
 		<name>BoatManager</name>
 		<type>BoatManager</type>
@@ -42,7 +63,7 @@
 	<tactic>
 		Normal
 		<speedmodifier>1.0</speedmodifier>
-		<action priority="100">MeleeAttack</action>
+		<action priority="100">RangedAttack2</action>
 		<action priority="40">RangedAttack</action>
 		<action>BoatManager</action>
 		<idleanim>Idle</idleanim>

@@ -70,7 +70,7 @@
 		<!-- <modifyexclusive>1</modifyexclusive> -->
 		<targetenemy>1</targetenemy>
 		<active>1</active>
-		<maxrange>24</maxrange>
+		<maxrange>36</maxrange>
 		<persistent>1</persistent>
 		<modifytype>Damage</modifytype>
 		<modifyabstracttype>Military</modifyabstracttype>

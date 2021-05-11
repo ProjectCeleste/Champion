@@ -2,6 +2,21 @@
 
 <tactics>
 	<action>
+		<!-- This is the heal after the "Morrigan's Vengeance" upgrade -->
+		<name>AreaHeal</name>
+		<type>Heal</type>
+		<maxrange>15</maxrange>
+		<rate type="LogicalTypeHealed">5.0 </rate>
+		<anim>Heal</anim>
+		<timer>5.0</timer>
+		<damagebonus type="Unit">1.15</damagebonus>
+		<aoe/>
+		<aoehealradius>4.0</aoehealradius>
+		<affectstargetsincombat/>
+		<empower/>
+		<active>0</active>
+	</action>
+	<action>
 		<name>Heal</name>
 		<type>Heal</type>
 		<maxrange>15</maxrange>
@@ -33,8 +48,9 @@
 	</action>
 	<tactic>
 		Normal
-		<action priority="100">Heal</action>
-		<action priority="80">MeleeAttack</action>
+		<action priority="100">AreaHeal</action>
+		<action priority="90">Heal</action>
+		<action priority="40">MeleeAttack</action>
 		<action>Discover</action>
 		<attacktype>LogicalTypeRangedUnitsAttack</attacktype>
 		<attackresponsetype>LogicalTypeHandUnitsAttack</attackresponsetype>

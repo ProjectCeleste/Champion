@@ -69,10 +69,10 @@
 		<nostack>1</nostack>
 		<!-- <modifyexclusive>1</modifyexclusive> -->
 		<active>1</active>
-		<maxrange>36</maxrange>
+		<maxrange>24</maxrange>
 		<persistent>1</persistent>
 		<modifytype>Damage</modifytype>
-		<modifymultiplier>1.2</modifymultiplier>
+		<modifymultiplier>1.1</modifymultiplier>
 		<modelattachment>celeste\effects\gameplay\buffs\aquilifer_unitbuff_01.xml</modelattachment>
 		<modifyabstracttype>Military</modifyabstracttype>
 		<modelattachmentbone>GRANNYROOTBONE</modelattachmentbone>

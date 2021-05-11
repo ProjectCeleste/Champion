@@ -14690,8 +14690,10 @@
 		<suppresseffects>true</suppresseffects>
 		<displaynameid>703102</displaynameid>
 		<uipanel>3</uipanel>
-		<uirow>6</uirow>
-		<uicol>23</uicol>
+		<uirow>2</uirow>
+		<uicol>25</uicol>
+		<!-- <uirow>6</uirow>
+		<uicol>23</uicol> -->
 		<agerequirement>4</agerequirement>
 		<grantedatlevel>false</grantedatlevel>
 		<grantinglevel>0</grantinglevel>
@@ -14979,8 +14981,10 @@
 		<suppresseffects>true</suppresseffects>
 		<displaynameid>703110</displaynameid>
 		<uipanel>3</uipanel>
-		<uirow>2</uirow>
-		<uicol>25</uicol>
+		<uirow>6</uirow>
+		<uicol>23</uicol>
+		<!-- <uirow>2</uirow>
+		<uicol>25</uicol> -->
 		<agerequirement>4</agerequirement>
 		<grantedatlevel>false</grantedatlevel>
 		<grantinglevel>0</grantinglevel>

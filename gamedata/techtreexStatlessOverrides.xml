@@ -115,6 +115,7 @@
 	<Tech name="PersiaTechArcheryUpgrade3">PVP_PersiaTechArcheryUpgrade3</Tech>
 	<Tech name="PersiaTechCaravan1">PVP_PersiaTechCaravan1</Tech>
 	<Tech name="PersiaTechAsabara_Upgrade1">PVP_PersiaTechAsabara_Upgrade1</Tech>
+	<Tech name="Pe_Ct_UnitImmortal1">PVP_Pe_Ct_UnitImmortal1</Tech>
 	<!-- CE -->
 	<Tech name="CeltTechDruidHeal">PVP_CeltTechDruidHeal</Tech>
 	<Tech name="CeltTechHorseman_Upgrade1">PVP_CeltTechHorseman_Upgrade1</Tech>
@@ -214,6 +215,9 @@
 	<Tech name="BabylonTechArcheryUpgrade2">PVP_BabylonTechArcheryUpgrade2</Tech>
 	<Tech name="BabylonTechArcheryUpgrade3">PVP_BabylonTechArcheryUpgrade3</Tech>
 	<Tech name="BabylonTechMountedArcher_Upgrade1">PVP_BabylonTechMountedArcher_Upgrade1</Tech>
+	<Tech name="BabylonTechShieldBearer_Upgrade1">PVP_BabylonTechShieldBearer_Upgrade1</Tech>
+	<Tech name="BabylonTechOxCart1">PVP_BabylonTechOxCart1</Tech>
+	<Tech name="BabylonTechOxCart2">PVP_BabylonTechOxCart2</Tech>
 	<!-- NO -->
 	<Tech name="NorseTechBurningPitch1">PVP_NorseTechBurningPitch1</Tech>
 	<Tech name="NorseTechRaider_Upgrade1">PVP_NorseTechRaider_Upgrade1</Tech>
@@ -237,6 +241,7 @@
 	<Tech name="NorseTechArcheryUpgrade2">PVP_NorseTechArcheryUpgrade2</Tech>
 	<Tech name="NorseTechArcheryUpgrade3">PVP_NorseTechArcheryUpgrade3</Tech>
 	<Tech name="NorseTechRam_Upgrade1">PVP_NorseTechRam_Upgrade1</Tech>
+	<Tech name="NorseTechUlfhednar_Upgrade1">PVP_NorseTechUlfhednar_Upgrade1</Tech>
 	<!-- RO -->
 	<Tech name="RomanCapAge3">PVP_RomanCapAge3</Tech>
 	<Tech name="RomanCapAge4">PVP_RomanCapAge4</Tech>
@@ -254,6 +259,7 @@
 	<Tech name="RomanTechEques_Upgrade1">PVP_RomanTechEques_Upgrade1</Tech>
 	<Tech name="RomanTechLegionary_Upgrade2">PVP_RomanTechLegionary_Upgrade2</Tech>
 	<Tech name="RomanTechCaravan1">PVP_RomanTechCaravan1</Tech>
+	<Tech name="RomanTechPraesidium">PVP_RomanTechPraesidium</Tech>
 	<!-- GLOBAL -->
 	<Tech name="TechCaravan1">PVP_TechCaravan1</Tech>
 </TechTreeOverrides>

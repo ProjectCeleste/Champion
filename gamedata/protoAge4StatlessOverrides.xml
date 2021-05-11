@@ -259,9 +259,9 @@
 		<LOS>22.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Inf_Immortal">
-		<MaxHitpoints>260.0000</MaxHitpoints>
+		<MaxHitpoints>280.0000</MaxHitpoints>
 		<Cost resourcetype="Gold">45.0000</Cost>
-		<Armor type="Ranged" value="0.0000"/>
+		<Armor type="Ranged" value="0.2000"/>
 		<PopulationCount>1</PopulationCount>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
@@ -270,6 +270,7 @@
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>14.000000</Damage>
+			<MaxRange>15.000000</MaxRange>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Bldg_ImmortalCamp">
@@ -289,7 +290,9 @@
 			<Name>RangedAttack</Name>
 			<Damage>52.000000</Damage>
 		</ProtoAction>
-		<MaxHitpoints>440.0000</MaxHitpoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Pe_Shp_Galley">
+		<PopulationCount>2</PopulationCount>
 	</ProtoUnitOverride>
 	<!-- ===============================-->
 	<!-- Non-shared Celts - CE -->
@@ -342,6 +345,12 @@
 			<MaxRange>15.000000</MaxRange>
 		</ProtoAction>
 		<ProtoAction>
+			<Name>AreaHeal</Name>
+			<Rate type="LogicalTypeHealed">7.000000</Rate>
+			<MaxRange>15.000000</MaxRange>
+			<Active>0</Active>
+		</ProtoAction>
+		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<DamageBonus type="Huntable">5.000000</DamageBonus>
 		</ProtoAction>
@@ -372,6 +381,8 @@
 	<ProtoUnitOverride name="Ce_Bldg_BardHall">
 		<Cost resourcetype="Wood">150.0000</Cost>
 		<BuildPoints>30.0000</BuildPoints>
+		<RolloverTextID>49716</RolloverTextID>
+		<ShortRolloverTextID>49715</ShortRolloverTextID>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Deer">
 		<TrainPoints>20.0000</TrainPoints>
@@ -393,7 +404,6 @@
 	<!-- Non-shared Babylonians - BA -->
 	<!-- ===============================-->
 	<ProtoUnitOverride name="Ba_Bldg_Garden">
-		<BuildPoints>40.0000</BuildPoints>
 		<MaxHitpoints>750.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>AutoGather</Name>
@@ -403,7 +413,7 @@
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Civ_Villager">
-		<TrainPoints>16.0000</TrainPoints>
+		<TrainPoints>15.5100</TrainPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Civ_OxCart">
 		<MaxVelocity>7.0000</MaxVelocity>
@@ -447,7 +457,7 @@
 			<MaxRange>3.000000</MaxRange>
 			<DamageType>Cavalry</DamageType>
 			<ImpactEffect>effects\impacts\meleelite</ImpactEffect>
-			<DamageBonus type="AbstractInfantry">1.750000</DamageBonus>
+			<DamageBonus type="AbstractInfantry">1.500000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Arc_MountedArcher">
@@ -476,18 +486,24 @@
 		<TrainPoints>20.0000</TrainPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Arc_WarChariot">
-		<MaxHitpoints>700.0000</MaxHitpoints>
+		<MaxHitpoints>525.0000</MaxHitpoints>
+		<Armor type="Ranged" value="0.4000"/>
+		<Armor type="Siege" value="0.4000"/>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>25.000000</Damage>
-			<DamageBonus type="AbstractArcher">3.00000</DamageBonus>
+			<DamageBonus type="AbstractArcher">5.00000</DamageBonus>
+			<MaxRange>20.000000</MaxRange>
 		</ProtoAction>
 		<MaxVelocity>8.0000</MaxVelocity>
 		<MaxRunVelocity>12.00000</MaxRunVelocity>
+		<LOS>22.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Inf_RoyalGuard">
 		<Cost resourcetype="Food">45.0000</Cost>
 		<Cost resourcetype="Gold">45.0000</Cost>
+		<MaxHitpoints>340.0000</MaxHitpoints>
+		<Armor type="Ranged" value="0.2000"/>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<DamageBonus type="AbstractInfantry">2.500000</DamageBonus>
@@ -675,7 +691,7 @@
 			<ROF>0.000000</ROF>
 			<DamageType>Cavalry</DamageType>
 			<ImpactEffect>effects\impacts\sword</ImpactEffect>
-			<DamageBonus type ='AbstractPriest'>2.000000</DamageBonus>
+			<DamageBonus type ='AbstractPriest'>2.500000</DamageBonus>
 		</ProtoAction>
 		<Tactics>pvp_decurion.tactics</Tactics>
 	</ProtoUnitOverride>
@@ -686,7 +702,7 @@
 			<ROF>0.000000</ROF>
 			<DamageType>Cavalry</DamageType>
 			<ImpactEffect>effects\impacts\sword</ImpactEffect>
-			<DamageBonus type ='AbstractPriest'>2.000000</DamageBonus>
+			<DamageBonus type ='AbstractPriest'>2.500000</DamageBonus>
 		</ProtoAction>
 		<Tactics>pvp_primuspilus.tactics</Tactics>
 	</ProtoUnitOverride>
@@ -702,13 +718,16 @@
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>18.000000</Damage>
-			<DamageBonus type ='AbstractInfantry'>2.250000</DamageBonus>
-			<DamageBonus type="AbstractArcher">2.000000</DamageBonus>
+			<DamageBonus type ='AbstractInfantry'>2.000000</DamageBonus>
+			<DamageBonus type="AbstractArcher">1.750000</DamageBonus>
 		</ProtoAction>
 		<MaxVelocity>5.5000</MaxVelocity>
 		<MaxRunVelocity>8.2500</MaxRunVelocity>
 		<Cost resourcetype ='Wood'>140.0000</Cost>
 		<Cost resourcetype="Gold">70.0000</Cost>
+		<TrainPoints>22.0000</TrainPoints>
+		<Armor type ='Ranged' value ='0.7000'/>
+		<Armor type ='Hand' value ='0.0000'/>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Inf_Centurion">
 		<MaxVelocity>6.5000</MaxVelocity>
@@ -737,6 +756,32 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Arc_Slinger">
 		<LOS>22.0000</LOS>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ro_Bldg_Barracks">
+		<Tactics>pvp_castellum.tactics</Tactics>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<Damage>10.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MaxRange>12.000000</MaxRange>
+			<Active>0</Active>
+			<DamageType>Ranged</DamageType>
+			<DamageBonus type="AbstractPriest">2.000000</DamageBonus>
+			<Projectile>Proj_BoltCluster</Projectile>
+			<MaxHeight>2.000000</MaxHeight>
+		</ProtoAction>
+		<ProtoAction>
+			<!-- This is the Garrison Attack -->
+			<Name>MeleeAttack</Name>
+			<Damage>10.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MaxRange>24.000000</MaxRange>
+			<Active>0</Active>
+			<DamageType>Ranged</DamageType>
+			<DamageBonus type="AbstractPriest">2.000000</DamageBonus>
+			<Projectile>Proj_BoltCluster</Projectile>
+			<MaxHeight>2.000000</MaxHeight>
+		</ProtoAction>
 	</ProtoUnitOverride>
 	<!-- ===============================-->
 	<!-- Shared UNITS -->

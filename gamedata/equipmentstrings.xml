@@ -268,9 +268,10 @@
 		<string _locid="700601">Improves &lt;color=0.32 0.65 1.0&gt;Caravan&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;</string>
 		<string _locid="700627">Increases &lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt; health.*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;</string>
 		<string _locid="700628">Philosophy</string>
-		<string _locid="700629">Reduces upgrade research time at &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-40% Research Time&lt;/color&gt;</string>
+		<string _locid="700629">Reduces research time of all upgrades.*&lt;color=0.0 1.0 0.0&gt;-40% Research Time&lt;/color&gt;</string>
+		<!-- <string _locid="700629">Reduces upgrade research time at &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-40% Research Time&lt;/color&gt;</string> -->
 		<string _locid="700630">Agoge Discipline</string>
-		<string _locid="700631">Reduces training time of &lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Calvary&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-25% Training Time&lt;/color&gt;</string>
+		<string _locid="700631">Reduces training time of &lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-25% Training Time&lt;/color&gt;</string>
 		<string _locid="700632">Murder Holes</string>
 		<string _locid="700633">Improves &lt;color=0.32 0.65 1.0&gt;Guard Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Removes Minimum Attack Range&lt;/color&gt;</string>
 		<string _locid="700634">Greek Fire</string>

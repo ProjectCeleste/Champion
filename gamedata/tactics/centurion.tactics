@@ -31,7 +31,7 @@
 		<trackrating>24</trackrating>
 		<rate type="Unit">1.0 </rate>
 		<timer>15.0</timer>
-		<targetspeedboost>0.50</targetspeedboost>
+		<targetspeedboost>0.20</targetspeedboost>
 		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>
 		<hitpercent>1.0</hitpercent>
 		<hitpercenttype>CriticalAttack</hitpercenttype>

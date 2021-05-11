@@ -6046,7 +6046,8 @@
 		<AnimFile>CivGreek\Buildings\Storehouse\Storehouse.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
-		<PlacementFile>buildinglarge.xml</PlacementFile>
+		<PlacementFile>storehouse.xml</PlacementFile>
+		<!-- <PlacementFile>buildinglarge.xml</PlacementFile> -->
 		<Icon>UserInterface\Icons\Buildings\StorageHouse64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarStoreHouse_ua</PortraitIcon>
 		<RolloverTextID>49744</RolloverTextID>
@@ -19373,7 +19374,8 @@
 		<AnimFile>CivEgyptian\Buildings\Storehouse\Storehouse.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
-		<PlacementFile>buildinglarge.xml</PlacementFile>
+		<PlacementFile>storehouse.xml</PlacementFile>
+		<!-- <PlacementFile>buildinglarge.xml</PlacementFile> -->
 		<Icon>UserInterface\Icons\Buildings\StorageHouse64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarStoreHouse_ua</PortraitIcon>
 		<RolloverTextID>53987</RolloverTextID>
@@ -44962,7 +44964,8 @@
 		<AnimFile>CivCelt\Buildings\Storehouse\Storehouse.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
-		<PlacementFile>buildinglarge.xml</PlacementFile>
+		<PlacementFile>storehouse.xml</PlacementFile>
+		<!-- <PlacementFile>buildinglarge.xml</PlacementFile> -->
 		<Icon>UserInterface\Icons\Buildings\StorageHouse64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarStoreHouse_ua</PortraitIcon>
 		<RolloverTextID>58504</RolloverTextID>
@@ -45795,6 +45798,7 @@
 		<Tech row ='1' page ='0' column ='0'>CeltTechDruidHPDamage</Tech>
 		<Tech row ='1' page ='0' column ='1'>CeltTechDruidHeal</Tech>
 		<Tech row ='1' page ='0' column ='2'>PVP_CeltTechSacredDeer_Upgrade1</Tech>
+		<Tech row ='1' page ='0' column ='2'>PVP_CeltTechDruidDamageBuff</Tech>
 		<!-- EDIT ADDED -->
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
@@ -56179,8 +56183,10 @@
 		<PortraitIcon>UserInterface\Icons\Units\AvatarPMagus_ua</PortraitIcon>
 		<RolloverTextID>60958</RolloverTextID>
 		<ShortRolloverTextID>60957</ShortRolloverTextID>
-		<InitialHitpoints>120.0000</InitialHitpoints>
-		<MaxHitpoints>120.0000</MaxHitpoints>
+		<InitialHitpoints>140.0000</InitialHitpoints>
+		<MaxHitpoints>140.0000</MaxHitpoints>
+		<!-- <InitialHitpoints>120.0000</InitialHitpoints>
+		<MaxHitpoints>120.0000</MaxHitpoints> -->
 		<LOS>34.0000</LOS>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
@@ -57959,7 +57965,8 @@
 		<AnimFile>CivPersian\Buildings\Storehouse\Storehouse.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
-		<PlacementFile>buildinglarge.xml</PlacementFile>
+		<PlacementFile>storehouse.xml</PlacementFile>
+		<!-- <PlacementFile>buildinglarge.xml</PlacementFile> -->
 		<Icon>UserInterface\Icons\Buildings\StorageHouse64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarStoreHouse_ua</PortraitIcon>
 		<RolloverTextID>61041</RolloverTextID>
@@ -89672,7 +89679,8 @@
 		<!-- <AnimFile>CivGreek\Buildings\Storehouse\Storehouse.xml</AnimFile> -->
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
-		<PlacementFile>buildinglarge.xml</PlacementFile>
+		<PlacementFile>storehouse.xml</PlacementFile>
+		<!-- <PlacementFile>buildinglarge.xml</PlacementFile> -->
 		<Icon>UserInterface\Icons\Buildings\StorageHouse64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarStoreHouse_ua</PortraitIcon>
 		<RolloverTextID>66521</RolloverTextID>
@@ -93709,8 +93717,10 @@
 		<PortraitIcon>UserInterface\Icons\Units\AvatarNSeer_ua</PortraitIcon>
 		<RolloverTextID>67131</RolloverTextID>
 		<ShortRolloverTextID>67130</ShortRolloverTextID>
-		<InitialHitpoints>120.0000</InitialHitpoints>
-		<MaxHitpoints>120.0000</MaxHitpoints>
+		<InitialHitpoints>140.0000</InitialHitpoints>
+		<MaxHitpoints>140.0000</MaxHitpoints>
+		<!-- <InitialHitpoints>120.0000</InitialHitpoints>
+		<MaxHitpoints>120.0000</MaxHitpoints> -->
 		<LOS>20.0000</LOS>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
@@ -94203,14 +94213,17 @@
 		<PopulationCapAddition>0</PopulationCapAddition>
 		<Trait3>ArmorBuilding</Trait3>
 		<Trait4>GearBldg</Trait4>
-		<ObstructionRadiusX>3.0000</ObstructionRadiusX>
-		<ObstructionRadiusZ>3.0000</ObstructionRadiusZ>
+		<ObstructionRadiusX>3.5000</ObstructionRadiusX>
+		<ObstructionRadiusZ>3.5000</ObstructionRadiusZ>
+		<!-- <ObstructionRadiusX>3.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>3.0000</ObstructionRadiusZ> -->
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
 		<AnimFile>CivNorse\Buildings\WatchTower\WatchTower.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
-		<PlacementFile>watchtower.xml</PlacementFile>
+		<PlacementFile>norsewatchtower.xml</PlacementFile>
+		<!-- <PlacementFile>watchtower.xml</PlacementFile> -->
 		<Icon>UserInterface\Icons\Buildings\Outpost64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarOutpost_ua</PortraitIcon>
 		<RolloverTextID>67151</RolloverTextID>
@@ -94282,7 +94295,8 @@
 		<AnimFile>CivNorse\Buildings\Storehouse\Storehouse.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
-		<PlacementFile>buildinglarge.xml</PlacementFile>
+		<PlacementFile>storehouse.xml</PlacementFile>
+		<!-- <PlacementFile>buildinglarge.xml</PlacementFile> -->
 		<Icon>UserInterface\Icons\Buildings\StorageHouse64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarStoreHouse_ua</PortraitIcon>
 		<RolloverTextID>67155</RolloverTextID>
@@ -94452,7 +94466,8 @@
 		<AnimFile>CivNorse\Buildings\Barracks\Barracks.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
-		<PlacementFile>buildinglarge.xml</PlacementFile>
+		<PlacementFile>norsebarracks.xml</PlacementFile>
+		<!-- <PlacementFile>buildinglarge.xml</PlacementFile> -->
 		<Icon>UserInterface\Icons\Buildings\Barracks64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarBarracks_ua</PortraitIcon>
 		<RolloverTextID>67163</RolloverTextID>
@@ -114600,7 +114615,8 @@
 		<AnimFile>Celeste/CivRoman/Buildings/Storehouse/Storehouse.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
-		<PlacementFile>buildinglarge.xml</PlacementFile>
+		<PlacementFile>storehouse.xml</PlacementFile>
+		<!-- <PlacementFile>buildinglarge.xml</PlacementFile> -->
 		<Icon>UserInterface\Icons\Buildings\StorageHouse64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarStoreHouse_ua</PortraitIcon>
 		<RolloverTextID>67155</RolloverTextID>
@@ -121315,7 +121331,7 @@
 		<ObstructionRadiusZ>1.0000</ObstructionRadiusZ>
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
-		<AnimFile>CivEgyptian\Buildings\Capital\Decoration\Vases\VaseV3.xml</AnimFile>
+		<AnimFile>Celeste\CivPersian\Buildings\Capital\Decorations\Carpets\Carpets.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>

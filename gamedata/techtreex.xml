@@ -11522,11 +11522,14 @@
 			<SpecificAge>Age1</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="1.6667" scaling="0.0000" subtype="BuildingWorkRate" relativity="Percent">
+			<!-- <Effect type="Data" amount="1.6667" scaling="0.0000" subtype="BuildingWorkRate" relativity="Percent">
 				<Target type="ProtoUnit">Building</Target>
 			</Effect>
 			<Effect type="Data" amount="1.6667" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Unit</Target>
+			</Effect> -->
+			<Effect type="Data" amount="0.6000" scaling="0.0000" subtype="ResearchPoints" relativity="Percent">
+				<Target type="TechAll"/>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -20335,7 +20338,7 @@
 		<Cost resourcetype="Food">1200.0000</Cost>
 		<Cost resourcetype="Gold">1200.0000</Cost>
 		<Cost resourcetype="Stone">600.0000</Cost>
-		<ResearchPoints>70.0000</ResearchPoints>
+		<ResearchPoints>85.0000</ResearchPoints>
 		<!--EDIT ORG 65-->
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
@@ -27610,7 +27613,7 @@
 		<DisplayNameID>66637</DisplayNameID>
 		<Cost resourcetype="Food">400.0000</Cost>
 		<Cost resourcetype="Gold">400.0000</Cost>
-		<ResearchPoints>55.0000</ResearchPoints>
+		<ResearchPoints>65.0000</ResearchPoints>
 		<!-- EDIT ORG 50-->
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL3_ua</Icon>
@@ -27622,7 +27625,8 @@
 		<Prereqs>
 			<TechStatus status="Active">PVP_CeltCapAge2</TechStatus>
 			<!-- EDIT added the PvP Version of the tech -->
-			<TypeCount unit="Ce_Bldg_House" count="6.0000" state="aliveState" operator="gte"/>
+			<TypeCount unit="Ce_Bldg_House" count="8.0000" state="aliveState" operator="gte"/>
+			<!-- EDIT ORG 6 -->
 		</Prereqs>
 		<Effects>
 			<Effect type="SetAge">Age2</Effect>
@@ -32509,30 +32513,38 @@
 	<Tech name="PVP_PersiaTechArcRange1" type="Normal">
 		<DBID>5732</DBID>
 		<DisplayNameID>61346</DisplayNameID>
-		<Cost resourcetype="Wood">350.0000</Cost>
-		<Cost resourcetype="Gold">350.0000</Cost>
+		<Cost resourcetype="Wood">300.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<!-- <Cost resourcetype="Wood">350.0000</Cost>
+		<Cost resourcetype="Gold">350.0000</Cost> -->
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C04BlotOutTheSun_ua</Icon>
-		<RolloverTextID>61681</RolloverTextID>
+		<RolloverTextID>110195</RolloverTextID>
+		<!-- <RolloverTextID>61681</RolloverTextID> -->
 		<ContentPack>6</ContentPack>
 		<Flag>IsAward</Flag>
 		<Prereqs>
-			<SpecificAge>Age3</SpecificAge>
+			<SpecificAge>Age2</SpecificAge>
+			<!-- <SpecificAge>Age3</SpecificAge> -->
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">Pe_Arc_Bowman</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="1.3000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+			<!-- EDIT ORG 0.85 -->
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
 				<Target type="ProtoUnit">Pe_Arc_Takabara</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="1.3000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+			<!-- EDIT ORG 1.3 -->
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
 				<Target type="ProtoUnit">Pe_Arc_Bowman</Target>
 			</Effect>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+			<!-- EDIT ORG 1.3 -->
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">Pe_Arc_Takabara</Target>
 			</Effect>
+			<!-- EDIT ORG 0.85 -->
 		</Effects>
 	</Tech>
 	<Tech name="PVP_CeltTechBardHall3" type="Normal">
@@ -32590,11 +32602,11 @@
 	<Tech name="PVP_BabylonTechBowman_Upgrade1" type="Normal">
 		<DBID>5735</DBID>
 		<DisplayNameID>66179</DisplayNameID>
-		<Cost resourcetype="Gold">300.0000</Cost>
+		<Cost resourcetype="Gold">450.0000</Cost>
 		<ResearchPoints>40.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C06TechBowmanChampion_ua</Icon>
-		<RolloverTextID>66178</RolloverTextID>
+		<RolloverTextID>110193</RolloverTextID>
 		<ContentPack>22</ContentPack>
 		<Flag>IsAward</Flag>
 		<Prereqs>
@@ -32605,7 +32617,13 @@
 			<Effect type="Data" amount="0.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Arc_Bowman</Target>
 			</Effect>
-			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<!-- <Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Bowman</Target>
+			</Effect> -->
+			<Effect type="Data" action="RangedAttack" amount="1.1000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.1000" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Arc_Bowman</Target>
 			</Effect>
 		</Effects>
@@ -33085,16 +33103,21 @@
 			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Spc_DruidAugur</Target>
 			</Effect>
+			<Effect type="Data" action="AreaHeal" amount="1.4000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Spc_Druid</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
 		</Effects>
 	</Tech>
 	<Tech name="PVP_GreekTechPriestRange1" type="Normal">
 		<DBID>5752</DBID>
 		<DisplayNameID>52290</DisplayNameID>
-		<Cost resourcetype="Gold">600.0000</Cost>
+		<Cost resourcetype="Gold">800.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\GrE_GreekTechPriestRange1_ua</Icon>
-		<RolloverTextID>52289</RolloverTextID>
+		<RolloverTextID>110196</RolloverTextID>
+		<!-- <RolloverTextID>52289</RolloverTextID> -->
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
 		<Prereqs>
@@ -33102,6 +33125,10 @@
 		</Prereqs>
 		<Effects>
 			<Effect type="Data" action="Convert" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Spc_Priest</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" action="Heal" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
 				<Target type="ProtoUnit">Gr_Spc_Priest</Target>
 			</Effect>
 			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="LOS" relativity="Percent">
@@ -33212,7 +33239,7 @@
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\GreekTechHopliteS_ua</Icon>
-		<RolloverTextID>64454</RolloverTextID>
+		<RolloverTextID>110199</RolloverTextID>
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
 		<Prereqs>
@@ -33223,6 +33250,9 @@
 				<Target type="ProtoUnit">Gr_Inf_Hoplite</Target>
 			</Effect>
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Hoplite</Target>
+			</Effect>
+			<Effect type="Data" action="MeleeAttack" amount="0.7500" scaling="0.0000" subtype="TargetSpeedBoost" relativity="Percent">
 				<Target type="ProtoUnit">Gr_Inf_Hoplite</Target>
 			</Effect>
 			<Effect type="SetName" proto="Gr_Inf_Hoplite" culture="none" newName="64456"/>
@@ -33590,10 +33620,13 @@
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">Pe_Inf_Immortal</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
+			<!-- <Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Inf_Immortal</Target>
+			</Effect> -->
+			<!-- EDIT ORG 1.25 -->
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
 				<Target type="ProtoUnit">Pe_Inf_Immortal</Target>
 			</Effect>
-			<!-- EDIT ORG 1.25 -->
 			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">Pe_Inf_Immortal</Target>
 			</Effect>
@@ -33652,23 +33685,23 @@
 	<Tech name="PVP_BabylonTechOxCart2" type="Normal">
 		<DBID>5773</DBID>
 		<DisplayNameID>66332</DisplayNameID>
-		<Cost resourcetype="Wood">150.0000</Cost>
-		<Cost resourcetype="Gold">150.0000</Cost>
+		<Cost resourcetype="Wood">125.0000</Cost>
+		<Cost resourcetype="Gold">125.0000</Cost>
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C03TechCargoExpansion_ua</Icon>
-		<RolloverTextID>110070</RolloverTextID>
+		<RolloverTextID>110198</RolloverTextID>
 		<ContentPack>22</ContentPack>
 		<Flag>IsAward</Flag>
 		<Prereqs>
 			<SpecificAge>Age2</SpecificAge>
-			<TechStatus status="Active">BabylonTechOxCart1</TechStatus>
+			<TechStatus status="Active">PVP_BabylonTechOxCart1</TechStatus>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="15.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
+			<Effect type="Data" amount="4.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Civ_OxCart</Target>
 			</Effect>
-			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Civ_OxCart</Target>
 			</Effect>
 		</Effects>
@@ -34552,6 +34585,7 @@
 				<Target type="ProtoUnit">Pe_Bldg_TownCenter</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechScoutHPRegen1</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechHunting1</Effect>
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
@@ -36144,6 +36178,7 @@
 				<Target type="ProtoUnit">Ce_Bldg_SacredGrove</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_CeltTechSacredDeer_Upgrade1</Effect>
+			<!-- <Effect type="TechStatus" status="obtainable">PVP_CeltTechDruidDamageBuff</Effect> -->
 		</Effects>
 	</Tech>
 	<Tech name="PVP_EgyptTechAge1_Shadow" type="Normal">
@@ -43595,6 +43630,154 @@
 			</Effect>
 			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">No_Sie_Ram</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_RomanTechPraesidium" type="Normal">
+		<DBID>7316</DBID>
+		<DisplayNameID>420075</DisplayNameID>
+		<Cost resourcetype="Wood">150.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechPraesidium_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<RolloverTextID>110190</RolloverTextID>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Bldg_Barracks</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_Barracks</Target>
+			</Effect>
+			<Effect type="Data" action="MeleeAttack" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_Barracks</Target>
+			</Effect>
+			<Effect type="Data" amount="5.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Bldg_Barracks</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_CeltTechDruidDamageBuff" type="Normal">
+		<DBID>7310</DBID>
+		<DisplayNameID>110191</DisplayNameID>
+		<Cost resourcetype="Food">250.0000</Cost>
+		<Cost resourcetype="Gold">400.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C03TechPVPGiftOfMorrigan_ua</Icon>
+		<RolloverTextID>110192</RolloverTextID>
+		<ContentPack>5</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="AreaHeal" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Ce_Spc_Druid</Target>
+			</Effect>
+			<Effect type="Data" action="Heal" amount="0.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
+				<Target type="ProtoUnit">Ce_Spc_Druid</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_BabylonTechShieldBearer_Upgrade1" type="Normal">
+		<DBID>7311</DBID>
+		<DisplayNameID>66199</DisplayNameID>
+		<Cost resourcetype="Gold">450.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\C06TechShieldBearerChampion_ua</Icon>
+		<RolloverTextID>110194</RolloverTextID>
+		<ContentPack>22</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="Ba_Inf_ShieldBearer" culture="none" newName="66229"/>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="Armor" damagetype="Siege" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_BabylonTechOxCart1" type="Normal">
+		<DBID>7312</DBID>
+		<DisplayNameID>66330</DisplayNameID>
+		<Cost resourcetype="Wood">100.0000</Cost>
+		<Cost resourcetype="Gold">25.0000</Cost>
+		<ResearchPoints>20.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\C06TechReinforcedCart_ua</Icon>
+		<RolloverTextID>110197</RolloverTextID>
+		<ContentPack>22</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Civ_OxCart</Target>
+			</Effect>
+			<Effect type="Data" amount="8.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
+				<Target type="ProtoUnit">Ba_Civ_OxCart</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_Pe_Ct_UnitImmortal1" type="Normal">
+		<DBID>7313</DBID>
+		<DisplayNameID>61541</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>6</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Pe_Inf_Immortal</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.2500" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Inf_Immortal</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="0.8000" scaling="0.0000" subtype="Damage" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Inf_Immortal</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_NorseTechUlfhednar_Upgrade1" type="Normal">
+		<DBID>7314</DBID>
+		<DisplayNameID>67543</DisplayNameID>
+		<Cost resourcetype="Gold">1000.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\C07TechUlfhednarChampion_ua</Icon>
+		<RolloverTextID>110200</RolloverTextID>
+		<ContentPack>24</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="No_Inf_Ulfhednar" culture="none" newName="68572"/>
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Ulfhednar</Target>
+			</Effect>
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Ulfhednar</Target>
+			</Effect>
+			<Effect type="Data" action="MeleeAttack" amount="0.8000" scaling="0.0000" subtype="TargetSpeedBoost" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Inf_Hoplite</Target>
 			</Effect>
 		</Effects>
 	</Tech>

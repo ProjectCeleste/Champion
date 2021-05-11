@@ -9,15 +9,15 @@
 		<anim>RangedAttack</anim>
 		<reloadanim>Reload</reloadanim>
 		<idleanim>Idle</idleanim>
-		<trackrating>14</trackrating>
+		<trackrating>21</trackrating>
 		<rate type="All">1.0 </rate>
 		<targetspeedboost>1.00</targetspeedboost>
 		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>
 		<hitpercent>1.0</hitpercent>
 		<hitpercenttype>CriticalAttack</hitpercenttype>
 		<targetground>1</targetground>
-		<maxspread>2.0</maxspread>
-		<spreadfactor>0.075</spreadfactor>
+		<maxspread>1.25</maxspread>
+		<spreadfactor>0.050</spreadfactor>
 	</action>
 	<action>
 		<name stringid="57824">SelfHeal</name>
