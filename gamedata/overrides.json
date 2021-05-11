@@ -195,7 +195,20 @@
         "utility": [
             [],
             [],
-            [],
+            [
+                {
+                    "tech": "PVP_PersiaTechSparabaraArmor1",
+                    "pos": {
+                        "r": 2
+                    }
+                },
+                {
+                    "tech": "PVP_PersiaTechArcRange1",
+                    "pos": {
+                        "r": 7
+                    }
+                }
+            ],
             [
                 {
                     "tech": "PVP_PersiaTechTower3",
