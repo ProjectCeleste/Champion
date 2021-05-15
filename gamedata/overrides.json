@@ -60,7 +60,17 @@
                     "desc": "Converts enemy units, heals friendly units"
                 }
             ],
-            []
+            [
+                {
+                    "tech": "PVP_GreekTechArmorWall3",
+                    "icon": "UserInterface/Icons/techs/civshared/c00_buildingtechrampartwall_Normal_ua.webp",
+                    "iconHover": "UserInterface/Icons/techs/TechArmorWall3_ua.webp",
+                    "pos": {
+                        "r": 4,
+                        "c": 53
+                    }
+                }
+            ]
         ]
     },
     "egypt": {
