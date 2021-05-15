@@ -549,7 +549,7 @@
             [],
             [
                 {
-                    "tech": "PVP_No_Ct_BldgGreatHall1",
+                    "tech": "No_Ct_BldgGreatHall1",
                     "icon": "Celeste/UserInterface/Icons/Buildings/greathall_tech_Normal_ua.webp",
                     "pos": {
                         "r": 2,
@@ -561,7 +561,7 @@
                     "icon": "Celeste/UserInterface/Icons/techs/NorseCapTechHammerOfThor.webp",
                     "pos": {
                         "r": 7,
-                        "c": 27
+                        "c": 23
                     }
                 },
                 {
@@ -569,7 +569,7 @@
                     "icon": "Celeste/UserInterface/Icons/techs/NorseCapTechFreyjasBlessing.webp",
                     "pos": {
                         "r": 7,
-                        "c": 23
+                        "c": 27
                     }
                 }
             ],

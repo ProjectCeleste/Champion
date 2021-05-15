@@ -33586,7 +33586,7 @@
 	<Tech name="PVP_GreekTechHypaspist_Upgrade1" type="Normal">
 		<DBID>5769</DBID>
 		<DisplayNameID>64458</DisplayNameID>
-		<Cost resourcetype="Gold">250.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
 		<ResearchPoints>40.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\GreekTechHypastpistS_ua</Icon>
@@ -41527,7 +41527,7 @@
 	<Tech name="PVP_BabylonTechMountedArcher_Upgrade1" type="Normal">
 		<DBID>7202</DBID>
 		<DisplayNameID>66190</DisplayNameID>
-		<Cost resourcetype="Gold">1000.0000</Cost>
+		<Cost resourcetype="Gold">800.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C06TechMountedArcherChampion_ua</Icon>
