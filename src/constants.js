@@ -120,7 +120,11 @@ module.exports = {
 		'MaxRangeChaos': {text: 'Chaos Range', icon: 'US_WeaponRange_ua.webp'},
 		'RateChaos': {text: 'Chaos Rate', icon: 'US_ChaosRate_ua.webp'},
 		'BuildLimit': {text: 'Build Limit', icon: 'BuildLimit.webp'},
-		'SelfHeal': {text: 'Regen. Rate', icon: 'Self_Heal.webp'}
+		'SelfHeal': {text: 'Regen. Rate', icon: 'Self_Heal.webp'},
+		'SplashDamageArmor': {text: 'Splash Damage Armor', icon: 'US_SplashDamageArmor_ua.webp'},
+		'IgnoreArmor': {text: 'Ignore Armor', icon: 'US_IgnoreArmor_ua.webp'},
+		'ConvertResist': {text: 'Conversion Resistance', icon: 'US_ConvertResist_ua.webp'},
+		'SnareResist': {text: 'Snare Resistance', icon: 'US_SnareResist_ua.webp'}
 	},
 	statsOrder: {
         MaxHitpoints: 0, SelfHeal: 1,
@@ -132,9 +136,10 @@ module.exports = {
         Snare: 11, MaxRange: 12, MaxRangeBuilding: 13,
         RateStandardConvertable: 16, RateConvertableCavalry: 16, RateConvertableInfantry: 16, RateConvertableSiege: 16, RateChaos: 16,
         MaxRangeConvert: 17, MaxRangeChaos: 17,
+		IgnoreArmor: 18,
         RateHeal: 12, RateHealInCombat: 12, HealingArea: 13, MaxRangeHeal: 14,
         DamageArea: 18,
-        ArmorHand: 19, ArmorRanged: 20, ArmorCavalry: 21, ArmorSiege: 22,
-        LOS: 23, MaxVelocity: 24, BuildLimit: 25, TrainPoints: 26, BuildPoints: 27
+        ArmorHand: 19, ArmorRanged: 20, ArmorCavalry: 21, ArmorSiege: 22, SplashDamageArmor: 23, SnareResist: 24, ConvertResist: 25,
+        LOS: 26, MaxVelocity: 27, BuildLimit: 28, TrainPoints: 29, BuildPoints: 30
     }
 }

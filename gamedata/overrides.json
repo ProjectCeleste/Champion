@@ -77,7 +77,20 @@
         "military": [
             [],
             [],
-            [],
+            [
+                {
+                    "tech": "Eg_Ct_UnitChariotArcher1",
+                    "stats": {
+                        "SnareResist": 0.50
+                    }
+                },
+                {
+                    "tech": "Eg_Ct_UnitWarElephant1",
+                    "stats": {
+                        "SnareResist": 0.75
+                    }
+                }
+            ],
             [
                 {
                     "tech": "PVP_EgyptTechWarElephant_Upgrade1",
@@ -235,7 +248,14 @@
         "military": [
             [],
             [],
-            [],
+            [
+                {
+                    "tech": "Ce_Ct_UnitHorseman1",
+                    "stats": {
+                        "SplashDamageArmor": 0.20
+                    }
+                }
+            ],
             []
         ],
         "economy": [
@@ -413,6 +433,12 @@
                     "pos": {
                         "r": 7,
                         "c": 2
+                    }
+                },
+                {
+                    "tech": "Ba_Ct_UnitChariotArcher1",
+                    "stats": {
+                        "SnareResist": 0.50
                     }
                 }
             ],
