@@ -83,6 +83,12 @@
                     "stats": {
                         "SnareResist": "0.50"
                     }
+                },
+                {
+                    "tech": "PVP_Eg_Ct_UnitWarElephant1",
+                    "stats": {
+                        "SnareResist": "0.75"
+                    }
                 }
             ],
             [
