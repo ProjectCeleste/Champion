@@ -205,11 +205,11 @@ module.exports = {
                 for (let keyDmgBonus in action.DamageBonus) {
                     const bonus = action.DamageBonus[keyDmgBonus]
                     if (ignoredEffects.indexOf('DamageBonus' + bonus.attr.type) == -1) {
-                        stats['DamageBonus' + bonus.attr.type] = 'x' + bonus['#text'].toFixed(1)
+                        stats['DamageBonus' + bonus.attr.type] = 'x' + bonus['#text'].toFixed(2)
                     }
                 }
             } else if (ignoredEffects.indexOf('DamageBonus' + action.DamageBonus.attr.type) == -1) {
-                stats['DamageBonus' + action.DamageBonus.attr.type] = 'x' + action.DamageBonus['#text'].toFixed(1)
+                stats['DamageBonus' + action.DamageBonus.attr.type] = 'x' + action.DamageBonus['#text'].toFixed(2)
             }
         }
 
