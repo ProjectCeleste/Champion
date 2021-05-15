@@ -83,6 +83,12 @@
                     "stats": {
                         "SnareResist": 0.50
                     }
+                },
+                {
+                    "tech": "Eg_Ct_UnitWarElephant1",
+                    "stats": {
+                        "SnareResist": 0.80
+                    }
                 }
             ],
             [
@@ -548,6 +554,13 @@
         "utility": [
             [],
             [
+                {
+                    "tech": "PVP_No_Ct_BldgGreatHall1",
+                    "pos": {
+                        "r": 2,
+                        "c": 25
+                    }
+                },
                 {
                     "tech": "PVP_NorseTechHammerOfThor1",
                     "icon": "Celeste/UserInterface/Icons/techs/NorseCapTechHammerOfThor.webp",
