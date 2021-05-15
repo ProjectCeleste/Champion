@@ -523,7 +523,7 @@
                     "icon": "Celeste/UserInterface/Icons/techs/NorseCapTechHammerOfThor.webp",
                     "pos": {
                         "r": 7,
-                        "c": 26
+                        "c": 27
                     }
                 },
                 {
@@ -531,15 +531,27 @@
                     "icon": "Celeste/UserInterface/Icons/techs/NorseCapTechFreyjasBlessing.webp",
                     "pos": {
                         "r": 7,
-                        "c": 24
+                        "c": 23
                     }
                 }
             ],
             [
                 {
+                    "tech": "No_Ct_UnitSeer1",
+                    "pos": {
+                        "r": 4
+                    }
+                },
+                {
+                    "tech": "No_Ct_UnitBard1",
+                    "pos": {
+                        "r": 4
+                    }
+                },
+                {
                     "tech": "No_Ct_UnitRaven1",
                     "pos": {
-                        "r": 7,
+                        "r": 4,
                         "c": 25
                     },
                     "stats": {
