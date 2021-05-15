@@ -83,12 +83,6 @@
                     "stats": {
                         "SnareResist": 0.50
                     }
-                },
-                {
-                    "tech": "Eg_Ct_UnitWarElephant1",
-                    "stats": {
-                        "SnareResist": 0.80
-                    }
                 }
             ],
             [
@@ -556,6 +550,7 @@
             [
                 {
                     "tech": "PVP_No_Ct_BldgGreatHall1",
+                    "icon": "Celeste/UserInterface/Icons/Buildings/greathall_tech_Normal_ua.webp",
                     "pos": {
                         "r": 2,
                         "c": 25
