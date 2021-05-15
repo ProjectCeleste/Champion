@@ -79,6 +79,7 @@ function parseTech(e, tech, data) {
 
     if (ageOverrides[tech]) {
         age = ageOverrides[tech]
+        console.log(tech, age)
     }
 
     let tab
@@ -157,11 +158,22 @@ function parseTech(e, tech, data) {
                 upgrades.push(helpers.parseUpgrade(split[i]))
             }
         } else {
-            const e = Array.isArray(effect) ? effect[0] : effect
-            if (e.attr.subtype != "Enable") {
+            const effects = Array.isArray(effect) ? effect : [effect]
+            let e
+            for (let i = 0; i < effects.length; i++) {
+                if (effects[i].attr.subtype === "Enable") {
+                    e = effects[i]
+                    break
+                }
+            }
+            if (!e) {
                 return
             }
             const unitName = e.Target['#text']
+            if (unitName.endsWith("_WallGate") || unitName === "CWallGate") {
+                console.log("ignored", unitName, tech)
+                return
+            }
             unit = helpers.findByAttributeValue(proto, 'name', unitName)
             type = helpers.findType(unit)
             description = helpers.findByAttributeValue(language, '_locid', unit.RolloverTextID)['#text']
@@ -383,7 +395,7 @@ for (let keyCiv in overrides) {
     }
 }
 
-helpers.removeTechAttribute(data)
+// helpers.removeTechAttribute(data)
 
 helpers.save(highlightedWords, './src/highlight.json')
 helpers.save(data, './src/data.json')

@@ -549,8 +549,8 @@
             [],
             [
                 {
-                    "tech": "No_Ct_BldgGreatHall1",
-                    "icon": "Celeste/UserInterface/Icons/Buildings/greathall_tech_Normal_ua.webp",
+                    "tech": "PVP_No_Ct_BldgGreatHall1",
+                    "icon": "UserInterface/Icons/buildings/greathall_tech_Normal_ua.webp",
                     "pos": {
                         "r": 2,
                         "c": 25
