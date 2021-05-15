@@ -170,10 +170,6 @@ function parseTech(e, tech, data) {
                 return
             }
             const unitName = e.Target['#text']
-            if (unitName.endsWith("_WallGate") || unitName === "CWallGate") {
-                console.log("ignored", unitName, tech)
-                return
-            }
             unit = helpers.findByAttributeValue(proto, 'name', unitName)
             type = helpers.findType(unit)
             description = helpers.findByAttributeValue(language, '_locid', unit.RolloverTextID)['#text']
@@ -395,7 +391,7 @@ for (let keyCiv in overrides) {
     }
 }
 
-// helpers.removeTechAttribute(data)
+helpers.removeTechAttribute(data)
 
 helpers.save(highlightedWords, './src/highlight.json')
 helpers.save(data, './src/data.json')

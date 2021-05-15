@@ -626,7 +626,12 @@
                     }
                 }
             ],
-            []
+            [
+                {
+                    "tech": "PVP_RomanTechLegionary_Upgrade2",
+                    "icon": "Celeste/UserInterface/Icons/techs/c05/c05_military_techtree/c05_unitstartechbellumromanum_Normal_ua.webp"
+                }
+            ]
         ],
         "economy": [
             [],
