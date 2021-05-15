@@ -3387,6 +3387,8 @@
 		<Tech row ='1' page ='0' column ='0'>TechArmorWall1</Tech>
 		<Tech row ='1' page ='0' column ='0'>TechArmorWall2</Tech>
 		<Tech row ='1' page ='0' column ='0'>TechArmorWall3</Tech>
+		<!-- EDIT ADDED -->
+		<Tech row ='1' page ='0' column ='0'>PVP_GreekTechArmorWall3</Tech>
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
 		<Flag>Immoveable</Flag>
@@ -3450,6 +3452,8 @@
 		<Tech row ='0' page ='0' column ='0'>TechArmorWall1</Tech>
 		<Tech row ='0' page ='0' column ='0'>TechArmorWall2</Tech>
 		<Tech row ='0' page ='0' column ='0'>TechArmorWall3</Tech>
+		<!-- EDIT ADDED -->
+		<Tech row ='0' page ='0' column ='0'>PVP_GreekTechArmorWall3</Tech>
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
 		<Flag>Immoveable</Flag>
@@ -3515,6 +3519,8 @@
 		<Tech row ='0' page ='0' column ='0'>TechArmorWall1</Tech>
 		<Tech row ='0' page ='0' column ='0'>TechArmorWall2</Tech>
 		<Tech row ='0' page ='0' column ='0'>TechArmorWall3</Tech>
+		<!-- EDIT ADDED -->
+		<Tech row ='0' page ='0' column ='0'>PVP_GreekTechArmorWall3</Tech>
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
 		<Flag>Immoveable</Flag>
@@ -3663,6 +3669,8 @@
 		<Tech row ='0' page ='0' column ='0'>TechArmorWall1</Tech>
 		<Tech row ='0' page ='0' column ='0'>TechArmorWall2</Tech>
 		<Tech row ='0' page ='0' column ='0'>TechArmorWall3</Tech>
+		<!-- EDIT ADDED -->
+		<Tech row ='0' page ='0' column ='0'>PVP_GreekTechArmorWall3</Tech>
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
 		<Flag>Immoveable</Flag>
@@ -3774,6 +3782,8 @@
 		<Tech row ='0' page ='0' column ='0'>TechArmorWall1</Tech>
 		<Tech row ='0' page ='0' column ='0'>TechArmorWall2</Tech>
 		<Tech row ='0' page ='0' column ='0'>TechArmorWall3</Tech>
+		<!-- EDIT ADDED -->
+		<Tech row ='0' page ='0' column ='0'>PVP_GreekTechArmorWall3</Tech>
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
 		<Flag>Immoveable</Flag>
@@ -94762,8 +94772,6 @@
 		<Tech row ='0' page ='0' column ='0'>TechTower2</Tech>
 		<Tech row ='0' page ='0' column ='0'>TechTower3</Tech>
 		<Tech row ='0' page ='0' column ='0'>TechTowerS</Tech>
-		<Tech row ='1' page ='0' column ='0'>PVP_NorseTechTowerFreyja1</Tech>
-		<!-- EDIT ADDED -->
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
 		<Flag>HasGatherPoint</Flag>
@@ -94882,8 +94890,6 @@
 		<Tech row ='0' page ='0' column ='1'>TechPierceAttack1</Tech>
 		<Tech row ='0' page ='0' column ='1'>TechPierceAttack2</Tech>
 		<Tech row ='0' page ='0' column ='1'>TechPierceAttack3</Tech>
-		<Tech row ='1' page ='0' column ='2'>PVP_NorseTechHammerOfThor1</Tech>
-		<!--EDIT ADDED-->
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
 		<Flag>Immoveable</Flag>
@@ -95128,6 +95134,10 @@
 		<Tech row ='1' page ='0' column ='0'>NorseTechSeer1</Tech>
 		<Tech row ='1' page ='0' column ='1'>NorseTechBard1</Tech>
 		<Tech row ='1' page ='0' column ='2'>NorseTechChief1</Tech>
+		<Tech row ='0' page ='0' column ='3'>PVP_NorseTechTowerFreyja1</Tech>
+		<!-- EDIT ADDED -->
+		<Tech row ='1' page ='0' column ='3'>PVP_NorseTechHammerOfThor1</Tech>
+		<!-- EDIT ADDED -->
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
 		<Flag>HasGatherPoint</Flag>
@@ -117021,7 +117031,8 @@
 		<DisplayNameID>410030</DisplayNameID>
 		<EditorNameID>410031</EditorNameID>
 		<UnitLevel>1</UnitLevel>
-		<PopulationCount>1</PopulationCount>
+		<PopulationCount>2</PopulationCount>
+		<!-- <PopulationCount>1</PopulationCount> -->
 		<Trait1>Swords1H</Trait1>
 		<Trait2>War Horn</Trait2>
 		<Trait3>ArmorCloth</Trait3>

@@ -519,10 +519,11 @@
             [],
             [
                 {
-                    "tech": "PVP_No_Ct_BldgGuardTower1",
+                    "tech": "PVP_NorseTechHammerOfThor1",
+                    "icon": "Celeste/UserInterface/Icons/techs/NorseCapTechHammerOfThor.webp",
                     "pos": {
-                        "r": 2,
-                        "c": 45
+                        "r": 7,
+                        "c": 26
                     }
                 },
                 {
@@ -530,33 +531,11 @@
                     "icon": "Celeste/UserInterface/Icons/techs/NorseCapTechFreyjasBlessing.webp",
                     "pos": {
                         "r": 7,
-                        "c": 45
+                        "c": 24
                     }
                 }
             ],
             [
-                {
-                    "tech": "PVP_NorseTechHammerOfThor1",
-                    "icon": "Celeste/UserInterface/Icons/techs/NorseCapTechHammerOfThor.webp",
-                    "pos": {
-                        "r": 7,
-                        "c": 8
-                    }
-                },
-                {
-                    "tech": "TechMeleeArmor2",
-                    "pos": {
-                        "r": 3,
-                        "c": 10
-                    }
-                },
-                {
-                    "tech": "TechMeleeAttack2",
-                    "pos": {
-                        "r": 3,
-                        "c": 6
-                    }
-                },
                 {
                     "tech": "No_Ct_UnitRaven1",
                     "pos": {

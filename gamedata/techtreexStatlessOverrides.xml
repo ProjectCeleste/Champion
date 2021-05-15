@@ -71,6 +71,7 @@
 	<Tech name="GreekTechArcheryUpgrade2">PVP_GreekTechArcheryUpgrade2</Tech>
 	<Tech name="GreekTechArcheryUpgrade3">PVP_GreekTechArcheryUpgrade3</Tech>
 	<Tech name="GreekTechSarissophoroi_Upgrade1">PVP_GreekTechSarissophoroi_Upgrade1</Tech>
+	<Tech name="TechBuildingHitpoints1">PVP_TechBuildingHitpoints1</Tech>
 	<!-- EG -->
 	<Tech name="EgyptTechElephantArcher_Upgrade1">PVP_EgyptTechElephantArcher_Upgrade1</Tech>
 	<Tech name="EgyptTechSiegeTower_Upgrade1">PVP_EgyptTechSiegeTower_Upgrade1</Tech>
@@ -116,6 +117,7 @@
 	<Tech name="PersiaTechCaravan1">PVP_PersiaTechCaravan1</Tech>
 	<Tech name="PersiaTechAsabara_Upgrade1">PVP_PersiaTechAsabara_Upgrade1</Tech>
 	<Tech name="Pe_Ct_UnitImmortal1">PVP_Pe_Ct_UnitImmortal1</Tech>
+	<Tech name="PersiaTechMountedArcher_Upgrade1">PVP_PersiaTechMountedArcher_Upgrade1</Tech>
 	<!-- CE -->
 	<Tech name="CeltTechDruidHeal">PVP_CeltTechDruidHeal</Tech>
 	<Tech name="CeltTechHorseman_Upgrade1">PVP_CeltTechHorseman_Upgrade1</Tech>
@@ -140,6 +142,8 @@
 	<Tech name="CeltTechCaravan1">PVP_CeltTechCaravan1</Tech>
 	<Tech name="CeltTechSlinger_Upgrade1">PVP_CeltTechSlinger_Upgrade1</Tech>
 	<Tech name="CeltTechDruidHPDamage">PVP_CeltTechDruidHPDamage</Tech>
+	<Tech name="CeltTechSwordsman_Upgrade1">PVP_CeltTechSwordsman_Upgrade1</Tech>
+	<Tech name="CeltTechWarship_Upgrade1">PVP_CeltTechWarship_Upgrade1</Tech>
 	<!-- BA -->
 	<Tech name="BabylonTechSapper_Upgrade1">PVP_BabylonTechSapper_Upgrade1</Tech>
 	<Tech name="BabylonTechLancer_Upgrade1">PVP_BabylonTechLancer_Upgrade1</Tech>
@@ -242,6 +246,8 @@
 	<Tech name="NorseTechArcheryUpgrade3">PVP_NorseTechArcheryUpgrade3</Tech>
 	<Tech name="NorseTechRam_Upgrade1">PVP_NorseTechRam_Upgrade1</Tech>
 	<Tech name="NorseTechUlfhednar_Upgrade1">PVP_NorseTechUlfhednar_Upgrade1</Tech>
+	<Tech name="NorseTechSkirmisher_Upgrade1">PVP_NorseTechSkirmisher_Upgrade1</Tech>
+	<Tech name="No_Ct_BldgGreatHall1">PVP_No_Ct_BldgGreatHall1</Tech>
 	<!-- RO -->
 	<Tech name="RomanCapAge3">PVP_RomanCapAge3</Tech>
 	<Tech name="RomanCapAge4">PVP_RomanCapAge4</Tech>

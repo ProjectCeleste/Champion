@@ -22,19 +22,20 @@
 		<MaxRunVelocity>10.5000</MaxRunVelocity>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Arc_Toxotai">
-		<Cost resourcetype="Wood">45.0000</Cost>
-		<TrainPoints>13.0000</TrainPoints>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<Damage>10.000000</Damage>
+		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Cav_Sarissophoroi">
-		<Armor type="Ranged" value="0.4000"/>
 		<MaxVelocity>9.0000</MaxVelocity>
 		<MaxRunVelocity>13.5000</MaxRunVelocity>
 		<Cost resourcetype="Gold">45.0000</Cost>
-		<TrainPoints>16.0000</TrainPoints>
 		<MaxHitpoints>400.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>10.000000</Damage>
+			<MaxRange>6.000000</MaxRange>
 			<DamageBonus type="AbstractArcher">3.549999</DamageBonus>
 			<DamageBonus type="UnitTypeVillager1">1.200000</DamageBonus>
 		</ProtoAction>
@@ -86,6 +87,7 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Inf_Hoplite">
 		<Armor type="Ranged" value="0.3000"/>
+		<Cost resourcetype="Gold">35.0000</Cost>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<Damage>13.000000</Damage>
@@ -152,6 +154,7 @@
 		<MaxRunVelocity>9.7500</MaxRunVelocity>
 		<Cost resourcetype="Food">300.0000</Cost>
 		<Cost resourcetype="Gold">100.0000</Cost>
+		<TargetSpeedBoostResist>4.0000</TargetSpeedBoostResist>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Arc_ElephantArcher">
 		<MaxHitpoints>770.0000</MaxHitpoints>
@@ -159,19 +162,22 @@
 		<Tactics>pvp_eleArcher.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>52.000000</Damage>
+			<Damage>46.000000</Damage>
 			<ROF>0.000000</ROF>
 			<MaxRange>27.000000</MaxRange>
 			<DamageArea>1.000000</DamageArea>
 			<DamageFlags>GaiaEnemy</DamageFlags>
 			<DamageType>Ranged</DamageType>
 			<ImpactEffect>effects\impacts\arrow</ImpactEffect>
+			<DamageBonus type="AbstractArcher">1.500000</DamageBonus>
 		</ProtoAction>
 		<Cost resourcetype="Wood">200.0000</Cost>
 		<Cost resourcetype="Food">0.0000</Cost>
 		<MaxVelocity>6.5000</MaxVelocity>
 		<MaxRunVelocity>9.7500</MaxRunVelocity>
 		<TrainPoints>22.0000</TrainPoints>
+		<RolloverTextID>110204</RolloverTextID>
+		<ShortRolloverTextID>110204</ShortRolloverTextID>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Arc_Slinger">
 		<Cost resourcetype="Wood">20.0000</Cost>
@@ -190,8 +196,15 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Arc_ChariotArcher">
 		<TrainPoints>22.0000</TrainPoints>
+		<MaxVelocity>7.0000</MaxVelocity>
+		<MaxRunVelocity>10.50000</MaxRunVelocity>
 		<Cost resourcetype="Wood">85.0000</Cost>
 		<Cost resourcetype="Gold">85.0000</Cost>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<Damage>35.000000</Damage>
+		</ProtoAction>
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 	</ProtoUnitOverride>
 	<!-- ===============================-->
 	<!-- Non-shared Persians - PE -->
@@ -232,12 +245,12 @@
 		<MaxRunVelocity>13.50000</MaxRunVelocity>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>12.000000</Damage>
+			<Damage>8.000000</Damage>
 			<ROF>0.000000</ROF>
 			<MaxRange>15.000000</MaxRange>
 			<DamageType>Ranged</DamageType>
 			<MaxHeight>0.200000</MaxHeight>
-			<DamageBonus type="AbstractCavalry">2.750000</DamageBonus>
+			<DamageBonus type="AbstractCavalry">6.000000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Cav_Cataphract">
@@ -252,8 +265,8 @@
 	<ProtoUnitOverride name="Pe_Arc_Takabara">
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>10.000000</Damage>
-			<DamageBonus type="AbstractArcher">2.500000</DamageBonus>
+			<Damage>9.000000</Damage>
+			<DamageBonus type="AbstractArcher">2.750000</DamageBonus>
 			<MaxRange>20.000000</MaxRange>
 		</ProtoAction>
 		<LOS>22.0000</LOS>
@@ -290,7 +303,7 @@
 		<TrainPoints>27.0000</TrainPoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>52.000000</Damage>
+			<Damage>46.000000</Damage>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Shp_Galley">
@@ -304,7 +317,7 @@
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<Damage>15.000000</Damage>
-			<DamageBonus type ='AbstractPriest'>1.750000</DamageBonus>
+			<DamageBonus type ='AbstractPriest'>2.000000</DamageBonus>
 		</ProtoAction>
 		<MaxVelocity>8.0000</MaxVelocity>
 		<MaxRunVelocity>12.00000</MaxRunVelocity>
@@ -374,6 +387,7 @@
 		</ProtoAction>
 		<MaxVelocity>9.0000</MaxVelocity>
 		<MaxRunVelocity>13.5000</MaxRunVelocity>
+		<AreaDamageArmor>0.2000</AreaDamageArmor>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Shp_Warship">
 		<MaxVelocity>10.0000</MaxVelocity>
@@ -448,13 +462,14 @@
 		<TrainPoints>15.0000</TrainPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Cav_Lancer">
-		<MaxHitpoints>440.0000</MaxHitpoints>
+		<MaxHitpoints>420.0000</MaxHitpoints>
 		<MaxVelocity>9.0000</MaxVelocity>
 		<MaxRunVelocity>13.50000</MaxRunVelocity>
+		<Armor type ='Hand' value ='0.4000'/>
 		<Tactics>pvp_lancer.tactics</Tactics>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<Damage>17.000000</Damage>
+			<Damage>15.000000</Damage>
 			<ROF>0.000000</ROF>
 			<MaxRange>3.000000</MaxRange>
 			<DamageType>Cavalry</DamageType>
@@ -467,30 +482,32 @@
 		<MaxRunVelocity>13.50000</MaxRunVelocity>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>10.000000</Damage>
+			<Damage>7.500000</Damage>
 			<ROF>0.000000</ROF>
 			<MaxRange>15.000000</MaxRange>
 			<DamageType>Ranged</DamageType>
 			<MaxHeight>0.200000</MaxHeight>
-			<DamageBonus type="AbstractCavalry">3.250000</DamageBonus>
+			<DamageBonus type="AbstractCavalry">6.500000</DamageBonus>
 		</ProtoAction>
 		<TrainPoints>19.5000</TrainPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Arc_ChariotArcher">
-		<MaxVelocity>8.0000</MaxVelocity>
-		<MaxRunVelocity>12.00000</MaxRunVelocity>
+		<MaxVelocity>7.0000</MaxVelocity>
+		<MaxRunVelocity>10.50000</MaxRunVelocity>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
+			<Damage>28.000000</Damage>
 			<DamageBonus type="AbstractPriest">1.500000</DamageBonus>
 		</ProtoAction>
 		<LOS>24.0000</LOS>
 		<Cost resourcetype="Wood">70.0000</Cost>
 		<TrainPoints>20.0000</TrainPoints>
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Arc_WarChariot">
 		<MaxHitpoints>525.0000</MaxHitpoints>
-		<Armor type="Ranged" value="0.4000"/>
-		<Armor type="Siege" value="0.4000"/>
+		<Armor type="Ranged" value="0.5000"/>
+		<Armor type="Siege" value="0.5000"/>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>25.000000</Damage>
@@ -621,6 +638,8 @@
 	<ProtoUnitOverride name="No_Bldg_GreatHall">
 		<Cost resourcetype="Wood">150.0000</Cost>
 		<BuildPoints>30.0000</BuildPoints>
+		<RolloverTextID>110206</RolloverTextID>
+		<ShortRolloverTextID>110206</ShortRolloverTextID>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Raven">
 		<MaxVelocity>16.0000</MaxVelocity>
@@ -744,8 +763,13 @@
 		<MaxRunVelocity>9.75000</MaxRunVelocity>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Inf_Legionary">
+		<Tactics>pvp_legionary.tactics</Tactics>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
+			<Damage>14.000000</Damage>
+			<ROF>0.000000</ROF>
+			<DamageType>Hand</DamageType>
+			<ImpactEffect>effects\impacts\sword</ImpactEffect>
 			<DamageBonus type ='AbstractInfantry'>1.750000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
@@ -1250,7 +1274,7 @@
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<MaxRange>18.000000</MaxRange>
-			<Damage>6.500000</Damage>
+			<Damage>5.500000</Damage>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Sie_Ram">
@@ -1677,8 +1701,10 @@
 		<MaxHitpoints>4500.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>18.000000</Damage>
+			<Damage>20.000000</Damage>
+			<MaxRange>34.000000</MaxRange>
 		</ProtoAction>
+		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<!-- ================-->
 	<!-- Storehouses -->
