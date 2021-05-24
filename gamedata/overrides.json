@@ -237,6 +237,15 @@
                     "pos": {
                         "r": 7
                     }
+                },
+                {
+                    "tech": "PVP_PersiaTechVillagerUnlock1",
+                    "icon": "UserInterface/Icons/techs/c04/c04_utility_techtree/c04_buildingtechpaidlabor_Normal_ua.webp",
+                    "iconHover": "UserInterface/Icons/techs/C04TechPaidLabor_ua.webp",
+                    "pos": {
+                        "r": 4,
+                        "c": 25
+                    }
                 }
             ],
             [
