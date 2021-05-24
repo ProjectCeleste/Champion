@@ -614,7 +614,7 @@
                     "icon": "Celeste/UserInterface/Icons/techs/c07/c07_utility_techtree/NorseCapTechDogMastery.webp",
                     "iconHover": "Celeste/UserInterface/Icons/techs/PVP_NorseTechWarDog_Upgrade2_ua.webp",
                     "pos": {
-                        "r": 7,
+                        "r": 4,
                         "c": 37
                     }
                 }
