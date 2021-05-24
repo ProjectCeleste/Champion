@@ -94,6 +94,7 @@
 	<Tech name="EgyptTechSlinger_Upgrade1">PVP_EgyptTechSlinger_Upgrade1</Tech>
 	<Tech name="EgyptTechChariotArcher_Upgrade1">PVP_EgyptTechChariotArcher_Upgrade1</Tech>
 	<Tech name="EgyptTechPriesSpeed1">PVP_EgyptTechPriesSpeed1</Tech>
+	<Tech name="EgyptTechPriestHeal1">PVP_EgyptTechPriestHeal1</Tech>
 	<!-- PE -->
 	<Tech name="PersiaTechArcRange1">PVP_PersiaTechArcRange1</Tech>
 	<Tech name="PersiaTechBatteringRam_Upgrade1">PVP_PersiaTechBatteringRam_Upgrade1</Tech>
@@ -248,6 +249,7 @@
 	<Tech name="NorseTechUlfhednar_Upgrade1">PVP_NorseTechUlfhednar_Upgrade1</Tech>
 	<Tech name="NorseTechSkirmisher_Upgrade1">PVP_NorseTechSkirmisher_Upgrade1</Tech>
 	<Tech name="No_Ct_BldgGreatHall1">PVP_No_Ct_BldgGreatHall1</Tech>
+	<Tech name="NorseTechStoneThrower_Upgrade1">PVP_NorseTechStoneThrower_Upgrade1</Tech>
 	<!-- RO -->
 	<Tech name="RomanCapAge3">PVP_RomanCapAge3</Tech>
 	<Tech name="RomanCapAge4">PVP_RomanCapAge4</Tech>

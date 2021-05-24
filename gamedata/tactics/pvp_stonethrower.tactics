@@ -16,8 +16,8 @@
 		<hitpercent>1.0</hitpercent>
 		<hitpercenttype>CriticalAttack</hitpercenttype>
 		<targetground>1</targetground>
-		<maxspread>2.5</maxspread>
-		<spreadfactor>0.08</spreadfactor>
+		<maxspread>2.0</maxspread>
+		<spreadfactor>0.02</spreadfactor>
 	</action>
 	<action>
 		<name>Discover</name>
@@ -39,7 +39,7 @@
 			<tactic>Volley</tactic>
 			<action>Limber</action>
 			<anim>Unpack</anim>
-			<length>3</length>
+			<length>2.25</length>
 			<exit>1</exit>
 			<commandautomatic>1</commandautomatic>
 			<automatic>1</automatic>
@@ -61,7 +61,7 @@
 			<tactic>Packed</tactic>
 			<action>Limber</action>
 			<anim>Pack</anim>
-			<length>3</length>
+			<length>2.25</length>
 			<commandautomatic>1</commandautomatic>
 			<exit>1</exit>
 		</transition>

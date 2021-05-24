@@ -3,7 +3,16 @@
         "military": [
             [],
             [],
-            [],
+            [
+                [
+                    {
+                        "tech": "GrE_GreekUnitHoplite1",
+                        "stats": {
+                            "SplashDamageArmor": "0.20"
+                        }
+                    }
+                ],
+            ],
             []
         ],
         "economy": [
@@ -252,7 +261,7 @@
                 {
                     "tech": "Ce_Ct_UnitHorseman1",
                     "stats": {
-                        "SplashDamageArmor": 0.20
+                        "SplashDamageArmor": "0.20"
                     }
                 }
             ],
@@ -600,6 +609,15 @@
                     },
                     "stats": {
                         "TrainPoints": null
+                    }
+                }
+                {
+                    "tech": "PVP_NorseTechWarDog_Upgrade2",
+                    "icon": "Celeste/UserInterface/Icons/techs/c07/c07_utility_techtree/NorseCapTechDogMastery.webp",
+                    "iconHover": "Celeste/UserInterface/Icons/techs/PVP_NorseTechWarDog_Upgrade2_ua.webp",
+                    "pos": {
+                        "r": 7,
+                        "c": 37
                     }
                 }
             ],

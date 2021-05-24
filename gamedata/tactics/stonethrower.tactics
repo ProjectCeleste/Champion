@@ -39,7 +39,8 @@
 			<tactic>Volley</tactic>
 			<action>Limber</action>
 			<anim>Unpack</anim>
-			<length>3</length>
+			<length>2.25</length>
+			<!-- <length>3</length> -->
 			<exit>1</exit>
 			<commandautomatic>1</commandautomatic>
 			<automatic>1</automatic>
@@ -61,7 +62,8 @@
 			<tactic>Packed</tactic>
 			<action>Limber</action>
 			<anim>Pack</anim>
-			<length>3</length>
+			<length>2.25</length>
+			<!-- <length>3</length> -->
 			<commandautomatic>1</commandautomatic>
 			<exit>1</exit>
 		</transition>

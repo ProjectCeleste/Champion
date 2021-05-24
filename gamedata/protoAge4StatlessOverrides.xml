@@ -87,6 +87,7 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Inf_Hoplite">
 		<Armor type="Ranged" value="0.3000"/>
+		<AreaDamageArmor>0.2000</AreaDamageArmor>
 		<Cost resourcetype="Gold">35.0000</Cost>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
@@ -95,6 +96,7 @@
 			<DamageType>Hand</DamageType>
 			<ImpactEffect>effects\impacts\meleelite</ImpactEffect>
 			<DamageBonus type ='AbstractCavalry'>1.500000</DamageBonus>
+			<DamageBonus type ='AbstractArtillery'>1.500000</DamageBonus>
 		</ProtoAction>
 		<Tactics>pvp_hoplite.tactics</Tactics>
 	</ProtoUnitOverride>
@@ -198,11 +200,11 @@
 		<TrainPoints>22.0000</TrainPoints>
 		<MaxVelocity>7.0000</MaxVelocity>
 		<MaxRunVelocity>10.50000</MaxRunVelocity>
-		<Cost resourcetype="Wood">85.0000</Cost>
-		<Cost resourcetype="Gold">85.0000</Cost>
+		<Cost resourcetype="Wood">80.0000</Cost>
+		<Cost resourcetype="Gold">80.0000</Cost>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>35.000000</Damage>
+			<Damage>33.000000</Damage>
 		</ProtoAction>
 		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 	</ProtoUnitOverride>
@@ -210,7 +212,7 @@
 	<!-- Non-shared Persians - PE -->
 	<!-- ===============================-->
 	<ProtoUnitOverride name="Pe_Inf_Sparabara">
-		<Armor type="Ranged" value="0.3000"/>
+		<Armor type="Ranged" value="0.2000"/>
 		<Cost resourcetype="Gold">10.0000</Cost>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
@@ -239,10 +241,11 @@
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Arc_MountedArcher">
+		<MaxHitpoints>270.0000</MaxHitpoints>
 		<Cost resourcetype="Wood">70.0000</Cost>
 		<Cost resourcetype="Gold">60.0000</Cost>
-		<MaxVelocity>9.0000</MaxVelocity>
-		<MaxRunVelocity>13.50000</MaxRunVelocity>
+		<MaxVelocity>8.0000</MaxVelocity>
+		<MaxRunVelocity>12.00000</MaxRunVelocity>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>8.000000</Damage>
@@ -250,7 +253,7 @@
 			<MaxRange>15.000000</MaxRange>
 			<DamageType>Ranged</DamageType>
 			<MaxHeight>0.200000</MaxHeight>
-			<DamageBonus type="AbstractCavalry">6.000000</DamageBonus>
+			<DamageBonus type="AbstractCavalry">5.000000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Cav_Cataphract">
@@ -469,7 +472,7 @@
 		<Tactics>pvp_lancer.tactics</Tactics>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<Damage>15.000000</Damage>
+			<Damage>15.500000</Damage>
 			<ROF>0.000000</ROF>
 			<MaxRange>3.000000</MaxRange>
 			<DamageType>Cavalry</DamageType>
@@ -478,16 +481,17 @@
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Arc_MountedArcher">
-		<MaxVelocity>9.0000</MaxVelocity>
-		<MaxRunVelocity>13.50000</MaxRunVelocity>
+		<MaxHitpoints>290.0000</MaxHitpoints>
+		<MaxVelocity>8.0000</MaxVelocity>
+		<MaxRunVelocity>12.00000</MaxRunVelocity>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>7.500000</Damage>
+			<Damage>7.000000</Damage>
 			<ROF>0.000000</ROF>
 			<MaxRange>15.000000</MaxRange>
 			<DamageType>Ranged</DamageType>
 			<MaxHeight>0.200000</MaxHeight>
-			<DamageBonus type="AbstractCavalry">6.500000</DamageBonus>
+			<DamageBonus type="AbstractCavalry">6.000000</DamageBonus>
 		</ProtoAction>
 		<TrainPoints>19.5000</TrainPoints>
 	</ProtoUnitOverride>
@@ -545,15 +549,17 @@
 	<ProtoUnitOverride name="No_Inf_Axeman">
 		<ProtoAction>
 			<Name>Build</Name>
-			<Rate type="Building">0.750000</Rate>
+			<Rate type="Building">0.500000</Rate>
 		</ProtoAction>
 		<TrainPoints>15.0000</TrainPoints>
 		<Armor type="Ranged" value="0.2000"/>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Inf_Berserker">
+		<MaxVelocity>7.0000</MaxVelocity>
+		<MaxRunVelocity>10.5000</MaxRunVelocity>
 		<ProtoAction>
 			<Name>Build</Name>
-			<Rate type="Building">0.750000</Rate>
+			<Rate type="Building">0.500000</Rate>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
@@ -564,11 +570,12 @@
 			<ImpactEffect>effects\impacts\sword</ImpactEffect>
 		</ProtoAction>
 		<Tactics>pvp_berserker.tactics</Tactics>
-		<Cost resourcetype ='Food'>75.0000</Cost>
-		<Cost resourcetype ='Gold'>105.0000</Cost>
+		<Cost resourcetype ='Food'>80.0000</Cost>
+		<Cost resourcetype ='Gold'>100.0000</Cost>
 		<TrainPoints>20.0000</TrainPoints>
-		<Armor type="Ranged" value="0.4000"/>
+		<Armor type="Ranged" value="0.5000"/>
 		<Armor type="Siege" value="0.5000"/>
+		<Armor type ='Hand' value ='0.2000'/>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Inf_Ulfhednar">
 		<MaxHitpoints>290.0000</MaxHitpoints>
@@ -577,7 +584,7 @@
 		<MaxRunVelocity>12.0000</MaxRunVelocity>
 		<ProtoAction>
 			<Name>Build</Name>
-			<Rate type="Building">0.750000</Rate>
+			<Rate type="Building">0.500000</Rate>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
@@ -593,7 +600,7 @@
 	<ProtoUnitOverride name="No_Inf_ThrowingAxeman">
 		<ProtoAction>
 			<Name>Build</Name>
-			<Rate type="Building">0.750000</Rate>
+			<Rate type="Building">0.500000</Rate>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Inf_Chief">
@@ -825,6 +832,8 @@
 		<Tactics>pvp_spearman.tactics</Tactics>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Inf_Spearman">
+		<!-- EDIT ADDED -->
+		<MaxHitpoints>175.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<Damage>10.000000</Damage>
@@ -880,7 +889,7 @@
 		<Tactics>pvp_spearman.tactics</Tactics>
 		<ProtoAction>
 			<Name>Build</Name>
-			<Rate type="Building">0.750000</Rate>
+			<Rate type="Building">0.500000</Rate>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Inf_Spearman">
@@ -1269,10 +1278,12 @@
 		<Armor type="Hand" value="0.0000"/>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
+			<DamageType>Siege</DamageType>
 			<DamageBonus type="Building">6.000000</DamageBonus>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
+			<DamageType>Ranged</DamageType>
 			<MaxRange>18.000000</MaxRange>
 			<Damage>5.500000</Damage>
 		</ProtoAction>
@@ -1351,6 +1362,10 @@
 			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
 			<DamageBonus type ='Huntable'>5.000000</DamageBonus>
 		</ProtoAction>
+		<ProtoAction>
+			<Name>Build</Name>
+			<Rate type="UnitTypeBldgBarracks">1.000000</Rate>
+		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Inf_Scout2">
 		<ProtoAction>
@@ -1410,8 +1425,10 @@
 		<LOS>48.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Sie_Palintonon">
+		<PopulationCount>3</PopulationCount>
 		<MaxVelocity>5.0000</MaxVelocity>
 		<MaxRunVelocity>7.5000</MaxRunVelocity>
+		<LOS>48.0000</LOS>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>58.000000</Damage>
@@ -1437,6 +1454,10 @@
 		<Armor type ='Siege' value ='0.2000'/>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Sie_Palintonon">
+		<PopulationCount>3</PopulationCount>
+		<MaxVelocity>5.0000</MaxVelocity>
+		<MaxRunVelocity>7.5000</MaxRunVelocity>
+		<LOS>48.0000</LOS>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>58.000000</Damage>
@@ -1729,6 +1750,177 @@
 	<ProtoUnitOverride name="Ro_Bldg_StoreHouse">
 		<BuildPoints>20.0000</BuildPoints>
 	</ProtoUnitOverride>
+	<!-- ================-->
+	<!-- Walls -->
+	<!-- == -->
+	<ProtoUnitOverride name="WallConnector">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<BuildPoints>5.0000</BuildPoints>
+		<Cost resourcetype="Stone">4.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="CWallGate">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="WallStraight1">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<BuildPoints>5.0000</BuildPoints>
+		<Cost resourcetype="Stone">4.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="WallStraight2">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<BuildPoints>8.0000</BuildPoints>
+		<Cost resourcetype="Stone">8.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="WallStraight5">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<BuildPoints>12.0000</BuildPoints>
+		<Cost resourcetype="Stone">18.0000</Cost>
+	</ProtoUnitOverride>
+	<!-- == -->
+	<ProtoUnitOverride name="Eg_WallConnector">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<BuildPoints>5.0000</BuildPoints>
+		<Cost resourcetype="Stone">4.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Eg_WallGate">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Eg_WallStraight1">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<BuildPoints>5.0000</BuildPoints>
+		<Cost resourcetype="Stone">4.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Eg_WallStraight2">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<BuildPoints>8.0000</BuildPoints>
+		<Cost resourcetype="Stone">8.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Eg_WallStraight5">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<BuildPoints>12.0000</BuildPoints>
+		<Cost resourcetype="Stone">18.0000</Cost>
+	</ProtoUnitOverride>
+	<!-- == -->
+	<ProtoUnitOverride name="Ce_WallConnector">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<BuildPoints>5.0000</BuildPoints>
+		<Cost resourcetype="Stone">4.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ce_WallGate">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ce_WallStraight1">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<BuildPoints>5.0000</BuildPoints>
+		<Cost resourcetype="Stone">4.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ce_WallStraight2">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<BuildPoints>8.0000</BuildPoints>
+		<Cost resourcetype="Stone">8.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ce_WallStraight5">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<BuildPoints>12.0000</BuildPoints>
+		<Cost resourcetype="Stone">18.0000</Cost>
+	</ProtoUnitOverride>
+	<!-- == -->
+	<ProtoUnitOverride name="Pe_WallConnector">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<BuildPoints>5.0000</BuildPoints>
+		<Cost resourcetype="Stone">4.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Pe_WallGate">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Pe_WallStraight1">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<BuildPoints>5.0000</BuildPoints>
+		<Cost resourcetype="Stone">4.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Pe_WallStraight2">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<BuildPoints>8.0000</BuildPoints>
+		<Cost resourcetype="Stone">8.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Pe_WallStraight5">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<BuildPoints>12.0000</BuildPoints>
+		<Cost resourcetype="Stone">18.0000</Cost>
+	</ProtoUnitOverride>
+	<!-- == -->
+	<ProtoUnitOverride name="Ro_WallConnector">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<BuildPoints>5.0000</BuildPoints>
+		<Cost resourcetype="Stone">4.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ro_WallGate">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ro_WallStraight1">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<BuildPoints>5.0000</BuildPoints>
+		<Cost resourcetype="Stone">4.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ro_WallStraight2">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<BuildPoints>8.0000</BuildPoints>
+		<Cost resourcetype="Stone">8.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ro_WallStraight5">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<BuildPoints>12.0000</BuildPoints>
+		<Cost resourcetype="Stone">18.0000</Cost>
+	</ProtoUnitOverride>
+	<!-- == -->
+	<ProtoUnitOverride name="Ba_WallConnector">
+		<MaxHitpoints>1250.0000</MaxHitpoints>
+		<BuildPoints>5.0000</BuildPoints>
+		<Cost resourcetype="Wood">4.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ba_WallGate">
+		<MaxHitpoints>1250.0000</MaxHitpoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ba_WallStraight1">
+		<MaxHitpoints>1250.0000</MaxHitpoints>
+		<BuildPoints>5.0000</BuildPoints>
+		<Cost resourcetype="Wood">4.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ba_WallStraight2">
+		<MaxHitpoints>1250.0000</MaxHitpoints>
+		<BuildPoints>8.0000</BuildPoints>
+		<Cost resourcetype="Wood">8.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ba_WallStraight5">
+		<MaxHitpoints>1250.0000</MaxHitpoints>
+		<BuildPoints>12.0000</BuildPoints>
+		<Cost resourcetype="Wood">18.0000</Cost>
+	</ProtoUnitOverride>
+	<!-- == -->
+	<ProtoUnitOverride name="No_WallConnector">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<BuildPoints>5.0000</BuildPoints>
+		<Cost resourcetype="Stone">4.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="No_WallGate">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="No_WallStraight1">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<BuildPoints>5.0000</BuildPoints>
+		<Cost resourcetype="Stone">4.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="No_WallStraight2">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<BuildPoints>8.0000</BuildPoints>
+		<Cost resourcetype="Stone">8.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="No_WallStraight5">
+		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<BuildPoints>12.0000</BuildPoints>
+		<Cost resourcetype="Stone">18.0000</Cost>
+	</ProtoUnitOverride>
+	<!-- == -->
 	<!-- ===============================-->
 	<!-- Gaia and Nonplayable Stuff -->
 	<!-- ===============================-->
@@ -1738,6 +1930,10 @@
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<Damage>10.000000</Damage>
+			<DamageBonus type ='UnitTypeVillager1'>0.100000</DamageBonus>
+			<DamageBonus type ='UnitTypeMobileStorehouse1'>0.100000</DamageBonus>
+			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
+			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="BearPolar">
@@ -1745,6 +1941,10 @@
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<Damage>10.000000</Damage>
+			<DamageBonus type ='UnitTypeVillager1'>0.100000</DamageBonus>
+			<DamageBonus type ='UnitTypeMobileStorehouse1'>0.100000</DamageBonus>
+			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
+			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Lion">
@@ -1752,14 +1952,20 @@
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<Damage>10.000000</Damage>
+			<DamageBonus type ='UnitTypeVillager1'>0.100000</DamageBonus>
+			<DamageBonus type ='UnitTypeMobileStorehouse1'>0.100000</DamageBonus>
+			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
+			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Crocodile">
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<Damage>10.000000</Damage>
-			<ROF>0.000000</ROF>
-			<DamageType>Hand</DamageType>
+			<DamageBonus type ='UnitTypeVillager1'>0.100000</DamageBonus>
+			<DamageBonus type ='UnitTypeMobileStorehouse1'>0.100000</DamageBonus>
+			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
+			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Rhino">
@@ -1767,6 +1973,10 @@
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<Damage>6.000000</Damage>
+			<DamageBonus type ='UnitTypeVillager1'>0.100000</DamageBonus>
+			<DamageBonus type ='UnitTypeMobileStorehouse1'>0.100000</DamageBonus>
+			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
+			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Lynx">
@@ -1774,24 +1984,40 @@
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<Damage>8.000000</Damage>
+			<DamageBonus type ='UnitTypeVillager1'>0.100000</DamageBonus>
+			<DamageBonus type ='UnitTypeMobileStorehouse1'>0.100000</DamageBonus>
+			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
+			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Wolf">
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<Damage>8.000000</Damage>
+			<DamageBonus type ='UnitTypeVillager1'>0.100000</DamageBonus>
+			<DamageBonus type ='UnitTypeMobileStorehouse1'>0.100000</DamageBonus>
+			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
+			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="WolfBlack">
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<Damage>8.000000</Damage>
+			<DamageBonus type ='UnitTypeVillager1'>0.100000</DamageBonus>
+			<DamageBonus type ='UnitTypeMobileStorehouse1'>0.100000</DamageBonus>
+			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
+			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="WolfBrown">
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<Damage>8.000000</Damage>
+			<DamageBonus type ='UnitTypeVillager1'>0.100000</DamageBonus>
+			<DamageBonus type ='UnitTypeMobileStorehouse1'>0.100000</DamageBonus>
+			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
+			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<!-- Herdables -->
@@ -1814,5 +2040,9 @@
 	<ProtoUnitOverride name="Pig">
 		<Tactics>pvp_convertable.tactics</Tactics>
 		<LOS>10.0000</LOS>
+	</ProtoUnitOverride>
+	<!-- Projectiles -->
+	<ProtoUnitOverride name="Proj_Firepot">
+		<MaxVelocity>20.0000</MaxVelocity>
 	</ProtoUnitOverride>
 </ProtoUnitOverrides>

@@ -1093,8 +1093,10 @@
 		<DBID>1761</DBID>
 		<DisplayNameID>52953</DisplayNameID>
 		<EditorNameID>52954</EditorNameID>
-		<ObstructionRadiusX>0.4900</ObstructionRadiusX>
-		<ObstructionRadiusZ>0.4900</ObstructionRadiusZ>
+		<ObstructionRadiusX>0.2900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.2900</ObstructionRadiusZ>
+		<!-- <ObstructionRadiusX>0.4900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.4900</ObstructionRadiusZ> -->
 		<FormationCategory>Protected</FormationCategory>
 		<MaxVelocity>6.0000</MaxVelocity>
 		<MaxRunVelocity>10.0000</MaxRunVelocity>
@@ -3545,8 +3547,10 @@
 		<DBID>299</DBID>
 		<DisplayNameID>26178</DisplayNameID>
 		<EditorNameID>55851</EditorNameID>
-		<ObstructionRadiusX>0.4900</ObstructionRadiusX>
-		<ObstructionRadiusZ>0.4900</ObstructionRadiusZ>
+		<ObstructionRadiusX>0.2900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.2900</ObstructionRadiusZ>
+		<!-- <ObstructionRadiusX>0.4900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.4900</ObstructionRadiusZ> -->
 		<IdleTimeout>5.0000</IdleTimeout>
 		<MaxVelocity>4.0000</MaxVelocity>
 		<MaxRunVelocity>6.0000</MaxRunVelocity>
@@ -15164,8 +15168,10 @@
 		<DBID>1715</DBID>
 		<DisplayNameID>52623</DisplayNameID>
 		<EditorNameID>62727</EditorNameID>
-		<ObstructionRadiusX>0.4900</ObstructionRadiusX>
-		<ObstructionRadiusZ>0.4900</ObstructionRadiusZ>
+		<ObstructionRadiusX>0.2900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.2900</ObstructionRadiusZ>
+		<!-- <ObstructionRadiusX>0.4900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.4900</ObstructionRadiusZ> -->
 		<IdleTimeout>5.0000</IdleTimeout>
 		<MaxVelocity>4.0000</MaxVelocity>
 		<MaxRunVelocity>6.0000</MaxRunVelocity>
@@ -25373,8 +25379,10 @@
 		<DBID>1895</DBID>
 		<DisplayNameID>55849</DisplayNameID>
 		<EditorNameID>55850</EditorNameID>
-		<ObstructionRadiusX>0.4900</ObstructionRadiusX>
-		<ObstructionRadiusZ>0.4900</ObstructionRadiusZ>
+		<ObstructionRadiusX>0.2900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.2900</ObstructionRadiusZ>
+		<!-- <ObstructionRadiusX>0.4900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.4900</ObstructionRadiusZ> -->
 		<IdleTimeout>5.0000</IdleTimeout>
 		<MaxVelocity>4.0000</MaxVelocity>
 		<MaxRunVelocity>6.0000</MaxRunVelocity>
@@ -27402,8 +27410,10 @@
 		<DBID>1927</DBID>
 		<DisplayNameID>56040</DisplayNameID>
 		<EditorNameID>56041</EditorNameID>
-		<ObstructionRadiusX>0.4900</ObstructionRadiusX>
-		<ObstructionRadiusZ>0.4900</ObstructionRadiusZ>
+		<ObstructionRadiusX>0.2900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.2900</ObstructionRadiusZ>
+		<!-- <ObstructionRadiusX>0.4900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.4900</ObstructionRadiusZ> -->
 		<IdleTimeout>5.0000</IdleTimeout>
 		<MaxVelocity>4.0000</MaxVelocity>
 		<MaxRunVelocity>6.0000</MaxRunVelocity>
@@ -28608,8 +28618,10 @@
 		<DBID>1944</DBID>
 		<DisplayNameID>56110</DisplayNameID>
 		<EditorNameID>56111</EditorNameID>
-		<ObstructionRadiusX>0.9900</ObstructionRadiusX>
-		<ObstructionRadiusZ>0.9900</ObstructionRadiusZ>
+		<ObstructionRadiusX>0.4900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.4900</ObstructionRadiusZ>
+		<!-- <ObstructionRadiusX>0.9900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.9900</ObstructionRadiusZ> -->
 		<FormationCategory>Protected</FormationCategory>
 		<MaxVelocity>6.0000</MaxVelocity>
 		<MaxRunVelocity>10.0000</MaxRunVelocity>
@@ -52580,8 +52592,10 @@
 		<DBID>2324</DBID>
 		<DisplayNameID>60168</DisplayNameID>
 		<EditorNameID>60169</EditorNameID>
-		<ObstructionRadiusX>0.4900</ObstructionRadiusX>
-		<ObstructionRadiusZ>0.4900</ObstructionRadiusZ>
+		<ObstructionRadiusX>0.2900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.2900</ObstructionRadiusZ>
+		<!-- <ObstructionRadiusX>0.4900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.4900</ObstructionRadiusZ> -->
 		<FormationCategory>Protected</FormationCategory>
 		<MaxVelocity>6.0000</MaxVelocity>
 		<MaxRunVelocity>10.0000</MaxRunVelocity>
@@ -52650,8 +52664,10 @@
 		<DBID>2325</DBID>
 		<DisplayNameID>60172</DisplayNameID>
 		<EditorNameID>60173</EditorNameID>
-		<ObstructionRadiusX>0.4900</ObstructionRadiusX>
-		<ObstructionRadiusZ>0.4900</ObstructionRadiusZ>
+		<ObstructionRadiusX>0.2900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.2900</ObstructionRadiusZ>
+		<!-- <ObstructionRadiusX>0.4900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.4900</ObstructionRadiusZ> -->
 		<IdleTimeout>5.0000</IdleTimeout>
 		<MaxVelocity>4.0000</MaxVelocity>
 		<MaxRunVelocity>6.0000</MaxRunVelocity>
@@ -56887,7 +56903,8 @@
 		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
 		<Command row ='0' page ='10' column ='2'>Delete</Command>
-		<Command row ='1' page ='0' column ='1'>PVP_TogglePaidLabor</Command>
+		<!-- This is the PvP version of Paid Labor -->
+		<Command row ='1' page ='0' column ='1'>Tactic5</Command>
 		<Command row ='1' page ='0' column ='1'>TogglePaidLabor</Command>
 		<Command row ='1' page ='0' column ='0'>ToggleRigorousTraining</Command>
 		<Command row ='1' page ='0' column ='2'>ToggleSuperTraining</Command>
@@ -63284,8 +63301,10 @@
 		<DBID>2473</DBID>
 		<DisplayNameID>61974</DisplayNameID>
 		<EditorNameID>61975</EditorNameID>
-		<ObstructionRadiusX>0.7900</ObstructionRadiusX>
-		<ObstructionRadiusZ>0.7900</ObstructionRadiusZ>
+		<ObstructionRadiusX>0.3900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.3900</ObstructionRadiusZ>
+		<!-- <ObstructionRadiusX>0.7900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.7900</ObstructionRadiusZ> -->
 		<IdleTimeout>5.0000</IdleTimeout>
 		<MaxVelocity>4.0000</MaxVelocity>
 		<MaxRunVelocity>6.0000</MaxRunVelocity>
@@ -89681,8 +89700,10 @@
 		<PopulationCapAddition>0</PopulationCapAddition>
 		<!-- <Trait3>ArmorBuilding</Trait3>
 		<Trait4>GearBldg</Trait4> -->
-		<ObstructionRadiusX>2.0000</ObstructionRadiusX>
-		<ObstructionRadiusZ>2.0000</ObstructionRadiusZ>
+		<ObstructionRadiusX>1.7500</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.0000</ObstructionRadiusZ>
+		<!-- <ObstructionRadiusX>2.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>2.0000</ObstructionRadiusZ> -->
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
 		<AnimFile>Celeste\CivBabylonian\Buildings\Storehouse\Storehouse.xml</AnimFile>
@@ -93964,6 +93985,8 @@
 		<UnitType>CountsTowardMilitaryScore</UnitType>
 		<UnitType>ConvertsHerds</UnitType>
 		<UnitType>AbstractTransportable</UnitType>
+		<!-- EDIT ADDED TO HELP WITH FORMATIONS -->
+		<UnitType>AbstractPet</UnitType>
 		<UnitType>ConvertableCavalry</UnitType>
 		<UnitType>EquipmentFilterMilitary</UnitType>
 		<Armor type ='Ranged' value ='0.3000'/>
@@ -94272,6 +94295,8 @@
 		<Armor type ='Ranged' value ='0.8000'/>
 		<Train row ='0' page ='0' column ='0'>No_Cav_WarDog</Train>
 		<Tech row ='1' page ='0' column ='0'>NorseTechWarDog_Upgrade1</Tech>
+		<!-- EDIT ADDED -->
+		<Tech row ='1' page ='0' column ='0'>PVP_NorseTechWarDog_Upgrade2</Tech>
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
 		<Flag>HasGatherPoint</Flag>
@@ -110295,8 +110320,10 @@
 		<DBID>3354</DBID>
 		<DisplayNameID>26178</DisplayNameID>
 		<EditorNameID>205006</EditorNameID>
-		<ObstructionRadiusX>0.4900</ObstructionRadiusX>
-		<ObstructionRadiusZ>0.4900</ObstructionRadiusZ>
+		<ObstructionRadiusX>0.2900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.2900</ObstructionRadiusZ>
+		<!-- <ObstructionRadiusX>0.4900</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.4900</ObstructionRadiusZ> -->
 		<IdleTimeout>5.0000</IdleTimeout>
 		<MaxVelocity>4.0000</MaxVelocity>
 		<MaxRunVelocity>6.0000</MaxRunVelocity>
