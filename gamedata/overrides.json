@@ -610,7 +610,7 @@
                     "stats": {
                         "TrainPoints": null
                     }
-                }
+                },
                 {
                     "tech": "PVP_NorseTechWarDog_Upgrade2",
                     "icon": "Celeste/UserInterface/Icons/techs/c07/c07_utility_techtree/NorseCapTechDogMastery.webp",
