@@ -4,15 +4,13 @@
             [],
             [],
             [
-                [
-                    {
-                        "tech": "GrE_GreekUnitHoplite1",
-                        "stats": {
-                            "SplashDamageArmor": "0.20"
-                        }
+                {
+                    "tech": "GrE_GreekUnitHoplite1",
+                    "stats": {
+                        "SplashDamageArmor": "0.20"
                     }
-                ],
-            ]
+                }
+            ],
             []
         ],
         "economy": [
