@@ -33396,10 +33396,10 @@
 			<!-- <Effect type="Data" action="RangedAttack" amount="0.7500" scaling="0.0000" subtype="TargetSpeedBoost" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
 			</Effect> -->
-			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="Haste" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.1000" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.1000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
 			</Effect>
 		</Effects>

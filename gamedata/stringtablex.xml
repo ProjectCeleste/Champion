@@ -17005,7 +17005,7 @@
 		<string _locid="110057">Improves &lt;color=0.32 0.65 1.0&gt;Camel Rider&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;</string>
 		<string _locid="110058">Improves &lt;color=0.32 0.65 1.0&gt;Chariot Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-25% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;</string>
 		<string _locid="110059">Improves &lt;color=0.32 0.65 1.0&gt;War Elephant&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Conversion Resistance&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110060">Improves &lt;color=0.32 0.65 1.0&gt;Throwing Axeman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Ignore Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Attack Rate&lt;/color&gt;</string>
+		<string _locid="110060">Improves &lt;color=0.32 0.65 1.0&gt;Throwing Axeman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Ignore Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Attack Rate&lt;/color&gt;</string>
 		<string _locid="110061">Improves &lt;color=0.32 0.65 1.0&gt;Palintonon&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Line-of-Sight&lt;/color&gt;</string>
 		<string _locid="110062">Improves &lt;color=0.32 0.65 1.0&gt;Horseman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Snare&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Splash Damage Armor&lt;/color&gt;</string>
 		<string _locid="110063">Improves &lt;color=0.32 0.65 1.0&gt;Hypaspist&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Health&lt;/color&gt;</string>
@@ -18181,6 +18181,251 @@
 		<string _locid="201062">Research Pierce Armor Upgrades</string>
 		<string _locid="201063">Research Armor Upgrades (Egypt)</string>
 		<string _locid="201064">Ox Cart Hotkeys</string>
+		<!-- === -->
+		<string _locid="201065">Guard Tower Hotkeys</string>
+		<string _locid="201066">Research Guard Tower Upgrades</string>
+		<!-- === -->
+		<string _locid="201067">Wall Hotkeys</string>
+		<string _locid="201068">Research Wall Upgrades</string>
+		<!-- === -->
+		<string _locid="201069">Research Age Up Upgrades</string>
+		<string _locid="201070">Research Loom</string>
+		<string _locid="201071">Research Wheelbarrow/Hand Cart</string>
+		<string _locid="201072">Research Town Watch</string>
+		<string _locid="201073">Research Healing Ointment (Champion Mode)</string>
+		<string _locid="201074">Research Call to Arms (Celt)</string>
+		<!-- === -->
+		<string _locid="201075">Research Exchange Rate Upgrades</string>
+		<string _locid="201076">Research Tribute Penalty Upgrades</string>
+		<string _locid="201077">Research Caravan Speed Upgrades (P/C/R)</string>
+		<string _locid="201078">Research Saddle Bags</string>
+		<!-- === -->
+		<string _locid="201079">Greek Academy Hotkeys</string>
+		<string _locid="201080">Research Murder Holes</string>
+		<string _locid="201081">Research Philosophy</string>
+		<string _locid="201082">Research Ashlar Masonry</string>
+		<string _locid="201083">Research Agoge Discipline</string>
+		<string _locid="201084">Research Greek Fire</string>
+		<!-- === -->
+		<string _locid="201085">Research Spearman Champion</string>
+		<string _locid="201086">Research Hypaspist Champion</string>
+		<string _locid="201087">Research Hoplite Champion</string>
+		<string _locid="201088">Research Barracks Factory Techs</string>
+		<!-- === -->
+		<string _locid="201089">Research Toxotes Champion</string>
+		<string _locid="201090">Research Peltast Champion</string>
+		<string _locid="201091">Research Gastraphetes Champion</string>
+		<string _locid="201092">Research Archery Range Factory Techs</string>
+		<!-- === -->
+		<string _locid="201093">Research Sarissophoroi Champion</string>
+		<string _locid="201094">Research Prodromos Champion</string>
+		<string _locid="201095">Research Hippikon Champion</string>
+		<string _locid="201096">Research Stables Factory Techs</string>
+		<!-- === -->
+		<string _locid="201097">Research Fishing Boat Upgrades</string>
+		<string _locid="201098">Research Trading Contracts (Champion Mode)</string>
+		<string _locid="201099">Research Trireme Champion</string>
+		<string _locid="201100">Research Fire Ship Champion</string>
+		<string _locid="201101">Research Ballista Trireme Champion</string>
+		<!-- === -->
+		<string _locid="201102">Research Battering Ram Champion</string>
+		<string _locid="201103">Research Ballista Champion</string>
+		<!-- === -->
+		<string _locid="201104">Research Palintonon Champion</string>
+		<!-- === -->
+		<string _locid="201105">Research Divine Vision</string>
+		<!-- == -->
+		<string _locid="201106">Research Spearman Champion</string>
+		<string _locid="201107">Research Axeman Champion</string>
+		<string _locid="201108">Research Slinger Champion</string>
+		<string _locid="201109">Research Barracks Factory Techs</string>
+		<!-- === -->
+		<string _locid="201110">Research Camel Rider Champion</string>
+		<string _locid="201111">Research Chariot Archer Champion</string>
+		<string _locid="201112">Research Stables Factory Techs</string>
+		<!-- === -->
+		<string _locid="201113">Research Siege Tower Champion</string>
+		<string _locid="201114">Research Catapult Champion</string>
+		<!-- === -->
+		<string _locid="201115">Research Catapult Trireme Champion</string>
+		<!-- === -->
+		<string _locid="201116">Research War Elephant Champion</string>
+		<string _locid="201117">Research Elephant Archer Champion</string>
+		<string _locid="201118">Research Ptolemy&apos;s Might (Champion Mode)</string>
+		<!-- === -->
+		<string _locid="201119">Research Touch of Ra</string>
+		<string _locid="201120">Research Sight of the Sun</string>
+		<!-- === -->
+		<string _locid="201121">Research Paid in Blood</string>
+		<string _locid="201122">Research Essence of the Cobra</string>
+		<!-- === -->
+		<string _locid="201123">Research Strength of the Gods</string>
+		<string _locid="201124">Research Divine Production</string>
+		<!-- === -->
+		<string _locid="201125">Research Sparabara Champion</string>
+		<string _locid="201126">Research Spearman Champion</string>
+		<string _locid="201127">Research Barracks Factory Techs</string>
+		<!-- === -->
+		<string _locid="201128">Research Bowman Champion</string>
+		<string _locid="201129">Research Takabara Champion</string>
+		<string _locid="201130">Research Archery Range Factory Techs</string>
+		<!-- === -->
+		<string _locid="201131">Research Asabara Champion</string>
+		<string _locid="201132">Research Mounted Archer Champion</string>
+		<string _locid="201133">Research Cataphract Champion</string>
+		<string _locid="201134">Research Stables Factory Techs</string>
+		<!-- === -->
+		<string _locid="201135">Research Battering Ram Champion</string>
+		<string _locid="201136">Research War Wagon Champion</string>
+		<!-- === -->
+		<string _locid="201137">Research Galley Champion</string>
+		<string _locid="201138">Research Ram Ship Champion</string>
+		<string _locid="201139">Research Mangonel Galley Champion</string>
+		<!-- === -->
+		<string _locid="201140">Research Immortal Champion</string>
+		<string _locid="201141">Research Pashotan&apos;s Strength (PvE)</string>
+		<string _locid="201142">Research Kayanid Bloodline (PvE)</string>
+		<string _locid="201143">Research Tamarisk Arrows (PvE)</string>
+		<!-- === -->
+		<string _locid="201144">Research Shield Wall</string>
+		<string _locid="201145">Research Without Number</string>
+		<string _locid="201146">Research Blot out the Sun</string>
+		<string _locid="201147">Toggle Rigorous Training</string>
+		<string _locid="201148">Toggle Paid Labor</string>
+		<string _locid="201149">Toggle Relentless Zeal</string>
+		<!-- === -->
+		<string _locid="201150">Research Spearman Champion</string>
+		<string _locid="201151">Research Long Swordsman Champion</string>
+		<string _locid="201152">Research Woad Raider Champion</string>
+		<string _locid="201153">Research Champion Champion</string>
+		<string _locid="201154">Research Barracks Factory Techs</string>
+		<!-- === -->
+		<string _locid="201155">Research Slinger Champion</string>
+		<string _locid="201156">Research Bowman Champion</string>
+		<string _locid="201157">Research Archery Range Factory Techs</string>
+		<!-- === -->
+		<string _locid="201158">Research Horseman Champion</string>
+		<string _locid="201159">Research Carpentom Champion</string>
+		<string _locid="201160">Research Stables Factory Techs</string>
+		<!-- === -->
+		<string _locid="201161">Research Swanship Champion</string>
+		<string _locid="201162">Research Cargo Expansion</string>
+		<!-- === -->
+		<string _locid="201163">Research Ram Champion</string>
+		<string _locid="201164">Research Stone Thrower Champion</string>
+		<!-- === -->
+		<string _locid="201165">Research Gift of Balor</string>
+		<string _locid="201166">Research Gift of Sequana</string>
+		<string _locid="201167">Research Gift of Druantia (Champion Mode)</string>
+		<!-- === -->
+		<string _locid="201168">Celtic Gold Mine Hotkeys</string>
+		<string _locid="201169">Research Gold Rush (Champion Mode)</string>
+		<!-- === -->
+		<string _locid="201170">Celtic Bard Hall Hotkeys</string>
+		<string _locid="201171">Research Infantry Health Upgrades</string>
+		<string _locid="201172">Research Infantry Damage Upgrades</string>
+		<string _locid="201173">Research Infantry Speed Upgrades</string>
+		<string _locid="201174">Research Call of Ratis (Champion Mode)</string>
+		<!-- === -->
+		<string _locid="201175">Research Spearman Champion</string>
+		<string _locid="201176">Research Shield Bearer Champion</string>
+		<string _locid="201177">Research Sapper Champion</string>
+		<string _locid="201178">Research Royal Guard Champion</string>
+		<string _locid="201179">Research Barracks Factory Techs</string>
+		<!-- === -->
+		<string _locid="201180">Research Slinger Champion</string>
+		<string _locid="201181">Research Bowman Champion</string>
+		<string _locid="201182">Research Archery Range Factory Techs</string>
+		<!-- === -->
+		<string _locid="201183">Research Lancer Champion</string>
+		<string _locid="201184">Research Mounted Archer Champion</string>
+		<string _locid="201185">Research Chariot Archer Champion</string>
+		<string _locid="201186">Research War Chariot Champion</string>
+		<string _locid="201187">Research Stables Factory Techs</string>
+		<!-- === -->
+		<string _locid="201188">Research Siege Tower Champion</string>
+		<!-- === -->
+		<string _locid="201189">Research Bireme Champion</string>
+		<string _locid="201190">Research Ram Ship Champion</string>
+		<!-- === -->
+		<string _locid="201191">Research Resourcefulness</string>
+		<string _locid="201192">Research Pharmacology</string>
+		<string _locid="201193">Research Cultivation</string>
+		<string _locid="201194">Research Iron Wheels</string>
+		<string _locid="201195">Research Arithmetic</string>
+		<string _locid="201196">Research Total War</string>
+		<string _locid="201197">Research Code of Hammurabi</string>
+		<!-- === -->
+		<string _locid="201198">Research Spearman Champion</string>
+		<string _locid="201199">Research Throwing Axeman Champion</string>
+		<string _locid="201200">Research Harjar Champion</string>
+		<string _locid="201201">Research Berserker Champion</string>
+		<string _locid="201202">Research Ulfheðinn Champion</string>
+		<string _locid="201203">Research Barracks Factory Techs</string>
+		<!-- === -->
+		<string _locid="201204">Research Skirmisher Champion</string>
+		<string _locid="201205">Research Bowman Champion</string>
+		<string _locid="201206">Research Archery Range Factory Techs</string>
+		<!-- === -->
+		<string _locid="201207">Research Raider Champion</string>
+		<string _locid="201208">Research Horseman Champion</string>
+		<string _locid="201209">Research Stables Factory Techs</string>
+		<!-- === -->
+		<string _locid="201210">Research Farbjoðr Champion</string>
+		<string _locid="201211">Research Log Thrower Champion</string>
+		<!-- === -->
+		<string _locid="201212">Research Longship Champion</string>
+		<string _locid="201213">Research Fire Ship Champion</string>
+		<!-- === -->
+		<string _locid="201214">Research Eye of Wodan</string>
+		<string _locid="201215">Research Drink of Aegir</string>
+		<string _locid="201216">Research Chief Champion</string>
+		<string _locid="201217">Research Hammer of Thor (Champion Mode)</string>
+		<string _locid="201218">Research Freyja&apos;s Blessing (Champion Mode)</string>
+		<!-- === -->
+		<string _locid="201219">Research Dog Training</string>
+		<string _locid="201220">Research Dog Mastery (Champion Mode)</string>
+		<!-- === -->
+		<string _locid="201221">Research Spearman Champion</string>
+		<string _locid="201222">Research Legionary Champion</string>
+		<string _locid="201223">Research Bellum Romanum</string>
+		<string _locid="201224">Research Eques Champion</string>
+		<string _locid="201225">Research Praesidium</string>
+		<string _locid="201226">Research Castellum Factory Techs</string>
+		<!-- === -->
+		<string _locid="201227">Research Balearic Slinger Champion</string>
+		<string _locid="201228">Research Cretan Bowman Champion</string>
+		<string _locid="201229">Research Gallic Horseman Champion</string>
+		<string _locid="201230">Research Auxilia Camp Factory Techs</string>
+		<!-- === -->
+		<string _locid="201231">Research Decurion Champion</string>
+		<string _locid="201232">Research Centurion Champion</string>
+		<string _locid="201233">Research Aquilifer Champion</string>
+		<string _locid="201234">Research Primus Pilus Champion</string>
+		<string _locid="201235">Research Roma Invicta</string>
+		<!-- === -->
+		<string _locid="201236">Research Liburnian Champion</string>
+		<string _locid="201237">Research Enneris Champion</string>
+		<!-- === -->
+		<string _locid="201238">Research Battering Ram Champion</string>
+		<string _locid="201239">Research Scorpio Champion</string>
+		<string _locid="201240">Research Onager Champion</string>
+		<!-- === -->
+		<string _locid="201241">Roman Millarium Hotkeys</string>
+		<string _locid="201242">Research Civil Engineering (Champion Mode)</string>
+		<!-- === -->
+		<string _locid="201243">Research S.P.Q.R.</string>
+		<string _locid="201244">Research Aqueducts</string>
+		<string _locid="201245">Research Bolster</string>
+		<string _locid="201246">Research Arch Construction</string>
+		<string _locid="201247">Research Marian Reformation</string>
+		<string _locid="201248">Research Herbal Medicine</string>
+		<!-- === -->
+		<string _locid="201249">Research Pax Deorum</string>
+		<!-- === -->
+		<string _locid="201250">Research Burning Pitch (PvE)</string>
+		<string _locid="201251">Research Reinforced Cart (Babylon)</string>
+		<string _locid="201252">Research Cargo Expansion (Babylon)</string>
 		<!-- ====================================================-->
 		<!-- New Server Tooltips (202001-205000) -->
 		<!-- ==================================================== -->

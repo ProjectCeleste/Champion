@@ -3372,6 +3372,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>WallStraight1</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -3436,6 +3438,8 @@
 		<Cost resourcetype ='stone'>15.0000</Cost>
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<SoundFile>WallStraight5</SoundFile>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
@@ -3504,6 +3508,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>WallStraight2</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -3657,6 +3663,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>CWallGate</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -3768,6 +3776,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>WallConnector</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -20960,6 +20970,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>Eg_WallConnector</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
 		<UnitType>LogicalTypeConvertableBuildings</UnitType>
@@ -21022,6 +21034,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>Eg_WallStraight1</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
 		<UnitType>LogicalTypeConvertableBuildings</UnitType>
@@ -21085,6 +21099,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>Eg_WallStraight2</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
 		<UnitType>LogicalTypeConvertableBuildings</UnitType>
@@ -21148,6 +21164,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>Eg_WallStraight5</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
 		<UnitType>LogicalTypeConvertableBuildings</UnitType>
@@ -21212,6 +21230,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>Eg_WallGate</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
 		<UnitType>LogicalTypeConvertableBuildings</UnitType>
@@ -46059,6 +46079,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>WallStraight1</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -46123,6 +46145,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>WallStraight2</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -46187,6 +46211,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>WallStraight5</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -49641,6 +49667,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>WallConnector</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -49704,6 +49732,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>CWallGate</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -60089,6 +60119,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>WallConnector</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -60150,6 +60182,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>CWallGate</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -60210,6 +60244,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>WallStraight1</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -60272,6 +60308,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>WallStraight2</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -60334,6 +60372,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>WallStraight5</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -86201,6 +86241,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>WallConnector</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -86266,6 +86308,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>WallStraight1</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -86331,6 +86375,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>CWallGate</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -87240,6 +87286,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>WallStraight2</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -87306,6 +87354,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>WallStraight5</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -95393,6 +95443,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>WallConnector</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -95455,6 +95507,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>WallStraight1</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -95518,6 +95572,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>WallStraight2</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -95581,6 +95637,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>WallStraight5</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -95645,6 +95703,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>CWallGate</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -115091,6 +115151,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>WallConnector</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -115153,6 +115215,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>WallStraight1</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -115216,6 +115280,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>WallStraight2</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -115279,6 +115345,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>WallStraight5</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -115343,6 +115411,8 @@
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
 		<SoundFile>CWallGate</SoundFile>
+		<!-- EDIT ADDED -->
+		<InputContext>WallAccel</InputContext>
 		<Decay delay ='0.0000' duration ='0.0000'/>
 		<UnitType>LogicalTypeVillagersAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
@@ -121594,6 +121664,7 @@
 		<AllowedAge>1</AllowedAge>
 		<VisualScale>1.0000</VisualScale>
 		<SoundFile>Ro_Bldg_Millarium</SoundFile>
+		<InputContext>Ro_MillariumAccel</InputContext>
 		<BuilderLimit>10</BuilderLimit>
 		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
 		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
