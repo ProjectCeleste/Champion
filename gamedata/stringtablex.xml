@@ -18962,6 +18962,9 @@
 		<string _locid="210004">Used to craft items and construct city buildings \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;250&lt;/color&gt;</string>
 		<string _locid="210005">Used to craft items and construct city buildings \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;500&lt;/color&gt;</string>
 		<string _locid="210006">Used to craft items and construct city buildings \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;1000&lt;/color&gt;</string>
+		<!-- == -->
+		<string _locid="210501">Effective against Ships and Buildings</string>
+		<string _locid="210502">Effective against Ships and Buildings</string>
 		<!-- ====================================================-->
 		<!-- New Loading Screens (290001-299999) -->
 		<!-- ====================================================-->

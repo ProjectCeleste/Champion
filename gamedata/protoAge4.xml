@@ -56149,8 +56149,10 @@
 		<PhysicsInfo>dude</PhysicsInfo>
 		<Icon>UserInterface\Icons\Units\PRamShip64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Units\AvatarPRamShip_ua</PortraitIcon>
-		<RolloverTextID>60953</RolloverTextID>
-		<ShortRolloverTextID>60952</ShortRolloverTextID>
+		<RolloverTextID>210501</RolloverTextID>
+		<ShortRolloverTextID>210502</ShortRolloverTextID>
+		<!-- <RolloverTextID>60953</RolloverTextID>
+		<ShortRolloverTextID>60952</ShortRolloverTextID> -->
 		<InitialHitpoints>900.0000</InitialHitpoints>
 		<MaxHitpoints>900.0000</MaxHitpoints>
 		<LOS>30.0000</LOS>
@@ -87108,8 +87110,10 @@
 		<PhysicsInfo>dude</PhysicsInfo>
 		<Icon>UserInterface\Icons\Units\BRamShip64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Units\AvatarBRamShip_ua</PortraitIcon>
-		<RolloverTextID>66095</RolloverTextID>
-		<ShortRolloverTextID>66094</ShortRolloverTextID>
+		<RolloverTextID>210501</RolloverTextID>
+		<ShortRolloverTextID>210502</ShortRolloverTextID>
+		<!-- <RolloverTextID>66095</RolloverTextID>
+		<ShortRolloverTextID>66094</ShortRolloverTextID> -->
 		<InitialHitpoints>900.0000</InitialHitpoints>
 		<MaxHitpoints>900.0000</MaxHitpoints>
 		<LOS>30.0000</LOS>
