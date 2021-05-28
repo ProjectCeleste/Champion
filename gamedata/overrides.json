@@ -641,6 +641,13 @@
                         "r": 0.5,
                         "c": 10
                     }
+                },
+                {
+                    "tech": "Ro_Ct_UnitDecurion1",
+                    "stats": {
+                        "BuildLimit": "8",
+                        "ConvertResist": "2.00"
+                    }
                 }
             ],
             [
@@ -648,6 +655,12 @@
                     "tech": "Ro_Ct_UnitEques1",
                     "pos": {
                         "r": 4
+                    }
+                },
+                {
+                    "tech": "Ro_Ct_UnitCenturion1",
+                    "stats": {
+                        "ConvertResist": "2.00"
                     }
                 }
             ],
