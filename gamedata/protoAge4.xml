@@ -7445,7 +7445,8 @@
 		<AnimFile>CivGreek\Buildings\Wonder\Wonder.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
-		<PlacementFile>buildinglarge.xml</PlacementFile>
+		<PlacementFile>wonder.xml</PlacementFile>
+		<!-- <PlacementFile>buildinglarge.xml</PlacementFile> -->
 		<Icon>UserInterface\Icons\Buildings\Wonder64_ua</Icon>
 		<MinimapIcon>UserInterface\Icons\MiniMap\WonderMinimapIcon_ua</MinimapIcon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarWonder_ua</PortraitIcon>
@@ -19327,7 +19328,8 @@
 		<AnimFile>CivEgyptian\Buildings\Wonder\Wonder.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
-		<PlacementFile>buildinglarge.xml</PlacementFile>
+		<PlacementFile>wonder.xml</PlacementFile>
+		<!-- <PlacementFile>buildinglarge.xml</PlacementFile> -->
 		<Icon>UserInterface\Icons\Buildings\EGWonder64_ua</Icon>
 		<MinimapIcon>UserInterface\Icons\MiniMap\WonderMinimapIcon_ua</MinimapIcon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarEGWonder_ua</PortraitIcon>
@@ -31404,7 +31406,8 @@
 		<AnimFile>CivEgyptian\Buildings\Capital\Decoration\LargePyramid\LargePyramid.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
-		<PlacementFile>buildinglarge.xml</PlacementFile>
+		<PlacementFile>wonder.xml</PlacementFile>
+		<!-- <PlacementFile>buildinglarge.xml</PlacementFile> -->
 		<Icon>UserInterface\Icons\Buildings\EGWonder64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarEGWonder_ua</PortraitIcon>
 		<RolloverTextID>56246</RolloverTextID>
@@ -31946,7 +31949,8 @@
 		<AnimFile>CivEgyptian\Buildings\Wonder\Wonder.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
-		<PlacementFile>buildinglarge.xml</PlacementFile>
+		<PlacementFile>wonder.xml</PlacementFile>
+		<!-- <PlacementFile>buildinglarge.xml</PlacementFile> -->
 		<Icon>UserInterface\Icons\Buildings\EGWonder64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarEGWonder_ua</PortraitIcon>
 		<RolloverTextID>56402</RolloverTextID>
@@ -49508,7 +49512,8 @@
 		<AnimFile>CivCelt\Buildings\Wonder\WonderL4.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
-		<PlacementFile>buildinglarge.xml</PlacementFile>
+		<PlacementFile>wonder.xml</PlacementFile>
+		<!-- <PlacementFile>buildinglarge.xml</PlacementFile> -->
 		<Icon>UserInterface\Icons\Buildings\CTreeOfLife_ua</Icon>
 		<MinimapIcon>UserInterface\Icons\MiniMap\WonderMinimapIcon_ua</MinimapIcon>
 		<PortraitIcon>UserInterface\Icons\Vanity\AvatarTreeofLife_ua</PortraitIcon>
@@ -58229,7 +58234,8 @@
 		<AnimFile>CivPersian\Buildings\Wonder\Wonder.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
-		<PlacementFile>buildinglarge.xml</PlacementFile>
+		<PlacementFile>wonder.xml</PlacementFile>
+		<!-- <PlacementFile>buildinglarge.xml</PlacementFile> -->
 		<Icon>UserInterface\Icons\Buildings\PWonder_ua</Icon>
 		<MinimapIcon>UserInterface\Icons\MiniMap\WonderMinimapIcon_ua</MinimapIcon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarPWonder_ua</PortraitIcon>
@@ -69533,7 +69539,8 @@
 		<AnimFile>CivCelt\Buildings\Capital\Decoration\WickerBoar\WickerBoar.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
-		<PlacementFile>buildinglarge.xml</PlacementFile>
+		<PlacementFile>wonder.xml</PlacementFile>
+		<!-- <PlacementFile>buildinglarge.xml</PlacementFile> -->
 		<Icon>UserInterface\Icons\Buildings\Barracks64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarBarracks_ua</PortraitIcon>
 		<RolloverTextID>62780</RolloverTextID>
@@ -70517,7 +70524,8 @@
 		<AnimFile>CivAlliance/DelianLeague/Wonder/Wonder.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
-		<PlacementFile>buildinglarge.xml</PlacementFile>
+		<PlacementFile>wonder.xml</PlacementFile>
+		<!-- <PlacementFile>buildinglarge.xml</PlacementFile> -->
 		<Icon>UserInterface\Icons\Buildings\Palace_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarPalace_ua</PortraitIcon>
 		<RolloverTextID>64007</RolloverTextID>
@@ -70586,7 +70594,8 @@
 		<AnimFile>CivAlliance/CouncilofImhotep/ImhotepWonder/ImhotepWonder.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
-		<PlacementFile>buildinglarge.xml</PlacementFile>
+		<PlacementFile>wonder.xml</PlacementFile>
+		<!-- <PlacementFile>buildinglarge.xml</PlacementFile> -->
 		<Icon>UserInterface\Icons\Buildings\Palace_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarPalace_ua</PortraitIcon>
 		<RolloverTextID>64011</RolloverTextID>
@@ -70655,7 +70664,8 @@
 		<AnimFile>CivAlliance/LegionofCarthage/Wonder/Wonder.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
-		<PlacementFile>buildinglarge.xml</PlacementFile>
+		<PlacementFile>wonder.xml</PlacementFile>
+		<!-- <PlacementFile>buildinglarge.xml</PlacementFile> -->
 		<Icon>UserInterface\Icons\Buildings\Palace_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarPalace_ua</PortraitIcon>
 		<RolloverTextID>64015</RolloverTextID>
@@ -86159,7 +86169,8 @@
 		<AnimFile>CivBabylonian/Buildings/Wonder/Wonder.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
-		<PlacementFile>buildinglarge.xml</PlacementFile>
+		<PlacementFile>wonder.xml</PlacementFile>
+		<!-- <PlacementFile>buildinglarge.xml</PlacementFile> -->
 		<Icon>UserInterface\Icons\Buildings\BWonder_ua</Icon>
 		<MinimapIcon>UserInterface\Icons\MiniMap\WonderMinimapIcon_ua</MinimapIcon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarBWonder_ua</PortraitIcon>
@@ -91102,7 +91113,8 @@
 		<AnimFile>CivBabylonian/Buildings/Wonder/Wonder.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
-		<PlacementFile>buildinglarge.xml</PlacementFile>
+		<PlacementFile>wonder.xml</PlacementFile>
+		<!-- <PlacementFile>buildinglarge.xml</PlacementFile> -->
 		<Icon>UserInterface\Icons\Buildings\BWonder_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarBWonder_ua</PortraitIcon>
 		<RolloverTextID>66794</RolloverTextID>
@@ -95363,7 +95375,8 @@
 		<AnimFile>CivNorse\Buildings\Wonder\Wonder.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
-		<PlacementFile>buildinglarge.xml</PlacementFile>
+		<PlacementFile>wonder.xml</PlacementFile>
+		<!-- <PlacementFile>buildinglarge.xml</PlacementFile> -->
 		<Icon>UserInterface\Icons\Buildings\WonderN64_ua</Icon>
 		<MinimapIcon>UserInterface\Icons\MiniMap\WonderMinimapIcon_ua</MinimapIcon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarNWonder_ua</PortraitIcon>
@@ -114391,7 +114404,7 @@
 		<LOS>20.0000</LOS>
 		<BuildPoints>50.0000</BuildPoints>
 		<Bounty>4.0000</Bounty>
-		<Cost resourcetype ='Wood'>150.0000</Cost>
+		<Cost resourcetype ='Wood'>200.0000</Cost>
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>1</AllowedAge>
 		<InputContext>Ro_OfficerTentAccel</InputContext>
@@ -115629,7 +115642,8 @@
 		<AnimFile>Celeste/CivRoman/Buildings/Wonder/Wonder.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
-		<PlacementFile>buildinglarge.xml</PlacementFile>
+		<PlacementFile>wonder.xml</PlacementFile>
+		<!-- <PlacementFile>buildinglarge.xml</PlacementFile> -->
 		<Icon>Celeste\UserInterface\Icons\Buildings\Romans\WonderR64_ua</Icon>
 		<MinimapIcon>UserInterface\Icons\MiniMap\WonderMinimapIcon_ua</MinimapIcon>
 		<PortraitIcon>Celeste\UserInterface\Icons\Buildings\Romans\AvatarRWonder_ua</PortraitIcon>
@@ -117032,7 +117046,8 @@
 		</ProtoAction>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<DamageBonus type ='AbstractInfantry'>2.500000</DamageBonus>
+			<DamageBonus type ='AbstractInfantry'>2.250000</DamageBonus>
+			<!-- <DamageBonus type ='AbstractInfantry'>2.500000</DamageBonus> -->
 		</ProtoAction>
 	</Unit>
 	<Unit id ='1935' name ='Ro_Cav_Horseman'>

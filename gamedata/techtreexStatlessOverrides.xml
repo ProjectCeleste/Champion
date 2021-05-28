@@ -268,6 +268,11 @@
 	<Tech name="RomanTechLegionary_Upgrade2">PVP_RomanTechLegionary_Upgrade2</Tech>
 	<Tech name="RomanTechCaravan1">PVP_RomanTechCaravan1</Tech>
 	<Tech name="RomanTechPraesidium">PVP_RomanTechPraesidium</Tech>
+	<Tech name="RomanTechHerbalMedicine">PVP_RomanTechHerbalMedicine</Tech>
+	<Tech name="RomanTechScorpio_Upgrade1">PVP_RomanTechScorpio_Upgrade1</Tech>
+	<Tech name="Ro_Ct_UnitScorpio1">PVP_Ro_Ct_UnitScorpio1</Tech>
+	<Tech name="RomanTechLegionary_Upgrade1">PVP_RomanTechLegionary_Upgrade1</Tech>
+	<Tech name="RomanTechDecurion_Upgrade1">PVP_RomanTechDecurion_Upgrade1</Tech>
 	<!-- GLOBAL -->
 	<Tech name="TechCaravan1">PVP_TechCaravan1</Tech>
 </TechTreeOverrides>
