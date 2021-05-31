@@ -422,7 +422,7 @@
 		<BuildPoints>30.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Arc_Bowman">
-		<RolloverTextID>65971</RolloverTextID>
+		<RolloverTextID>65970</RolloverTextID>
 		<ShortRolloverTextID>65970</ShortRolloverTextID>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -799,7 +799,7 @@
 	<ProtoUnitOverride name="Ro_Inf_Legionary">
 		<Tactics>pvp_legionary.tactics</Tactics>
 		<Cost resourcetype="Food">30.0000</Cost>
-		<Cost resourcetype="Gold">40.0000</Cost>
+		<Cost resourcetype="Gold">35.0000</Cost>
 		<Armor type ='Hand' value ='0.4000'/>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
