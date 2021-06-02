@@ -1433,10 +1433,18 @@
 	<ProtoUnitOverride name="Pe_Sie_Palintonon">
 		<Armor type="Siege" value="0.4000"/>
 		<MaxHitpoints>390.0000</MaxHitpoints>
+		<Tactics>pvp_palintonon.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>58.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MinRange>17.000000</MinRange>
 			<MaxRange>50.000000</MaxRange>
+			<DamageArea>1.000000</DamageArea>
+			<DamageFlags>Gaia Enemy</DamageFlags>
+			<DamageType>Siege</DamageType>
+			<Projectile>Proj_CatRock</Projectile>
+			<ImpactEffect>effects\impacts\siege2</ImpactEffect>
 			<DamageBonus type="Building">4.000000</DamageBonus>
 		</ProtoAction>
 		<LOS>48.0000</LOS>
@@ -1444,10 +1452,18 @@
 	<ProtoUnitOverride name="Gr_Sie_Palintonon">
 		<Armor type="Siege" value="0.4000"/>
 		<MaxHitpoints>390.0000</MaxHitpoints>
+		<Tactics>pvp_palintonon.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>58.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MinRange>17.000000</MinRange>
 			<MaxRange>50.000000</MaxRange>
+			<DamageArea>1.000000</DamageArea>
+			<DamageFlags>Gaia Enemy</DamageFlags>
+			<DamageType>Siege</DamageType>
+			<Projectile>Proj_CatRock</Projectile>
+			<ImpactEffect>effects\impacts\siege2</ImpactEffect>
 			<DamageBonus type="Building">4.000000</DamageBonus>
 		</ProtoAction>
 		<LOS>48.0000</LOS>
@@ -1456,10 +1472,18 @@
 		<Armor type="Siege" value="0.4000"/>
 		<MaxHitpoints>390.0000</MaxHitpoints>
 		<TrainPoints>45.0000</TrainPoints>
+		<Tactics>pvp_palintonon.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>58.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MinRange>17.000000</MinRange>
 			<MaxRange>50.000000</MaxRange>
+			<DamageArea>1.000000</DamageArea>
+			<DamageFlags>Gaia Enemy</DamageFlags>
+			<DamageType>Siege</DamageType>
+			<Projectile>Proj_CatRock</Projectile>
+			<ImpactEffect>effects\impacts\siege2</ImpactEffect>
 			<DamageBonus type="Building">4.000000</DamageBonus>
 		</ProtoAction>
 		<LOS>48.0000</LOS>
@@ -1467,10 +1491,18 @@
 	<ProtoUnitOverride name="Ba_Sie_Palintonon">
 		<Armor type="Siege" value="0.4000"/>
 		<MaxHitpoints>390.0000</MaxHitpoints>
+		<Tactics>pvp_palintonon.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>58.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MinRange>17.000000</MinRange>
 			<MaxRange>50.000000</MaxRange>
+			<DamageArea>1.000000</DamageArea>
+			<DamageFlags>Gaia Enemy</DamageFlags>
+			<DamageType>Siege</DamageType>
+			<Projectile>Proj_CatRock</Projectile>
+			<ImpactEffect>effects\impacts\siege2</ImpactEffect>
 			<DamageBonus type="Building">4.000000</DamageBonus>
 		</ProtoAction>
 		<LOS>48.0000</LOS>
@@ -1536,10 +1568,18 @@
 	<ProtoUnitOverride name="Ro_Sie_Palintonon">
 		<Armor type="Siege" value="0.4000"/>
 		<MaxHitpoints>390.0000</MaxHitpoints>
+		<Tactics>pvp_palintonon.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>58.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MinRange>17.000000</MinRange>
 			<MaxRange>50.000000</MaxRange>
+			<DamageArea>1.000000</DamageArea>
+			<DamageFlags>Gaia Enemy</DamageFlags>
+			<DamageType>Siege</DamageType>
+			<Projectile>Proj_CatRock</Projectile>
+			<ImpactEffect>effects\impacts\siege2</ImpactEffect>
 			<DamageBonus type="Building">4.000000</DamageBonus>
 		</ProtoAction>
 		<LOS>48.0000</LOS>

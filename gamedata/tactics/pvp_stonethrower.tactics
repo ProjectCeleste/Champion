@@ -16,8 +16,8 @@
 		<hitpercent>1.0</hitpercent>
 		<hitpercenttype>CriticalAttack</hitpercenttype>
 		<targetground>1</targetground>
-		<maxspread>2.0</maxspread>
-		<spreadfactor>0.02</spreadfactor>
+		<maxspread>0.0001</maxspread>
+		<spreadfactor>0.0001</spreadfactor>
 	</action>
 	<action>
 		<name>Discover</name>
