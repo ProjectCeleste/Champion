@@ -107890,7 +107890,7 @@
 	<!-- Bahram's Bulk Bundles -->
 	<Unit id ='1523' name ='Gn_Cap_LootStore09_BahramsBulkBundles'>
 		<DBID>3320</DBID>
-		<DisplayNameID>140217</DisplayNameID>
+		<DisplayNameID>140280</DisplayNameID>
 		<EditorNameID>140218</EditorNameID>
 		<PopulationCapAddition>0</PopulationCapAddition>
 		<ObstructionRadiusX>7.0000</ObstructionRadiusX>
@@ -107911,7 +107911,7 @@
 		<BuildPoints>10.0000</BuildPoints>
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
-		<SoundFile>Gr_Cap_BasicStoreArgos01</SoundFile>
+		<SoundFile>Gr_Cap_Treasury</SoundFile>
 		<BuilderLimit>14</BuilderLimit>
 		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
 		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>

@@ -10952,7 +10952,7 @@
 		<string _locid="61681">Increases attack range of &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;, but decreases their health.*&lt;color=0.0 1.0 0.0&gt;+30% Maximum Range&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-15% Health&lt;/color&gt;</string>
 		<string _locid="61683">Increases &lt;color=0.32 0.65 1.0&gt;Sparabara&lt;/color&gt; health and crush armor, but decreases their speed.*&lt;color=0.0 1.0 0.0&gt;+20% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+180% Crush Armor&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-10% Movement Speed&lt;/color&gt;</string>
 		<string _locid="61684">Reduces training time of &lt;color=0.32 0.65 1.0&gt;Immortal Camp&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Siege Workshop&lt;/color&gt;, and &lt;color=0.32 0.65 1.0&gt;Fortress units&lt;/color&gt;, but increases their cost.*&lt;color=0.0 1.0 0.0&gt;-60% Training Time&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;+30% Cost&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Can Be Toggled On/Off&lt;/color&gt;</string>
-		<string _locid="61685">Grants &lt;color=0.32 0.65 1.0&gt;Storehouses&lt;/color&gt; the ability to heal nearby friendly units.*&lt;color=0.0 1.0 0.0&gt;+10 Health Regen. Per Second&lt;/color&gt;</string>
+		<string _locid="61685">Grants &lt;color=0.32 0.65 1.0&gt;Storehouses&lt;/color&gt; the ability to heal nearby friendly units.*&lt;color=0.0 1.0 0.0&gt;+10 Health Per Second&lt;/color&gt;</string>
 		<string _locid="61686">Improves &lt;color=0.32 0.65 1.0&gt;Caravan&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;</string>
 		<string _locid="61687">Improves &lt;color=0.32 0.65 1.0&gt;Magus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Conversion Rate&lt;/color&gt;</string>
 		<string _locid="61688" symbol="cStringRichPresenceUnranked">Playing an unranked PvP match</string>
@@ -14446,7 +14446,7 @@
 		<string _locid="66154">Sapper upgrade 1</string>
 		<string _locid="66155">Villager upgrade 1</string>
 		<string _locid="66156">Reduces training and research time at all Buildings, provides a small trickle of Food</string>
-		<string _locid="66157">Reduces training and research time at all Buildings, provides a small trickle of Food</string>
+		<string _locid="66157">Reduces training and research time at all Buildings, provides a small trickle of Food \n ● Cost increases by &lt;color=0.0 1.0 0.0&gt;+10&lt;/color&gt; &lt;icon=&quot;(32)(UserInterface/InGame/ResourceWood_ua)&quot;&gt; and &lt;color=0.0 1.0 0.0&gt;+10&lt;/color&gt; &lt;icon=&quot;(32)(UserInterface/InGame/ResourceGold_ua)&quot;&gt; per constructed &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt;.</string>
 		<!-- <string _locid="66156">Reduces training and research time at all Buildings</string>
 		<string _locid="66157">Reduces training and research time at all Buildings</string> -->
 		<string _locid="66158">Garden</string>
@@ -17101,7 +17101,7 @@
 		<string _locid="110153">Improves &lt;color=0.32 0.65 1.0&gt;Skirmisher&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110154">Improves &lt;color=0.32 0.65 1.0&gt;Champion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;</string>
 		<string _locid="110155">Boosts damage dealt by friendly units by 10% while healing them, heals friendly units in a small area</string>
-		<string _locid="110156">Builds on top of Gold Deposits and garrisons Villagers for more efficient gathering of Gold and 30% bonus Gold conservation</string>
+		<string _locid="110156">Builds on top of Gold Deposits and garrisons Villagers for more efficient gathering of Gold and 25% bonus Gold conservation</string>
 		<string _locid="110157">Trains Priestesses of Ra and advances to &lt;color=0.94 0.51 0.23&gt;Bronze Age&lt;/color&gt;; the first Temple of Ra built grants a free &lt;color=0.32 0.65 1.0&gt;Priestess of Ra&lt;/color&gt;</string>
 		<string _locid="110158">Trains Priests of Set and advances to &lt;color=0.58 0.74 0.81&gt;Silver Age&lt;/color&gt;; the first Temple of Set built grants a free &lt;color=0.32 0.65 1.0&gt;Priest of Set&lt;/color&gt;</string>
 		<string _locid="110159">Trains Priests of Ptah and advances to &lt;color=0.92 0.64 0.19&gt;Golden Age&lt;/color&gt;; the first Temple of Ptah built grants a free &lt;color=0.32 0.65 1.0&gt;Priest of Ptah&lt;/color&gt;</string>
@@ -17264,7 +17264,7 @@
 		<!-- Bahram's Lottery -->
 		<string _locid="140280">Bahram&apos;s Lottery</string>
 		<string _locid="140281">Welcome to Bahram&apos;s Lottery! Every week, one lucky ticket will win the Jackpot! \n\n\n The more tickets I sell, the more money you win! Soon you may be as rich as me! \n\n\n\n As a good friend once told me, we are the architects of our own fortune. If you do not play with Bahram, then you cannot win from Bahram!</string>
-		<string _locid="140282">Last 5 Winners</string>
+		<string _locid="140282">Previous Winner</string>
 		<string _locid="140283">Player1Name</string>
 		<string _locid="140284">Player1Amount</string>
 		<string _locid="140285">Player2Name</string>
@@ -17277,18 +17277,50 @@
 		<string _locid="140292">Player5Amount</string>
 		<string _locid="140293">TimeLeft</string>
 		<string _locid="140294">Purchase Tickets</string>
-		<string _locid="140295">Enter the number of Tickets you&apos;d like to purchase, up to a maximum of 100 at a time.</string>
+		<string _locid="140295">Enter the number of &lt;color=1.0 1.0 0.0&gt;Tickets&lt;/color&gt; you&apos;d like to purchase, up to a maximum of &lt;color=1.0 1.0 0.0&gt;100&lt;/color&gt; at a time.</string>
 		<string _locid="140296">TicketPrice</string>
 		<string _locid="140297">Purchase</string>
 		<string _locid="140298">You have %d tickets</string>
 		<string _locid="140299">WeeklyPrizeAmount</string>
 		<string _locid="140300">Bahram Ticket</string>
-		<string _locid="140301">Purchase Tickets to increase your chances of winning the weekly prize!</string>
-		<string _locid="140302">This week&apos;s jackpot</string>
-		<string _locid="140303">You do not have enough Coin to make this purchase.</string>
-		<string _locid="140304">Time left for this week</string>
+		<string _locid="140301">Purchase Tickets to increase your chances of winning the &lt;color=1.0 1.0 0.0&gt;Jackpot&lt;/color&gt; and a piece of &lt;color=1.0 1.0 0.0&gt;Bahram&apos;s Gear&lt;/color&gt;!</string>
+		<string _locid="140302">This week&apos;s &lt;color=1.0 1.0 0.0&gt;Jackpot&lt;/color&gt;</string>
+		<string _locid="140303" symbol="cStringLotteryCoinNotEnough">You do not have enough coin to make this purchase.</string>
+		<string _locid="140304">Time left until this week&apos;s Lottery ends.</string>
 		<string _locid="140305">Lottery Exclusive Item - Bahram&apos;s Brisk Boots</string>
-		<!-- ==================================================== -->
+		<string _locid="140306">Lottery Explained</string>
+		<string _locid="140307">Every week, one lucky ticket will win the Jackpot! \n \nIn addition to this, you can earn yourself a chance to win one of Bahram&apos;s Gears by purchasing a ticket. The more tickets you have, the higher your chances! Soon you may be as rich as me! \n \n \nAs a good friend once told me, we are the architects of our own fortune. If you do not play with Bahram, then you cannot win from Bahram!</string>
+		<string _locid="140308">Jackpot!</string>
+		<string _locid="140309">Purchase a ticket for a</string>
+		<string _locid="140310">chance to win one of these!</string>
+		<string _locid="140311">Tokens</string>
+		<string _locid="140312">Your &lt;color=1.0 1.0 0.0&gt;Tokens&lt;/color&gt;</string>
+		<string _locid="140313">Every week, you get Bahram Tokens based on how many Tickets you purchase.\n \n(One Token per Ticket, up to 1500 Tokens each week - You can still purchase as many Tickets as you want.) \n \nOnce you have enough Tokens, you can redeem them to get one of Bahram&apos;s special Gear.</string>
+		<string _locid="140314">1335479</string>
+		<string _locid="140315">4206969</string>
+		<string _locid="140316">Number of &lt;color=1.0 1.0 0.0&gt;Tokens&lt;/color&gt; required to redeem for one of these items.</string>
+		<string _locid="140317">Claim</string>
+		<string _locid="140318">Time left before you can redeem your &lt;color=1.0 1.0 0.0&gt;Tokens&lt;/color&gt; again.</string>
+		<string _locid="140319" symbol="cStringLotteryTicketAmount">You have &lt;color=1.0 0.83 0.0&gt;%d&lt;/color&gt; Tickets</string>
+		<string _locid="140320" symbol="cStringLotteryCoinNotWon">You have not won this week&apos;s Coin Prize.</string>
+		<string _locid="140321" symbol="cStringLotteryGearNotWon">You have not won this week&apos;s Gear Prize.</string>
+		<string _locid="140322" symbol="cStringLotteryRedeemConfirmation">Are you sure you want to select this item as your reward?</string>
+		<string _locid="140323" symbol="cStringLotteryTokenNotEnough">You do not have enough Tokens to redeem this reward.</string>
+		<string _locid="140324">TimeLeft</string>
+		<string _locid="140325">Bahram&apos;s Branded Arm Guard</string>
+		<string _locid="140326">Bahram&apos;s Brisk Boots</string>
+		<string _locid="140327">Bahram&apos;s Best Battle Armor</string>
+		<string _locid="140328">Bahram&apos;s Beloved Bow</string>
+		<string _locid="140329">You are the Winner!</string>
+		<string _locid="140330">Click to select a prize.</string>
+		<string _locid="140331">You can select one of these items</string>
+		<string _locid="140332">When you have enough Tokens.</string>
+		<string _locid="140333" symbol="cStringLotteryGenericError">An error occurred while processing your request.</string>
+		<string _locid="140334" symbol="cStringLotteryTokenAlreadyRedeemed">You have already redeemed your Tokens. Wait until the timer resets to use them again.</string>
+		<string _locid="140335">Win the coin jackpot!</string>
+		<string _locid="140336">Win exclusive gear!</string>
+		<string _locid="140337">Pay fealty to Bahram!</string>
+		<!-- ====================================================-->
 		<!-- Bahram's Bulk Bundles Store -->
 		<string _locid="140390">Sells materials in bulk for coin</string>
 		<string _locid="140391">Sells materials in bulk for coin</string>
@@ -17339,11 +17371,11 @@
 		<string _locid="140516">Skirmish Treasure Chest (Level %d)</string>
 		<string _locid="140517">These Treasure Chests contain random items, including &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items from the &lt;color=1.0 1.0 0.0&gt;Classic&lt;/color&gt; set, but also exclusive &lt;color=1.0 1.0 0.0&gt;Skirmish Hall&lt;/color&gt; items. (&lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items only exist in level 40 Chests.)</string>
 		<string _locid="140518">Guaranteed Legendary Chest (Level %d)</string>
-		<string _locid="140519">These Treasure Chests contain a random guaranteed &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; item from the &lt;color=1.0 1.0 0.0&gt;Celeste&lt;/color&gt; and &lt;color=1.0 1.0 0.0&gt;Classic&lt;/color&gt; sets.</string>
+		<string _locid="140519">These Treasure Chests contain a random guaranteed &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; item from the &lt;color=1.0 1.0 0.0&gt;Celeste&lt;/color&gt; and &lt;color=1.0 1.0 0.0&gt;Classic&lt;/color&gt; sets. (&lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items only exist in level 40 Chests.)</string>
 		<string _locid="140520">Guaranteed Epic or Legendary Chest (Level %d)</string>
 		<string _locid="140521">These Treasure Chests contain a random guaranteed &lt;color=0.80 0.32 1.0&gt;Epic&lt;/color&gt; or &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; item from the &lt;color=1.0 1.0 0.0&gt;Celeste&lt;/color&gt; and &lt;color=1.0 1.0 0.0&gt;Classic&lt;/color&gt; sets. (&lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items only exist in level 40 Chests.)</string>
 		<string _locid="140522">Guaranteed Epic Chest (Level %d)</string>
-		<string _locid="140523">These Treasure Chests contain a random guaranteed &lt;color=0.80 0.32 1.0&gt;Epic&lt;/color&gt; item from the &lt;color=1.0 1.0 0.0&gt;Celeste&lt;/color&gt; and &lt;color=1.0 1.0 0.0&gt;Classic&lt;/color&gt; sets.</string>
+		<string _locid="140523">These Treasure Chests contain a random guaranteed &lt;color=0.80 0.32 1.0&gt;Epic&lt;/color&gt; item from the &lt;color=1.0 1.0 0.0&gt;Celeste&lt;/color&gt; and &lt;color=1.0 1.0 0.0&gt;Classic&lt;/color&gt; sets. (&lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items only exist in level 40 Chests.)</string>
 		<!-- ====================================================-->
 		<!-- Celeste New Advisors -->
 		<string _locid="150001">Alexander the Great</string>
@@ -17695,7 +17727,39 @@
 		<string _locid="160127">NL</string>
 		<string _locid="160126">PT</string>
 		<string _locid="160130">MULTI</string>
-		<!-- ==================================================== -->
+		<!-- ====================================================-->
+		<!-- Bahrams Server Stuff (160200-170000) -->
+		<!-- Coin Winner Messages in Chat (160200 - 160300) -->
+		<string _locid="160200">Good dawnings to Bahram&apos;s friends near and far. %1 is the lucky winner of this week&apos;s Coin prize in Bahram&apos;s lottery!</string>
+		<string _locid="160201">Coin Winner Message 2</string>
+		<string _locid="160202">Coin Winner Message 3</string>
+		<string _locid="160203">Coin Winner Message 4</string>
+		<string _locid="160204">Coin Winner Message 5</string>
+		<!-- Gear Winner Messages in Chat (160301 - 160400) -->
+		<string _locid="160301">By Hormzad&apos;s grace, %1 is the lucky winner of this week&apos;s Gear prize in Bahram&apos;s lottery!</string>
+		<string _locid="160302">Gear Winner Message 2</string>
+		<string _locid="160303">Gear Winner Message 3</string>
+		<string _locid="160304">Gear Winner Message 4</string>
+		<string _locid="160305">Gear Winner Message 5</string>
+		<!-- Last Call Messages (160401 - 160500) -->
+		<string _locid="160401">Last Call Message 1</string>
+		<string _locid="160402">Last Call Message 2</string>
+		<string _locid="160403">Last Call Message 3</string>
+		<string _locid="160404">Last Call Message 4</string>
+		<string _locid="160405">Last Call Message 5</string>
+		<!-- Coin Winner Messages in Mail (160501 - 160600) -->
+		<string _locid="160501">Coin Winner Message in Mail 1</string>
+		<string _locid="160502">Coin Winner Message in Mail 2</string>
+		<string _locid="160503">Coin Winner Message in Mail 3</string>
+		<string _locid="160504">Coin Winner Message in Mail 4</string>
+		<string _locid="160505">Coin Winner Message in Mail 5</string>
+		<!-- Gear Winner Messages in Mail (160601 - 160700) -->
+		<string _locid="160601">Gear Winner Message in Mail 1</string>
+		<string _locid="160602">Gear Winner Message in Mail 2</string>
+		<string _locid="160603">Gear Winner Message in Mail 3</string>
+		<string _locid="160604">Gear Winner Message in Mail 4</string>
+		<string _locid="160605">Gear Winner Message in Mail 5</string>
+		<!-- ====================================================-->
 		<!-- Celeste Vendor Stuff -->
 		<string _locid="170001">Epic Treasure Chest</string>
 		<string _locid="170002">Classic Legendary Treasure Chest</string>
@@ -19484,7 +19548,8 @@
 		<string _locid="420048">Abacus</string>
 		<string _locid="420049">Greatly reduces &lt;color=0.32 0.65 1.0&gt;Market&lt;/color&gt; exchange rates.*&lt;color=0.0 1.0 0.0&gt;-70% Buy/Sell Penalty&lt;/color&gt;</string>
 		<string _locid="420050">S.P.Q.R.</string>
-		<string _locid="420051">Reduces &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; cost and training time.*&lt;color=0.0 1.0 0.0&gt;-10% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-10% Training Time&lt;/color&gt;</string>
+		<string _locid="420051">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-10% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-10% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+35% Gold Conservation&lt;/color&gt;</string>
+		<!-- <string _locid="420051">Reduces &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; cost and training time.*&lt;color=0.0 1.0 0.0&gt;-10% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-10% Training Time&lt;/color&gt;</string> -->
 		<string _locid="420052">Aqueducts</string>
 		<string _locid="420053">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Engineer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+3 Health Regen. Per Second&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Health&lt;/color&gt;</string>
 		<string _locid="420054">Arch Construction</string>

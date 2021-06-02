@@ -762,7 +762,6 @@
 		<Cost resourcetype ='Wood'>15.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Sie_Scorpio">
-		<TrainPoints>23.0000</TrainPoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>15.000000</Damage>
@@ -1321,6 +1320,7 @@
 		<Armor type="Hand" value="0.0000"/>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
+			<Damage>32.000000</Damage>
 			<DamageType>Siege</DamageType>
 			<DamageBonus type="Building">6.000000</DamageBonus>
 		</ProtoAction>
@@ -1431,6 +1431,8 @@
 	<!-- ================-->
 	<!-- Palintonons and Stone and Log Throwers -->
 	<ProtoUnitOverride name="Pe_Sie_Palintonon">
+		<Armor type="Siege" value="0.4000"/>
+		<MaxHitpoints>390.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>58.000000</Damage>
@@ -1440,6 +1442,8 @@
 		<LOS>48.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Sie_Palintonon">
+		<Armor type="Siege" value="0.4000"/>
+		<MaxHitpoints>390.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>58.000000</Damage>
@@ -1449,6 +1453,8 @@
 		<LOS>48.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Sie_Trebuchet">
+		<Armor type="Siege" value="0.4000"/>
+		<MaxHitpoints>390.0000</MaxHitpoints>
 		<TrainPoints>45.0000</TrainPoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -1459,6 +1465,8 @@
 		<LOS>48.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Sie_Palintonon">
+		<Armor type="Siege" value="0.4000"/>
+		<MaxHitpoints>390.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>58.000000</Damage>
@@ -1526,6 +1534,8 @@
 		<Armor type ='Siege' value ='0.2000'/>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Sie_Palintonon">
+		<Armor type="Siege" value="0.4000"/>
+		<MaxHitpoints>390.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>58.000000</Damage>

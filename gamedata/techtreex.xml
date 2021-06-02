@@ -25143,7 +25143,7 @@
 			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
 				<Target type="ProtoUnit">Ce_Bldg_GoldMine</Target>
 			</Effect>
-			<Effect type="Data" action="Gather" amount="1.3000" scaling="0.0000" subtype="Yield" unittype="Gold" relativity="Percent">
+			<Effect type="Data" action="Gather" amount="1.2500" scaling="0.0000" subtype="Yield" unittype="Gold" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Bldg_GoldMine</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_CeltTechGoldmine1</Effect>
@@ -34318,8 +34318,9 @@
 	<Tech name="PVP_CeltTechGoldmine1" type="Normal">
 		<DBID>5801</DBID>
 		<DisplayNameID>110043</DisplayNameID>
-		<Cost resourcetype="Wood">100.0000</Cost>
-		<ResearchPoints>30.0000</ResearchPoints>
+		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Gold">150.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C03TechPVPGoldMine_ua</Icon>
 		<RolloverTextID>110218</RolloverTextID>
@@ -34541,6 +34542,9 @@
 			<Effect type="TechStatus" status="obtainable">PVP_GreekTechArmorWall3</Effect>
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" amount="-35.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
+				<Target type="ProtoUnit">Gr_Bldg_TownCenter</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -38189,8 +38193,8 @@
 	<Tech name="RomanTechSPQR" type="Normal">
 		<DBID>7069</DBID>
 		<DisplayNameID>420050</DisplayNameID>
-		<Cost resourcetype="Wood">100.0000</Cost>
-		<Cost resourcetype="Gold">100.0000</Cost>
+		<Cost resourcetype="Wood">175.0000</Cost>
+		<Cost resourcetype="Gold">175.0000</Cost>
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C05TechSPQR_ua</Icon>
@@ -38205,6 +38209,10 @@
 				<Target type="ProtoUnit">Ro_Civ_Villager</Target>
 			</Effect>
 			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Civ_Villager</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" action="Gather" amount="1.3500" scaling="0.0000" subtype="Yield" unittype="Gold" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Civ_Villager</Target>
 			</Effect>
 		</Effects>
@@ -38719,8 +38727,8 @@
 	<Tech name="PVP_RomanTechCivilEngineering" type="Normal">
 		<DBID>7088</DBID>
 		<DisplayNameID>420079</DisplayNameID>
-		<Cost resourcetype="Wood">250.0000</Cost>
-		<Cost resourcetype="Gold">250.0000</Cost>
+		<Cost resourcetype="Wood">125.0000</Cost>
+		<Cost resourcetype="Gold">125.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C05TechPVPCivilEngineering_ua</Icon>
