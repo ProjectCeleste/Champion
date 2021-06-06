@@ -68,6 +68,7 @@ module.exports = {
         this.swap(highlightedWords, 'Raider', 'Woad Raider')
         this.swap(highlightedWords, 'Siege', 'Siege Tower')
         this.swap(highlightedWords, 'Bowman', 'Cretan Bowman')
+        this.swap(highlightedWords, 'Axeman', 'Throwing Axeman')
 
         if (progress) {
             progress.update(language.length + 1)
