@@ -99,3 +99,22 @@ h5 {
 .no-wrap {
     white-space: nowrap;
 }
+
+.resource {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    background-size: contain;
+    &.wood {
+        background-image: url("~@/assets/img/Art/UserInterface/InGame/ResourceWood_ua.webp");
+    }
+    &.food {
+        background-image: url("~@/assets/img/Art/UserInterface/InGame/ResourceFood_ua.webp");
+    }
+    &.gold {
+        background-image: url("~@/assets/img/Art/UserInterface/InGame/ResourceGold_ua.webp");
+    }
+    &.stone {
+        background-image: url("~@/assets/img/Art/UserInterface/InGame/ResourceStone_ua.webp");
+    }
+}

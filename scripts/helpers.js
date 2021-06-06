@@ -114,6 +114,11 @@ module.exports = {
                      .replace(/&lt;color=0\.58 0\.74 0\.81&gt;(.*?)&lt;\/color&gt;/g, '<span class="text-silver">$1</span>')
                      .replace(/&lt;color=0\.92 0\.64 0\.19&gt;(.*?)&lt;\/color&gt;/g, '<span class="text-golden">$1</span>')
                      .replace(/&lt;color=0\.32 0\.65 1\.0&gt;(.*?)&lt;\/color&gt;/g, '<span class="text-highlight">$1</span>')
+                     .replace(/&lt;icon=&quot;\(32\)\(UserInterface\/InGame\/ResourceWood_ua\)&quot;&gt;/g, `<span class="resource wood"></span>`)
+                     .replace(/&lt;icon=&quot;\(32\)\(UserInterface\/InGame\/ResourceFood_ua\)&quot;&gt;/g, `<span class="resource food"></span>`)
+                     .replace(/&lt;icon=&quot;\(32\)\(UserInterface\/InGame\/ResourceStone_ua\)&quot;&gt;/g, `<span class="resource stone"></span>`)
+                     .replace(/&lt;icon=&quot;\(32\)\(UserInterface\/InGame\/ResourceGold_ua\)&quot;&gt;/g, `<span class="resource gold"></span>`)
+                     .replace(/\\n/g, `<br/>`)
     },
     parseUnitStats(unit, stats) {
         if (unit.MaxHitpoints) {
