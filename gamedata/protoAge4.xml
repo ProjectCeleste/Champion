@@ -116493,7 +116493,7 @@
 		<ShortRolloverTextID>52408</ShortRolloverTextID>
 		<InitialHitpoints>700.0000</InitialHitpoints>
 		<MaxHitpoints>700.0000</MaxHitpoints>
-		<LOS>53.0000</LOS>
+		<LOS>30.0000</LOS>
 		<ProjectileProtoUnit>Proj_BoltClusterLarge</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>23.0000</TrainPoints>

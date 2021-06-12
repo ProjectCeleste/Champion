@@ -34546,6 +34546,9 @@
 			<Effect type="Data" amount="-35.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
 				<Target type="ProtoUnit">Gr_Bldg_TownCenter</Target>
 			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.0000" scaling="0.0000" subtype="DamageArea" relativity="Absolute">
+				<Target type="ProtoUnit">Gr_Sie_Palintonon</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="PVP_Eg_Ct_BldgTownCenter1" type="Normal">
@@ -34593,6 +34596,9 @@
 			<Effect type="Data" amount="-35.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
 				<Target type="ProtoUnit">Eg_Bldg_TownCenter</Target>
 			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.0000" scaling="0.0000" subtype="DamageArea" relativity="Absolute">
+				<Target type="ProtoUnit">Eg_Sie_Trebuchet</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="PVP_Pe_Ct_BldgTownCenter1" type="Normal">
@@ -34618,6 +34624,9 @@
 			</Effect>
 			<Effect type="Data" amount="-35.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
 				<Target type="ProtoUnit">Pe_Bldg_TownCenter</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.0000" scaling="0.0000" subtype="DamageArea" relativity="Absolute">
+				<Target type="ProtoUnit">Pe_Sie_Palintonon</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -34645,6 +34654,9 @@
 			</Effect>
 			<Effect type="Data" amount="-35.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
 				<Target type="ProtoUnit">Ce_Bldg_TownCenter</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.0000" scaling="0.0000" subtype="DamageArea" relativity="Absolute">
+				<Target type="ProtoUnit">Ce_Sie_Palintonon</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -34720,6 +34732,9 @@
 			</Effect>
 			<Effect type="Data" amount="-35.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_TownCenter</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.0000" scaling="0.0000" subtype="DamageArea" relativity="Absolute">
+				<Target type="ProtoUnit">Ba_Sie_Palintonon</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -38128,7 +38143,7 @@
 			<Effect type="Data" action="RangedAttack2" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
 				<Target type="ProtoUnit">Ro_Shp_Enneris</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="LOS" relativity="Percent">
+			<Effect type="Data" amount="1.7500" scaling="0.0000" subtype="LOS" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Shp_Enneris</Target>
 			</Effect>
 			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="UpdateVisual" unittype="Ro_Shp_Enneris" relativity="Absolute">

@@ -17124,7 +17124,7 @@
 		<string _locid="110176">Improves &lt;color=0.32 0.65 1.0&gt;Druid&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110177">Improves &lt;color=0.32 0.65 1.0&gt;Chariot Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;</string>
 		<string _locid="110178">Improves &lt;color=0.32 0.65 1.0&gt;Ballista&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110179">Long-range attack with small area damage, very effective against Buildings and Infantry</string>
+		<string _locid="110179">Long-range attack with small area damage, very effective against Infantry and Buildings</string>
 		<string _locid="110180">Reduces damage of nearby enemy units by 5%</string>
 		<string _locid="110181">Improves &lt;color=0.32 0.65 1.0&gt;Druid&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Augur&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Healing Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110182">Improves Egyptian &lt;color=0.32 0.65 1.0&gt;Priest&lt;/color&gt; units.*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;</string>
@@ -18495,6 +18495,24 @@
 		<string _locid="201250">Research Burning Pitch (PvE)</string>
 		<string _locid="201251">Research Reinforced Cart (Babylon)</string>
 		<string _locid="201252">Research Cargo Expansion (Babylon)</string>
+		<string _locid="201253">Find Norse Raven</string>
+		<!-- === -->
+		<string _locid="201254">Find Priest Unit Hotkeys</string>
+		<string _locid="201255">Find Greek Priest</string>
+		<string _locid="201256">Find Egyptian Priestess of Ra</string>
+		<string _locid="201257">Find Egyptian Priest of Set</string>
+		<string _locid="201258">Find Egyptian Priest of Ptah</string>
+		<string _locid="201259">Find Celtic Druid</string>
+		<string _locid="201260">Find Celtic Augur</string>
+		<string _locid="201261">Find Persian Magus</string>
+		<string _locid="201262">Find Roman Pontifex</string>
+		<string _locid="201263">Find Roman Clinicus</string>
+		<string _locid="201264">Find Babylonian Priest</string>
+		<string _locid="201265">Find Norse Seer</string>
+		<string _locid="201266">Find Norse Rhapsode</string>
+		<string _locid="201267">Find Indian Guru</string>
+		<string _locid="201268">Select All Spearmen</string>
+		<string _locid="201269">Select All Land Military (no Scouts or Priests)</string>
 		<!-- ====================================================-->
 		<!-- New Server Tooltips (202001-205000) -->
 		<!-- ==================================================== -->
@@ -19542,7 +19560,7 @@
 		<string _locid="420042">Liburnian Champion</string>
 		<string _locid="420043">Improves &lt;color=0.32 0.65 1.0&gt;Liburnian&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;</string>
 		<string _locid="420044">Enneris Champion</string>
-		<string _locid="420045">Improves &lt;color=0.32 0.65 1.0&gt;Enneris&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Enables Special Attack vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Line-of-Sight&lt;/color&gt;</string>
+		<string _locid="420045">Improves &lt;color=0.32 0.65 1.0&gt;Enneris&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Enables Special Attack vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+75% Line-of-Sight&lt;/color&gt;</string>
 		<string _locid="420046">Roman Roads</string>
 		<string _locid="420047">Improves &lt;color=0.32 0.65 1.0&gt;Caravan&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;</string>
 		<string _locid="420048">Abacus</string>
