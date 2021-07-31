@@ -17,6 +17,7 @@
 		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>
 		<hitpercent>1.0</hitpercent>
 		<hitpercenttype>CriticalAttack</hitpercenttype>
+		<damageflags>Gaia Enemy</damageflags>
 	</action>
 	<action>
 		<name stringid="58252">BuildingAttack</name>
@@ -38,6 +39,7 @@
 		<damagebonus type="All">1.0</damagebonus>
 		<targetspeedboost>1.75</targetspeedboost>
 		<active>0</active>
+		<damageflags>Gaia Enemy</damageflags>
 	</action>
 	<action>
 		<name>Build</name>
@@ -57,9 +59,9 @@
 	<action>
 		<name stringid="57824">SelfHeal</name>
 		<type>Heal</type>
-		<active>0</active>
+		<active>1</active>
 		<maxrange>12</maxrange>
-		<rate type="LogicalTypeHealed">5.0 </rate>
+		<rate type="LogicalTypeHealed">0.5 </rate>
 		<persistent>1</persistent>
 	</action>
 	<action>

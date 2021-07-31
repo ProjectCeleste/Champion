@@ -20363,9 +20363,6 @@
 			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
 				<Target type="ProtoUnit">Ce_Bldg_TownCenter</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="1.0000" scaling="0.0000" subtype="DamageArea" relativity="Absolute">
-				<Target type="ProtoUnit">Ce_Sie_Palintonon</Target>
-			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="C01_L05_A" type="Normal">
@@ -27708,10 +27705,6 @@
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_BabylonRMAge4</Effect>
 			<Effect type="TechStatus" status="active">BabylonRMAge3</Effect>
-			<Effect type="Data" action="RangedAttack" amount="1.0000" scaling="0.0000" subtype="DamageArea" relativity="Absolute">
-				<Target type="ProtoUnit">Ba_Sie_SiegeTower</Target>
-			</Effect>
-			<!--EDIT ADD-->
 		</Effects>
 	</Tech>
 	<Tech name="BabylonTechArmorWall1" type="Normal">
@@ -30854,9 +30847,6 @@
 			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
 				<Target type="ProtoUnit">No_Bldg_TownCenter</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="1.0000" scaling="0.0000" subtype="DamageArea" relativity="Absolute">
-				<Target type="ProtoUnit">No_Sie_Palintonon</Target>
-			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="NorthernHero02_Action02" type="Normal">
@@ -32327,7 +32317,7 @@
 	<Tech name="PVP_EgyptTechAxeman_Upgrade1" type="Normal">
 		<DBID>5724</DBID>
 		<DisplayNameID>68582</DisplayNameID>
-		<Cost resourcetype="Gold">450.0000</Cost>
+		<Cost resourcetype="Gold">400.0000</Cost>
 		<ResearchPoints>40.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\EgyptTechAxemanS_ua</Icon>
@@ -32342,7 +32332,7 @@
 			<Effect type="Data" action="MeleeAttack" amount="1.0000" scaling="0.0000" subtype="DamageArea" relativity="Absolute">
 				<Target type="ProtoUnit">Eg_Inf_Axeman</Target>
 			</Effect>
-			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Inf_Axeman</Target>
 			</Effect>
 			<!--EDIT ORG 1.2500-->
@@ -32635,9 +32625,9 @@
 			<!-- <Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Arc_Bowman</Target>
 			</Effect> -->
-			<Effect type="Data" action="RangedAttack" amount="1.1000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+			<!-- <Effect type="Data" action="RangedAttack" amount="1.1000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Arc_Bowman</Target>
-			</Effect>
+			</Effect> -->
 			<Effect type="Data" action="RangedAttack" amount="1.1000" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Arc_Bowman</Target>
 			</Effect>
@@ -32812,7 +32802,7 @@
 	<Tech name="PVP_NorseTechRaider_Upgrade1" type="Normal">
 		<DBID>5740</DBID>
 		<DisplayNameID>67587</DisplayNameID>
-		<Cost resourcetype="Gold">300.0000</Cost>
+		<Cost resourcetype="Gold">400.0000</Cost>
 		<ResearchPoints>40.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C07TechRaiderChampion_ua</Icon>
@@ -32824,7 +32814,10 @@
 		</Prereqs>
 		<Effects>
 			<Effect type="SetName" proto="No_Cav_Raider" culture="none" newName="67589"/>
-			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
+				<Target type="ProtoUnit">No_Cav_Raider</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">No_Cav_Raider</Target>
 			</Effect>
 			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
@@ -32950,7 +32943,7 @@
 	<Tech name="PVP_NorseTechBerserker_Upgrade1" type="Normal">
 		<DBID>5746</DBID>
 		<DisplayNameID>67580</DisplayNameID>
-		<Cost resourcetype="Gold">1200.0000</Cost>
+		<Cost resourcetype="Gold">1000.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C07TechBerserkerChampion_ua</Icon>
@@ -32963,6 +32956,9 @@
 		<Effects>
 			<Effect type="SetName" proto="No_Inf_Berserker" culture="none" newName="67583"/>
 			<Effect type="Data" action="SelfHeal" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
+				<Target type="ProtoUnit">No_Inf_Berserker</Target>
+			</Effect>
+			<Effect type="Data" action="SelfHeal" amount="4.0000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
 				<Target type="ProtoUnit">No_Inf_Berserker</Target>
 			</Effect>
 			<Effect type="Data" action="Charge" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
@@ -33396,12 +33392,12 @@
 			<!-- <Effect type="Data" action="RangedAttack" amount="0.7500" scaling="0.0000" subtype="TargetSpeedBoost" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
 			</Effect> -->
-			<Effect type="Data" action="RangedAttack" amount="1.1000" scaling="0.0000" subtype="Haste" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="1.1000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+			<!-- <Effect type="Data" action="RangedAttack" amount="1.1000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
-			</Effect>
+			</Effect> -->
 		</Effects>
 	</Tech>
 	<Tech name="PVP_GreekTechPalintonon_Upgrade1" type="Normal">
@@ -33687,9 +33683,10 @@
 			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Inf_Spearman</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Inf_Spearman</Target>
 			</Effect>
+			<!-- EDIT ORG 1.25 -->
 			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Inf_Spearman</Target>
 			</Effect>
@@ -33887,13 +33884,16 @@
 			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Pe_Arc_Takabara</Target>
 			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Arc_Takabara</Target>
+			</Effect>
 			<Effect type="SetName" proto="Pe_Arc_Takabara" culture="none" newName="64638"/>
 		</Effects>
 	</Tech>
 	<Tech name="PVP_CeltTechBowman_Upgrade1" type="Normal">
 		<DBID>5782</DBID>
 		<DisplayNameID>64648</DisplayNameID>
-		<Cost resourcetype="Gold">800.0000</Cost>
+		<Cost resourcetype="Gold">1000.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C03TechBowmanChampion_ua</Icon>
@@ -33910,6 +33910,9 @@
 			<Effect type="SetName" proto="Ce_Arc_Bowman" culture="none" newName="64649"/>
 			<!-- EDIT ADDED -->
 			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Arc_Bowman</Target>
 			</Effect>
 		</Effects>
@@ -34546,8 +34549,8 @@
 			<Effect type="Data" amount="-35.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
 				<Target type="ProtoUnit">Gr_Bldg_TownCenter</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="1.0000" scaling="0.0000" subtype="DamageArea" relativity="Absolute">
-				<Target type="ProtoUnit">Gr_Sie_Palintonon</Target>
+			<Effect type="Data" amount="150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">Gr_Civ_Caravan</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -34590,14 +34593,11 @@
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="1.0000" scaling="0.0000" subtype="DamageArea" relativity="Absolute">
-				<Target type="ProtoUnit">Eg_Arc_ElephantArcher</Target>
-			</Effect>
 			<Effect type="Data" amount="-35.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
 				<Target type="ProtoUnit">Eg_Bldg_TownCenter</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="1.0000" scaling="0.0000" subtype="DamageArea" relativity="Absolute">
-				<Target type="ProtoUnit">Eg_Sie_Trebuchet</Target>
+			<Effect type="Data" amount="150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">Eg_Civ_Caravan</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -34625,8 +34625,8 @@
 			<Effect type="Data" amount="-35.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
 				<Target type="ProtoUnit">Pe_Bldg_TownCenter</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="1.0000" scaling="0.0000" subtype="DamageArea" relativity="Absolute">
-				<Target type="ProtoUnit">Pe_Sie_Palintonon</Target>
+			<Effect type="Data" amount="150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">Pe_Civ_Caravan</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -34655,8 +34655,11 @@
 			<Effect type="Data" amount="-35.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
 				<Target type="ProtoUnit">Ce_Bldg_TownCenter</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="1.0000" scaling="0.0000" subtype="DamageArea" relativity="Absolute">
-				<Target type="ProtoUnit">Ce_Sie_Palintonon</Target>
+			<Effect type="Data" amount="150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">Ce_Civ_Caravan</Target>
+			</Effect>
+			<Effect type="Data" action="Charge" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Ce_Inf_WoadRaider</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -34733,8 +34736,8 @@
 			<Effect type="Data" amount="-35.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_TownCenter</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="1.0000" scaling="0.0000" subtype="DamageArea" relativity="Absolute">
-				<Target type="ProtoUnit">Ba_Sie_Palintonon</Target>
+			<Effect type="Data" amount="150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">Ba_Civ_Caravan</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -34762,6 +34765,9 @@
 			</Effect>
 			<Effect type="Data" amount="-35.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
 				<Target type="ProtoUnit">No_Bldg_TownCenter</Target>
+			</Effect>
+			<Effect type="Data" amount="150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">No_Civ_Caravan</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -36183,10 +36189,10 @@
 		</Prereqs>
 		<Effects>
 			<Effect type="SetName" proto="No_Inf_Spearman" culture="none" newName="67559"/>
-			<Effect type="Data" amount="1.1510" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_Spearman</Target>
 			</Effect>
-			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_Spearman</Target>
 			</Effect>
 		</Effects>
@@ -36618,7 +36624,7 @@
 	<Tech name="PVP_CeltTechCarpentom_Upgrade1" type="Normal">
 		<DBID>6671</DBID>
 		<DisplayNameID>64651</DisplayNameID>
-		<Cost resourcetype="Gold">1000.0000</Cost>
+		<Cost resourcetype="Gold">800.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C03TechCarpentomChampion_ua</Icon>
@@ -38547,6 +38553,9 @@
 			<Effect type="Data" amount="-2.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
 				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
 			</Effect>
+			<Effect type="Data" amount="150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Civ_Caravan</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="PVP_Ro_Ct_BldgDock1" type="Normal">
@@ -39885,13 +39894,13 @@
 			<SpecificAge>Age1</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Gr_Inf_Hoplite</Target>
 			</Effect>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Gr_Inf_Hypaspist</Target>
 			</Effect>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Gr_Inf_Spearman</Target>
 			</Effect>
 			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
@@ -40117,13 +40126,13 @@
 			<SpecificAge>Age1</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Inf_Spearman</Target>
 			</Effect>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Inf_Axeman</Target>
 			</Effect>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Arc_Slinger</Target>
 			</Effect>
 			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
@@ -40233,16 +40242,16 @@
 			<SpecificAge>Age1</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Inf_LongSwordsman</Target>
 			</Effect>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Inf_WoadRaider</Target>
 			</Effect>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Inf_Spearman</Target>
 			</Effect>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Inf_Champion</Target>
 			</Effect>
 			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
@@ -40465,10 +40474,10 @@
 			<SpecificAge>Age1</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Pe_Inf_Sparabara</Target>
 			</Effect>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Pe_Inf_Spearman</Target>
 			</Effect>
 			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
@@ -40655,13 +40664,13 @@
 			<SpecificAge>Age1</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Inf_Spearman</Target>
 			</Effect>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
 			</Effect>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Cav_Eques</Target>
 			</Effect>
 			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
@@ -40931,13 +40940,13 @@
 			<SpecificAge>Age1</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
 			</Effect>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Inf_Spearman</Target>
 			</Effect>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Inf_RoyalGuard</Target>
 			</Effect>
 			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
@@ -41163,19 +41172,19 @@
 			<SpecificAge>Age1</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
 			</Effect>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_Spearman</Target>
 			</Effect>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_Ulfhednar</Target>
 			</Effect>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_Axeman</Target>
 			</Effect>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_Berserker</Target>
 			</Effect>
 			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
@@ -43794,6 +43803,12 @@
 			<Effect type="Data" amount="8.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Civ_OxCart</Target>
 			</Effect>
+			<Effect type="Data" action="SelfHeal" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
+				<Target type="ProtoUnit">Ba_Civ_OxCart</Target>
+			</Effect>
+			<Effect type="Data" action="SelfHeal" amount="2.0000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
+				<Target type="ProtoUnit">Ba_Civ_OxCart</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="PVP_Pe_Ct_UnitImmortal1" type="Normal">
@@ -43850,11 +43865,11 @@
 	<Tech name="PVP_NorseTechSkirmisher_Upgrade1" type="Normal">
 		<DBID>7315</DBID>
 		<DisplayNameID>67555</DisplayNameID>
-		<Cost resourcetype="Gold">250.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
 		<ResearchPoints>40.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C07TechSkirmisherChampion_ua</Icon>
-		<RolloverTextID>67554</RolloverTextID>
+		<RolloverTextID>110222</RolloverTextID>
 		<ContentPack>24</ContentPack>
 		<Flag>IsAward</Flag>
 		<Prereqs>
@@ -43866,6 +43881,9 @@
 				<Target type="ProtoUnit">No_Arc_Skirmisher</Target>
 			</Effect>
 			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Arc_Skirmisher</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
 				<Target type="ProtoUnit">No_Arc_Skirmisher</Target>
 			</Effect>
 		</Effects>
@@ -44220,6 +44238,63 @@
 			</Effect>
 			<Effect type="Data" amount="1.3500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_RomanTechMarianReformation" type="Normal">
+		<DBID>5759</DBID>
+		<DisplayNameID>420060</DisplayNameID>
+		<Cost resourcetype="Food">300.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechMarianReformation_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<RolloverTextID>110221</RolloverTextID>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Aquilifer</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Centurion</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_PrimusPilus</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_No_Ct_UnitSkirmisher1" type="Normal">
+		<DBID>5760</DBID>
+		<DisplayNameID>67505</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>24</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">No_Arc_Skirmisher</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="0.8000" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">No_Arc_Skirmisher</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.2500" scaling="0.0000" subtype="Damage" relativity="Percent">
+				<Target type="ProtoUnit">No_Arc_Skirmisher</Target>
 			</Effect>
 		</Effects>
 	</Tech>

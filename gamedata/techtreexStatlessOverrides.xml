@@ -250,6 +250,7 @@
 	<Tech name="NorseTechSkirmisher_Upgrade1">PVP_NorseTechSkirmisher_Upgrade1</Tech>
 	<Tech name="No_Ct_BldgGreatHall1">PVP_No_Ct_BldgGreatHall1</Tech>
 	<Tech name="NorseTechStoneThrower_Upgrade1">PVP_NorseTechStoneThrower_Upgrade1</Tech>
+	<Tech name="No_Ct_UnitSkirmisher1">PVP_No_Ct_UnitSkirmisher1</Tech>
 	<!-- RO -->
 	<Tech name="RomanCapAge3">PVP_RomanCapAge3</Tech>
 	<Tech name="RomanCapAge4">PVP_RomanCapAge4</Tech>
@@ -273,6 +274,7 @@
 	<Tech name="Ro_Ct_UnitScorpio1">PVP_Ro_Ct_UnitScorpio1</Tech>
 	<Tech name="RomanTechLegionary_Upgrade1">PVP_RomanTechLegionary_Upgrade1</Tech>
 	<Tech name="RomanTechDecurion_Upgrade1">PVP_RomanTechDecurion_Upgrade1</Tech>
+	<Tech name="RomanTechMarianReformation">PVP_RomanTechMarianReformation</Tech>
 	<!-- GLOBAL -->
 	<Tech name="TechCaravan1">PVP_TechCaravan1</Tech>
 </TechTreeOverrides>

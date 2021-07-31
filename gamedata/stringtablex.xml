@@ -12151,7 +12151,8 @@
 		<string _locid="63722">Civilization Packs</string>
 		<string _locid="63723">Boosters</string>
 		<string _locid="63724">Search Time:</string>
-		<string _locid="63725">Take charge with the Celtic infantry!\n \nSpirited Celtic warriors paint themselves before battle and arm themselves with metalworking and crafting skills.\n \nCommand the fleet-footed Woad Raiders and the high-health Champions in more than 80 unique quests, including multi-stage missions. And revitalize your siegeless warriors using healing units: the fierce-fighting Druids and the buff-casting Augurs. \n \nUnlock Rare and Epic gear, Advisors, and Ranked PvP; increase your Capital City warehouse storage; and add more Workshops. Get the Premium Celt Civilization Pack today!</string>
+		<string _locid="63725">Take charge with the Celtic infantry!\n \nSpirited Celtic warriors paint themselves before battle and arm themselves with metalworking and crafting skills.\n \nCommand the fleet-footed Woad Raiders and the high-health Champions in more than 80 unique quests, including multi-stage missions. And revitalize your siegeless warriors using healing units: the fierce-fighting Druids and the buff-casting Augurs. \n \n \n</string>
+		<!-- <string _locid="63725">Take charge with the Celtic infantry!\n \nSpirited Celtic warriors paint themselves before battle and arm themselves with metalworking and crafting skills.\n \nCommand the fleet-footed Woad Raiders and the high-health Champions in more than 80 unique quests, including multi-stage missions. And revitalize your siegeless warriors using healing units: the fierce-fighting Druids and the buff-casting Augurs. \n \nUnlock Rare and Epic gear, Advisors, and Ranked PvP; increase your Capital City warehouse storage; and add more Workshops. Get the Premium Celt Civilization Pack today!</string> -->
 		<string _locid="63726">More than 80 unique quests, including multi-stage missions</string>
 		<string _locid="63727">Infantry-focused military, minimal siege units</string>
 		<string _locid="63728">New! Woad Raider and Champion units, mystical Druid and Augur healing units</string>
@@ -16842,7 +16843,7 @@
 		<!-- ==================================================== -->
 		<!-- NEW ATHENS -->
 		<string _locid="100019">Athens</string>
-		<string _locid="100020">Athens is one of the biggest and oldest cities in all of Greece. The city itself is built around the Athenian Acropolis, a mountain plateau where temples to the gods stand tall. Due to its geographical position, Athens profits from the Aegean trade and has grown wealthy over the years, to the envy of many. Despite being several kilometers away from the coast, the Athenians built huge walls to connect their city with the port of Piraeus. \n \nUnlike the other Greek city-states, Athens is ruled through democracy. Every citizen of Athenian birth can participate in political affairs, with the Archons and the Strategos being the de-facto rulers of the city. \n \nThe most famous legend surrounding Athens&apos; founding was that of Theseus. According to the legend, king Aegeus&apos; son Theseus went to Crete to slay the minotaur so he could save his countrymen from a terrible fate. Unfortunately, Theseus forgot to hoist the white sails to indicate his victory, and Aegeus, seeing his black sails, cast himself from the Attic cliffs out of sorrow because he presumed Theseus had died. Theseus&apos; ship was preserved in the harbor for centuries thereafter.</string>
+		<string _locid="100020">Athens is the largest Greek city and in many ways the cradle of Western culture due to its advances in art, science, and philosophy. It is also widely considered the birthplace of democracy. The iconic Parthenon watches over the city from atop the Acropolis.</string>
 		<string _locid="100021">Hoplite Leader</string>
 		<string _locid="100022">Professor Socrates</string>
 		<string _locid="100023">Hail to you stranger! I still need your help, are you interested in helping out?</string>
@@ -16986,13 +16987,13 @@
 		<string _locid="110038">Agriculture</string>
 		<string _locid="110039">Royal Agriculture</string>
 		<string _locid="110040">Advances civilization to Silver Age and improves &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Advance to Silver Age&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1 Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25%&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Guard Tower&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Bonus Damage vs.&lt;/color&gt; &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;</string>
-		<string _locid="110041">Improves &lt;color=0.32 0.65 1.0&gt;Raider&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Snare Resistance &lt;/color&gt;</string>
+		<string _locid="110041">Improves &lt;color=0.32 0.65 1.0&gt;Raider&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Snare Resistance &lt;/color&gt;</string>
 		<string _locid="110042">Increases capacity of &lt;color=0.32 0.65 1.0&gt;Gold Mine&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+5 Villager Capacity&lt;/color&gt;</string>
 		<string _locid="110043">Gold Rush</string>
 		<string _locid="110044">Improves &lt;color=0.32 0.65 1.0&gt;Elephant Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Crush Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110045">Reduces training time of &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt;, but changes their cost to Gold.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-35 Food Cost&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;+35 Gold Cost&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Can Be Toggled On/Off&lt;/color&gt;</string>
 		<string _locid="110046">Activate Paid Labor - Villagers train in 30% less time, but changes their cost to Gold</string>
-		<string _locid="110047">Improves &lt;color=0.32 0.65 1.0&gt;Berserker&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5 Health Regen. Per Second&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Charge&lt;/color&gt;</string>
+		<string _locid="110047">Improves &lt;color=0.32 0.65 1.0&gt;Berserker&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+4 Health Regen. Per Second&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Charge&lt;/color&gt;</string>
 		<string _locid="110048">Improves &lt;color=0.32 0.65 1.0&gt;Magus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Conversion Rate&lt;/color&gt;</string>
 		<string _locid="110049">Improves &lt;color=0.32 0.65 1.0&gt;Priest&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Conversion Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Conversion Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Line-of-Sight&lt;/color&gt;</string>
 		<string _locid="110050">Grand Priest</string>
@@ -17005,14 +17006,14 @@
 		<string _locid="110057">Improves &lt;color=0.32 0.65 1.0&gt;Camel Rider&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;</string>
 		<string _locid="110058">Improves &lt;color=0.32 0.65 1.0&gt;Chariot Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-25% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;</string>
 		<string _locid="110059">Improves &lt;color=0.32 0.65 1.0&gt;War Elephant&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Conversion Resistance&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110060">Improves &lt;color=0.32 0.65 1.0&gt;Throwing Axeman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Ignore Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Attack Rate&lt;/color&gt;</string>
+		<string _locid="110060">Improves &lt;color=0.32 0.65 1.0&gt;Throwing Axeman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Ignore Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Attack Rate&lt;/color&gt;</string>
 		<string _locid="110061">Improves &lt;color=0.32 0.65 1.0&gt;Palintonon&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Line-of-Sight&lt;/color&gt;</string>
 		<string _locid="110062">Improves &lt;color=0.32 0.65 1.0&gt;Horseman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Splash Damage Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Snare&lt;/color&gt;</string>
 		<string _locid="110063">Improves &lt;color=0.32 0.65 1.0&gt;Hypaspist&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Health&lt;/color&gt;</string>
 		<string _locid="110064">Improves &lt;color=0.32 0.65 1.0&gt;Immortal&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-1 Population Count&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-20 Hitpoints&lt;/color&gt;</string>
 		<string _locid="110065">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-50% Gold Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-50% Training Time&lt;/color&gt;</string>
-		<string _locid="110066">Improves &lt;color=0.32 0.65 1.0&gt;Axeman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Area Damage&lt;/color&gt;</string>
-		<string _locid="110067">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-10% Training Time&lt;/color&gt;</string>
+		<string _locid="110066">Improves &lt;color=0.32 0.65 1.0&gt;Axeman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Area Damage&lt;/color&gt;</string>
+		<string _locid="110067">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-10% Training Time&lt;/color&gt;</string>
 		<string _locid="110068">Improves &lt;color=0.32 0.65 1.0&gt;Immortal&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;</string>
 		<string _locid="110069">Improves &lt;color=0.32 0.65 1.0&gt;Immortal&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110070">Improves &lt;color=0.32 0.65 1.0&gt;Ox Cart&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Ability to Garrison 15 &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-50% Training Time&lt;/color&gt;</string>
@@ -17042,7 +17043,7 @@
 		<string _locid="110094">Healing Ointment</string>
 		<string _locid="110095">Improves &lt;color=0.32 0.65 1.0&gt;Sparabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+60% Pierce Armor&lt;/color&gt;</string>
 		<string _locid="110096">Improves &lt;color=0.32 0.65 1.0&gt;Caravan&lt;/color&gt; trading.*&lt;color=0.0 1.0 0.0&gt;+10% Gold Trade&lt;/color&gt;</string>
-		<string _locid="110097">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;</string>
+		<string _locid="110097">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;</string>
 		<string _locid="110098">Decreases &lt;color=0.32 0.65 1.0&gt;Sacred Deer&lt;/color&gt; Training Time and Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; Food gathering from &lt;color=0.32 0.65 1.0&gt;Herdable&lt;/color&gt; animals.*&lt;color=0.0 1.0 0.0&gt;-25% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Gathering Rate&lt;/color&gt;</string>
 		<string _locid="110099">Gift of Druantia</string>
 		<string _locid="110100">Improves &lt;color=0.32 0.65 1.0&gt;Prodromos&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Siege&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Snare&lt;/color&gt;</string>
@@ -17059,41 +17060,41 @@
 		<string _locid="110111">Improves &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+0.25 Food Per Second&lt;/color&gt;</string>
 		<string _locid="110112">Improves &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+0.25 Food Per Second&lt;/color&gt;</string>
 		<string _locid="110113">Improves &lt;color=0.32 0.65 1.0&gt;Royal Guard&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Attack Rate&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;</string>
-		<string _locid="110114">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Hypaspist&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Hoplite&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-15% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110114">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Hypaspist&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Hoplite&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110115">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Hypaspist&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Hoplite&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110116">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Hypaspist&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Hoplite&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110117">Improves &lt;color=0.32 0.65 1.0&gt;Toxotes&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Peltast&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gastraphetes&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110118">Improves &lt;color=0.32 0.65 1.0&gt;Toxotes&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Peltast&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gastraphetes&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110119">Improves &lt;color=0.32 0.65 1.0&gt;Toxotes&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Peltast&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gastraphetes&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110120">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Axeman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-15% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110120">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Axeman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110121">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Axeman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110122">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Axeman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110123">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Long Swordsman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Woad Raider&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Champion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-15% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110123">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Long Swordsman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Woad Raider&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Champion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110124">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Long Swordsman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Woad Raider&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Champion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110125">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Long Swordsman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Woad Raider&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Champion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110126">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110127">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110128">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110129">Improves &lt;color=0.32 0.65 1.0&gt;Sparabara&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-15% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110129">Improves &lt;color=0.32 0.65 1.0&gt;Sparabara&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110130">Improves &lt;color=0.32 0.65 1.0&gt;Sparabara&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110131">Improves &lt;color=0.32 0.65 1.0&gt;Sparabara&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110132">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110133">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110134">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110135">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Eques&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-15% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110135">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Eques&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110136">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Eques&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110137">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Eques&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110138">Improves &lt;color=0.32 0.65 1.0&gt;Balearic Slinger&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Cretan Bowman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gallic Horseman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-10% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110139">Improves &lt;color=0.32 0.65 1.0&gt;Balearic Slinger&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Cretan Bowman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gallic Horseman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-10% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110140">Improves &lt;color=0.32 0.65 1.0&gt;Balearic Slinger&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Cretan Bowman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gallic Horseman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110141">Improves &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Centurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Aquilifer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Primus Pilus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+4&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+4&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Centurion&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+2&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Aquilifer&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110142">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Shield Bearer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Royal Guard&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-15% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110142">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Shield Bearer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Royal Guard&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110143">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Shield Bearer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Royal Guard&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110144">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Shield Bearer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Royal Guard&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110145">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110146">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110147">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110148">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Throwing Axeman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Harjar&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Berserker&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Ulfheðinn&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-15% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110148">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Throwing Axeman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Harjar&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Berserker&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Ulfheðinn&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110149">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Throwing Axeman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Harjar&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Berserker&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Ulfheðinn&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110150">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Throwing Axeman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Harjar&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Berserker&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Ulfheðinn&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110151">Improves &lt;color=0.32 0.65 1.0&gt;Skirmisher&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
@@ -17112,7 +17113,7 @@
 		<string _locid="110164">Imrpoves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Snare Resistance&lt;/color&gt;</string>
 		<string _locid="110165">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Line-of-Sight&lt;/color&gt;</string>
 		<string _locid="110166">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110167">Improves &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;</string>
+		<string _locid="110167">Improves &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110168">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Bonus Damage Immunity&lt;/color&gt;</string>
 		<string _locid="110169">Converts enemy units, heals friendly units</string>
 		<string _locid="110170">Converts enemy units, heals friendly units</string>
@@ -17131,18 +17132,18 @@
 		<string _locid="110183">Boosts movement speed of nearby friendly military units by 5%</string>
 		<string _locid="110184">Improves &lt;color=0.32 0.65 1.0&gt;Eques&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Snare Resistance &lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Pierce Armor&lt;/color&gt;</string>
 		<string _locid="110185">Improves &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Charge Attack\n(x1.75 Bonus Damage)&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110186">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;</string>
+		<string _locid="110186">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;</string>
 		<string _locid="110187">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Snare&lt;/color&gt;</string>
 		<string _locid="110188">Boosts health of nearby friendly units by 10%, Immune to Conversion</string>
 		<string _locid="110189">Improves &lt;color=0.32 0.65 1.0&gt;Farbjoðr&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Snare Resistance&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ability to Attack Mobile Units&lt;/color&gt;</string>
 		<string _locid="110190">Improves &lt;color=0.32 0.65 1.0&gt;Castellum&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ranged Attack&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ability to Garrison 5 &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;\n(Garrisoned &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;&lt;color=0.0 1.0 0.0&gt; Increase Ranged Attack Damage and Maximum Range)&lt;/color&gt;</string>
 		<string _locid="110191">Gift of Morrigan</string>
 		<string _locid="110192">Improves &lt;color=0.32 0.65 1.0&gt;Druid&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Damage Boost While Healing&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Larger Area Heal&lt;/color&gt;</string>
-		<string _locid="110193">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-100% Gold Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Attack Rate&lt;/color&gt;</string>
+		<string _locid="110193">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-100% Gold Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Attack Rate&lt;/color&gt;</string>
 		<string _locid="110194">Improves &lt;color=0.32 0.65 1.0&gt;Shield Bearer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Crush Armor&lt;/color&gt;</string>
 		<string _locid="110195">Increases attack range of &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;, but decreases their health.*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-10% Health&lt;/color&gt;</string>
 		<string _locid="110196">Improves &lt;color=0.32 0.65 1.0&gt;Priest&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Healing Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Conversion Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;</string>
-		<string _locid="110197">Improves &lt;color=0.32 0.65 1.0&gt;Ox Cart&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ability to Garrison 8 &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;</string>
+		<string _locid="110197">Improves &lt;color=0.32 0.65 1.0&gt;Ox Cart&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ability to Garrison 8 &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+2 Health Regen. Per Second&lt;/color&gt;</string>
 		<string _locid="110198">Improves &lt;color=0.32 0.65 1.0&gt;Ox Cart&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+4 Transport Capacity&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110199">Improves &lt;color=0.32 0.65 1.0&gt;Hoplite&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Snare&lt;/color&gt;</string>
 		<string _locid="110200">Improves &lt;color=0.32 0.65 1.0&gt;Ulfheðinn&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Snare&lt;/color&gt;</string>
@@ -17166,6 +17167,8 @@
 		<string _locid="110218">Improves &lt;color=0.32 0.65 1.0&gt;Gold Mine&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+5 Villager Capacity&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Conservation&lt;/color&gt;</string>
 		<string _locid="110219">Improves &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Damage&lt;/color&gt;</string>
 		<string _locid="110220">Improves &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+35% Bonus Damage Protection&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+35% Snare Resistance&lt;/color&gt;</string>
+		<string _locid="110221">Reduces cost of &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Centurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Aquilifer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Primus Pilus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Gold Cost&lt;/color&gt;</string>
+		<string _locid="110222">Improves &lt;color=0.32 0.65 1.0&gt;Skirmisher&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-25% Training Time&lt;/color&gt;</string>
 		<!-- ====================================================-->
 		<!-- Celeste New PvP Maps -->
 		<string _locid="130001" symbol="cStringMarshlands">Marshlands</string>
@@ -17183,6 +17186,25 @@
 		<string _locid="130013" symbol="cStringSpartaMapPool">Ranked Map Pool</string>
 		<string _locid="130014" symbol="cStringTiny">Tiny</string>
 		<string _locid="130015" symbol="cStringConnectedRivers">Connected Rivers</string>
+		<!-- ====================================================-->
+		<!-- Moes Rework -->
+		<string _locid="131000">Exclusive Gear!</string>
+		<string _locid="131001">Try your luck at getting one of these items:</string>
+		<string _locid="131002">In addition to the items you would usually find in these chests (each corresponding to the chest level), there is a small chance to find one of these &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items. \n \nThese items are exclusive to &lt;color=1.0 1.0 0.0&gt;Moe&apos;s Mystorium&lt;/color&gt; and cannot be found anywhere else.</string>
+		<string _locid="131003">Only in Level 10 Chests</string>
+		<string _locid="131004">Only in Level 15 Chests</string>
+		<string _locid="131005">Only in Level 20 Chests</string>
+		<string _locid="131006">Only in Level 25 Chests</string>
+		<string _locid="131007">Only in Level 30 Chests</string>
+		<string _locid="131008">Only in Level 35 Chests</string>
+		<string _locid="131009">Roman Toga</string>
+		<string _locid="131010">Jupiter&apos;s Lightning Arrows</string>
+		<string _locid="131011">Roman Concrete Walls</string>
+		<string _locid="131012">Cuirass of Ashoka</string>
+		<string _locid="131013">Pluto&apos;s Blessed War Shield</string>
+		<string _locid="131014">Tunic of Turin</string>
+		<string _locid="131015">Open the additional information panel.</string>
+		<string _locid="131016">Close the additional information panel.</string>
 		<!-- ====================================================-->
 		<!-- Heroic Spartan Vanity -->
 		<string _locid="140001">Vanity Shield</string>
@@ -17777,6 +17799,21 @@
 		<string _locid="170014">An unknown item waits for you inside this chest!</string>
 		<string _locid="170015">Crete Large Chest</string>
 		<string _locid="170016">An unknown item waits for you inside this chest!</string>
+		<!-- ====================================================-->
+		<!-- PvP Rules Page -->
+		<string _locid="170900">Tech Tree</string>
+		<string _locid="170901">Ranked PvP Code of Conduct</string>
+		<string _locid="170902">Rules</string>
+		<string _locid="170903">1. Play Fair, Play For Fun</string>
+		<string _locid="170904">We are a small community and we are all here to have fun. Wasting your opponent&apos;s time by hiding Town Centers in the corner of the map, not actively playing the match to win, or any similar activity that would needlessly prolong a match is greatly discouraged. \nThank you for helping us maintain a positive and fun environment for everyone playing the Ranked ladder.</string>
+		<string _locid="170906">2. Don&apos;t Use Multiple Accounts</string>
+		<string _locid="170907">Each player is allowed to have only one account. If it is determined by our moderator team that you are using multiple accounts, the mandatory minimum punishment is removal of all game items related to whatever multi accounting helped you achieve, and removal of all coin and empire points. \nThe maximum punishment if determined appropriate by our moderator team, is a permanent ban from the game.</string>
+		<string _locid="170908">3. Don&apos;t Play Arranged Matches</string>
+		<string _locid="170909">Ranked PvP is a competitive environment for players who want to get placed on the leaderboards. It is not meant to be used as a custom games environment. If you want to play games with or against your friends, please use the Arena. We monitor account activity in Sparta very closely to ensure the best possible experience for our players.</string>
+		<string _locid="170910">I Have Been Banned By Mistake. What Do I Do?</string>
+		<string _locid="170911">If you feel like you received a ban by mistake, you may submit a Ban Appeal ticket in our forums and your account will be placed under review. \n \nVisit www.projectceleste.com/rules for more information.</string>
+		<string _locid="170912">How Do I Report A Player?</string>
+		<string _locid="170913">If you see someone breaking these rules, please send a report to one of our Moderators at our Discord server and we will have a look at your report as soon as possible. Don&apos;t forget to include a screenshot, if possible. \nThank you for helping us keep the community the best it can be!</string>
 		<!-- ==================================================== -->
 		<!-- Celeste Winter Event Stuff -->
 		<string _locid="171000">Guarded Frost Fort</string>
@@ -18072,6 +18109,17 @@
 		<string _locid="191028">In addition to the rewards for Ranks 1 to 25, you will also get rewarded based on your placement in relation to every other player in each season. \n \nFor example, someone who finishes in Rank 6 will get rewards for both their Rank 6 placement, and the Extra Rewards from being in the Top 33%.</string>
 		<!-- Friends List -->
 		<string _locid="191050">You can add new friends via the &lt;color=1.0 1.0 0.0&gt;Friends&lt;/color&gt; menu in the &lt;color=1.0 1.0 0.0&gt;Launcher&lt;/color&gt;.</string>
+		<!-- Advisor Loadouts -->
+		<string _locid="191060">Select this slot to switch to &lt;color=1.0 1.0 0.0&gt;Advisor Loadout 1&lt;/color&gt;.</string>
+		<string _locid="191061">Select this slot to switch to &lt;color=1.0 1.0 0.0&gt;Advisor Loadout 2&lt;/color&gt;.</string>
+		<string _locid="191062">Select this slot to switch to &lt;color=1.0 1.0 0.0&gt;Advisor Loadout 3&lt;/color&gt;.</string>
+		<string _locid="191063">Select this slot to switch to &lt;color=1.0 1.0 0.0&gt;Advisor Loadout 4&lt;/color&gt;.</string>
+		<string _locid="191064">Select this slot to switch to &lt;color=1.0 1.0 0.0&gt;Advisor Loadout 5&lt;/color&gt;.</string>
+		<string _locid="191065">You are currently on &lt;color=1.0 1.0 0.0&gt;Advisor Loadout 1&lt;/color&gt;. \n \nAny changes that you make while having this slot selected will be automatically saved. Select other slots to switch to other Loadouts.</string>
+		<string _locid="191066">You are currently on &lt;color=1.0 1.0 0.0&gt;Advisor Loadout 2&lt;/color&gt;. \n \nAny changes that you make while having this slot selected will be automatically saved. Select other slots to switch to other Loadouts.</string>
+		<string _locid="191067">You are currently on &lt;color=1.0 1.0 0.0&gt;Advisor Loadout 3&lt;/color&gt;. \n \nAny changes that you make while having this slot selected will be automatically saved. Select other slots to switch to other Loadouts.</string>
+		<string _locid="191068">You are currently on &lt;color=1.0 1.0 0.0&gt;Advisor Loadout 4&lt;/color&gt;. \n \nAny changes that you make while having this slot selected will be automatically saved. Select other slots to switch to other Loadouts.</string>
+		<string _locid="191069">You are currently on &lt;color=1.0 1.0 0.0&gt;Advisor Loadout 5&lt;/color&gt;. \n \nAny changes that you make while having this slot selected will be automatically saved. Select other slots to switch to other Loadouts.</string>
 		<!-- ====================================================-->
 		<!-- NORSE PACK -->
 		<!-- REGION -->
@@ -18732,6 +18780,14 @@
 		<string _locid="202218">Fast, heavy-hitting, effective against Ranged, Siege and Priests</string>
 		<string _locid="202219">Trains Villagers and Ox Carts, resource drop site</string>
 		<string _locid="202220">Trains Villagers and Ox Carts, resource drop site, increases population limit by 20</string>
+		<!-- Summer Event 2021 -->
+		<string _locid="202221">Neb-Kemi</string>
+		<string _locid="202222">Belshazzar</string>
+		<string _locid="202223">Ashur&apos;s Quilted Armor of the Solstice</string>
+		<string _locid="202224">Ashur&apos;s Gauntlets of the Solstice</string>
+		<string _locid="202225">Ra&apos;s Hammer of the Solstice</string>
+		<string _locid="202226">Ishtar&apos;s Sword of the Solstice</string>
+		<string _locid="202227">Ishtar&apos;s Carved Plating of the Solstice</string>
 		<!-- ====================================================-->
 		<!-- New Gaia (205001-207000) -->
 		<!-- ==================================================== -->
@@ -18915,7 +18971,7 @@
 		<!-- ==== -->
 		<string _locid="209050">1. Barracks into Town Center</string>
 		<string _locid="209051">The goal of this build is to have some Age I Military Units early on to either put some pressure or defend against the opponent&apos;s pressure.</string>
-		<string _locid="209052">Start by sending your first 3 Villagers to your Hunt. \n \nThe next Villagers that are trained from your Town Center will go to the small Tree patches around the Town Center. \n \nOnce you have 200 Wood you can start building your Barracks. \n \nGather 50 more Wood so you can afford a Storehouse next to your Woodline. \n \nThe next Villagers from your Town Center will go to the Hunt to increase your Food income so you can afford making Villagers and Military Units. \n \nIf you use this opening to be aggressive you can use your units to harass your opponent’s Hunt or Woodline. When harassing their Woodline keep constant attention to your Units so they don’t get hit by too many shots from your opponent&apos;s Town Center. \n \nOnce you can sustain Villager and Military production, build a Storehouse next to your Stone Mine and start gathering Stone so you can build your second Town Center when you reach Age II.</string>
+		<string _locid="209052">Start by sending your first 3 Villagers to the nearby Trees. \n \nThe next Villagers that are trained from your Town Center will go to the nearest Huntables and build a Storehouse there. \n \nOnce you have 200 Wood (after spending 50 Wood to build your Hunt Storehouse) you can start building your Barracks. \n \nGather 50 more Wood so you can afford a Storehouse next to your Woodline. \n \nThe next Villagers from your Town Center will go to the Hunt to increase your Food income so you can afford making Villagers and Military Units. \n \nIf you use this opening to be aggressive you can use your units to harass your opponent’s Hunt or Woodline. When harassing their Woodline keep constant attention to your Units so they don’t get hit by too many shots from your opponent&apos;s Town Center. \n \nOnce you can sustain Villager and Military production, build a Storehouse next to your Stone Mine and start gathering Stone so you can build your second Town Center when you reach Age II.</string>
 		<string _locid="209053">1. Gather Wood from Trees</string>
 		<string _locid="209054">2. Build your Barracks</string>
 		<string _locid="209055">3. Start training Military</string>
@@ -19227,6 +19283,100 @@
 		<string _locid="304013">Summons a Norse Melee Scout and a Norse Ranged Scout</string>
 		<string _locid="304014">Indian Recon Man</string>
 		<string _locid="304015">Summons an Indian Scout</string>
+		<!-- ==================================================== -->
+		<!--- Civ Overview UI (305000-305999) -->
+		<string _locid="305000">Civ Overview</string>
+		<string _locid="305001">Salutations! \n \nI&apos;m King Minos, King of Crete, collector of Minotaur horns and owner of the biggest Maze in existence. \n \nCan&apos;t decide which civilization to pick? Click on one of the icons below to get a quick overview on each of them!</string>
+		<string _locid="305002">Strengths</string>
+		<string _locid="305003">Weaknesses</string>
+		<string _locid="305004">Key Units</string>
+		<!-- == -->
+		<string _locid="305100">The Greeks</string>
+		<string _locid="305101">Perfect For Beginners</string>
+		<string _locid="305102">The Greeks are the generalist civilization of Age of Empires Online. \n \nTheir gameplay is very straightforward and rock-paper-scissor oriented, giving them a clear answer to anything thrown at them. They are a great first choice for any beginner.</string>
+		<string _locid="305111">● Well-rounded Military</string>
+		<string _locid="305112">● Hard Counter Units</string>
+		<string _locid="305113">● Pop Efficient (Strong in the lategame)</string>
+		<string _locid="305114">● Quick to advance in Technology</string>
+		<string _locid="305121">● Mobility</string>
+		<string _locid="305122">● Lategame Economy Strength</string>
+		<string _locid="305123">● No access to early healing</string>
+		<!-- == -->
+		<string _locid="305200">The Egyptians</string>
+		<string _locid="305201">Powerful Elephants and Strength in Numbers</string>
+		<string _locid="305202">The most notable difference between Egyptians and other civilizations is their age-up and empowerment mechanics. They are able to age up by building Temples instead of researching a technology in their Town Center. Each of those temples provide them with unique and powerful priests that can be used for economic, military and utility purposes. \n \nThey have access to powerful War Elephants and Elephant Archers in their Fortress and their barracks units are cheap and very quick to produce. Just when you thought you&apos;ve won against the Egyptians, another stampede of powerful Elephants, Slingers, Axemen and Spearmen come swarming your way.</string>
+		<string _locid="305211">● Cheap, easy to replace Barracks Units</string>
+		<string _locid="305212">● Cost Efficient Units</string>
+		<string _locid="305213">● Map Control in the early game</string>
+		<string _locid="305214">● Able to keep training Villagers while aging up</string>
+		<string _locid="305215">● Powerful and flexible Priest Units</string>
+		<string _locid="305221">● Pop inefficient Barracks Units</string>
+		<string _locid="305222">● Somewhat vulnerable in the very early game</string>
+		<string _locid="305223">● Expensive Elephants that are costly to replace</string>
+		<!-- == -->
+		<string _locid="305300">The Celts</string>
+		<string _locid="305301">High Octane Gameplay</string>
+		<string _locid="305302">The Celts offer a unique gameplay experience unlike any other civilization by their incredibly strong Infantry Units and powerful Druids - who heal friendly units in battle and giving them a damage boost while doing so - and their ability to get temporary boosts through ritual animal sacrifices. \n \nEven though their Unit roster may have more holes in it than any other civilization, their brute force and frightening mobility makes for a potentially risky but very rewarding experience.</string>
+		<string _locid="305311">● Fast age-up</string>
+		<string _locid="305312">● Raiding and early game Strength</string>
+		<string _locid="305313">● Strong Infantry</string>
+		<string _locid="305314">● High Damage and Mobility</string>
+		<string _locid="305315">● Sustained Fights</string>
+		<string _locid="305321">● Low Health</string>
+		<string _locid="305322">● Lack of powerful lategame Siege Units</string>
+		<string _locid="305323">● Only one War Ship</string>
+		<!-- == -->
+		<string _locid="305400">The Persians</string>
+		<string _locid="305401">Versatility and Lategame Power</string>
+		<string _locid="305402">The Persians use Toggle Techs, which are a unique mechanic that offer powerful bonuses while having a cost in return. Able to be toggled on and off at any moment&apos;s notice, they allow the Persians to adjust their stategy on the fly and adapt to any situation. \n \nCommand the powerful Persian Immortals, who possess both a Melee and a Ranged attack and can decimate any Infantry unit in their wake, or the mighty Asabaras, extremely versatile and well-rounded Cavalry units who join the fight as early as Age 2.</string>
+		<string _locid="305411">● Adaptability</string>
+		<string _locid="305412">● Strong Ranged Units</string>
+		<string _locid="305413">● Powerful and mobile Stable Units</string>
+		<string _locid="305414">● Access to healing in the early game</string>
+		<string _locid="305415">● Toggle Techs</string>
+		<string _locid="305421">● Gold constrained</string>
+		<string _locid="305422">● Lots of different Production Buildings</string>
+		<!-- == -->
+		<string _locid="305500">The Romans</string>
+		<string _locid="305501">Quality over Quantity</string>
+		<string _locid="305502">The Romans bring a new aspect to Age of Empires Online - Officers. \nOfficers are powerful, semi-heroic Units that greatly impact battles and increase the effectiveness of your other Units. Having Officers in your army can quickly make the difference between a decisive victory and a crushing defeat. \n \nThe Romans Units are fairly well-rounded, like their Greek counterparts, but are also generally more expensive and even more bottle-necked by their Economy. Utilize Roman Engineers to greatly speed up Building construction while your Villagers spend more time gathering resources rather than constructing Buildings.</string>
+		<string _locid="305511">● Officers</string>
+		<string _locid="305512">● Very strong Siege Units</string>
+		<string _locid="305513">● Well-rounded Military</string>
+		<string _locid="305514">● Lategame Military Strength</string>
+		<string _locid="305515">● Pop Efficient (Strong in the lategame)</string>
+		<string _locid="305521">● Mobility</string>
+		<string _locid="305522">● Lategame Economy Strength</string>
+		<string _locid="305523">● Expensive Units</string>
+		<string _locid="305524">● No access to early healing</string>
+		<!-- == -->
+		<string _locid="305600">The Babylonians</string>
+		<string _locid="305601">Economic Powerhouse</string>
+		<string _locid="305602">The Babylonians are unique in that they have access to the Ox Cart - a mobile storehouse that follows your Villagers around, eliminating the need to constantly replace storehouses, saving you lots of resources and greatly boosting your Economy. \n \nEven though the Babylonians have access to a Military on par with other civilizations, you will find yourself securing an advantage and winning the game when utilizing their incredibly powerful Economic upgrades and their Gardens, which reduce the training and research time of all Buildings while also granting you a trickle of Food.</string>
+		<string _locid="305611">● Ox Carts and Gardens</string>
+		<string _locid="305612">● Very powerful Economy</string>
+		<string _locid="305613">● Cheap Wooden Walls (can be upgraded later)</string>
+		<string _locid="305614">● Versatile Stable Units</string>
+		<string _locid="305615">● Sustained Fights and constantly trading Armies</string>
+		<string _locid="305621">● Fairly weak Navy</string>
+		<string _locid="305622">● Ox Carts can be difficult to replace</string>
+		<string _locid="305623">● Expensive Gardens that are costly to replace</string>
+		<string _locid="305624">● Little access to Area Damage</string>
+		<!-- == -->
+		<string _locid="305700">The Norse</string>
+		<string _locid="305701">Constant Aggression</string>
+		<string _locid="305702">The Norse make an epic return from Age of Mythology. Many of the mechanics players remember from the Norse in Age of Mythology are back - such as being able to construct Military Buildings with your Infantry Units and always being on the offensive. \n \nThe Norse also have access to War Dogs, fast, mobile Units that cost no population (but have a Build Limit) that can greatly slow down enemy Units, allowing your Army to catch up and send them to their demise. \n \nWhen playing the Norse, you will find that you will always be in control of the map. Use your map control wisely to secure yourself an advantage!</string>
+		<string _locid="305711">● High Mobility and Aggression</string>
+		<string _locid="305712">● Map Control in the early game</string>
+		<string _locid="305713">● War Dogs</string>
+		<string _locid="305714">● Can construct Military Buildings with Infantry</string>
+		<string _locid="305715">● Access to two Scouts</string>
+		<string _locid="305721">● Lack of powerful lategame Siege Units</string>
+		<string _locid="305722">● Sustained Fights</string>
+		<string _locid="305723">● Expensive Berserkers that are costly to replace</string>
+		<string _locid="305724">● No access to early healing</string>
+		<!-- == -->
+		<!-- ==================================================== -->
 		<!-- ==================================================== -->
 		<!--- Roman Strings (400001-500000) -->
 		<!-- ==================================================== -->
@@ -19911,5 +20061,15 @@
 		<string _locid="440090">Produces &lt;color=&quot;0.27 1.0 0.36&quot;&gt;Resin Vials&lt;/color&gt;, &lt;color=&quot;0.24 0.60 1.0&quot;&gt;Bitumen Glue&lt;/color&gt; and &lt;color=0.80 0.32 1.0&gt;Philosopher&apos;s Stones&lt;/color&gt;</string>
 		<string _locid="440091">Produces &lt;color=&quot;0.27 1.0 0.36&quot;&gt;Wool Cloth&lt;/color&gt;, &lt;color=&quot;0.24 0.60 1.0&quot;&gt;Cotton Cloth&lt;/color&gt; and &lt;color=0.80 0.32 1.0&gt;Silk Cloth&lt;/color&gt;</string>
 		<string _locid="440092">Produces &lt;color=&quot;0.27 1.0 0.36&quot;&gt;Scrolls of Lore&lt;/color&gt;, &lt;color=&quot;0.24 0.60 1.0&quot;&gt;Vellum Scripts&lt;/color&gt; and &lt;color=0.80 0.32 1.0&gt;Illuminated Codexes&lt;/color&gt;</string>
+		<!-- Game News UI (500000-599999) -->
+		<string _locid="500000">What&apos;s New?</string>
+		<string _locid="500001">Change Log</string>
+		<string _locid="500002">Dev Blogs</string>
+		<string _locid="500003">Visit Forums</string>
+		<string _locid="500004">Visit Discord</string>
+		<string _locid="500005">Visit our Forums and Discord for the latest updates and information!</string>
+		<!-- This is the patch notes string -->
+		<string _locid="500006">Balance Changes:\n---------- \n- \n\n---------- \n \nSparta PvP Updates:\n----------\n - \n---------- \n \nQuest Updates: \n---------- \n\n - Legendary: Egyptian Eviction: Changed the ally's name on from "Enemies" to "Allies". \n\n - Removed the deer AI on City of Rome's Legendary Quests. \n\n - Made some buildings destructible again on Legendary: Invasion of Rome. \n\n - Added several optimizations with triggers on City of Rome's Legendary Quests. \n---------- \n \nBugfixes: \n---------- \n - Fixed an issue where the global Quest "Simmering in Summer Points" didn't properly track Legendary Quest completion. \n \n- Fixed an issue where units with Area Damage that had Damage stat overrides would do friendly fire. \n---------- \n \nChampion Mode:\n---------- \n- &lt;icon=&quot;(16)(UserInterface/Avatar/RegionShieldGreece4_ua)&quot;&gt; &lt;color=1.0 1.0 0.0&gt;Greeks&lt;/color&gt;: \n  - Spearman: Training Time increased to 15 seconds, from 12. \n  - Hypaspist: Training Time increased to 15 seconds, from 12. \n  - Hoplite: Training Time increased to 18 seconds, from 15. \n  - Toxotes: Cost reduced to 35w/20g, from 40w/20g. DPS increased to 10.5, from 10. \n \n\n- &lt;icon=&quot;(16)(UserInterface/Avatar/RegionShieldEgypt4_ua)&quot;&gt; &lt;color=1.0 1.0 0.0&gt;Egyptians&lt;/color&gt;: \n  - Spearman: Training Time increased to 12.5 seconds, from 10. \n  - Axeman: Training Time increased to 14 seconds, from 9. Cost increased to 25f/20g, from 25f/15g. \n  - Axeman Champion: Health Buff reduced to 10%, from 15%. Upgrade Cost reduced to 400g, from 450g. \n  - Slinger: Training Time increased to 14 seconds, from 11. \n  - War Elephant: Hitpoints reduced to 1500, from 1660. Pierce Armor increased to 0.40, from 0.30. (effective HP vs Pierce Damage increased to 2500, from 2371) Multiplier vs Buildings and Siege reduced to 2.5x, from 3.0x. Cost reduced to 300f/75g, from 300f/100g. \n \n\n- &lt;icon=&quot;(16)(UserInterface/Avatar/RegionShieldC03_4_ua)&quot;&gt; &lt;color=1.0 1.0 0.0&gt;Celts&lt;/color&gt;: \n  - Spearman: Training Time increased to 13.5 seconds, from 11. DPS reduced to 11, from 12. Bonus Multiplier vs Cavalry increased to 4.0x, from 3.5x. \n  - Spearman Champion: Now grants +20% Bonus vs Cavalry, from +25%. Still grants all other effects. \n  - Long Swordsman: Training Time increased to 16.5 seconds, from 13. \n  - Woad Raider: Training Time increased to 18 seconds, from 15. Bonus Damage on Charge Attack reduced to 2.25x, from 3.0x. Pierce Armor reduced to 0.20, from 0.30. Bonus Multiplier vs Siege and Priests increased to 2.5x, from 2.0. Bonus Multiplier vs Ranged increased to 3.0x, from 2.5x. \n  - Champion: Training Time increased to 18 seconds, from 15. \n  - Bowman: Hitpoints reduced to 110, from 130. DPS reduced to 11, from 12. \n  - Bowman Champion: Now also grants +10% Damage. Upgrade Cost increased to 1000g, from 800g. \n  - Horseman: Hitpoints reverted to 500, from 525. \n  - Carpentom: Hitpoints reduced to 260, from 350. Pierce Armor increased to 0.60, from 0.40 (effective HP vs Pierce Damage increased to 650, from 583). DPS reduced to 17.5, from 20. Bonus vs Ranged increased to 4.0x, from 3.5x. \n  - Carpentom Champion: Upgrade cost reduced to 800g, from 1000g. \n \n\n- &lt;icon=&quot;(16)(UserInterface/Avatar/RegionShieldC04_4_ua)&quot;&gt; &lt;color=1.0 1.0 0.0&gt;Persians&lt;/color&gt;: \n  - Sparabara: Training Time increased to 15 seconds, from 12. \n  - Spearman: Training Time increased to 15 seconds, from 12. \n  - Takabara: Cost reduced to 25w/30g, from 30w/30g. \n  - Takabara Champion: Now also grants +20% Bonus vs Ranged. \n \n\n- &lt;icon=&quot;(16)(Celeste/UserInterface/Avatar/RegionShieldC05_4_ua)&quot;&gt; &lt;color=1.0 1.0 0.0&gt;Romans&lt;/color&gt;: \n  - Spearman: Training Time increased to 15 seconds, from 12. \n  - Legionary: Training Time increased to 15 seconds, from 12. \n  - Eques: Training Time increased to 23 seconds, from 19. \n  - Balearic Slinger: Cost increased to 35w/20g, from 35w/15g. \n  - Cretan Bowman: Hitpoints reduced to 140, from 145. DPS reduced to 11, from 12.5. \n  - Aquilifer: Aura Range reduced to 18, from 24. Cost increased to 50f/100g, from 45f/90g. \n  - Enneris: Bonus vs Ships reduced to 2.25x, from 3.0x. Cost increased to 200w/150g, from 175w/125g. Training Time increased to 27 seconds, from 23. \n  - Millarium: Line-of-Sight reduced to 15, from 26. \n  - Marian Reformaion: Now reduces Officer Units and Legionaries' Cold cost by -30%, from -50%. \n  - Primus Pilus: Training Time increased to 30 seconds, from 25. \n \n\n- &lt;icon=&quot;(16)(UserInterface/Avatar/RegionShieldC06_4_ua)&quot;&gt; &lt;color=1.0 1.0 0.0&gt;Babylonians&lt;/color&gt;: \n  - Spearman: Training Time increased to 15 seconds, from 12. \n  - Shield Bearer: Training Time increased to 15 seconds, from 12. \n  - Sapper: Training Time increased to 18 seconds, from 15. \n  - Royal Guard: Training Time increased to 18 seconds, from 15. \n  - Bowman Champion: No longer grants +10% Maximum Range. Still grants -100% Gold Cost and +10% Attack Rate. \n  - Chariot Archer: Hitpoints reduced to 320, from 340. Cost increased to 70w/70g, from 70w/60g. \n  - War Chariot: Cost reduced to 140w/100g, from 150w/120g. DPS increased to 32, from 25. \n  - Reinforced Cart (First Ox Cart Upgrade): Now also grants +2 Health Regen. Per Second. \n \n\n- &lt;icon=&quot;(16)(UserInterface/Avatar/RegionShieldC07_4_ua)&quot;&gt; &lt;color=1.0 1.0 0.0&gt;Norse&lt;/color&gt;: \n  - Spearman: Training Time increased to 15 seconds, from 12. \n  - Spearman Champion: Now grants +20% Health and 25% Bonus vs Cavalry, from +15%. \n  - Throwing Axeman: Training Time increased to 14 seconds, from 11. \n  - Throwing Axeman Champion: No longer grants +10% Maximum Range. Attack Rate buff increased to +20%, from +10%. \n  - Harjar: Training Time increased to 18 seconds, from 15. \n  - Berserker: Training Time increased to 23 seconds, from 20. Now has +0.5 Health Regen Per. Second baseline. \n  - Berserker Champion: Now grants +4 Health Regen. Per Second, from +5. Upgrade cost reduced to 1000g, from 1200g. \n  - Ulfhedinn: Training Time increased to 18 seconds, from 15. Melee-Cavalry Armor increased to 0.20, from 0.00. \n  - Skirmisher: Attack Damage increased by 25%, Attack Speed reduced by 20% (DPS remains the same). Cost reduced to 40w/5g, from 45w/5g. \n  - Skirmisher Champion: Now also grants +20% Maximum Range. Upgrade cost increased to 300g, from 250g. \n  - Bowman: Training Time reduced to 11 seconds, from 12. \n  - Raider Champion: Now also grants +25% Bonus Damage vs Ranged. Pierce Armor buff reduced to +25%, from +30%. Upgrade cost increased to 400g, from 300g. \n \n\n- &lt;icon=&quot;(16)(UserInterface/Quest/QuestType_Global_ua)&quot;&gt; &lt;color=1.0 1.0 0.0&gt;Global Changes&lt;/color&gt;: \n  - Conditioning (First Barracks/Castellum Factory Tech): Now reduces Training Time by 30%, from 15%. \n  - Town Center: Build Time increased to 180s, from 120. Now has 50% Bonus vs Priests. \n  - Caravan: Population Count increased to 2, from 1. Cost increased to 100f/100w. Training Time increased to 30s, from 15. Carry Capacity increased to 300, from 150. Gold Trade rate increased by 100%. Hitpoints increased to 350, from 200. \n  - Market: Hitpoints increased to 4500, from 2250. Cost increased to 300w, from 250w. \n  - Guard Tower: Cost increased to 150w/75s (for all Civilizations, including Norse), from 100w/50s. Hitpoints increased to 1500, from 1200. DPS increased to 30, from 25. Build Time increased to 60 seconds, from 50. \n  - Fishing Boat: Ship Repair Rate reduced by 50%. Building Repair Rate reduced by 25%. \n  - Unfinished Buildings now take 40% additional damage, from 80%. \n  - Villager: Ship Repair rate reduced by 50%. \n---------- \n \nArt Updates: \n---------- \n- \n---------- \n \nUI Updates: \n---------- \n- Fixed the sounds for opening the "What's New?" interface to be consistent with other UIs in the main menu. \n- An Overview UI has been added to the civilization selection screen. You can see a quick summary of all available civilizations here. \n---------- \n \nOther Updates: \n---------- \n- \n---------- \n \nXLive Changes: \n---------- \n- \n---------- \n \nBackend Changes: \n---------- \n- \n----------</string>
+		<!-- == -->
 	</language>
 </stringtable>

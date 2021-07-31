@@ -34,6 +34,8 @@
 		<targetground>1</targetground>
 		<maxspread>2.0</maxspread>
 		<spreadfactor>0.04</spreadfactor>
+		<damageflags>Gaia Enemy</damageflags>
+		<damagearea>1.000000</damagearea>
 	</action>
 	<action>
 		<name stringid="57824">SelfHeal</name>

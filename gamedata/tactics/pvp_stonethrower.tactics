@@ -18,6 +18,8 @@
 		<targetground>1</targetground>
 		<maxspread>0.0001</maxspread>
 		<spreadfactor>0.0001</spreadfactor>
+		<damageflags>Gaia Enemy</damageflags>
+		<damagearea>1.000000</damagearea>
 	</action>
 	<action>
 		<name>Discover</name>

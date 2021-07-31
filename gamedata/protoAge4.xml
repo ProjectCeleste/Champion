@@ -87886,7 +87886,8 @@
 		<ObstructionRadiusZ>4.0000</ObstructionRadiusZ>
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
-		<AnimFile>CivBabylonian/Buildings/Capital/GeneralStore/GeneralStore.xml</AnimFile>
+		<AnimFile>Celeste/CivBabylonian/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
+    	<!--CivBabylonian/Buildings/Capital/GeneralStore/GeneralStore.xml-->		
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -87959,7 +87960,8 @@
 		<ObstructionRadiusZ>4.0000</ObstructionRadiusZ>
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
-		<AnimFile>CivBabylonian/Buildings/Capital/GeneralStore/GeneralStore.xml</AnimFile>
+		<AnimFile>Celeste/CivBabylonian/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
+    	<!--CivBabylonian/Buildings/Capital/GeneralStore/GeneralStore.xml-->	
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -88031,7 +88033,8 @@
 		<ObstructionRadiusZ>4.0000</ObstructionRadiusZ>
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
-		<AnimFile>CivBabylonian/Buildings/Capital/GeneralStore/GeneralStore.xml</AnimFile>
+		<AnimFile>Celeste/CivBabylonian/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
+    	<!--CivBabylonian/Buildings/Capital/GeneralStore/GeneralStore.xml-->	
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -88103,7 +88106,8 @@
 		<ObstructionRadiusZ>4.0000</ObstructionRadiusZ>
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
-		<AnimFile>CivBabylonian/Buildings/Capital/GeneralStore/GeneralStore.xml</AnimFile>
+		<AnimFile>Celeste/CivBabylonian/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
+    	<!--CivBabylonian/Buildings/Capital/GeneralStore/GeneralStore.xml-->	
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -88903,7 +88907,8 @@
 		<ObstructionRadiusZ>4.0000</ObstructionRadiusZ>
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
-		<AnimFile>CivBabylonian/Buildings/Capital/GeneralStore/GeneralStore.xml</AnimFile>
+		<AnimFile>Celeste/CivBabylonian/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
+    	<!--CivBabylonian/Buildings/Capital/GeneralStore/GeneralStore.xml-->	
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -96001,7 +96006,8 @@
 		<ObstructionRadiusZ>4.0000</ObstructionRadiusZ>
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
-		<AnimFile>CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml</AnimFile>
+		<AnimFile>Celeste/CivNorse/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
+    	<!--CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml-->			
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -96074,7 +96080,8 @@
 		<ObstructionRadiusZ>4.0000</ObstructionRadiusZ>
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
-		<AnimFile>CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml</AnimFile>
+		<AnimFile>Celeste/CivNorse/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
+    	<!--CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml-->	
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -96146,7 +96153,8 @@
 		<ObstructionRadiusZ>4.0000</ObstructionRadiusZ>
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
-		<AnimFile>CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml</AnimFile>
+		<AnimFile>Celeste/CivNorse/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
+    	<!--CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml-->	
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -96218,7 +96226,8 @@
 		<ObstructionRadiusZ>4.0000</ObstructionRadiusZ>
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
-		<AnimFile>CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml</AnimFile>
+		<AnimFile>Celeste/CivNorse/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
+    	<!--CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml-->	
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -97019,7 +97028,8 @@
 		<ObstructionRadiusZ>4.0000</ObstructionRadiusZ>
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
-		<AnimFile>CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml</AnimFile>
+		<AnimFile>Celeste/CivNorse/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
+    	<!--CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml-->	
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -97945,7 +97955,8 @@
 		<ObstructionRadiusZ>4.0000</ObstructionRadiusZ>
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
-		<AnimFile>CivBabylonian/Buildings/Capital/GeneralStore/GeneralStore.xml</AnimFile>
+		<AnimFile>Celeste/CivBabylonian/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
+    	<!--CivBabylonian/Buildings/Capital/GeneralStore/GeneralStore.xml-->
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -98017,7 +98028,8 @@
 		<ObstructionRadiusZ>4.0000</ObstructionRadiusZ>
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
-		<AnimFile>CivBabylonian/Buildings/Capital/GeneralStore/GeneralStore.xml</AnimFile>
+		<AnimFile>Celeste/CivBabylonian/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
+    	<!--CivBabylonian/Buildings/Capital/GeneralStore/GeneralStore.xml-->
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -100371,7 +100383,8 @@
 		<ObstructionRadiusZ>4.0000</ObstructionRadiusZ>
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
-		<AnimFile>CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml</AnimFile>
+		<AnimFile>Celeste/CivNorse/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
+    	<!--CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml-->		
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -100444,7 +100457,8 @@
 		<ObstructionRadiusZ>4.0000</ObstructionRadiusZ>
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
-		<AnimFile>CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml</AnimFile>
+		<AnimFile>Celeste/CivNorse/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
+    	<!--CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml-->	
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -100517,7 +100531,8 @@
 		<ObstructionRadiusZ>4.0000</ObstructionRadiusZ>
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
-		<AnimFile>CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml</AnimFile>
+		<AnimFile>Celeste/CivNorse/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
+    	<!--CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml-->	
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -108205,7 +108220,8 @@
 		<ObstructionRadiusZ>4.0000</ObstructionRadiusZ>
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
-		<AnimFile>CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml</AnimFile>
+		<AnimFile>Celeste/CivNorse/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
+    	<!--CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml-->	
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
