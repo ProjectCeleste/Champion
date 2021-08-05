@@ -27,7 +27,6 @@
 		<TrainPoints>27.0000</TrainPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Inf_Hypaspist">
-		<Cost resourcetype="Wood">35.0000</Cost>
 		<TrainPoints>15.0000</TrainPoints>
 		<MaxVelocity>7.0000</MaxVelocity>
 		<MaxRunVelocity>10.5000</MaxRunVelocity>
