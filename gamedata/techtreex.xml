@@ -20199,7 +20199,7 @@
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
 		<Effects>
-			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!-- EDIT ADDED-->
@@ -25140,7 +25140,7 @@
 			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
 				<Target type="ProtoUnit">Ce_Bldg_GoldMine</Target>
 			</Effect>
-			<Effect type="Data" action="Gather" amount="1.2500" scaling="0.0000" subtype="Yield" unittype="Gold" relativity="Percent">
+			<Effect type="Data" action="Gather" amount="1.2000" scaling="0.0000" subtype="Yield" unittype="Gold" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Bldg_GoldMine</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_CeltTechGoldmine1</Effect>
@@ -32437,9 +32437,9 @@
 			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Sie_SiegeTower</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="1.2500" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+			<!-- <Effect type="Data" action="RangedAttack" amount="1.2500" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Sie_SiegeTower</Target>
-			</Effect>
+			</Effect> -->
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechSpearman_Upgrade1" type="Normal">
@@ -32947,7 +32947,7 @@
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C07TechBerserkerChampion_ua</Icon>
-		<RolloverTextID>110047</RolloverTextID>
+		<RolloverTextID>67579</RolloverTextID>
 		<ContentPack>24</ContentPack>
 		<Flag>IsAward</Flag>
 		<Prereqs>
@@ -32964,12 +32964,12 @@
 			<Effect type="Data" action="Charge" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
 				<Target type="ProtoUnit">No_Inf_Berserker</Target>
 			</Effect>
-			<!-- <Effect type="Data" amount="1000.0000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
-				<Target type="ProtoUnit">No_Inf_Berserker</Target>
-			</Effect> -->
-			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+			<Effect type="Data" amount="1000.0000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_Berserker</Target>
 			</Effect>
+			<!-- <Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_Berserker</Target>
+			</Effect> -->
 		</Effects>
 	</Tech>
 	<Tech name="PVP_GreekTechRam_Upgrade1" type="Normal">
@@ -33392,7 +33392,7 @@
 			<!-- <Effect type="Data" action="RangedAttack" amount="0.7500" scaling="0.0000" subtype="TargetSpeedBoost" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
 			</Effect> -->
-			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="Haste" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.1500" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
 			</Effect>
 			<!-- <Effect type="Data" action="RangedAttack" amount="1.1000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
@@ -34680,7 +34680,7 @@
 			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_TownCenter</Target>
 			</Effect>
-			<Effect type="TechStatus" status="obtainable">TechGatherStone2</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_TechGatherStone2</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechScoutHPRegen1</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_BabylonTechAge2_Shadow</Effect>
 			<!-- Garden Rework -->
@@ -44295,6 +44295,264 @@
 			</Effect>
 			<Effect type="Data" action="RangedAttack" amount="1.2500" scaling="0.0000" subtype="Damage" relativity="Percent">
 				<Target type="ProtoUnit">No_Arc_Skirmisher</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_RomanTechSPQR" type="Normal">
+		<DBID>5761</DBID>
+		<DisplayNameID>420050</DisplayNameID>
+		<Cost resourcetype="Wood">175.0000</Cost>
+		<Cost resourcetype="Gold">175.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechSPQR_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<RolloverTextID>110223</RolloverTextID>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Civ_Villager</Target>
+			</Effect>
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Civ_Villager</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.2500" scaling="0.0000" subtype="Yield" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Civ_Villager</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_TechGatherWood2" type="Normal">
+		<DBID>5762</DBID>
+		<DisplayNameID>49894</DisplayNameID>
+		<Cost resourcetype="Food">300.0000</Cost>
+		<Cost resourcetype="Gold">75.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechGatherWood2_ua</Icon>
+		<RolloverTextID>51375</RolloverTextID>
+		<ContentPack>1</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">TechGatherWood1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="Gather" amount="1.1500" scaling="0.0000" subtype="WorkRate" unittype="Tree" relativity="Percent">
+				<Target type="ProtoUnit">AbstractVillager</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_TechGatherWood3" type="Normal">
+		<DBID>5763</DBID>
+		<DisplayNameID>49895</DisplayNameID>
+		<Cost resourcetype="Food">600.0000</Cost>
+		<Cost resourcetype="Gold">150.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechGatherWood3_ua</Icon>
+		<RolloverTextID>51376</RolloverTextID>
+		<ContentPack>1</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">PVP_TechGatherWood2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="Gather" amount="1.1500" scaling="0.0000" subtype="WorkRate" unittype="Tree" relativity="Percent">
+				<Target type="ProtoUnit">AbstractVillager</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_TechGatherGold1" type="Normal">
+		<DBID>5764</DBID>
+		<DisplayNameID>49888</DisplayNameID>
+		<Cost resourcetype="Food">25.0000</Cost>
+		<Cost resourcetype="Wood">100.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechGatherGold1_ua</Icon>
+		<RolloverTextID>110224</RolloverTextID>
+		<ContentPack>1</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="Gather" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Bldg_GoldMine</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.1500" scaling="0.0000" subtype="Yield" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">AbstractVillager</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.1500" scaling="0.0000" subtype="Yield" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Bldg_GoldMine</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_TechGatherGold2" type="Normal">
+		<DBID>5765</DBID>
+		<DisplayNameID>49890</DisplayNameID>
+		<Cost resourcetype="Food">75.0000</Cost>
+		<Cost resourcetype="Wood">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechGatherGold2_ua</Icon>
+		<RolloverTextID>110224</RolloverTextID>
+		<ContentPack>1</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">PVP_TechGatherGold1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="Gather" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.1500" scaling="0.0000" subtype="Yield" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">AbstractVillager</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_TechGatherGold3" type="Normal">
+		<DBID>5766</DBID>
+		<DisplayNameID>49891</DisplayNameID>
+		<Cost resourcetype="Food">150.0000</Cost>
+		<Cost resourcetype="Wood">600.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechGatherGold3_ua</Icon>
+		<RolloverTextID>110224</RolloverTextID>
+		<ContentPack>1</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">PVP_TechGatherGold2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="Gather" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.1500" scaling="0.0000" subtype="Yield" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">AbstractVillager</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_TechGatherStone1" type="Normal">
+		<DBID>5767</DBID>
+		<DisplayNameID>49889</DisplayNameID>
+		<Cost resourcetype="Wood">25.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechGatherStone1_ua</Icon>
+		<RolloverTextID>110225</RolloverTextID>
+		<ContentPack>1</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="Gather" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="Stone" relativity="Percent">
+				<Target type="ProtoUnit">AbstractVillager</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.3000" scaling="0.0000" subtype="Yield" unittype="Stone" relativity="Percent">
+				<Target type="ProtoUnit">AbstractVillager</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_TechGatherStone2" type="Normal">
+		<DBID>5768</DBID>
+		<DisplayNameID>49892</DisplayNameID>
+		<Cost resourcetype="Wood">75.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechGatherStone2_ua</Icon>
+		<RolloverTextID>110225</RolloverTextID>
+		<ContentPack>1</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">PVP_TechGatherStone1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="Gather" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="Stone" relativity="Percent">
+				<Target type="ProtoUnit">AbstractVillager</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.3000" scaling="0.0000" subtype="Yield" unittype="Stone" relativity="Percent">
+				<Target type="ProtoUnit">AbstractVillager</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_TechGatherStone3" type="Normal">
+		<DBID>5769</DBID>
+		<DisplayNameID>49893</DisplayNameID>
+		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechGatherStone3_ua</Icon>
+		<RolloverTextID>110225</RolloverTextID>
+		<ContentPack>1</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">PVP_TechGatherStone2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="Gather" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="Stone" relativity="Percent">
+				<Target type="ProtoUnit">AbstractVillager</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.3000" scaling="0.0000" subtype="Yield" unittype="Stone" relativity="Percent">
+				<Target type="ProtoUnit">AbstractVillager</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_TechGatherFarm2" type="Normal">
+		<DBID>5770</DBID>
+		<DisplayNameID>49918</DisplayNameID>
+		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Gold">450.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechGatherFarm2_ua</Icon>
+		<RolloverTextID>51367</RolloverTextID>
+		<ContentPack>1</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">TechGatherFarm1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="Gather" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="AbstractFarm" relativity="Percent">
+				<Target type="ProtoUnit">AbstractVillager</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_TechGatherFarm3" type="Normal">
+		<DBID>5771</DBID>
+		<DisplayNameID>52769</DisplayNameID>
+		<Cost resourcetype="Wood">300.0000</Cost>
+		<Cost resourcetype="Gold">900.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechGatherFarm3_ua</Icon>
+		<RolloverTextID>52768</RolloverTextID>
+		<ContentPack>1</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">PVP_TechGatherFarm2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="Gather" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="AbstractFarm" relativity="Percent">
+				<Target type="ProtoUnit">AbstractVillager</Target>
 			</Effect>
 		</Effects>
 	</Tech>

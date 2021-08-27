@@ -59,9 +59,9 @@
 	<action>
 		<name stringid="57824">SelfHeal</name>
 		<type>Heal</type>
-		<active>1</active>
+		<active>0</active>
 		<maxrange>12</maxrange>
-		<rate type="LogicalTypeHealed">0.5 </rate>
+		<rate type="LogicalTypeHealed">0.0 </rate>
 		<persistent>1</persistent>
 	</action>
 	<action>

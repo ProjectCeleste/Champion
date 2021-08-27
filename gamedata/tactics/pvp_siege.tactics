@@ -19,6 +19,8 @@
 		<maxspread>2.0</maxspread>
 		<spreadfactor>0.075</spreadfactor>
 		<damageflags>Gaia Enemy</damageflags>
+		<damagearea>3.000000</damagearea>
+		<impacteffect>effects\impact\siege2</impacteffect>
 	</action>
 	<action>
 		<name stringid="57824">SelfHeal</name>

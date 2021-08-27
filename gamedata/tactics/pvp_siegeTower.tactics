@@ -31,10 +31,12 @@
 		<hitpercenttype>CriticalAttack</hitpercenttype>
 		<perfectaccuracy>1</perfectaccuracy>
 		<activeifcontainsunits>1</activeifcontainsunits>
-		<damagefactorcap>20</damagefactorcap> <!--EDIT ORG 12, INCREASED BECAUSE OF ADVISOR (Still contains 12 units by default in protoAge4.xml)-->
+		<damagefactorcap>12</damagefactorcap>
 		<scalebycontainedunits>1</scalebycontainedunits>
 		<damageflags>Gaia Enemy</damageflags>
-		<damagearea>2.000000</damagearea>
+		<damagearea>1.000000</damagearea>
+		<projectile>Proj_HelepolisArrow</projectile>
+		<impacteffect>effects\impact\arrow</impacteffect>
 	</action>
 	<action>
 		<name>Discover</name>
