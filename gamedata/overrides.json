@@ -264,14 +264,7 @@
         "military": [
             [],
             [],
-            [
-                {
-                    "tech": "Ce_Ct_UnitHorseman1",
-                    "stats": {
-                        "SplashDamageArmor": "0.20"
-                    }
-                }
-            ],
+            [],
             []
         ],
         "economy": [
