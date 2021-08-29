@@ -489,8 +489,9 @@
             ],
             [
                 {
-                    "tech": "TechGatherStone2",
+                    "tech": "PVP_TechGatherStone2",
                     "icon": "UserInterface/Icons/techs/civshared/c00_buildingtechstonesaw_Normal_ua.webp",
+                    "iconHover": "UserInterface/Icons/techs/TechGatherStone2_ua.webp",
                     "pos": {
                         "r": 4,
                         "c": 20
