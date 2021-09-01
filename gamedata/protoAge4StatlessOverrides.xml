@@ -650,9 +650,7 @@
 		<Armor type="Ranged" value="0.2000"/>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Inf_Berserker">
-		<TrainPoints>23.0000</TrainPoints>
-		<MaxVelocity>7.0000</MaxVelocity>
-		<MaxRunVelocity>10.5000</MaxRunVelocity>
+		<TrainPoints>24.0000</TrainPoints>
 		<ProtoAction>
 			<Name>Build</Name>
 			<Rate type="Building">0.500000</Rate>
@@ -666,10 +664,10 @@
 			<ImpactEffect>effects\impacts\sword</ImpactEffect>
 		</ProtoAction>
 		<Tactics>pvp_berserker.tactics</Tactics>
-		<Cost resourcetype ='Food'>90.0000</Cost>
-		<Cost resourcetype ='Gold'>100.0000</Cost>
-		<Armor type="Ranged" value="0.5000"/>
-		<Armor type="Siege" value="0.5000"/>
+		<Cost resourcetype ='Food'>85.0000</Cost>
+		<Cost resourcetype ='Gold'>115.0000</Cost>
+		<Armor type="Ranged" value="0.4000"/>
+		<Armor type="Siege" value="0.3000"/>
 		<Armor type ='Hand' value ='0.2000'/>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Inf_Ulfhednar">
@@ -893,7 +891,7 @@
 		<Cost resourcetype="Gold">70.0000</Cost>
 		<TrainPoints>22.0000</TrainPoints>
 		<Armor type ='Ranged' value ='0.7000'/>
-		<Armor type ='Hand' value ='0.0000'/>
+		<Armor type ='Hand' value ='0.2000'/>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Inf_Centurion">
 		<MaxVelocity>6.5000</MaxVelocity>

@@ -6781,8 +6781,10 @@
 		<Trait2>Arrows</Trait2>
 		<Trait3>ArmorPlt</Trait3>
 		<Trait4>GearBoat</Trait4>
-		<ObstructionRadiusX>1.9900</ObstructionRadiusX>
-		<ObstructionRadiusZ>1.9900</ObstructionRadiusZ>
+		<ObstructionRadiusX>1.1900</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.1900</ObstructionRadiusZ>
+		<!-- <ObstructionRadiusX>1.9900</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.9900</ObstructionRadiusZ> -->
 		<FormationCategory>Protected</FormationCategory>
 		<MaxVelocity>6.0000</MaxVelocity>
 		<MaxRunVelocity>9.0000</MaxRunVelocity>
@@ -19968,8 +19970,10 @@
 		<Trait2>Arrows</Trait2>
 		<Trait3>ArmorPlt</Trait3>
 		<Trait4>GearBoat</Trait4>
-		<ObstructionRadiusX>1.9900</ObstructionRadiusX>
-		<ObstructionRadiusZ>1.9900</ObstructionRadiusZ>
+		<ObstructionRadiusX>1.1900</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.1900</ObstructionRadiusZ>
+		<!-- <ObstructionRadiusX>1.9900</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.9900</ObstructionRadiusZ> -->
 		<FormationCategory>Protected</FormationCategory>
 		<MaxVelocity>6.0000</MaxVelocity>
 		<MaxRunVelocity>9.0000</MaxRunVelocity>
@@ -44543,8 +44547,10 @@
 		<Trait2>Arrows</Trait2>
 		<Trait3>ArmorPlt</Trait3>
 		<Trait4>GearBoat</Trait4>
-		<ObstructionRadiusX>1.9900</ObstructionRadiusX>
-		<ObstructionRadiusZ>1.9900</ObstructionRadiusZ>
+		<ObstructionRadiusX>1.1900</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.1900</ObstructionRadiusZ>
+		<!-- <ObstructionRadiusX>1.9900</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.9900</ObstructionRadiusZ> -->
 		<FormationCategory>Protected</FormationCategory>
 		<MaxVelocity>6.0000</MaxVelocity>
 		<MaxRunVelocity>9.0000</MaxRunVelocity>
@@ -56689,8 +56695,10 @@
 		<Trait2>Arrows</Trait2>
 		<Trait3>ArmorPlt</Trait3>
 		<Trait4>GearBoat</Trait4>
-		<ObstructionRadiusX>1.9900</ObstructionRadiusX>
-		<ObstructionRadiusZ>1.9900</ObstructionRadiusZ>
+		<ObstructionRadiusX>1.1900</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.1900</ObstructionRadiusZ>
+		<!-- <ObstructionRadiusX>1.9900</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.9900</ObstructionRadiusZ> -->
 		<FormationCategory>Protected</FormationCategory>
 		<MaxVelocity>6.0000</MaxVelocity>
 		<MaxRunVelocity>9.0000</MaxRunVelocity>
@@ -84111,15 +84119,17 @@
 		<Trait2>Arrows</Trait2>
 		<Trait3>ArmorPlt</Trait3>
 		<Trait4>GearBoat</Trait4>
-		<ObstructionRadiusX>1.9900</ObstructionRadiusX>
-		<ObstructionRadiusZ>1.9900</ObstructionRadiusZ>
+		<ObstructionRadiusX>1.1900</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.1900</ObstructionRadiusZ>
+		<!-- <ObstructionRadiusX>1.9900</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.9900</ObstructionRadiusZ> -->
 		<FormationCategory>Protected</FormationCategory>
 		<MaxVelocity>6.0000</MaxVelocity>
 		<MaxRunVelocity>9.0000</MaxRunVelocity>
 		<MovementType>water</MovementType>
 		<TurnRate>3.0000</TurnRate>
 		<AnimFile>Celeste\CivBabylonian\Units\Ships\TransportShip\TransportShip.xml</AnimFile>
-		<!-- ORG <CivBabylonian\Units\Ships\TransportShip\TransportShip.xml</AnimFile> -->		
+		<!-- ORG <CivBabylonian\Units\Ships\TransportShip\TransportShip.xml</AnimFile> -->
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
 		<Icon>UserInterface\Icons\Units\BMerchantTransport64_ua</Icon>
@@ -91873,8 +91883,10 @@
 		<Trait2>Arrows</Trait2>
 		<Trait3>ArmorPlt</Trait3>
 		<Trait4>GearBoat</Trait4>
-		<ObstructionRadiusX>1.9900</ObstructionRadiusX>
-		<ObstructionRadiusZ>1.9900</ObstructionRadiusZ>
+		<ObstructionRadiusX>1.1900</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.1900</ObstructionRadiusZ>
+		<!-- <ObstructionRadiusX>1.9900</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.9900</ObstructionRadiusZ> -->
 		<FormationCategory>Protected</FormationCategory>
 		<MaxVelocity>6.0000</MaxVelocity>
 		<MaxRunVelocity>9.0000</MaxRunVelocity>
@@ -116311,8 +116323,10 @@
 		<Trait2>Arrows</Trait2>
 		<Trait3>ArmorPlt</Trait3>
 		<Trait4>GearBoat</Trait4>
-		<ObstructionRadiusX>1.9900</ObstructionRadiusX>
-		<ObstructionRadiusZ>1.9900</ObstructionRadiusZ>
+		<ObstructionRadiusX>1.1900</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.1900</ObstructionRadiusZ>
+		<!-- <ObstructionRadiusX>1.9900</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.9900</ObstructionRadiusZ> -->
 		<FormationCategory>Protected</FormationCategory>
 		<MaxVelocity>6.0000</MaxVelocity>
 		<MaxRunVelocity>9.0000</MaxRunVelocity>
