@@ -723,6 +723,7 @@
 		<TrainPoints>25.0000</TrainPoints>
 		<RolloverTextID>110188</RolloverTextID>
 		<ShortRolloverTextID>110188</ShortRolloverTextID>
+		<MaxHitpoints>1000.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Arc_Skirmisher">
 		<Cost resourcetype="Wood">40.0000</Cost>
@@ -825,6 +826,7 @@
 		<MaxVelocity>9.5000</MaxVelocity>
 		<MaxRunVelocity>14.25000</MaxRunVelocity>
 		<Armor type ='Ranged' value ='0.4000'/>
+		<MaxHitpoints>440.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Cav_Decurion">
 		<MaxHitpoints>750.0000</MaxHitpoints>
@@ -855,12 +857,15 @@
 			<DamageBonus type ='AbstractPriest'>2.500000</DamageBonus>
 		</ProtoAction>
 		<Tactics>pvp_primuspilus.tactics</Tactics>
+		<MaxHitpoints>1200.0000</MaxHitpoints>
+		<RolloverTextID>110226</RolloverTextID>
+		<ShortRolloverTextID>110226</ShortRolloverTextID>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Cav_Horseman">
 		<Cost resourcetype="Food">125.0000</Cost>
 		<MaxVelocity>8.5000</MaxVelocity>
 		<MaxRunVelocity>12.75000</MaxRunVelocity>
-		<MaxHitpoints>810.0000</MaxHitpoints>
+		<MaxHitpoints>800.0000</MaxHitpoints>
 		<Armor type="Cavalry" value="0.3000"/>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_Millarium">
@@ -2059,8 +2064,8 @@
 			<Damage>30.000000</Damage>
 			<MinRange>3.000000</MinRange>
 		</ProtoAction>
-		<Cost resourcetype="Wood">175.0000</Cost>
-		<Cost resourcetype="Stone">100.0000</Cost>
+		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Stone">75.0000</Cost>
 		<!-- <Cost resourcetype="Wood">100.0000</Cost>
 		<Cost resourcetype="Stone">50.0000</Cost> -->
 		<LOS>36.0000</LOS>
@@ -2073,8 +2078,8 @@
 			<Damage>30.000000</Damage>
 			<MinRange>3.000000</MinRange>
 		</ProtoAction>
-		<Cost resourcetype="Wood">175.0000</Cost>
-		<Cost resourcetype="Stone">100.0000</Cost>
+		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Stone">75.0000</Cost>
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Bldg_GuardTower">
@@ -2085,8 +2090,8 @@
 			<Damage>30.000000</Damage>
 			<MinRange>3.000000</MinRange>
 		</ProtoAction>
-		<Cost resourcetype="Wood">175.0000</Cost>
-		<Cost resourcetype="Stone">100.0000</Cost>
+		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Stone">75.0000</Cost>
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Bldg_GuardTower">
@@ -2097,8 +2102,8 @@
 			<Damage>30.000000</Damage>
 			<MinRange>3.000000</MinRange>
 		</ProtoAction>
-		<Cost resourcetype="Wood">175.0000</Cost>
-		<Cost resourcetype="Stone">100.0000</Cost>
+		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Stone">75.0000</Cost>
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Bldg_GuardTower">
@@ -2109,8 +2114,8 @@
 			<Damage>30.000000</Damage>
 			<MinRange>3.000000</MinRange>
 		</ProtoAction>
-		<Cost resourcetype="Wood">175.0000</Cost>
-		<Cost resourcetype="Stone">100.0000</Cost>
+		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Stone">75.0000</Cost>
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Bldg_GuardTower">
@@ -2121,8 +2126,8 @@
 			<Damage>30.000000</Damage>
 			<MinRange>3.000000</MinRange>
 		</ProtoAction>
-		<Cost resourcetype="Wood">175.0000</Cost>
-		<Cost resourcetype="Stone">100.0000</Cost>
+		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Stone">75.0000</Cost>
 		<!-- <Cost resourcetype="Wood">50.0000</Cost>
 		<Cost resourcetype="Stone">100.0000</Cost> -->
 		<LOS>36.0000</LOS>
@@ -2135,8 +2140,8 @@
 			<Damage>30.000000</Damage>
 			<MinRange>3.000000</MinRange>
 		</ProtoAction>
-		<Cost resourcetype="Wood">175.0000</Cost>
-		<Cost resourcetype="Stone">100.0000</Cost>
+		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Stone">75.0000</Cost>
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<!-- ================-->
