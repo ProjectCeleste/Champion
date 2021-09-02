@@ -848,6 +848,8 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Cav_PrimusPilus">
 		<TrainPoints>30.0000</TrainPoints>
+		<Cost resourcetype="Food">225.0000</Cost>
+		<Cost resourcetype="Gold">450.0000</Cost>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<Damage>30.000000</Damage>
