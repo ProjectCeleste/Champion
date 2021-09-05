@@ -116020,6 +116020,7 @@
 			<DamageType>Hand</DamageType>
 			<DamageBonus type ='Huntable'>3.000000</DamageBonus>
 			<DamageBonus type ='AbstractArtillery'>6.000000</DamageBonus>
+			<DamageBonus type ='UnitTypeVillager1'>0.100000</DamageBonus>
 			<!-- This is only here so it shows up on the UI, since BuildingAttack isn't shown -->
 		</ProtoAction>
 		<ProtoAction>
