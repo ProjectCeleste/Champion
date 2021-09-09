@@ -34908,12 +34908,6 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" action="BuildingAttack" amount="1.3000" scaling="0.0000" subtype="Haste" relativity="Percent">
-				<Target type="ProtoUnit">Gr_Arc_Toxotai</Target>
-			</Effect>
-			<Effect type="Data" action="MeleeAttack" amount="1.3000" scaling="0.0000" subtype="Haste" relativity="Percent">
-				<Target type="ProtoUnit">Gr_Arc_Toxotai</Target>
-			</Effect>
 			<Effect type="Data" action="RangedAttack" amount="1.3000" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">Gr_Arc_Toxotai</Target>
 			</Effect>
@@ -34922,12 +34916,6 @@
 			</Effect>
 			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="LOS" relativity="Percent">
 				<Target type="ProtoUnit">Gr_Arc_Toxotai</Target>
-			</Effect>
-			<Effect type="Data" action="BuildingAttack" amount="1.3000" scaling="0.0000" subtype="Haste" relativity="Percent">
-				<Target type="ProtoUnit">Gr_Arc_Peltast</Target>
-			</Effect>
-			<Effect type="Data" action="MeleeAttack" amount="1.3000" scaling="0.0000" subtype="Haste" relativity="Percent">
-				<Target type="ProtoUnit">Gr_Arc_Peltast</Target>
 			</Effect>
 			<Effect type="Data" action="RangedAttack" amount="1.3000" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">Gr_Arc_Peltast</Target>
