@@ -44544,4 +44544,27 @@
 			</Effect>
 		</Effects>
 	</Tech>
+	<Tech name="PVP_RomanTechHorseman_Upgrade1" type="Normal">
+		<DBID>5772</DBID>
+		<DisplayNameID>420031</DisplayNameID>
+		<Cost resourcetype="Gold">1200.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechGallicHorsemanChampion_ua</Icon>
+		<RolloverTextID>110228</RolloverTextID>
+		<ContentPack>11</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="Ro_Cav_Horseman" culture="none" newName="420031"/>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArtillery" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
 </TechTree>

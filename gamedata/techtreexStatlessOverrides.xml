@@ -276,6 +276,7 @@
 	<Tech name="RomanTechDecurion_Upgrade1">PVP_RomanTechDecurion_Upgrade1</Tech>
 	<Tech name="RomanTechMarianReformation">PVP_RomanTechMarianReformation</Tech>
 	<Tech name="RomanTechSPQR">PVP_RomanTechSPQR</Tech>
+	<Tech name="RomanTechHorseman_Upgrade1">PVP_RomanTechHorseman_Upgrade1</Tech>
 	<!-- GLOBAL -->
 	<Tech name="TechCaravan1">PVP_TechCaravan1</Tech>
 	<Tech name="TechGatherWood2">PVP_TechGatherWood2</Tech>
