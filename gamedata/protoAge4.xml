@@ -20262,7 +20262,8 @@
 		<MaxRunVelocity>9.0000</MaxRunVelocity>
 		<MovementType>land</MovementType>
 		<TurnRate>30.0000</TurnRate>
-		<AnimFile>CivEgyptian\Units\Infantry\Axeman\Axeman.xml</AnimFile>
+		<AnimFile>Celeste\CivEgyptian\Units\Infantry\Axeman\Axeman.xml</AnimFile>
+		<!-- <AnimFile>CivEgyptian\Units\Infantry\Axeman\Axeman.xml</AnimFile> -->
 		<CorpseDecalTime>0.0000</CorpseDecalTime>
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>

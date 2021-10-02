@@ -32317,7 +32317,7 @@
 	<Tech name="PVP_EgyptTechAxeman_Upgrade1" type="Normal">
 		<DBID>5724</DBID>
 		<DisplayNameID>68582</DisplayNameID>
-		<Cost resourcetype="Gold">400.0000</Cost>
+		<Cost resourcetype="Gold">450.0000</Cost>
 		<ResearchPoints>40.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\EgyptTechAxemanS_ua</Icon>
@@ -32332,14 +32332,15 @@
 			<Effect type="Data" action="MeleeAttack" amount="1.0000" scaling="0.0000" subtype="DamageArea" relativity="Absolute">
 				<Target type="ProtoUnit">Eg_Inf_Axeman</Target>
 			</Effect>
-			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Inf_Axeman</Target>
 			</Effect>
 			<!--EDIT ORG 1.2500-->
 			<Effect type="SetName" proto="Eg_Inf_Axeman" culture="none" newName="68583"/>
-			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Inf_Axeman</Target>
 			</Effect>
+			<!-- EDIT ORG 1.10 -->
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechWarChariot_Upgrade1" type="Normal">
@@ -34124,7 +34125,7 @@
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_PersiaTechFishingBoat2</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechUtilityBoat_Upgrade1</Effect>
-			<Effect type="Data" amount="-100.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
+			<Effect type="Data" amount="-150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">Pe_Civ_UtilityBoat</Target>
 			</Effect>
 		</Effects>
@@ -34403,7 +34404,7 @@
 				<Target type="ProtoUnit">Gr_Bldg_Dock</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechUtilityBoat_Upgrade1</Effect>
-			<Effect type="Data" amount="-100.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
+			<Effect type="Data" amount="-150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">Gr_Civ_UtilityBoat</Target>
 			</Effect>
 		</Effects>
@@ -34426,7 +34427,7 @@
 				<Target type="ProtoUnit">Eg_Bldg_Dock</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechUtilityBoat_Upgrade1</Effect>
-			<Effect type="Data" amount="-100.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
+			<Effect type="Data" amount="-150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">Eg_Civ_UtilityBoat</Target>
 			</Effect>
 		</Effects>
@@ -34449,7 +34450,7 @@
 				<Target type="ProtoUnit">Ce_Bldg_Dock</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechUtilityBoat_Upgrade1</Effect>
-			<Effect type="Data" amount="-100.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
+			<Effect type="Data" amount="-150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">Ce_Civ_UtilityBoat</Target>
 			</Effect>
 		</Effects>
@@ -34472,7 +34473,7 @@
 				<Target type="ProtoUnit">Ba_Bldg_Dock</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechUtilityBoat_Upgrade1</Effect>
-			<Effect type="Data" amount="-100.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
+			<Effect type="Data" amount="-150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Civ_UtilityBoat</Target>
 			</Effect>
 		</Effects>
@@ -34495,7 +34496,7 @@
 				<Target type="ProtoUnit">No_Bldg_Dock</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechUtilityBoat_Upgrade1</Effect>
-			<Effect type="Data" amount="-100.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
+			<Effect type="Data" amount="-150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">No_Civ_UtilityBoat</Target>
 			</Effect>
 		</Effects>
@@ -38565,7 +38566,7 @@
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechUtilityBoat_Upgrade1</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_PersiaTechFishingBoat2</Effect>
-			<Effect type="Data" amount="-100.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
+			<Effect type="Data" amount="-150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">Ro_Civ_UtilityBoat</Target>
 			</Effect>
 		</Effects>
@@ -41525,11 +41526,11 @@
 	<Tech name="PVP_GreekTechSarissophoroi_Upgrade1" type="Normal">
 		<DBID>7200</DBID>
 		<DisplayNameID>64473</DisplayNameID>
-		<Cost resourcetype="Gold">300.0000</Cost>
+		<Cost resourcetype="Gold">400.0000</Cost>
 		<ResearchPoints>40.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\GreekTechSarissophoroiS_ua</Icon>
-		<RolloverTextID>64472</RolloverTextID>
+		<RolloverTextID>110229</RolloverTextID>
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
 		<Prereqs>
@@ -41540,6 +41541,9 @@
 				<Target type="ProtoUnit">Gr_Cav_Sarissophoroi</Target>
 			</Effect>
 			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Gr_Cav_Sarissophoroi</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
 				<Target type="ProtoUnit">Gr_Cav_Sarissophoroi</Target>
 			</Effect>
 			<Effect type="SetName" proto="Gr_Cav_Sarissophoroi" culture="none" newName="64474"/>

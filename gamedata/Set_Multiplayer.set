@@ -4,11 +4,11 @@
 	<!-- Map 1 -->
 	<map displayNameID="62843">Core\Skirmish\EqualFooting</map>
 	<!-- Map 2 -->
-	<map displayNameID="130001">Core\Skirmish\Marshlands</map>
+	<map displayNameID="57845">Core\Skirmish\ShelteredPass</map>
 	<!-- Map 3 -->
 	<map displayNameID="62845">Core\Skirmish\TreasureIsland</map>
 	<!-- Map 4 -->
-	<map displayNameID="130009">Core\Skirmish\WateringHole</map>
+	<map displayNameID="130003">Core\Skirmish\Wildwoods</map>
 	<!-- Map 5 -->
 	<map displayNameID="130004">Core\Skirmish\BabylonianBasin</map>
 	<!-- Map 6 -->
@@ -20,7 +20,7 @@
 	<!-- Map 9 -->
 	<map displayNameID="130005">Core\Skirmish\Savannah</map>
 	<!-- Map 10 -->
-	<map displayNameID="130006">Core\Skirmish\NewInland</map>
+	<map displayNameID="62853">Core\Skirmish\BanditCanyon</map>
 	<!-- ====== -->
 <!-- ======================================================== -->
 <!-- Classic Maps -->

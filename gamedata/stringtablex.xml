@@ -17012,7 +17012,7 @@
 		<string _locid="110063">Improves &lt;color=0.32 0.65 1.0&gt;Hypaspist&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Health&lt;/color&gt;</string>
 		<string _locid="110064">Improves &lt;color=0.32 0.65 1.0&gt;Immortal&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-1 Population Count&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-20 Hitpoints&lt;/color&gt;</string>
 		<string _locid="110065">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-50% Gold Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-50% Training Time&lt;/color&gt;</string>
-		<string _locid="110066">Improves &lt;color=0.32 0.65 1.0&gt;Axeman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Area Damage&lt;/color&gt;</string>
+		<string _locid="110066">Improves &lt;color=0.32 0.65 1.0&gt;Axeman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Area Damage&lt;/color&gt;</string>
 		<string _locid="110067">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-10% Training Time&lt;/color&gt;</string>
 		<string _locid="110068">Improves &lt;color=0.32 0.65 1.0&gt;Immortal&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;</string>
 		<string _locid="110069">Improves &lt;color=0.32 0.65 1.0&gt;Immortal&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
@@ -17175,6 +17175,7 @@
 		<string _locid="110226">Reduces damage of nearby enemy units by 8%, Immune to Conversion</string>
 		<string _locid="110227">Boosts damage dealt by friendly units by 8%, Immune to Conversion</string>
 		<string _locid="110228">Improves &lt;color=0.32 0.65 1.0&gt;Gallic Horseman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Siege&lt;/color&gt;</string>
+		<string _locid="110229">Improves &lt;color=0.32 0.65 1.0&gt;Sarissophoroi&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
 		<!-- ====================================================-->
 		<!-- Celeste New PvP Maps -->
 		<string _locid="130001" symbol="cStringMarshlands">Marshlands</string>
@@ -19116,6 +19117,57 @@
 		<string _locid="210501">Effective against Ships and Buildings</string>
 		<string _locid="210502">Effective against Ships and Buildings</string>
 		<!-- ====================================================-->
+		<!-- Ranked Seasonal Progress (210600-210799) -->
+		<!-- ====================================================-->
+		<string _locid="210600">Stats</string>
+		<string _locid="210601">Seasonal Progress and Stats</string>
+		<string _locid="210602">Games Played:</string>
+		<string _locid="210603">Games Won:</string>
+		<string _locid="210604">Games Lost:</string>
+		<string _locid="210605">Win Rate:</string>
+		<string _locid="210606">Favorite Civilization</string>
+		<string _locid="210607">Most Played Map</string>
+		<string _locid="210608">Arch Enemy</string>
+		<string _locid="210609">Best Friend</string>
+		<string _locid="210610" symbol="cStringPvPStatsTitleTier0">Spartan Recruit</string>
+		<string _locid="210611" symbol="cStringPvPStatsTitleTier1">Spartan Soldier</string>
+		<string _locid="210612" symbol="cStringPvPStatsTitleTier2">Spartan Polemarch</string>
+		<string _locid="210613" symbol="cStringPvPStatsTitleTier3">Spartan Commander</string>
+		<string _locid="210614" symbol="cStringPvPStatsTitleTier4">Spartan Champion</string>
+		<string _locid="210615" symbol="cStringPvPStatsTitleTier5">Spartan King</string>
+		<string _locid="210616">Seasonal Quest Line</string>
+		<string _locid="210617">In every Sparta Season, you are given a seasonal quest line that requires you win 25 games of Sparta.</string>
+		<string _locid="210618">Win 5 Games</string>
+		<string _locid="210619">Win 15 Games</string>
+		<string _locid="210620">Win 25 Games</string>
+		<string _locid="210621">Win 50 Games</string>
+		<string _locid="210622">Win 100 Games</string>
+		<string _locid="210623">Civilization Report</string>
+		<string _locid="210624">vs Greeks:</string>
+		<string _locid="210625">vs Egyptians:</string>
+		<string _locid="210626">vs Celts:</string>
+		<string _locid="210627">vs Persians:</string>
+		<string _locid="210628">vs Romans:</string>
+		<string _locid="210629">vs Babylonians:</string>
+		<string _locid="210630">vs Norse:</string>
+		<string _locid="210631">vs Indians:</string>
+		<string _locid="210632" symbol="cStringPvPStatsWinLossRecord">&lt;color=0.0 1.0 0.0&gt;%dW&lt;/color&gt;/&lt;color=1.0 0.0 0.0&gt;%dL&lt;/color&gt;</string>
+		<string _locid="210633" symbol="cStringPvPStatsWinRate">%d%%</string>
+		<string _locid="210634">Reaching this milestone will award you with &lt;icon=&quot;(16)(UserInterface/Avatar/RegionShieldSparta_ua)&quot;&gt; &lt;color=1.0 1.0 0.0&gt;500&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Sparta Points&lt;/color&gt; at the end of the season.</string>
+		<string _locid="210635">Reaching this milestone will award you with &lt;icon=&quot;(16)(UserInterface/Avatar/RegionShieldSparta_ua)&quot;&gt; &lt;color=1.0 1.0 0.0&gt;1000&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Sparta Points&lt;/color&gt; at the end of the season.</string>
+		<string _locid="210636">Reaching this milestone will award you with &lt;icon=&quot;(16)(UserInterface/Avatar/RegionShieldSparta_ua)&quot;&gt; &lt;color=1.0 1.0 0.0&gt;1500&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Sparta Points&lt;/color&gt; at the end of the season.</string>
+		<string _locid="210637">Reaching this milestone will award you with &lt;icon=&quot;(16)(UserInterface/Avatar/RegionShieldSparta_ua)&quot;&gt; &lt;color=1.0 1.0 0.0&gt;3000&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Sparta Points&lt;/color&gt; at the end of the season.</string>
+		<string _locid="210638">Reaching this milestone will award you with &lt;icon=&quot;(16)(UserInterface/Avatar/RegionShieldSparta_ua)&quot;&gt; &lt;color=1.0 1.0 0.0&gt;9500&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Sparta Points&lt;/color&gt; at the end of the season.</string>
+		<string _locid="210639">Milestone achieved!\n&lt;icon=&quot;(16)(UserInterface/Avatar/RegionShieldSparta_ua)&quot;&gt; &lt;color=1.0 1.0 0.0&gt;500&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Sparta Points&lt;/color&gt; will be added to your account at the end of the season.</string>
+		<string _locid="210640">Milestone achieved!\n&lt;icon=&quot;(16)(UserInterface/Avatar/RegionShieldSparta_ua)&quot;&gt; &lt;color=1.0 1.0 0.0&gt;1000&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Sparta Points&lt;/color&gt; will be added to your account at the end of the season.</string>
+		<string _locid="210641">Milestone achieved!\n&lt;icon=&quot;(16)(UserInterface/Avatar/RegionShieldSparta_ua)&quot;&gt; &lt;color=1.0 1.0 0.0&gt;1500&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Sparta Points&lt;/color&gt; will be added to your account at the end of the season.</string>
+		<string _locid="210642">Milestone achieved!\n&lt;icon=&quot;(16)(UserInterface/Avatar/RegionShieldSparta_ua)&quot;&gt; &lt;color=1.0 1.0 0.0&gt;3000&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Sparta Points&lt;/color&gt; will be added to your account at the end of the season.</string>
+		<string _locid="210643">Milestone achieved!\n&lt;icon=&quot;(16)(UserInterface/Avatar/RegionShieldSparta_ua)&quot;&gt; &lt;color=1.0 1.0 0.0&gt;9500&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Sparta Points&lt;/color&gt; will be added to your account at the end of the season.</string>
+		<string _locid="210644">Seasonal Titles and Badges</string>
+		<string _locid="210645">Available Titles and Badges</string>
+		<string _locid="210646">Unlocked by Default</string>
+		<string _locid="210647">Every season, you can earn seasonal titles and badges by progressing through your seasonal quest line.</string>
+		<!-- ====================================================-->
 		<!-- New Loading Screens (290001-299999) -->
 		<!-- ====================================================-->
 		<!-- PvP Guide -->
@@ -20119,7 +20171,7 @@
 		<string _locid="600004">Visit Discord</string>
 		<string _locid="600005">Visit our Forums and Discord for the latest updates and information!</string>
 		<!-- This is the patch notes string -->
-		<string _locid="600006">Balance Changes:\n---------- \n- \n\n---------- \n \nSparta PvP Updates:\n---------- \n- \n---------- \n \nQuest Updates: \n---------- \n\n- Added back the guaranteed Legendary chest to 5-star quests. \n- Join Forces: Made adjustments to the AI for it to focus more on booming/defense so it won't kill the enemy general as fast as it used to. \n- Zabol Arena Quests: Lowered the base coin reward for all unit micro quests to 100 coin, from 300. \n- Champion: Totally Turanian: Difficulty rating reduced to 2-star, from 3-star. \n- Resistance in Sistan: Added additional units to the quest map to ensure that the main objective can be completed. \n---------- \n \nBugfixes: \n---------- \n- Fixed an issue where the "Champion: Join Forces" quest didn't have rewards for its optional objective. \n- Fixed various tooltip issues for Rostam in Zabol's quest difficulty descriptions. \n---------- \n \nChampion Mode:\n----------\n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldGreece4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Greeks&lt;/color&gt;: \n  - Hoplite: Pierce Armor reduced to 0.20, from 0.30. \n \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldEgypt4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Egyptians&lt;/color&gt;: \n  \n \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC03_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Celts&lt;/color&gt;: \n \n \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC04_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Persians&lt;/color&gt;:\n \n \n\n------ \n\n- &lt;icon=&quot;(8)(Celeste/UserInterface/Avatar/RegionShieldC05_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Romans&lt;/color&gt;: \n  - Cretan Bowman: DPS increased to 11.5, from 11. \n  - Centurion: Hitpoints reduced to 500, from 520. \n  - Aquilifer: Aura Damage Boost amount reduced to 8%, from 10%. Hitpoints reduced to 320, from 360. \n  - Gallic Horseman Champion: Now grants +20% Damage, from +25%. \n  - Scorpio: DPS reduced to 13.5, from 15. Bonus vs Infantry increased to 2.75x, from 2.5x. Bonus vs Ranged increased to 2.0x, from 1.75x. Attack Range reduced to 20, from 21. Minimum Range reduced to 5, from 5.5. Projectile Speed reduced to 35, from 40. \n \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC06_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Babylonians&lt;/color&gt;: \n \n \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC07_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Norse&lt;/color&gt;: \n  -\n \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Quest/QuestType_Global_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Global Changes&lt;/color&gt;: \n  - Converting Priests: Melee-Cavalry Armor increased to 0.50, from 0.00 (Greek Priest, Egyptian Priest of Ptah, Celtic Augur, Persian Magus, Roman Pontifex, Babylonian Priest, Norse Rhapsode, Norse Seer) \n  - Caravan: Movement Speed reduced to 5, from 6. \n  - Market: Cost increased to 350w, from 300w. Build Time increased to 60 seconds, from 50. \n  - Merchant Transport: Movement Speed increased to 8, from 6. \n  - Fishing Boat: Building Repair Rate reduced to 0.50, from 0.75. Ship Repair Rate reduced to 0.30, from 0.50. \n  - Storehouse: Hitpoints reduced to 600, from 750.   \n---------- \n \nArt Updates: \n---------- \n- Added a new icon for "Esfandiyar's Blessed Breastplate" so it doesn't overlap with "Breastplate of Alexander". \n---------- \n \nUI Updates: \n \n---------- \n- Added new tooltips for Champion Mode quests' difficulty rating descriptions. \n---------- \n \nOther Updates:\n---------- \n- \n---------- \n \nXLive Changes: \n---------- \n- \n---------- \n \nBackend Changes: \n---------- \n- \n----------</string>
+		<string _locid="600006">Balance Changes:\n---------- \n- \n\n---------- \n \nSparta PvP Updates:\n---------- \n- Ranked Seasonal Progress and Personal Stats now available. You can find these features under the "Stats" page in the Sparta PvP UI. \n---------- \n \nQuest Updates: \n---------- \n\n- Added back the guaranteed Legendary chest to 5-star quests. \n- Join Forces: Made adjustments to the AI for it to focus more on booming/defense so it won't kill the enemy general as fast as it used to. \n- Zabol Arena Quests: Lowered the base coin reward for all unit micro quests to 100 coin, from 300. \n- Champion: Totally Turanian: Difficulty rating reduced to 2-star, from 3-star. \n- Resistance in Sistan: Added additional units to the quest map to ensure that the main objective can be completed. \n---------- \n \nBugfixes: \n---------- \n- Fixed an issue where the "Champion: Join Forces" quest didn't have rewards for its optional objective. \n- Fixed various tooltip issues for Rostam in Zabol's quest difficulty descriptions. \n---------- \n \nChampion Mode:\n----------\n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldGreece4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Greeks&lt;/color&gt;: \n  - Hoplite: Pierce Armor reduced to 0.20, from 0.30. \n \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldEgypt4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Egyptians&lt;/color&gt;: \n  \n \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC03_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Celts&lt;/color&gt;: \n \n \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC04_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Persians&lt;/color&gt;:\n \n \n\n------ \n\n- &lt;icon=&quot;(8)(Celeste/UserInterface/Avatar/RegionShieldC05_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Romans&lt;/color&gt;: \n  - Cretan Bowman: DPS increased to 11.5, from 11. \n  - Centurion: Hitpoints reduced to 500, from 520. \n  - Aquilifer: Aura Damage Boost amount reduced to 8%, from 10%. Hitpoints reduced to 320, from 360. \n  - Gallic Horseman Champion: Now grants +20% Damage, from +25%. \n  - Scorpio: DPS reduced to 13.5, from 15. Bonus vs Infantry increased to 2.75x, from 2.5x. Bonus vs Ranged increased to 2.0x, from 1.75x. Attack Range reduced to 20, from 21. Minimum Range reduced to 5, from 5.5. Projectile Speed reduced to 35, from 40. \n \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC06_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Babylonians&lt;/color&gt;: \n \n \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC07_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Norse&lt;/color&gt;: \n  -\n \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Quest/QuestType_Global_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Global Changes&lt;/color&gt;: \n  - Converting Priests: Melee-Cavalry Armor increased to 0.50, from 0.00 (Greek Priest, Egyptian Priest of Ptah, Celtic Augur, Persian Magus, Roman Pontifex, Babylonian Priest, Norse Rhapsode, Norse Seer) \n  - Caravan: Movement Speed reduced to 5, from 6. \n  - Market: Cost increased to 350w, from 300w. Build Time increased to 60 seconds, from 50. \n  - Merchant Transport: Movement Speed increased to 8, from 6. \n  - Fishing Boat: Building Repair Rate reduced to 0.50, from 0.75. Ship Repair Rate reduced to 0.30, from 0.50. \n  - Storehouse: Hitpoints reduced to 600, from 750.   \n---------- \n \nArt Updates: \n---------- \n- Added a new icon for "Esfandiyar's Blessed Breastplate" so it doesn't overlap with "Breastplate of Alexander". \n---------- \n \nUI Updates: \n \n---------- \n- Added new tooltips for Champion Mode quests' difficulty rating descriptions. \n---------- \n \nOther Updates:\n---------- \n- \n---------- \n \nXLive Changes: \n---------- \n- \n---------- \n \nBackend Changes: \n---------- \n- \n----------</string>
 		<!-- == -->
 	</language>
 </stringtable>
