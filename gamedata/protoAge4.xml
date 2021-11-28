@@ -7968,7 +7968,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree1x1.xml</AnimFile>
 		</Event>
 	</Unit>
 	<Unit id ='154' name ='TreeGreekPine'>
@@ -8022,7 +8023,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree1x1.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPine.xml</AnimFile>
@@ -8079,7 +8081,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree1x1.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPine.xml</AnimFile>
@@ -9864,7 +9867,8 @@
 		<Command row ='0' page ='10' column ='0'>SetGatherPointEconomy</Command>
 		<Command row ='0' page ='10' column ='1'>SetGatherPointMilitary</Command>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree1x1.xml</AnimFile>
 		</Event>
 	</Unit>
 	<Unit id ='181' name ='Gr_Cap_TreeGrove'>
@@ -11216,7 +11220,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree2x2.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPine2x2.xml</AnimFile>
@@ -11273,7 +11278,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree2x2.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPine2x2.xml</AnimFile>
@@ -12256,7 +12262,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree1x1.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPalm.xml</AnimFile>
@@ -12313,7 +12320,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree2x2.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPalm2x2.xml</AnimFile>
@@ -13201,7 +13209,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree1x1.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPalm.xml</AnimFile>
@@ -13261,7 +13270,8 @@
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPalm2x2.xml</AnimFile>
 		</Event>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree2x2.xml</AnimFile>
 		</Event>
 	</Unit>
 	<Unit id ='225' name ='Gr_Arc_Gastrophes'>
@@ -51493,7 +51503,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree1x1.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPine.xml</AnimFile>
@@ -51550,7 +51561,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree2x2.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPine2x2.xml</AnimFile>
@@ -51607,7 +51619,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree2x2.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPine2x2.xml</AnimFile>
@@ -51664,7 +51677,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree2x2.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPine2x2.xml</AnimFile>
@@ -51721,7 +51735,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree2x2.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPine2x2.xml</AnimFile>
@@ -51778,7 +51793,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree1x1.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPine.xml</AnimFile>
@@ -51835,7 +51851,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree1x1.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPine.xml</AnimFile>
@@ -51892,7 +51909,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree1x1.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPine.xml</AnimFile>
@@ -52887,7 +52905,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree1x1.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPine.xml</AnimFile>
@@ -52944,7 +52963,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree2x2.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPine2x2.xml</AnimFile>
@@ -53145,7 +53165,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree1x1.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPine.xml</AnimFile>
@@ -53202,7 +53223,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree2x2.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPine2x2.xml</AnimFile>
@@ -89781,10 +89803,10 @@
 		<PopulationCapAddition>0</PopulationCapAddition>
 		<!-- <Trait3>ArmorBuilding</Trait3>
 		<Trait4>GearBldg</Trait4> -->
-		<ObstructionRadiusX>1.7500</ObstructionRadiusX>
-		<ObstructionRadiusZ>1.0000</ObstructionRadiusZ>
-		<!-- <ObstructionRadiusX>2.0000</ObstructionRadiusX>
-		<ObstructionRadiusZ>2.0000</ObstructionRadiusZ> -->
+		<ObstructionRadiusX>2.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>2.0000</ObstructionRadiusZ>
+		<!-- <ObstructionRadiusX>1.7500</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.0000</ObstructionRadiusZ> -->
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
 		<AnimFile>Celeste\CivBabylonian\Buildings\Storehouse\Storehouse.xml</AnimFile>
@@ -89917,7 +89939,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree1x1.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPalm.xml</AnimFile>
@@ -89974,7 +89997,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree2x2.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPalm2x2.xml</AnimFile>
@@ -90031,7 +90055,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree2x2.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPalm2x2.xml</AnimFile>
@@ -90088,7 +90113,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree1x1.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPalm.xml</AnimFile>
@@ -100192,7 +100218,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree1x1.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPine.xml</AnimFile>
@@ -100249,7 +100276,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree2x2.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPine2x2.xml</AnimFile>
@@ -111458,7 +111486,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree1x1.xml</AnimFile>
 		</Event>
 	</Unit>
 	<Unit id ='1573' name ='TreeTundraBirch2x2'>
@@ -111514,7 +111543,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree2x2.xml</AnimFile>
 		</Event>
 	</Unit>
 	<Unit id ='1574' name ='TreeTundraWillow'>
@@ -111570,7 +111600,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree1x1.xml</AnimFile>
 		</Event>
 	</Unit>
 	<Unit id ='1575' name ='TreeTundraWillow2x2'>
@@ -111625,7 +111656,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree2x2.xml</AnimFile>
 		</Event>
 	</Unit>
 	<!-- Winter Vanity Stand -->
@@ -113544,7 +113576,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree1x1.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPalm.xml</AnimFile>
@@ -113604,7 +113637,8 @@
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPalm2x2.xml</AnimFile>
 		</Event>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree2x2.xml</AnimFile>
 		</Event>
 	</Unit>
 	<Unit id ='1609' name ='TreePersianUlmaceae'>
@@ -113658,7 +113692,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree1x1.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPalm.xml</AnimFile>
@@ -113715,7 +113750,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree2x2.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPalm2x2.xml</AnimFile>
@@ -116021,7 +116057,6 @@
 			<DamageType>Hand</DamageType>
 			<DamageBonus type ='Huntable'>3.000000</DamageBonus>
 			<DamageBonus type ='AbstractArtillery'>6.000000</DamageBonus>
-			<DamageBonus type ='UnitTypeVillager1'>0.100000</DamageBonus>
 			<!-- This is only here so it shows up on the UI, since BuildingAttack isn't shown -->
 		</ProtoAction>
 		<ProtoAction>
@@ -116118,12 +116153,14 @@
 		<ProtoAction>
 			<Name>Heal</Name>
 			<Rate type ='LogicalTypeHealed'>30.000000</Rate>
-			<MaxRange>27.000000</MaxRange>
+			<MaxRange>18.000000</MaxRange>
+			<!-- <MaxRange>27.000000</MaxRange> -->
 		</ProtoAction>
 		<ProtoAction>
 			<Name>AreaHeal</Name>
 			<Rate type ='LogicalTypeHealed'>30.000000</Rate>
-			<MaxRange>27.000000</MaxRange>
+			<MaxRange>18.000000</MaxRange>
+			<!-- <MaxRange>27.000000</MaxRange> -->
 			<Active>0</Active>
 		</ProtoAction>
 		<ProtoAction>
@@ -118986,6 +119023,9 @@
 		<Event name ='Winter'>
 			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile>
 		</Event>
+		<Event name ='Halloween'>
+			<AnimFile>Celeste\HalloweenEvent\PumpkinResidents\PumpkinResidentV3.xml</AnimFile>
+		</Event>
 	</Unit>
 	<Unit id ='1959' name ='Ro_Cap_Resident02'>
 		<DBID>3794</DBID>
@@ -119048,6 +119088,9 @@
 		<Event name ='Winter'>
 			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile>
 		</Event>
+		<Event name ='Halloween'>
+			<AnimFile>Celeste\HalloweenEvent\PumpkinResidents\PumpkinResidentV2.xml</AnimFile>
+		</Event>
 	</Unit>
 	<Unit id ='1960' name ='Ro_Cap_Resident03'>
 		<DBID>3795</DBID>
@@ -119109,6 +119152,9 @@
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
 			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidence.xml</AnimFile>
+		</Event>
+		<Event name ='Halloween'>
+			<AnimFile>Celeste\HalloweenEvent\PumpkinResidents\PumpkinResidentV1.xml</AnimFile>
 		</Event>
 	</Unit>
 	<Unit id ='1961' name ='Ro_Cap_SkillBuilding'>
@@ -120964,7 +121010,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree2x2.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPine2x2.xml</AnimFile>
@@ -121022,7 +121069,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree1x1.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPine.xml</AnimFile>
@@ -121863,7 +121911,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree1x1.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPine.xml</AnimFile>
@@ -121920,7 +121969,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree1x1.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPine.xml</AnimFile>
@@ -121977,7 +122027,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree2x2.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPine2x2.xml</AnimFile>
@@ -122506,7 +122557,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree1x1.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree1x1.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPine.xml</AnimFile>
@@ -122563,7 +122615,8 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Halloween'>
-			<AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile>
+			<!-- <AnimFile>World/CivGeneric/Trees/HalloweenTree/HalloweenTree2x2.xml</AnimFile> -->
+			<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree2x2.xml</AnimFile>
 		</Event>
 		<Event name ='Winter'>
 			<AnimFile>World/CivGeneric/Trees/WinterHolidayTrees/WinterPine2x2.xml</AnimFile>
@@ -127104,14 +127157,147 @@
 		<Flag>Tracked</Flag>
 		<Command>Delete</Command>
 	</Unit>
-	<Unit id ='2190' name ='Env_SmallBones'>
+	<Unit id ='2188' name ='TreeSpookyPine'>
+		<DBID>4053</DBID>
+		<DisplayNameID>171547</DisplayNameID>
+		<EditorNameID>171548</EditorNameID>
+		<ObstructionRadiusX>1.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree1x1.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<Icon>UserInterface\Icons\Units\Gaia\Tree64_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Units\Gaia\AvatarTrees_ua</PortraitIcon>
+		<RolloverTextID>171550</RolloverTextID>
+		<ShortRolloverTextID>171550</ShortRolloverTextID>
+		<InitialHitpoints>6.0000</InitialHitpoints>
+		<MaxHitpoints>6.0000</MaxHitpoints>
+		<Bounty>0.0000</Bounty>
+		<InitialResource resourcetype ='Wood'>100.0000</InitialResource>
+		<ResourceSubType>Wood</ResourceSubType>
+		<SoundFile>TreeGreekPine</SoundFile>
+		<MinimapColor red ='0.2300' blue ='0.1000' green ='0.3500'/>
+		<GathererLimit>8</GathererLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>Resource</UnitType>
+		<UnitType>HuntedResource</UnitType>
+		<UnitType>Wood</UnitType>
+		<UnitType>NatureClass</UnitType>
+		<UnitType>Nature</UnitType>
+		<UnitType>Tree</UnitType>
+		<Armor type ='Cavalry' value ='1.0000'/>
+		<Armor type ='Ranged' value ='1.0000'/>
+		<Armor type ='Hand' value ='1.0000'/>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>DieAtZeroResources</Flag>
+		<Flag>DoNotValidateResourceInventory</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>DoNotDieAtZeroHitpoints</Flag>
+		<Flag>DoNotCreateUnitGroupAutomatically</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>ForceToGaia</Flag>
+		<Flag>StartOnNoUpdate</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>DoppleOnlyWhenDead</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>Tracked</Flag>
+	</Unit>
+<Unit id ='2189' name ='TreeSpookyPine2x2'>
+		<DBID>4053</DBID>
+		<DisplayNameID>171547</DisplayNameID>
+		<EditorNameID>171549</EditorNameID>
+		<ObstructionRadiusX>2.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>2.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\World\CivGeneric\Trees\SpookyPineTrees\SpookyPineTree2x2.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<Icon>UserInterface\Icons\Units\Gaia\Tree64_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Units\Gaia\AvatarTrees_ua</PortraitIcon>
+		<RolloverTextID>171550</RolloverTextID>
+		<ShortRolloverTextID>171550</ShortRolloverTextID>
+		<InitialHitpoints>6.0000</InitialHitpoints>
+		<MaxHitpoints>6.0000</MaxHitpoints>
+		<Bounty>0.0000</Bounty>
+		<InitialResource resourcetype ='Wood'>200.0000</InitialResource>
+		<ResourceSubType>Wood</ResourceSubType>
+		<SoundFile>TreeGreekPine2x2</SoundFile>
+		<MinimapColor red ='0.2300' blue ='0.1000' green ='0.2300'/>
+		<GathererLimit>8</GathererLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>Resource</UnitType>
+		<UnitType>HuntedResource</UnitType>
+		<UnitType>Wood</UnitType>
+		<UnitType>NatureClass</UnitType>
+		<UnitType>Nature</UnitType>
+		<UnitType>Tree</UnitType>
+		<Armor type ='Cavalry' value ='1.0000'/>
+		<Armor type ='Ranged' value ='1.0000'/>
+		<Armor type ='Hand' value ='1.0000'/>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>DieAtZeroResources</Flag>
+		<Flag>DoNotValidateResourceInventory</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>DoNotDieAtZeroHitpoints</Flag>
+		<Flag>DoNotCreateUnitGroupAutomatically</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>ForceToGaia</Flag>
+		<Flag>StartOnNoUpdate</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>DoppleOnlyWhenDead</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>Tracked</Flag>
+	</Unit>
+<Unit id ='2190' name ='Env_SmallBones'>
 		<DBID>4054</DBID>
 		<DisplayNameID>50008</DisplayNameID>
-		<EditorNameID>50009</EditorNameID>
+		<EditorNameID>171551</EditorNameID>
 		<ObstructionRadiusX>0.5000</ObstructionRadiusX>
 		<ObstructionRadiusZ>0.5000</ObstructionRadiusZ>
 		<MovementType>land</MovementType>
 		<AnimFile>Celeste\World\CivGeneric\GroundClutter\Halloween\Bones\Env_SmallBones.xml</AnimFile>
+		<Icon>ui\Buildings\house_icon</Icon>
+		<PortraitIcon>ui\Buildings\house_portrait</PortraitIcon>
+		<SoundFile>Env_GreekFlower</SoundFile>
+		<UnitType>EmbellishmentClass</UnitType>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>DoNotCreateUnitGroupAutomatically</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>VisibleUnderFog</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>ForceToGaia</Flag>
+		<Flag>DoNotShowOnMiniMap</Flag>
+		<Flag>NotSelectable</Flag>
+		<Flag>NonCollideable</Flag>
+		<Flag>NotCommandable</Flag>
+		<Flag>NoUnitAI</Flag>
+		<Flag>PlaceAnywhere</Flag>
+		<Flag>StartOnNoUpdate</Flag>
+		<Flag>DestroyUnderBuilding</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>Invulnerable</Flag>
+	</Unit>
+<Unit id ='2191' name ='Env_HalloweenSmallRocks'>
+		<DBID>4054</DBID>
+		<DisplayNameID>50008</DisplayNameID>
+		<EditorNameID>171552</EditorNameID>
+		<ObstructionRadiusX>0.5000</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.5000</ObstructionRadiusZ>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\World\CivGeneric\GroundClutter\Halloween\Rocks\Env_SmallRocks.xml</AnimFile>
 		<Icon>ui\Buildings\house_icon</Icon>
 		<PortraitIcon>ui\Buildings\house_portrait</PortraitIcon>
 		<SoundFile>Env_GreekFlower</SoundFile>

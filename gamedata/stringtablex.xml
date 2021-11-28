@@ -2754,7 +2754,7 @@
 		<string _locid="52089">Apprentice Mason Philon</string>
 		<string _locid="52090">Buildings build in 8% less time</string>
 		<string _locid="52091">Seed-Master Agape</string>
-		<string _locid="52092">Villagers gather Food 6% faster from Farms</string>
+		<string _locid="52092">Villagers gather Food 8% faster from Farms and carry 20% more</string>
 		<string _locid="52093">Archer Sergeant Timon</string>
 		<string _locid="52094">Ranged units train in 6% less time</string>
 		<string _locid="52095">Infantry Sergeant Herakleides</string>
@@ -2794,12 +2794,12 @@
 		<string _locid="52125">Senior Mason Stephanos</string>
 		<string _locid="52126">Town Centers, Guard Towers, and Fortresses cost 15% less Stone</string>
 		<string _locid="52127">Irrigation Specialist Sophia</string>
-		<string _locid="52128">Farms cost 20% less and build in 20% less time</string>
+		<string _locid="52128">Farms cost 30% less and build in 30% less time</string>
 		<!-- <string _locid="52128">Farms cost 20% less</string> -->
 		<string _locid="52129">Castle Builder Sostrate</string>
 		<string _locid="52130">Fortresses build in 20% less time</string>
 		<string _locid="52131">Leonidas</string>
-		<string _locid="52132">Hoplites regenerate 0.75 health every second and have 4% more health</string>
+		<string _locid="52132">Hoplites regenerate 1.25 health every second and have 5% more health</string>
 		<!-- EDIT ORG <string _locid="52132">Hoplites are 20% more resistant to snare and have 4% more health</string>-->
 		<string _locid="52133">Riding Instructor Solon</string>
 		<string _locid="52134">Hippikons gain a 6% chance to deal a critical strike</string>
@@ -2816,7 +2816,8 @@
 		<string _locid="52142">Wonders build in 20% less time and cost 20% less</string>
 		<!-- EDIT ORG <string _locid="52142">Wonders build in 20% less time</string> -->
 		<string _locid="52143">Fort Lieutenant Xanthe</string>
-		<string _locid="52144">Fortresses have 20% more health and see 55% farther</string>
+		<string _locid="52144">Fortresses have 20% more health, attack 8% faster and farther and see 55% farther</string>
+		<!-- <string _locid="52144">Fortresses have 20% more health and see 55% farther</string> -->
 		<string _locid="52145">Trajectory Specialist Timo</string>
 		<string _locid="52146">Palintonons, Stone Throwers and Log Throwers can attack and see 10% farther, Stone Throwers and Log Throwers attack 10% faster</string>
 		<!--<string _locid="52146">Palintonons and Stone Throwers can attack and see 20% farther</string> -->
@@ -3724,7 +3725,8 @@
 		<string _locid="53508">Spartan Flight Arrows</string>
 		<string _locid="53509">Arrows</string>
 		<string _locid="53510">Gold-Tipped Arrows</string>
-		<string _locid="53511">Your current population: {totalPop}\n{pop} population in play\n{futurePop} population in production\nTotal Villagers: {numUnits(AbstractVillager)}</string>
+		<string _locid="53511">Your current population: {totalPop}\n{pop} population in play\n{futurePop} population in production\n&lt;color=1.0 1.0 0.0&gt;Economy unit&lt;/color&gt; population: {numPop(AbstractVillager)}\n&lt;color=1.0 1.0 0.0&gt;Villager&lt;/color&gt; population: {numPop(UnitTypeVillager1)}\n&lt;color=1.0 1.0 0.0&gt;Caravan&lt;/color&gt; population: {numPop(UnitTypeCaravan1)} ({numUnits(UnitTypeCaravan1)})\n&lt;color=1.0 1.0 0.0&gt;Fishing Boat&lt;/color&gt; population: {numPop(UnitTypeShipFishing1)}\n&lt;color=1.0 1.0 0.0&gt;Merchant Transport&lt;/color&gt; population: {numPop(UnitTypeShipUtility1)} ({numUnits(UnitTypeShipUtility1)})\n&lt;color=1.0 1.0 0.0&gt;Ox Cart&lt;/color&gt; population: {numPop(UnitTypeMobileStorehouse1)}\n&lt;color=1.0 1.0 0.0&gt;Engineer&lt;/color&gt; population: {numPop(Ro_Civ_Engineer)}</string>
+		<!-- <string _locid="53511">Your current population: {totalPop}\n{pop} population in play\n{futurePop} population in production\nTotal Villagers: {numUnits(AbstractVillager)}</string> -->
 		<string _locid="53512">Arrows</string>
 		<string _locid="53513">Ra&apos;s Golden Arrows</string>
 		<string _locid="53514">Arrows</string>
@@ -6919,9 +6921,12 @@
 		<string _locid="57000">Buildings build in 12% less time</string>
 		<string _locid="57001">Buildings build in 16% less time</string>
 		<string _locid="57002">Buildings build in 20% less time</string>
-		<string _locid="57003">Villagers gather Food 8% faster from Farms</string>
+		<string _locid="57003">Villagers gather Food 12% faster from Farms and carry 30% more</string>
+		<string _locid="57004">Villagers gather Food 16% faster from Farms and carry 40% more</string>
+		<string _locid="57005">Villagers gather Food 20% faster from Farms and carry 50% more</string>
+		<!-- <string _locid="57003">Villagers gather Food 8% faster from Farms</string>
 		<string _locid="57004">Villagers gather Food 10% faster from Farms</string>
-		<string _locid="57005">Villagers gather Food 12% faster from Farms</string>
+		<string _locid="57005">Villagers gather Food 12% faster from Farms</string> -->
 		<string _locid="57006" symbol="cStringMailErrorNoRecipient">You must specify the gamertag of the player you want to send mail to.</string>
 		<string _locid="57007" symbol="cStringMailErrorInvalidUser">Player %s cannot be found on this server.</string>
 		<string _locid="57008">Ranged units train in 9% less time</string>
@@ -7073,18 +7078,18 @@
 		<string _locid="57134">Town Centers, Guard Towers and Fortresses cost 20% less Stone</string>
 		<string _locid="57135">Town Centers, Guard Towers and Fortresses cost 25% less Stone</string>
 		<string _locid="57136">Town Centers, Guard Towers and Fortresses cost 30% less Stone</string>
-		<string _locid="57137">Farms cost 30% less and build in 30% less time</string>
-		<string _locid="57138">Farms cost 40% less and build in 40% less time</string>
-		<string _locid="57139">Farms cost 50% less and build in 50% less time</string>
+		<string _locid="57137">Farms cost 45% less and build in 45% less time</string>
+		<string _locid="57138">Farms cost 60% less and build in 60% less time</string>
+		<string _locid="57139">Farms cost 75% less and build in 75% less time</string>
 		<!-- <string _locid="57137">Farms cost 30% less</string>
 		<string _locid="57138">Farms cost 40% less</string>
 		<string _locid="57139">Farms cost 50% less</string> -->
 		<string _locid="57140">Fortresses build in 25% less time</string>
 		<string _locid="57141">Fortresses build in 30% less time</string>
 		<string _locid="57142">Fortresses build in 35% less time</string>
-		<string _locid="57143">Hoplites regenerate 1.0 health every second and have 9% more health</string>
-		<string _locid="57144">Hoplites regenerate 1.25 health every second and have 12% more health</string>
-		<string _locid="57145">Hoplites regenerate 1.5 health every second and have 15% more health</string>
+		<string _locid="57143">Hoplites regenerate 1.5 health every second and have 10% more health</string>
+		<string _locid="57144">Hoplites regenerate 1.75 health every second and have 15% more health</string>
+		<string _locid="57145">Hoplites regenerate 2.0 health every second and have 20% more health</string>
 		<!-- EDIT ORG <string _locid="57143">Hoplites are 27% more resistant to snare and have 6% more health</string>
 		<string _locid="57144">Hoplites are 34% more resistant to snare and have 8% more health</string>
 		<string _locid="57145">Hoplites are 40% more resistant to snare and have 10% more health</string> -->
@@ -7130,9 +7135,9 @@
 		<!-- EDIT ORG <string _locid="57166">Wonders build in 30% less time</string>
 		<string _locid="57167">Wonders build in 40% less time</string>
 		<string _locid="57168">Wonders build in 50% less time</string> -->
-		<string _locid="57169">Fortresses have 30% more health and see 70% farther</string>
-		<string _locid="57170">Fortresses have 40% more health and see 85% farther</string>
-		<string _locid="57171">Fortresses have 50% more health and see 100% farther</string>
+		<string _locid="57169">Fortresses have 30% more health, attack 12% faster and farther and see 70% farther</string>
+		<string _locid="57170">Fortresses have 40% more health, attack 16% faster and farther and see 85% farther</string>
+		<string _locid="57171">Fortresses have 50% more health, attack 20% faster and farther and see 100% farther</string>
 		<string _locid="57172">Palintonons, Stone Throwers and Log Throwers can attack and see 15% farther, Stone Throwers and Log Throwers attack 15% faster</string>
 		<string _locid="57173">Palintonons, Stone Throwers and Log Throwers can attack and see 20% farther, Stone Throwers and Log Throwers attack 20% faster</string>
 		<string _locid="57174">Palintonons, Stone Throwers and Log Throwers can attack and see 25% farther, Stone Throwers and Log Throwers attack 25% faster</string>
@@ -16972,6 +16977,9 @@
 		<string _locid="100201">Robes of Babylon</string>
 		<string _locid="100202">Camillus&apos; Prized War Horn</string>
 		<string _locid="100203">Croesus</string>
+		<string _locid="100204">Rhakotis Trader</string>
+		<string _locid="100205">General Tamaya</string>
+		<string _locid="100206">Medjay Tambal</string>
 		<!-- ====================================================-->
 		<!-- Celeste PVP Balance Changes -->
 		<string _locid="110028">Improves &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
@@ -17110,7 +17118,7 @@
 		<string _locid="110161">Improves &lt;color=0.32 0.65 1.0&gt;Sarissophoroi&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Maximum Range&lt;/color&gt;</string>
 		<string _locid="110162">Improves &lt;color=0.32 0.65 1.0&gt;Asabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110163">Improves &lt;color=0.32 0.65 1.0&gt;Mounted Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Snare&lt;/color&gt;</string>
-		<string _locid="110164">Imrpoves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Snare Resistance&lt;/color&gt;</string>
+		<string _locid="110164">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Snare Resistance&lt;/color&gt;</string>
 		<string _locid="110165">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Line-of-Sight&lt;/color&gt;</string>
 		<string _locid="110166">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110167">Improves &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
@@ -17148,7 +17156,7 @@
 		<string _locid="110199">Improves &lt;color=0.32 0.65 1.0&gt;Hoplite&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Snare&lt;/color&gt;</string>
 		<string _locid="110200">Improves &lt;color=0.32 0.65 1.0&gt;Ulfheðinn&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Snare&lt;/color&gt;</string>
 		<string _locid="110201">Improves &lt;color=0.32 0.65 1.0&gt;Long Swordsman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Melee-Infantry Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+30% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+30% Splash Damage Armor&lt;/color&gt;</string>
-		<string _locid="110202">Improves &lt;color=0.32 0.65 1.0&gt;Swanship&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-25% Training Time&lt;/color&gt;</string>
+		<string _locid="110202">Improves &lt;color=0.32 0.65 1.0&gt;Swanship&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-25% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage Protection&lt;/color&gt;</string>
 		<string _locid="110203">Improves &lt;color=0.32 0.65 1.0&gt;Mounted Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-50% Gold Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;</string>
 		<string _locid="110204">Strong mounted Archer with small area damage, effective against Ranged</string>
 		<string _locid="110205">Improves &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Health&lt;/color&gt;</string>
@@ -17176,6 +17184,7 @@
 		<string _locid="110227">Boosts damage dealt by friendly units by 8%, Immune to Conversion</string>
 		<string _locid="110228">Improves &lt;color=0.32 0.65 1.0&gt;Gallic Horseman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Siege&lt;/color&gt;</string>
 		<string _locid="110229">Improves &lt;color=0.32 0.65 1.0&gt;Sarissophoroi&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110230">Improves &lt;color=0.32 0.65 1.0&gt;Chariot Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+30% Line-of-Sight&lt;/color&gt;</string>
 		<!-- ====================================================-->
 		<!-- Celeste New PvP Maps -->
 		<string _locid="130001" symbol="cStringMarshlands">Marshlands</string>
@@ -17414,16 +17423,16 @@
 		<string _locid="150005">Brann the Bloodletter</string>
 		<string _locid="150006">Woad Raiders have 15% more hitpoints and gain a 25% chance to deal a critical strike</string>
 		<string _locid="150007">Xerxes the Great</string>
-		<string _locid="150008">War Wagons move 25% faster, deal 20% more damage and see 25% farther</string>
+		<string _locid="150008">War Wagons move 25% faster, deal 20% more damage and attack and see 25% farther</string>
 		<string _locid="150009">King Nebuchadnezzar</string>
 		<string _locid="150010">Lancers and Mounted Archers deal 15% more damage, Mounted Archers have 15% more health</string>
 		<string _locid="150011">War Leader Beorix</string>
 		<string _locid="150012">Bowmen and Skirmishers attack and move 12% faster, Skirmishers deal 75% more damage and attack and see 25% farther</string>
 		<string _locid="150013">Lucky Lookout Leucon</string>
-		<string _locid="150014">Scouts deal 100% more damage to huntables, move 15% faster and see 15% farther, build 100% faster and have 50% more health</string>
-		<string _locid="150015">Scouts deal 85% more damage to huntables, move 12% faster and see 12% farther, build 85% faster and have 40% more health</string>
-		<string _locid="150016">Scouts deal 70% more damage to huntables, move 9% faster and see 9% farther, build 70% faster and have 30% more health</string>
-		<string _locid="150017">Scouts deal 55% more damage to huntables, move 6% faster and see 6% farther, build 55% faster and have 20% more health</string>
+		<string _locid="150014">Scouts move 15% faster and see 15% farther, build 100% faster and have 50% more health, buildings see 15% farther</string>
+		<string _locid="150015">Scouts move 12% faster and see 12% farther, build 85% faster and have 40% more health, buildings see 12% farther</string>
+		<string _locid="150016">Scouts move 9% faster and see 9% farther, build 70% faster and have 30% more health, buildings see 9% farther</string>
+		<string _locid="150017">Scouts move 6% faster and see 6% farther, build 55% faster and have 20% more health, buildings see 6% farther</string>
 		<string _locid="150018">Tribe Leader Andrasta</string>
 		<string _locid="150019">All Military units move 7% faster</string>
 		<string _locid="150020">All Military units move 6% faster</string>
@@ -17445,10 +17454,10 @@
 		<string _locid="150036">Immortals train in 12% less time and have 12% more health</string>
 		<string _locid="150037">Immortals train in 8% less time and have 8% more health</string>
 		<string _locid="150038">Grand Master Garshasp</string>
-		<string _locid="150039">Cataphracts deal 20% more damage</string>
-		<string _locid="150040">Cataphracts deal 16% more damage</string>
-		<string _locid="150041">Cataphracts deal 12% more damage</string>
-		<string _locid="150042">Cataphracts deal 8% more damage</string>
+		<string _locid="150039">Cataphracts deal 20% more damage and cost 10% less</string>
+		<string _locid="150040">Cataphracts deal 16% more damage and cost 8% less</string>
+		<string _locid="150041">Cataphracts deal 12% more damage and cost 6% less</string>
+		<string _locid="150042">Cataphracts deal 8% more damage and cost 4% less</string>
 		<string _locid="150043">Gardener Gerda</string>
 		<string _locid="150044">Gardens provide an additional 1.0 Food per second</string>
 		<string _locid="150045">Gardens provide an additional 0.75 Food per second</string>
@@ -17465,9 +17474,9 @@
 		<string _locid="150056">Royal Guards are 20% more resistant to bonus damage and cost 12% less</string>
 		<string _locid="150057">Royal Guards are 10% more resistant to bonus damage and cost 8% less</string>
 		<string _locid="150058">Axe Thrower Agvald</string>
-		<string _locid="150059">Throwing Axemen can attack and see 35% farther</string>
-		<string _locid="150060">Throwing Axemen can attack and see 30% farther</string>
-		<string _locid="150061">Throwing Axemen can attack and see 25% farther</string>
+		<string _locid="150059">Throwing Axemen can attack and see 50% farther</string>
+		<string _locid="150060">Throwing Axemen can attack and see 40% farther</string>
+		<string _locid="150061">Throwing Axemen can attack and see 30% farther</string>
 		<string _locid="150062">Throwing Axemen can attack and see 20% farther</string>
 		<string _locid="150063">Harjar Commander Håvard</string>
 		<string _locid="150064">Harjars are 35% more resistant to pierce damage and construct buildings 40% faster</string>
@@ -17501,7 +17510,7 @@
 		<string _locid="150092">King Brennos</string>
 		<string _locid="150093">Champions are immune to snare and attack and move 15% faster</string>
 		<string _locid="150094">Rostam, Guardian of the Land</string>
-		<string _locid="150095">Asabara have 20% more health, Takabara and Mounted Archers attack 20% faster and attack and see 20% farther</string>
+		<string _locid="150095">Asabara have 20% more health and deal 20% more damage, Takabara and Mounted Archers attack 20% faster and attack and see 20% farther</string>
 		<string _locid="150096">Amytis of Media</string>
 		<string _locid="150097">Siege Towers have 15% more health, deal 30% more damage, cost one less population and deal 50% bonus damage against buildings</string>
 		<!-- <string _locid="150097">Siege Towers have 15% more health, deal 15% more damage and cost one less population</string> -->
@@ -17525,13 +17534,13 @@
 		<string _locid="150114">Kayanid Bloodline</string>
 		<string _locid="150115">Improves &lt;color=0.32 0.65 1.0&gt;Immortal&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage Protection&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Pashotan&apos;s Strength&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;and&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Tamarisk Arrows&lt;/color&gt; &lt;/color&gt;</string>
 		<string _locid="150116">Tamarisk Arrows</string>
-		<string _locid="150117">Improves &lt;color=0.32 0.65 1.0&gt;Immortal&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Ranged Attack Maximum Range&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Pashotan&apos;s Strength&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;and&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Kayanid Bloodlines&lt;/color&gt; &lt;/color&gt;</string>
+		<string _locid="150117">Improves &lt;color=0.32 0.65 1.0&gt;Immortal&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Ranged Attack Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Ranged Attack Attack Rate&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Pashotan&apos;s Strength&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;and&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Kayanid Bloodline&lt;/color&gt; &lt;/color&gt;</string>
 		<!-- Non-Legendary Advisors Set 3 -->
 		<string _locid="150118">Courageous Colonel Lycurgus</string>
-		<string _locid="150119">Spearmen and Hoplites are 30% more resistant to melee-cavalry damage</string>
-		<string _locid="150120">Spearmen and Hoplites are 25% more resistant to melee-cavalry damage</string>
-		<string _locid="150121">Spearmen and Hoplites are 20% more resistant to melee-cavalry damage</string>
-		<string _locid="150122">Spearmen and Hoplites are 15% more resistant to melee-cavalry damage</string>
+		<string _locid="150119">Spearmen and Hoplites are 30% more resistant to melee-cavalry and splash damage</string>
+		<string _locid="150120">Spearmen and Hoplites are 25% more resistant to melee-cavalry and splash damage</string>
+		<string _locid="150121">Spearmen and Hoplites are 20% more resistant to melee-cavalry and splash damage</string>
+		<string _locid="150122">Spearmen and Hoplites are 15% more resistant to melee-cavalry and splash damage</string>
 		<string _locid="150123">King Tisamenos</string>
 		<string _locid="150124">Hypaspists are 30% more resistant to pierce damage and have 30% more health</string>
 		<string _locid="150125">Hypaspists are 25% more resistant to pierce damage and have 25% more health</string>
@@ -17543,15 +17552,15 @@
 		<string _locid="150131">Camel Riders deal 20% bonus damage against cavalry units and are 20% more resistant to melee-cavalry damage</string>
 		<string _locid="150132">Camel Riders deal 15% bonus damage against cavalry units and are 15% more resistant to melee-cavalry damage</string>
 		<string _locid="150133">General Seneb</string>
-		<string _locid="150134">Fortresses are 25% more resistant to bonus damage and attack 20% faster</string>
-		<string _locid="150135">Fortresses are 20% more resistant to bonus damage and attack 16% faster</string>
-		<string _locid="150136">Fortresses are 15% more resistant to bonus damage and attack 12% faster</string>
-		<string _locid="150137">Fortresses are 10% more resistant to bonus damage and attack 8% faster</string>
+		<string _locid="150134">Siege units deal 25% bonus damage against buildings</string>
+		<string _locid="150135">Siege units deal 20% bonus damage against buildings</string>
+		<string _locid="150136">Siege units deal 15% bonus damage against buildings</string>
+		<string _locid="150137">Siege units deal 10% bonus damage against buildings</string>
 		<string _locid="150138">Grand Magistrate Diviciacus</string>
-		<string _locid="150139">Sacred Groves spawn a free Sacred Deer every 15 seconds</string>
-		<string _locid="150140">Sacred Groves spawn a free Sacred Deer every 20 seconds</string>
-		<string _locid="150141">Sacred Groves spawn a free Sacred Deer every 25 seconds</string>
-		<string _locid="150142">Sacred Groves spawn a free Sacred Deer every 30 seconds</string>
+		<string _locid="150139">Sacred Groves cost 50% less and spawn a free Sacred Deer every 15 seconds</string>
+		<string _locid="150140">Sacred Groves cost 40% less and spawn a free Sacred Deer every 20 seconds</string>
+		<string _locid="150141">Sacred Groves cost 30% less and spawn a free Sacred Deer every 25 seconds</string>
+		<string _locid="150142">Sacred Groves cost 20% less and spawn a free Sacred Deer every 30 seconds</string>
 		<string _locid="150143">Crafty Farrier Cavarus</string>
 		<string _locid="150144">Horsemen and Carpentoms train in 30% less time</string>
 		<string _locid="150145">Horsemen and Carpentoms train in 25% less time</string>
@@ -17577,10 +17586,10 @@
 		<string _locid="150165">All upgrades research in 40% less time but cost 8% more</string>
 		<string _locid="150166">All upgrades research in 30% less time but cost 6% more</string>
 		<string _locid="150167">Royal Treasurer Bardiya</string>
-		<string _locid="150168">Champion upgrades cost 80% less</string>
-		<string _locid="150169">Champion upgrades cost 70% less</string>
-		<string _locid="150170">Champion upgrades cost 60% less</string>
-		<string _locid="150171">Champion upgrades cost 50% less</string>
+		<string _locid="150168">Buildings build in 40% less time but cost 15% more</string>
+		<string _locid="150169">Buildings build in 34% less time but cost 12% more</string>
+		<string _locid="150170">Buildings build in 27% less time but cost 9% more</string>
+		<string _locid="150171">Buildings build in 20% less time but cost 6% more</string>
 		<string _locid="150172">Blacksmith Kaveh</string>
 		<string _locid="150173">All Military units ignore 10% of the enemy&apos;s armor</string>
 		<string _locid="150174">All Military units ignore 8% of the enemy&apos;s armor</string>
@@ -17617,25 +17626,25 @@
 		<string _locid="150205">Longhouses generate 0.5 wood per second and have 15% more health</string>
 		<string _locid="150206">Longhouses generate 0.25 wood per second and have 10% more health</string>
 		<string _locid="150207">Bear Hunter Torhild</string>
-		<string _locid="150208">Skirmishers and Bowmen have 30% more health and move 15% faster</string>
-		<string _locid="150209">Skirmishers and Bowmen have 25% more health and move 12% faster</string>
-		<string _locid="150210">Skirmishers and Bowmen have 20% more health and move 9% faster</string>
-		<string _locid="150211">Skirmishers and Bowmen have 15% more health and move 6% faster</string>
+		<string _locid="150208">Skirmishers and Bowmen attack 30% farther and move 15% faster</string>
+		<string _locid="150209">Skirmishers and Bowmen attack 25% farther and move 12% faster</string>
+		<string _locid="150210">Skirmishers and Bowmen attack 20% farther and move 9% faster</string>
+		<string _locid="150211">Skirmishers and Bowmen attack 15% farther and move 6% faster</string>
 		<string _locid="150212">Shield-Maiden Ingrid</string>
-		<string _locid="150215">Raiders regenerate 3 health every second and gain a 10% chance to deal a critical strike</string>
-		<string _locid="150216">Raiders regenerate 2.75 health every second and gain a 8% chance to deal a critical strike</string>
-		<string _locid="150217">Raiders regenerate 2.5 health every second and gain a 6% chance to deal a critical strike</string>
-		<string _locid="150218">Raiders regenerate 2.25 health every second and gain a 4% chance to deal a critical strike</string>
+		<string _locid="150215">Raiders regenerate 3 health every second and gain a 15% chance to deal a critical strike</string>
+		<string _locid="150216">Raiders regenerate 2.75 health every second and gain a 12% chance to deal a critical strike</string>
+		<string _locid="150217">Raiders regenerate 2.5 health every second and gain a 9% chance to deal a critical strike</string>
+		<string _locid="150218">Raiders regenerate 2.25 health every second and gain a 6% chance to deal a critical strike</string>
 		<string _locid="150219">Grand Chef Bjørn</string>
-		<string _locid="150220">Spearmen and Throwing Axemen have 25% more health</string>
-		<string _locid="150221">Spearmen and Throwing Axemen have 20% more health</string>
-		<string _locid="150222">Spearmen and Throwing Axemen have 15% more health</string>
-		<string _locid="150223">Spearmen and Throwing Axemen have 10% more health</string>
+		<string _locid="150220">Spearmen and Throwing Axemen have 15% more health and deal 15% more damage</string>
+		<string _locid="150221">Spearmen and Throwing Axemen have 12% more health and deal 12% more damage</string>
+		<string _locid="150222">Spearmen and Throwing Axemen have 9% more health and deal 9% more damage</string>
+		<string _locid="150223">Spearmen and Throwing Axemen have 6% more health and deal 6% more damage</string>
 		<string _locid="150224">Supply Line Specialist Servilia</string>
-		<string _locid="150225">Millariums also increase Villagers and Caravans&apos; movement speed by 10%</string>
-		<string _locid="150226">Millariums also increase Villagers and Caravans&apos; movement speed by 8%</string>
-		<string _locid="150228">Millariums also increase Villagers and Caravans&apos; movement speed by 6%</string>
-		<string _locid="150229">Millariums also increase Villagers and Caravans&apos; movement speed by 4%</string>
+		<string _locid="150225">Millariums also increase Villagers and Caravans&apos; movement speed by 15%</string>
+		<string _locid="150226">Millariums also increase Villagers and Caravans&apos; movement speed by 12%</string>
+		<string _locid="150228">Millariums also increase Villagers and Caravans&apos; movement speed by 9%</string>
+		<string _locid="150229">Millariums also increase Villagers and Caravans&apos; movement speed by 6%</string>
 		<string _locid="150230">Lucius Licinius Lucullus</string>
 		<string _locid="150231">Eques have 20% more health</string>
 		<string _locid="150232">Eques have 16% more health</string>
@@ -17652,10 +17661,10 @@
 		<string _locid="150243">Scorpios and Onagers can attack and see 12% farther</string>
 		<string _locid="150244">Scorpios and Onagers can attack and see 8% farther</string>
 		<string _locid="150245">Good Shepherd Shahriyar</string>
-		<string _locid="150246">Sheep can be trained at the Town Center every 3 seconds, Villagers gather Food 25% faster from herdable animals and have 25% conservation</string>
-		<string _locid="150247">Sheep can be trained at the Town Center every 4 seconds, Villagers gather Food 20% faster from herdable animals and have 20% conservation</string>
-		<string _locid="150248">Sheep can be trained at the Town Center every 5 seconds, Villagers gather Food 15% faster from herdable animals and have 15% conservation</string>
-		<string _locid="150249">Sheep can be trained at the Town Center every 6 seconds, Villagers gather Food 10% faster from herdable animals and have 10% conservation</string>
+		<string _locid="150246">Town Centers spawn a free sheep once every 15 seconds, up to 12, Villagers gather Food 25% faster from herdable animals</string>
+		<string _locid="150247">Town Centers spawn a free sheep once every 20 seconds, up to 12, Villagers gather Food 20% faster from herdable animals</string>
+		<string _locid="150248">Town Centers spawn a free sheep once every 25 seconds, up to 12, Villagers gather Food 15% faster from herdable animals</string>
+		<string _locid="150249">Town Centers spawn a free sheep once every 30 seconds, up to 12, Villagers gather Food 10% faster from herdable animals</string>
 		<string _locid="150250">Siege Tactician Titus</string>
 		<string _locid="150251">Battering Rams, Siege Towers, Rams and Farbjoðrs have 20% more health and move 20% faster</string>
 		<string _locid="150252">Battering Rams, Siege Towers, Rams and Farbjoðrs have 16% more health and move 16% faster</string>
@@ -17671,18 +17680,18 @@
 		<string _locid="150261">Town Centers have 40% more health, deal 40% more damage, build in 40% less time and cost 20% less</string>
 		<string _locid="150262">Town Centers have 30% more health, deal 30% more damage, build in 30% less time and cost 15% less</string>
 		<string _locid="150263">Town Centers have 20% more health, deal 20% more damage, build in 20% less time and cost 10% less</string>
-		<string _locid="150264">Infantry units cost 20% less</string>
-		<string _locid="150265">Infantry units cost 16% less</string>
-		<string _locid="150266">Infantry units cost 12% less</string>
-		<string _locid="150267">Infantry units cost 8% less</string>
-		<string _locid="150268">Ranged units cost 20% less</string>
-		<string _locid="150269">Ranged units cost 16% less</string>
-		<string _locid="150270">Ranged units cost 12% less</string>
-		<string _locid="150271">Ranged units cost 8% less</string>
-		<string _locid="150272">Cavalry units cost 20% less</string>
-		<string _locid="150273">Cavalry units cost 16% less</string>
-		<string _locid="150274">Cavalry units cost 12% less</string>
-		<string _locid="150275">Cavalry units cost 8% less</string>
+		<string _locid="150264">Infantry units cost 12% less and train in 12% less time</string>
+		<string _locid="150265">Infantry units cost 10% less and train in 10% less time</string>
+		<string _locid="150266">Infantry units cost 8% less and train in 8% less time</string>
+		<string _locid="150267">Infantry units cost 6% less and train in 6% less time</string>
+		<string _locid="150268">Ranged units cost 12% less and train in 12% less time</string>
+		<string _locid="150269">Ranged units cost 10% less and train in 10% less time</string>
+		<string _locid="150270">Ranged units cost 8% less and train in 8% less time</string>
+		<string _locid="150271">Ranged units cost 6% less and train in 6% less time</string>
+		<string _locid="150272">Cavalry units cost 12% less and train in 12% less time</string>
+		<string _locid="150273">Cavalry units cost 10% less and train in 10% less time</string>
+		<string _locid="150274">Cavalry units cost 8% less and train in 8% less time</string>
+		<string _locid="150275">Cavalry units cost 6% less and train in 6% less time</string>
 		<string _locid="150276">Infantry units move 15% faster</string>
 		<string _locid="150277">Infantry units move 12% faster</string>
 		<string _locid="150278">Infantry units move 9% faster</string>
@@ -17695,10 +17704,10 @@
 		<string _locid="150285">Caravans carry 25% more gold, Coinage and Price Adjusting upgrades are granted for free</string>
 		<string _locid="150286">Caravans carry 20% more gold, Coinage and Price Adjusting upgrades are granted for free</string>
 		<string _locid="150287">Caravans carry 15% more gold, Coinage and Price Adjusting upgrades are granted for free</string>
-		<string _locid="150288">Villagers and Engineers repair at a 25% faster rate</string>
-		<string _locid="150289">Villagers and Engineers repair at a 20% faster rate</string>
-		<string _locid="150290">Villagers and Engineers repair at a 15% faster rate</string>
-		<string _locid="150291">Villagers and Engineers repair at a 10% faster rate</string>
+		<string _locid="150288">Buildings are 40% more resistant to crush and bonus damage</string>
+		<string _locid="150289">Buildings are 34% more resistant to crush and bonus damage</string>
+		<string _locid="150290">Buildings are 27% more resistant to crush and bonus damage</string>
+		<string _locid="150291">Buildings are 20% more resistant to crush and bonus damage</string>
 		<string _locid="150292">Walls Cost 66% less, build in 50% less time and have 20% more health</string>
 		<string _locid="150293">Walls Cost 66% less, build in 40% less time and have 16% more health</string>
 		<string _locid="150294">Walls Cost 33% less, build in 30% less time and have 12% more health</string>
@@ -17715,7 +17724,7 @@
 		<string _locid="150305">Guard Towers build in 30% less time and cost 12% less</string>
 		<string _locid="150306">Guard Towers build in 25% less time and cost 9% less</string>
 		<string _locid="150307">Guard Towers build in 20% less time and cost 6% less</string>
-		<string _locid="150309">Harjars are able to poison enemy units on attack, dealing 50 additional damage over 2 seconds</string>
+		<string _locid="150309">Berserkers cost 10% less, move 10% faster and have 10% more health, Chief deals 100% more damage</string>
 		<string _locid="150310">Walls and Guard Towers can be upgraded an additional time, Guard Towers attack 6% faster</string>
 		<!-- ====================================================-->
 		<!-- Celeste Material Stuff -->
@@ -18033,6 +18042,14 @@
 		<string _locid="171542">Shiva the Tiger</string>
 		<string _locid="171543">Bahram&apos;s Humble Abode</string>
 		<string _locid="171544">Shiva&apos;s Pen</string>
+		<string _locid="171545">Marduk&apos;s Bow of the Unyielding</string>
+		<string _locid="171546">Priestly Phantom</string>
+		<string _locid="171547">Spooky Pine Tree</string>
+		<string _locid="171548">TreeHalloweenPine__</string>
+		<string _locid="171549">TreeHalloweenPine2x2__</string>
+		<string _locid="171550">A spooky pine tree. Source of Wood</string>
+		<string _locid="171551">Env_SmallBones__</string>
+		<string _locid="171552">Env_HalloweenSmallRocks__</string>
 		<!-- ====================================================-->
 		<!-- Celeste System Message -->
 		<string _locid="185011">January</string>
@@ -18568,6 +18585,7 @@
 		<string _locid="201267">Find Indian Guru</string>
 		<string _locid="201268">Select All Spearmen</string>
 		<string _locid="201269">Select All Land Military (no Scouts or Priests)</string>
+		<string _locid="201270">Find Templum</string>
 		<!-- ====================================================-->
 		<!-- New Server Tooltips (202001-205000) -->
 		<!-- ==================================================== -->
@@ -18985,7 +19003,7 @@
 		<string _locid="209055">3. Start training Military</string>
 		<!-- ==== -->
 		<string _locid="209056">2. Town Center First</string>
-		<string _locid="209057">This build will alow you to get ahead of your opponent by securing an economic advantage early on, but is susceptible to early aggression.</string>
+		<string _locid="209057">This build will allow you to get ahead of your opponent by securing an economic advantage early on, but is susceptible to early aggression.</string>
 		<string _locid="209058">Start by sending your first 3 Villagers to your Hunt. \n \nYour fourth Villager (The first one you train) will build a Storehouse in your Woodline. \n \nYour fifth villager will go to your Hunt (4 total). \n \nSixth and Seventh Villagers will go to your Woodline (3 total). \n \nEighth Villager will build a Storehouse at your starting Stone Mine. \n \nNinth and Tenth Villagers will also go to your Stone Mine (3 total). Eleventh villager will go to your Wood (4 on Wood total) and the Twelvth villager will go your Stone Mine (4 total). \n \nAs soon as you have 200 Food and 200 Wood you can age up. Take 2 Villagers from your Hunt and send one to your Woodline (5 total) and another to your Stone Mine (5 total). As soon as you age up you should have around 300 Wood and 300 Stone and you can build your 2nd Town Center. \n \nTake your 5 Villagers off of your Stone Mine and build your 2nd Town Center.\n \nWhile you are aging up, make sure to know where you are going to place it. It can be in a more defensive position, such as in range of your first Town Center, on your Woodline, Gold Mine or another resource. \n \nAlternatively if you know your opponent didn&apos;t make early Military Units you can build your 2nd Town Center a bit further away to secure some resources outside of your main base. \n \nThis build will need small variations if you play the Babylonians, due to the need to make extra Ox Carts but the timings are roughly the same and you can adjust your build with a little practice. Practice makes perfect!</string>
 		<string _locid="209059">1. Start with your Hunt</string>
 		<string _locid="209060">2. Start mining Stone</string>
@@ -19867,7 +19885,7 @@
 		<string _locid="420102">Julius Caesar</string>
 		<string _locid="420103">All Military units are 30% more resistant to bonus damage and deal 10% more damage</string>
 		<string _locid="420104">Pompey The Great</string>
-		<string _locid="420105">Houses generate 1.5 gold per second and 4 additional can be built, Officer units cost one population</string>
+		<string _locid="420105">Houses generate 1.5 gold per second and 4 additional can be built, Officer units cost one less population</string>
 		<string _locid="420106">Crassus The Rich</string>
 		<string _locid="420107">Gallic Horsemen deal 20% more damage</string>
 		<string _locid="420108">Gallic Horsemen deal 16% more damage</string>
@@ -20171,7 +20189,7 @@
 		<string _locid="600004">Visit Discord</string>
 		<string _locid="600005">Visit our Forums and Discord for the latest updates and information!</string>
 		<!-- This is the patch notes string -->
-		<string _locid="600006">Balance Changes:\n---------- \n- \n\n---------- \n \nSparta PvP Updates:\n---------- \n- Ranked Seasonal Progress and Personal Stats now available. You can find these features under the "Stats" page in the Sparta PvP UI. \n---------- \n \nQuest Updates: \n---------- \n\n- Added back the guaranteed Legendary chest to 5-star quests. \n- Join Forces: Made adjustments to the AI for it to focus more on booming/defense so it won't kill the enemy general as fast as it used to. \n- Zabol Arena Quests: Lowered the base coin reward for all unit micro quests to 100 coin, from 300. \n- Champion: Totally Turanian: Difficulty rating reduced to 2-star, from 3-star. \n- Resistance in Sistan: Added additional units to the quest map to ensure that the main objective can be completed. \n---------- \n \nBugfixes: \n---------- \n- Fixed an issue where the "Champion: Join Forces" quest didn't have rewards for its optional objective. \n- Fixed various tooltip issues for Rostam in Zabol's quest difficulty descriptions. \n---------- \n \nChampion Mode:\n----------\n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldGreece4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Greeks&lt;/color&gt;: \n  - Hoplite: Pierce Armor reduced to 0.20, from 0.30. \n \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldEgypt4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Egyptians&lt;/color&gt;: \n  \n \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC03_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Celts&lt;/color&gt;: \n \n \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC04_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Persians&lt;/color&gt;:\n \n \n\n------ \n\n- &lt;icon=&quot;(8)(Celeste/UserInterface/Avatar/RegionShieldC05_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Romans&lt;/color&gt;: \n  - Cretan Bowman: DPS increased to 11.5, from 11. \n  - Centurion: Hitpoints reduced to 500, from 520. \n  - Aquilifer: Aura Damage Boost amount reduced to 8%, from 10%. Hitpoints reduced to 320, from 360. \n  - Gallic Horseman Champion: Now grants +20% Damage, from +25%. \n  - Scorpio: DPS reduced to 13.5, from 15. Bonus vs Infantry increased to 2.75x, from 2.5x. Bonus vs Ranged increased to 2.0x, from 1.75x. Attack Range reduced to 20, from 21. Minimum Range reduced to 5, from 5.5. Projectile Speed reduced to 35, from 40. \n \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC06_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Babylonians&lt;/color&gt;: \n \n \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC07_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Norse&lt;/color&gt;: \n  -\n \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Quest/QuestType_Global_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Global Changes&lt;/color&gt;: \n  - Converting Priests: Melee-Cavalry Armor increased to 0.50, from 0.00 (Greek Priest, Egyptian Priest of Ptah, Celtic Augur, Persian Magus, Roman Pontifex, Babylonian Priest, Norse Rhapsode, Norse Seer) \n  - Caravan: Movement Speed reduced to 5, from 6. \n  - Market: Cost increased to 350w, from 300w. Build Time increased to 60 seconds, from 50. \n  - Merchant Transport: Movement Speed increased to 8, from 6. \n  - Fishing Boat: Building Repair Rate reduced to 0.50, from 0.75. Ship Repair Rate reduced to 0.30, from 0.50. \n  - Storehouse: Hitpoints reduced to 600, from 750.   \n---------- \n \nArt Updates: \n---------- \n- Added a new icon for "Esfandiyar's Blessed Breastplate" so it doesn't overlap with "Breastplate of Alexander". \n---------- \n \nUI Updates: \n \n---------- \n- Added new tooltips for Champion Mode quests' difficulty rating descriptions. \n---------- \n \nOther Updates:\n---------- \n- \n---------- \n \nXLive Changes: \n---------- \n- \n---------- \n \nBackend Changes: \n---------- \n- \n----------</string>
+		<string _locid="600006">&lt;color=0.0 1.0 0.0&gt;Halloween Event 2021&lt;/color&gt; now available. Visit the Forums for additional details. \n \nBalance Changes:\n---------- \n- \n\n---------- \n \nSparta PvP Updates:\n---------- \n- \n---------- \n \nQuest Updates: \n---------- \n- Revamped the difficulty tuning system for all Event Legendary Quests so that AI units do not get unusually high bonus damage multipliers. Enemy units in Event Legendary Quests should now have correct bonus damage multipliers, particularly in co-op mode.\n---------- \n \nBugfixes: \n---------- \n - Fixed an issue where the Ship Bonus Damage stat of "Comontorios' Burning Arrows" had incorrect ranges. It will now correctly have between 18.6% and 20.5% Ship Bonus Damage. \n - Fixed an issue where Bear Hunter Torhild's Epic version applied the Maximum Range increase effect twice. \n - Fixed an issue where Commander Esfandiyar's "Tamarisk Arrows" upgrade did not affect Immortals Ranged Attack Attack Rate  \n---------- \n \nChampion Mode:\n----------\n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldGreece4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Greeks&lt;/color&gt;: \n \n \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldEgypt4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Egyptians&lt;/color&gt;: \n  \n \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC03_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Celts&lt;/color&gt;: \n \n \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC04_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Persians&lt;/color&gt;:\n \n \n\n------ \n\n- &lt;icon=&quot;(8)(Celeste/UserInterface/Avatar/RegionShieldC05_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Romans&lt;/color&gt;: \n \n \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC06_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Babylonians&lt;/color&gt;: \n \n \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC07_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Norse&lt;/color&gt;: \n \n \n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Quest/QuestType_Global_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Global Changes&lt;/color&gt;: \n \n \n---------- \n \nArt Updates: \n---------- \n- Added new artwork for the Mummy Quest Giver. \n---------- \n \nUI Updates: \n \n---------- \n- \n---------- \n \nOther Updates:\n---------- \n- Added missing translations for the Advisor rework patch from Brazilian Portuguese, Chinese, Italian, French and Spanish languages. \n---------- \n \nXLive Changes: \n---------- \n- \n---------- \n \nBackend Changes: \n---------- \n- \n----------</string>
 		<!-- == -->
 	</language>
 </stringtable>
