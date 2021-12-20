@@ -119,7 +119,7 @@
 	<Tech name="PersiaTechAsabara_Upgrade1">PVP_PersiaTechAsabara_Upgrade1</Tech>
 	<Tech name="Pe_Ct_UnitImmortal1">PVP_Pe_Ct_UnitImmortal1</Tech>
 	<Tech name="PersiaTechMountedArcher_Upgrade1">PVP_PersiaTechMountedArcher_Upgrade1</Tech>
-	<Tech name="Ct_UnitMountedArcher1">Pe_Ct_UnitMountedArcher1</Tech>
+	<Tech name="Pe_Ct_UnitMountedArcher1">PVP_Pe_Ct_UnitMountedArcher1</Tech>
 	<!-- CE -->
 	<Tech name="CeltTechDruidHeal">PVP_CeltTechDruidHeal</Tech>
 	<Tech name="CeltTechHorseman_Upgrade1">PVP_CeltTechHorseman_Upgrade1</Tech>
