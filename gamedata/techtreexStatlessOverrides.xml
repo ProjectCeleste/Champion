@@ -119,6 +119,7 @@
 	<Tech name="PersiaTechAsabara_Upgrade1">PVP_PersiaTechAsabara_Upgrade1</Tech>
 	<Tech name="Pe_Ct_UnitImmortal1">PVP_Pe_Ct_UnitImmortal1</Tech>
 	<Tech name="PersiaTechMountedArcher_Upgrade1">PVP_PersiaTechMountedArcher_Upgrade1</Tech>
+	<Tech name="Ct_UnitMountedArcher1">Pe_Ct_UnitMountedArcher1</Tech>
 	<!-- CE -->
 	<Tech name="CeltTechDruidHeal">PVP_CeltTechDruidHeal</Tech>
 	<Tech name="CeltTechHorseman_Upgrade1">PVP_CeltTechHorseman_Upgrade1</Tech>
@@ -223,6 +224,7 @@
 	<Tech name="BabylonTechShieldBearer_Upgrade1">PVP_BabylonTechShieldBearer_Upgrade1</Tech>
 	<Tech name="BabylonTechOxCart1">PVP_BabylonTechOxCart1</Tech>
 	<Tech name="BabylonTechOxCart2">PVP_BabylonTechOxCart2</Tech>
+	<Tech name="Ba_Ct_UnitMountedArcher1">PVP_Ba_Ct_UnitMountedArcher1</Tech>
 	<!-- NO -->
 	<Tech name="NorseTechBurningPitch1">PVP_NorseTechBurningPitch1</Tech>
 	<Tech name="NorseTechRaider_Upgrade1">PVP_NorseTechRaider_Upgrade1</Tech>
@@ -277,6 +279,7 @@
 	<Tech name="RomanTechMarianReformation">PVP_RomanTechMarianReformation</Tech>
 	<Tech name="RomanTechSPQR">PVP_RomanTechSPQR</Tech>
 	<Tech name="RomanTechHorseman_Upgrade1">PVP_RomanTechHorseman_Upgrade1</Tech>
+	<Tech name="RomanTechBolster">PVP_RomanTechBolster</Tech>
 	<!-- GLOBAL -->
 	<Tech name="TechCaravan1">PVP_TechCaravan1</Tech>
 	<Tech name="TechGatherWood2">PVP_TechGatherWood2</Tech>

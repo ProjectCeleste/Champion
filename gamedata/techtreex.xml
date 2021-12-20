@@ -43979,7 +43979,7 @@
 			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
 				<Target type="ProtoUnit">Pe_Arc_MountedArcher</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Pe_Arc_MountedArcher</Target>
 			</Effect>
 			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
@@ -44652,6 +44652,79 @@
 		<Effects>
 			<Effect type="Data" amount="0.3300" scaling="0.0000" subtype="Cost" resource="Stone" relativity="Percent">
 				<Target type="ProtoUnit">AbstractWall</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_RomanTechBolster" type="Normal">
+		<DBID>6778</DBID>
+		<DisplayNameID>110231</DisplayNameID>
+		<Cost resourcetype="Wood">175.0000</Cost>
+		<Cost resourcetype="Gold">175.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechBolster_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<RolloverTextID>420059</RolloverTextID>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="Repair" amount="2.0000" scaling="0.0000" subtype="WorkRate" unittype="AbstractArtillery" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
+			</Effect>
+			<Effect type="Data" action="Build" amount="1.3000" scaling="0.0000" subtype="WorkRate" unittype="Building" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_Pe_Ct_UnitMountedArcher1" type="Normal">
+		<DBID>6779</DBID>
+		<DisplayNameID>61545</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>6</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Pe_Arc_MountedArcher</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.5000" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Arc_MountedArcher</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="0.6667" scaling="0.0000" subtype="Damage" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Arc_MountedArcher</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_Ba_Ct_UnitMountedArcher1" type="Normal">
+		<DBID>6780</DBID>
+		<DisplayNameID>66133</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>22</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ba_Arc_MountedArcher</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.5000" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_MountedArcher</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="0.6667" scaling="0.0000" subtype="Damage" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_MountedArcher</Target>
 			</Effect>
 		</Effects>
 	</Tech>

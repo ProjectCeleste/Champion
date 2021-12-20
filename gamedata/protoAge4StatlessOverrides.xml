@@ -297,16 +297,16 @@
 		<MaxHitpoints>270.0000</MaxHitpoints>
 		<Cost resourcetype="Wood">65.0000</Cost>
 		<Cost resourcetype="Gold">55.0000</Cost>
-		<MaxVelocity>9.0000</MaxVelocity>
-		<MaxRunVelocity>13.50000</MaxRunVelocity>
+		<MaxVelocity>8.5000</MaxVelocity>
+		<MaxRunVelocity>12.75000</MaxRunVelocity>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>8.000000</Damage>
+			<Damage>10.000000</Damage>
 			<ROF>0.000000</ROF>
 			<MaxRange>15.000000</MaxRange>
 			<DamageType>Ranged</DamageType>
 			<MaxHeight>0.200000</MaxHeight>
-			<DamageBonus type="AbstractCavalry">5.000000</DamageBonus>
+			<DamageBonus type="AbstractCavalry">4.000000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Cav_Cataphract">
@@ -583,16 +583,16 @@
 	<ProtoUnitOverride name="Ba_Arc_MountedArcher">
 		<Cost resourcetype="Gold">55.0000</Cost>
 		<MaxHitpoints>290.0000</MaxHitpoints>
-		<MaxVelocity>9.0000</MaxVelocity>
-		<MaxRunVelocity>13.50000</MaxRunVelocity>
+		<MaxVelocity>8.5000</MaxVelocity>
+		<MaxRunVelocity>12.75000</MaxRunVelocity>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>7.000000</Damage>
+			<Damage>9.000000</Damage>
 			<ROF>0.000000</ROF>
 			<MaxRange>15.000000</MaxRange>
 			<DamageType>Ranged</DamageType>
 			<MaxHeight>0.200000</MaxHeight>
-			<DamageBonus type="AbstractCavalry">6.000000</DamageBonus>
+			<DamageBonus type="AbstractCavalry">4.750000</DamageBonus>
 		</ProtoAction>
 		<TrainPoints>19.5000</TrainPoints>
 	</ProtoUnitOverride>
@@ -939,10 +939,10 @@
 		<MaxRunVelocity>9.75000</MaxRunVelocity>
 		<MaxHitpoints>500.0000</MaxHitpoints>
 		<Armor type="Siege" value="0.5000"/>
-		<Armor type ='Ranged' value ='0.3000'/>
-		<Armor type ='Hand' value ='0.5000'/>
+		<Armor type ='Ranged' value ='0.2000'/>
+		<Armor type ='Hand' value ='0.4000'/>
 		<Cost resourcetype="Food">65.0000</Cost>
-		<Cost resourcetype="Gold">110.0000</Cost>
+		<Cost resourcetype="Gold">115.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Inf_Aquilifer">
 		<MaxVelocity>6.5000</MaxVelocity>
@@ -1668,7 +1668,7 @@
 		<MaxRunVelocity>10.50000</MaxRunVelocity>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Spc_Clinicus">
-		<Cost resourcetype="Gold">150.0000</Cost>
+		<Cost resourcetype="Gold">125.0000</Cost>
 		<MaxHitpoints>150.0000</MaxHitpoints>
 		<MaxVelocity>7.0000</MaxVelocity>
 		<MaxRunVelocity>10.50000</MaxRunVelocity>
@@ -1780,7 +1780,7 @@
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Civ_Engineer">
-		<TrainPoints>13.0000</TrainPoints>
+		<TrainPoints>15.0000</TrainPoints>
 		<Cost resourcetype="Food">40.0000</Cost>
 		<Cost resourcetype="Wood">40.0000</Cost>
 		<ProtoAction>
@@ -1788,6 +1788,17 @@
 			<DamageBonus type="UnitTypeBldgStorehouse">0.500000</DamageBonus>
 			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
 			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>Build</Name>
+			<Rate type ='Building'>1.250000</Rate>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>Repair</Name>
+			<Rate type ='Ship'>1.250000</Rate>
+			<Type>Repair</Type>
+			<Rate type ='ConvertableSiege'>1.250000</Rate>
+			<Type>Repair</Type>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<!-- ================-->
