@@ -17,8 +17,60 @@
 		<perfectaccuracy>1</perfectaccuracy>
 	</action>
 	<!-- EDIT ADDED -->
-	<action>
+	<!-- <action>
 		<name>SpawnSheep</name>
+		<type>Maintain</type>
+		<MaintainEntry>
+		  <TrainCount>1</TrainCount>
+		  <UnitsOwned>1</UnitsOwned>
+		  <RateMultiplier>1.0</RateMultiplier>
+		  <TrainProtoUnit>SheepBrown</TrainProtoUnit>
+		</MaintainEntry>
+		<active>0</active>
+		<singleuse>0</singleuse>
+		<persistent>1</persistent>
+	</action> -->
+	<action>
+		<name>SpawnSheep_E</name>
+		<type>Maintain</type>
+		<MaintainEntry>
+		  <TrainCount>1</TrainCount>
+		  <UnitsOwned>1</UnitsOwned>
+		  <RateMultiplier>1.0</RateMultiplier>
+		  <TrainProtoUnit>SheepBrown</TrainProtoUnit>
+		</MaintainEntry>
+		<active>0</active>
+		<singleuse>0</singleuse>
+		<persistent>1</persistent>
+	</action>
+	<action>
+		<name>SpawnSheep_R</name>
+		<type>Maintain</type>
+		<MaintainEntry>
+		  <TrainCount>1</TrainCount>
+		  <UnitsOwned>1</UnitsOwned>
+		  <RateMultiplier>1.0</RateMultiplier>
+		  <TrainProtoUnit>SheepBrown</TrainProtoUnit>
+		</MaintainEntry>
+		<active>0</active>
+		<singleuse>0</singleuse>
+		<persistent>1</persistent>
+	</action>
+	<action>
+		<name>SpawnSheep_U</name>
+		<type>Maintain</type>
+		<MaintainEntry>
+		  <TrainCount>1</TrainCount>
+		  <UnitsOwned>1</UnitsOwned>
+		  <RateMultiplier>1.0</RateMultiplier>
+		  <TrainProtoUnit>SheepBrown</TrainProtoUnit>
+		</MaintainEntry>
+		<active>0</active>
+		<singleuse>0</singleuse>
+		<persistent>1</persistent>
+	</action>
+	<action>
+		<name>SpawnSheep_C</name>
 		<type>Maintain</type>
 		<MaintainEntry>
 		  <TrainCount>1</TrainCount>
@@ -37,6 +89,9 @@
 		<attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype>
 		<action priority="100">RangedAttack</action>
 		<!-- EDIT ADDED -->
-		<action>SpawnSheep</action>
+		<action>SpawnSheep_E</action>
+		<action>SpawnSheep_R</action>
+		<action>SpawnSheep_U</action>
+		<action>SpawnSheep_C</action>
 	</tactic>
 </tactics>

@@ -9,7 +9,8 @@
 		<anim>RangedAttack</anim>
 		<reloadanim>Reload</reloadanim>
 		<idleanim>Idle</idleanim>
-		<trackrating>7</trackrating>
+		<trackrating>14</trackrating>
+		<!-- <trackrating>7</trackrating> -->
 		<rate type="All">1.0 </rate>
 		<targetspeedboost>1.00</targetspeedboost>
 		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>

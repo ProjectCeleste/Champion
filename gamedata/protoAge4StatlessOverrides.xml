@@ -41,7 +41,7 @@
 	<ProtoUnitOverride name="Gr_Cav_Sarissophoroi">
 		<MaxVelocity>9.0000</MaxVelocity>
 		<MaxRunVelocity>13.5000</MaxRunVelocity>
-		<Cost resourcetype="Gold">50.0000</Cost>
+		<Cost resourcetype="Gold">55.0000</Cost>
 		<MaxHitpoints>420.0000</MaxHitpoints>
 		<Armor type ='Ranged' value ='0.4000'/>
 		<ProtoAction>
@@ -101,7 +101,6 @@
 		<TrainPoints>18.0000</TrainPoints>
 		<Armor type="Ranged" value="0.2000"/>
 		<AreaDamageArmor>0.2000</AreaDamageArmor>
-		<Cost resourcetype="Gold">35.0000</Cost>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<Damage>13.000000</Damage>
@@ -298,8 +297,8 @@
 		<MaxHitpoints>270.0000</MaxHitpoints>
 		<Cost resourcetype="Wood">65.0000</Cost>
 		<Cost resourcetype="Gold">55.0000</Cost>
-		<MaxVelocity>8.0000</MaxVelocity>
-		<MaxRunVelocity>12.00000</MaxRunVelocity>
+		<MaxVelocity>9.0000</MaxVelocity>
+		<MaxRunVelocity>13.50000</MaxRunVelocity>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>8.000000</Damage>
@@ -584,8 +583,8 @@
 	<ProtoUnitOverride name="Ba_Arc_MountedArcher">
 		<Cost resourcetype="Gold">55.0000</Cost>
 		<MaxHitpoints>290.0000</MaxHitpoints>
-		<MaxVelocity>8.0000</MaxVelocity>
-		<MaxRunVelocity>12.00000</MaxRunVelocity>
+		<MaxVelocity>9.0000</MaxVelocity>
+		<MaxRunVelocity>13.50000</MaxRunVelocity>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>7.000000</Damage>
@@ -861,11 +860,11 @@
 		<MaxHitpoints>440.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Cav_Decurion">
-		<MaxHitpoints>750.0000</MaxHitpoints>
+		<MaxHitpoints>720.0000</MaxHitpoints>
 		<TrainPoints>21.0000</TrainPoints>
 		<Armor type ='Ranged' value ='0.4000'/>
-		<Cost resourcetype="Food">75.0000</Cost>
-		<Cost resourcetype="Gold">95.0000</Cost>
+		<Cost resourcetype="Food">70.0000</Cost>
+		<Cost resourcetype="Gold">90.0000</Cost>
 		<MaxVelocity>8.5000</MaxVelocity>
 		<MaxRunVelocity>12.75000</MaxRunVelocity>
 		<ProtoAction>
@@ -906,6 +905,9 @@
 		<BuildPoints>13.6000</BuildPoints>
 		<Cost resourcetype ='Wood'>15.0000</Cost>
 		<LOS>15.0000</LOS>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ro_Bldg_OfficerTent">
+		<Cost resourcetype ='Wood'>225.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Sie_Scorpio">
 		<Tactics>pvp_scorpio.tactics</Tactics>
@@ -963,6 +965,7 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Inf_Legionary">
 		<TrainPoints>15.0000</TrainPoints>
+		<MaxHitpoints>240.0000</MaxHitpoints>
 		<Tactics>pvp_legionary.tactics</Tactics>
 		<Cost resourcetype="Food">30.0000</Cost>
 		<Cost resourcetype="Gold">35.0000</Cost>
@@ -1346,6 +1349,10 @@
 			<Rate type ='Building'>0.500000</Rate>
 			<Type>Repair</Type>
 		</ProtoAction>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<MaxRange>12.000000</MaxRange>
+		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Civ_FishingBoat">
 		<LOS>26.0000</LOS>
@@ -1359,6 +1366,10 @@
 			<Rate type ='Ship'>0.300000</Rate>
 			<Rate type ='Building'>0.500000</Rate>
 			<Type>Repair</Type>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<MaxRange>12.000000</MaxRange>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Civ_FishingBoat">
@@ -1374,6 +1385,10 @@
 			<Rate type ='Building'>0.500000</Rate>
 			<Type>Repair</Type>
 		</ProtoAction>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<MaxRange>12.000000</MaxRange>
+		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Civ_FishingBoat">
 		<LOS>26.0000</LOS>
@@ -1381,12 +1396,20 @@
 			<Name>Gather</Name>
 			<Rate type="AbstractFish">1.600000</Rate>
 		</ProtoAction>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<MaxRange>12.000000</MaxRange>
+		</ProtoAction>
 		<!-- EDIT ADDED -->
 		<ProtoAction>
 			<Name>Repair</Name>
 			<Rate type ='Ship'>0.300000</Rate>
 			<Rate type ='Building'>0.500000</Rate>
 			<Type>Repair</Type>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<MaxRange>12.000000</MaxRange>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Civ_FishingBoat">
@@ -1402,6 +1425,10 @@
 			<Rate type ='Building'>0.500000</Rate>
 			<Type>Repair</Type>
 		</ProtoAction>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<MaxRange>12.000000</MaxRange>
+		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Civ_FishingBoat">
 		<LOS>26.0000</LOS>
@@ -1416,6 +1443,10 @@
 			<Rate type ='Building'>0.500000</Rate>
 			<Type>Repair</Type>
 		</ProtoAction>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<MaxRange>12.000000</MaxRange>
+		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Civ_FishingBoat">
 		<LOS>26.0000</LOS>
@@ -1429,6 +1460,10 @@
 			<Rate type ='Ship'>0.300000</Rate>
 			<Rate type ='Building'>0.500000</Rate>
 			<Type>Repair</Type>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<MaxRange>12.000000</MaxRange>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<!-- ================-->
@@ -1633,6 +1668,7 @@
 		<MaxRunVelocity>10.50000</MaxRunVelocity>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Spc_Clinicus">
+		<Cost resourcetype="Gold">150.0000</Cost>
 		<MaxHitpoints>150.0000</MaxHitpoints>
 		<MaxVelocity>7.0000</MaxVelocity>
 		<MaxRunVelocity>10.50000</MaxRunVelocity>
@@ -1744,6 +1780,9 @@
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Civ_Engineer">
+		<TrainPoints>13.0000</TrainPoints>
+		<Cost resourcetype="Food">40.0000</Cost>
+		<Cost resourcetype="Wood">40.0000</Cost>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<DamageBonus type="UnitTypeBldgStorehouse">0.500000</DamageBonus>
@@ -1993,8 +2032,14 @@
 			<Name>Trade</Name>
 			<Rate type ='AbstractDock'>1.30000</Rate>
 		</ProtoAction>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<MaxRange>12.000000</MaxRange>
+		</ProtoAction>
 		<MaxVelocity>6.5000</MaxVelocity>
 		<MaxRunVelocity>9.75000</MaxRunVelocity>
+		<Cost resourcetype="Wood">200.0000</Cost>
+		<MaxHitpoints>500.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Civ_UtilityBoat">
 		<PopulationCount>1</PopulationCount>
@@ -2002,8 +2047,14 @@
 			<Name>Trade</Name>
 			<Rate type ='AbstractDock'>1.30000</Rate>
 		</ProtoAction>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<MaxRange>12.000000</MaxRange>
+		</ProtoAction>
 		<MaxVelocity>6.5000</MaxVelocity>
 		<MaxRunVelocity>9.75000</MaxRunVelocity>
+		<Cost resourcetype="Wood">200.0000</Cost>
+		<MaxHitpoints>500.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Civ_UtilityBoat">
 		<PopulationCount>1</PopulationCount>
@@ -2011,8 +2062,14 @@
 			<Name>Trade</Name>
 			<Rate type ='AbstractDock'>1.30000</Rate>
 		</ProtoAction>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<MaxRange>12.000000</MaxRange>
+		</ProtoAction>
 		<MaxVelocity>6.5000</MaxVelocity>
 		<MaxRunVelocity>9.75000</MaxRunVelocity>
+		<Cost resourcetype="Wood">200.0000</Cost>
+		<MaxHitpoints>500.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Civ_UtilityBoat">
 		<PopulationCount>1</PopulationCount>
@@ -2020,8 +2077,14 @@
 			<Name>Trade</Name>
 			<Rate type ='AbstractDock'>1.30000</Rate>
 		</ProtoAction>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<MaxRange>12.000000</MaxRange>
+		</ProtoAction>
 		<MaxVelocity>6.5000</MaxVelocity>
 		<MaxRunVelocity>9.75000</MaxRunVelocity>
+		<Cost resourcetype="Wood">200.0000</Cost>
+		<MaxHitpoints>500.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Civ_UtilityBoat">
 		<PopulationCount>1</PopulationCount>
@@ -2029,8 +2092,14 @@
 			<Name>Trade</Name>
 			<Rate type ='AbstractDock'>1.30000</Rate>
 		</ProtoAction>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<MaxRange>12.000000</MaxRange>
+		</ProtoAction>
 		<MaxVelocity>6.5000</MaxVelocity>
 		<MaxRunVelocity>9.75000</MaxRunVelocity>
+		<Cost resourcetype="Wood">200.0000</Cost>
+		<MaxHitpoints>500.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Civ_UtilityBoat">
 		<PopulationCount>1</PopulationCount>
@@ -2038,8 +2107,14 @@
 			<Name>Trade</Name>
 			<Rate type ='AbstractDock'>1.30000</Rate>
 		</ProtoAction>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<MaxRange>12.000000</MaxRange>
+		</ProtoAction>
 		<MaxVelocity>6.5000</MaxVelocity>
 		<MaxRunVelocity>9.75000</MaxRunVelocity>
+		<Cost resourcetype="Wood">200.0000</Cost>
+		<MaxHitpoints>500.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Civ_UtilityBoat">
 		<PopulationCount>1</PopulationCount>
@@ -2047,8 +2122,14 @@
 			<Name>Trade</Name>
 			<Rate type ='AbstractDock'>1.30000</Rate>
 		</ProtoAction>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<MaxRange>12.000000</MaxRange>
+		</ProtoAction>
 		<MaxVelocity>6.5000</MaxVelocity>
 		<MaxRunVelocity>9.75000</MaxRunVelocity>
+		<Cost resourcetype="Wood">200.0000</Cost>
+		<MaxHitpoints>500.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<!-- ================-->
 	<!-- Siege Ships -->

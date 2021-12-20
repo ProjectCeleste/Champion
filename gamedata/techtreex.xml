@@ -43710,7 +43710,8 @@
 	<Tech name="PVP_RomanTechPraesidium" type="Normal">
 		<DBID>7316</DBID>
 		<DisplayNameID>420075</DisplayNameID>
-		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Wood">200.0000</Cost>
+		<Cost resourcetype="Stone">100.0000</Cost>
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C05TechPraesidium_ua</Icon>
@@ -43721,9 +43722,10 @@
 			<SpecificAge>Age1</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Bldg_Barracks</Target>
 			</Effect>
+			<!-- EDIT ORG 50% -->
 			<Effect type="Data" action="RangedAttack" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
 				<Target type="ProtoUnit">Ro_Bldg_Barracks</Target>
 			</Effect>
@@ -44223,7 +44225,7 @@
 	<Tech name="PVP_RomanTechDecurion_Upgrade1" type="Normal">
 		<DBID>5758</DBID>
 		<DisplayNameID>420067</DisplayNameID>
-		<Cost resourcetype="Gold">300.0000</Cost>
+		<Cost resourcetype="Gold">350.0000</Cost>
 		<ResearchPoints>40.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C05TechDecurionChampion_ua</Icon>
@@ -44239,6 +44241,9 @@
 				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
 			</Effect>
 			<Effect type="Data" amount="1.3500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
+			</Effect>
+			<Effect type="Data" action="SelfHeal" amount="1.0000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
 				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
 			</Effect>
 		</Effects>

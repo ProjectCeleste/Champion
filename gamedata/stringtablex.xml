@@ -16980,6 +16980,7 @@
 		<string _locid="100204">Rhakotis Trader</string>
 		<string _locid="100205">General Tamaya</string>
 		<string _locid="100206">Medjay Tambal</string>
+		<string _locid="100207">Ashoka&apos;s Golden Gorget</string>
 		<!-- ====================================================-->
 		<!-- Celeste PVP Balance Changes -->
 		<string _locid="110028">Improves &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
@@ -17144,7 +17145,7 @@
 		<string _locid="110187">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Snare&lt;/color&gt;</string>
 		<string _locid="110188">Boosts health of nearby friendly units by 10%, Immune to Conversion</string>
 		<string _locid="110189">Improves &lt;color=0.32 0.65 1.0&gt;Farbjoðr&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Snare Resistance&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ability to Attack Mobile Units&lt;/color&gt;</string>
-		<string _locid="110190">Improves &lt;color=0.32 0.65 1.0&gt;Castellum&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ranged Attack&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ability to Garrison 5 &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;\n(Garrisoned &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;&lt;color=0.0 1.0 0.0&gt; Increase Ranged Attack Damage and Maximum Range)&lt;/color&gt;</string>
+		<string _locid="110190">Improves &lt;color=0.32 0.65 1.0&gt;Castellum&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ranged Attack&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ability to Garrison 5 &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;\n(Garrisoned &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;&lt;color=0.0 1.0 0.0&gt; Increase Ranged Attack Damage and Maximum Range)&lt;/color&gt;</string>
 		<string _locid="110191">Gift of Morrigan</string>
 		<string _locid="110192">Improves &lt;color=0.32 0.65 1.0&gt;Druid&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Damage Boost While Healing&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Larger Area Heal&lt;/color&gt;</string>
 		<string _locid="110193">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-100% Gold Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Attack Rate&lt;/color&gt;</string>
@@ -17174,7 +17175,7 @@
 		<string _locid="110217">Improves &lt;color=0.32 0.65 1.0&gt;Scorpio&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Snare&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Removes Minimum Attack Range&lt;/color&gt;</string>
 		<string _locid="110218">Improves &lt;color=0.32 0.65 1.0&gt;Gold Mine&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+5 Villager Capacity&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Conservation&lt;/color&gt;</string>
 		<string _locid="110219">Improves &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Damage&lt;/color&gt;</string>
-		<string _locid="110220">Improves &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+35% Bonus Damage Protection&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+35% Snare Resistance&lt;/color&gt;</string>
+		<string _locid="110220">Improves &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+35% Bonus Damage Protection&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+35% Snare Resistance&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1 Health Regen. Per Second&lt;/color&gt;</string>
 		<string _locid="110221">Reduces cost of &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Centurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Aquilifer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Primus Pilus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Gold Cost&lt;/color&gt;</string>
 		<string _locid="110222">Improves &lt;color=0.32 0.65 1.0&gt;Skirmisher&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-25% Training Time&lt;/color&gt;</string>
 		<string _locid="110223">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-10% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-10% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Gold Conservation&lt;/color&gt;</string>
@@ -17739,7 +17740,7 @@
 		<string _locid="151009">Blackwood</string>
 		<string _locid="151010">Oddly dark Iron \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10000&lt;/color&gt;</string>
 		<string _locid="151011">Meteoric Iron</string>
-		<string _locid="151012">Cold as Ice! \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10&lt;/color&gt;</string>
+		<string _locid="151012">Cold as Ice! \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;50&lt;/color&gt;</string>
 		<string _locid="151013">Ice King&apos;s Heart</string>
 		<string _locid="151014">So cold it burns \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;250&lt;/color&gt;</string>
 		<string _locid="151015">Ice King&apos;s Heart Shard</string>
@@ -18888,6 +18889,18 @@
 		<string _locid="208117">Random &lt;color=1.0 0.66 0.25&gt;Celeste Legendary Treasure Chest&lt;/color&gt;</string>
 		<string _locid="208118">Random &lt;color=1.0 1.0 0.0&gt;Vanity Item&lt;/color&gt;</string>
 		<string _locid="208119">Random &lt;color=0.80 0.32 1.0&gt;Epic&lt;/color&gt; Advisor</string>
+		<!-- Event Rewards -->
+		<!-- Winter -->
+		<string _locid="208120">250 &lt;color=1.0 1.0 0.0&gt;Winter Points&lt;/color&gt;</string>
+		<string _locid="208121">1,000 &lt;color=1.0 1.0 0.0&gt;Winter Points&lt;/color&gt;</string>
+		<string _locid="208122">1 &lt;color=1.0 1.0 0.0&gt;Ice King&apos;s Heart&lt;/color&gt;</string>
+		<string _locid="208123">15 &lt;color=1.0 1.0 0.0&gt;Ice King&apos;s Heart Shards&lt;/color&gt;</string>
+		<string _locid="208124">1 &lt;color=1.0 1.0 0.0&gt;Ice King&apos;s Heart&lt;/color&gt; and 10,000 &lt;color=1.0 1.0 0.0&gt;Coin&lt;/color&gt;</string>
+		<string _locid="208125">5 &lt;color=1.0 1.0 0.0&gt;Frost Fortress Champion&lt;/color&gt; (Consumable)</string>
+		<string _locid="208126">5 &lt;color=1.0 1.0 0.0&gt;Woolly Mammoth Champion&lt;/color&gt; (Consumable)</string>
+		<string _locid="208127">5 &lt;color=1.0 1.0 0.0&gt;Abominable Snowman Champion&lt;/color&gt; (Consumable)</string>
+		<string _locid="208128">&lt;color=1.0 1.0 0.0&gt;Wooly Mammoth&lt;/color&gt; (Recipe)</string>
+		<string _locid="208129">&lt;color=1.0 1.0 0.0&gt;Walls of the Piercing Frost&lt;/color&gt; (Recipe)</string>
 		<!-- Section 2 - Player Stats -->
 		<string _locid="208201">Quests Completed:</string>
 		<string _locid="208202">Legendary</string>
@@ -19293,6 +19306,7 @@
 		<string _locid="300036" symbol="cStringNoReforge">You cannot reforge this item. Non-Legendary items, store-bought items, Event items and Questline completion reward items cannot be reforged.</string>
 		<string _locid="300037" symbol="cStringConvertMaxRange">Conversion Maximum Range:</string>
 		<string _locid="300038" symbol="cStringHealMaxRange">Healing Maximum Range:</string>
+		<string _locid="300039" symbol="cStringIgnoreArmorEffect">Ignore Armor: %s%.1f%%</string>
 		<!-- ====================================================-->
 		<!-- PDLC Store Fix (301000-301999) -->
 		<string _locid="301000">Exclusive Advisors</string>
@@ -19487,6 +19501,18 @@
 		<string _locid="305723">● Expensive Berserkers that are costly to replace</string>
 		<string _locid="305724">● No access to early healing</string>
 		<!-- == -->
+		<!-- ==================================================== -->
+		<!--- Ashokas Rewards Global Quest UI (306000-306999) -->
+		<string _locid="306000">New Legendary Reward!</string>
+		<string _locid="306001">Ashoka&apos;s Edicts</string>
+		<string _locid="306002">Complete The Elite Meet in Crete</string>
+		<string _locid="306003">Complete 20 Elite Quests</string>
+		<string _locid="306004">Complete 40 Legendary Quests</string>
+		<string _locid="306005">Visit Marcus Pollux in your capital city to receive this quest.</string>
+		<string _locid="306006">To my loyal subjects: \n \nI am Ashoka the Great, and my empire welcomes those from all lands. While I eagerly anticipate meeting you all in person, please allow this edict to serve as a welcome. As your king, you are my children. I consider it my duty to promote the virtue of all my children. And hard work is the root of virtue. Therefore, as reward for your hard work and for your virtue in a symbol of my love for you as your king, I offer you this priceless treasure, Ashoka’s Golden Gorget. I lay before you a list of challenging tasks, but those who work hard shall be rewarded.</string>
+		<string _locid="306007">Health: +66.9%</string>
+		<string _locid="306008">Damage: +14.3%</string>
+		<string _locid="306009">You need to be level 40 to access this quest.</string>
 		<!-- ==================================================== -->
 		<!-- ==================================================== -->
 		<!--- Roman Strings (400001-500000) -->
@@ -20181,6 +20207,56 @@
 		<string _locid="440105">Zabolian Training Manual</string>
 		<string _locid="440106">Esfandiyar&apos;s Divine Breastplate</string>
 		<string _locid="440107">Zabol Trader&apos;s Brother</string>
+		<!-- Event Reward Tracker UI (440108 - 440299) -->
+		<string _locid="440108">Winter Rewards!</string>
+		<string _locid="440109">Summer Rewards!</string>
+		<string _locid="440110">Halloween Rewards!</string>
+		<string _locid="440111">Day 1</string>
+		<string _locid="440112">Day 2</string>
+		<string _locid="440113">Day 3</string>
+		<string _locid="440114">Day 4</string>
+		<string _locid="440115">Day 5</string>
+		<string _locid="440116">Day 6</string>
+		<string _locid="440117">Day 7</string>
+		<string _locid="440118">Week 1</string>
+		<string _locid="440119">Week 2</string>
+		<string _locid="440120">Week 3</string>
+		<string _locid="440121">Week 4</string>
+		<string _locid="440122">Week 5</string>
+		<string _locid="440123">Week 6</string>
+		<string _locid="440124">Week 7</string>
+		<string _locid="440125">Week 8</string>
+		<string _locid="440126">Week 9</string>
+		<string _locid="440127">Week 10</string>
+		<!-- Winter Event 2021 -->
+		<string _locid="440300">A rock in the water? Why not.\n\n● Part of the &lt;color=1.0 1.0 0.0&gt;Winter Saturnalia&lt;/color&gt; vanity set.\n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="440301">Rock of Saturnalia</string>
+		<string _locid="440302">Gn_Cap_WinterVanity01__</string>
+		<string _locid="440303">Staircase to heaven.\n\n● Part of the &lt;color=1.0 1.0 0.0&gt;Winter Saturnalia&lt;/color&gt; vanity set.\n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="440304">Stairs of Saturnalia</string>
+		<string _locid="440305">Gn_Cap_WinterVanity02__</string>
+		<string _locid="440306">Trees on a rock.\n\n● Part of the &lt;color=1.0 1.0 0.0&gt;Winter Saturnalia&lt;/color&gt; vanity set.\n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="440307">Trees of Saturnalia</string>
+		<string _locid="440308">Gn_Cap_WinterVanity03__</string>
+		<string _locid="440309">Wielding a deadly scythe.\n\n● Part of the &lt;color=1.0 1.0 0.0&gt;Winter Saturnalia&lt;/color&gt; vanity set.\n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="440310">Statue of Saturnalia</string>
+		<string _locid="440311">Gn_Cap_WinterVanity04__</string>
+		<string _locid="440312">Who doesn&apos;t like blue flames?\n\n● Part of the &lt;color=1.0 1.0 0.0&gt;Winter Saturnalia&lt;/color&gt; vanity set.\n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="440313">Fireplaces of Saturnalia</string>
+		<string _locid="440314">Gn_Cap_WinterVanity05__</string>
+		<string _locid="440315">Heavy Spear of the Piercing Frost</string>
+		<string _locid="440316">Construction Blueprints of the Piercing Frost</string>
+		<string _locid="440317">Axe of the Piercing Frost</string>
+		<string _locid="440318">Walls of the Piercing Frost</string>
+		<string _locid="440319">Woolly Mammoth Champion</string>
+		<string _locid="440320">Con_Cav_WinterMammoth_L__</string>
+		<string _locid="440321">Summons a Woolly Mammoth Champion</string>
+		<string _locid="440323">A giant Mammoth from the North</string>
+		<string _locid="440324">Woolly Mammoth</string>
+		<string _locid="440325">Van_Cap_WinterMammoth_</string>
+		<string _locid="440326">This building must be placed close to the &lt;color=1.0 1.0 0.0&gt;Rock of Saturnalia&lt;/color&gt;.</string>
+		<string _locid="440327">Saturnalia Princeps</string>
+		<string _locid="440328">Father Cronus</string>
 		<!-- Game News UI (600000-699999) -->
 		<string _locid="600000">What&apos;s New?</string>
 		<string _locid="600001">Change Log</string>
@@ -20189,7 +20265,7 @@
 		<string _locid="600004">Visit Discord</string>
 		<string _locid="600005">Visit our Forums and Discord for the latest updates and information!</string>
 		<!-- This is the patch notes string -->
-		<string _locid="600006">&lt;color=0.0 1.0 0.0&gt;Halloween Event 2021&lt;/color&gt; now available. Visit the Forums for additional details. \n \nBalance Changes:\n---------- \n- \n\n---------- \n \nSparta PvP Updates:\n---------- \n- \n---------- \n \nQuest Updates: \n---------- \n- Revamped the difficulty tuning system for all Event Legendary Quests so that AI units do not get unusually high bonus damage multipliers. Enemy units in Event Legendary Quests should now have correct bonus damage multipliers, particularly in co-op mode.\n---------- \n \nBugfixes: \n---------- \n - Fixed an issue where the Ship Bonus Damage stat of "Comontorios' Burning Arrows" had incorrect ranges. It will now correctly have between 18.6% and 20.5% Ship Bonus Damage. \n - Fixed an issue where Bear Hunter Torhild's Epic version applied the Maximum Range increase effect twice. \n - Fixed an issue where Commander Esfandiyar's "Tamarisk Arrows" upgrade did not affect Immortals Ranged Attack Attack Rate  \n---------- \n \nChampion Mode:\n----------\n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldGreece4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Greeks&lt;/color&gt;: \n \n \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldEgypt4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Egyptians&lt;/color&gt;: \n  \n \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC03_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Celts&lt;/color&gt;: \n \n \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC04_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Persians&lt;/color&gt;:\n \n \n\n------ \n\n- &lt;icon=&quot;(8)(Celeste/UserInterface/Avatar/RegionShieldC05_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Romans&lt;/color&gt;: \n \n \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC06_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Babylonians&lt;/color&gt;: \n \n \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC07_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Norse&lt;/color&gt;: \n \n \n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Quest/QuestType_Global_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Global Changes&lt;/color&gt;: \n \n \n---------- \n \nArt Updates: \n---------- \n- Added new artwork for the Mummy Quest Giver. \n---------- \n \nUI Updates: \n \n---------- \n- \n---------- \n \nOther Updates:\n---------- \n- Added missing translations for the Advisor rework patch from Brazilian Portuguese, Chinese, Italian, French and Spanish languages. \n---------- \n \nXLive Changes: \n---------- \n- \n---------- \n \nBackend Changes: \n---------- \n- \n----------</string>
+		<string _locid="600006">Balance Changes:\n---------- \n- \n\n---------- \n \nSparta PvP Updates:\n---------- \n- New Map Pool available on the Ranked Ladder, based on community voting: \n  - Treasure Island \n  - Equal Footing \n  - Mountain Crossing \n  - Ghost Lake \n  - Oasis \n  - Swamp Pass \n  - Big Island \n  - Sheltered Pass \n  - Bandit Canyon \n  - Arabia \n---------- \n \nQuest Updates: \n---------- \n- New Legendary Global Quest: Edicts from the Beloved Emperor: The Golden Gorget. This quest will award all players with one piece of Ashoka's Golden Gorget, available to all players who are level 40. You can find access this quest by speaking to Marcus Pollux in your Capital City. A new button has also been added to the main menu to show more information about this Legendary Global Quests. \n- The Elite Meet in Crete: The interval between each spawn wave has been slightly reduced so that the quest takes around 15 minutes less than before to complete. \n- Legendary: Only the Gourd Die Young and Legendary: Bring Out Your Dead: Added the missing "(Archive)" text from the Archive version of these quests' names. \n---------- \n \nBugfixes: \n---------- \n - Fixed an issue with the Roman Wonder 3D model where one of the statues on the building was smaller than intended. \n - Fixed an issue with the Elite version of "Join Forces" where the cataphracts killed objective didn't work as intended when they were killed by the ally AI. \n---------- \n \nChampion Mode:\n----------\n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldGreece4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Greeks&lt;/color&gt;: \n\n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldEgypt4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Egyptians&lt;/color&gt;: \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC03_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Celts&lt;/color&gt;: \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC04_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Persians&lt;/color&gt;:\n\n\n------ \n\n- &lt;icon=&quot;(8)(Celeste/UserInterface/Avatar/RegionShieldC05_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Romans&lt;/color&gt;: \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC06_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Babylonians&lt;/color&gt;: \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Quest/QuestType_Global_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Global Changes&lt;/color&gt;: \n \n \n---------- \n \nArt Updates: \n---------- \n-  \n---------- \n \nUI Updates: \n- Added unique icons for every single "Sack of Coin" item (2 Uncommons, 2 Rares, and 3 Epics). \n- Fixed the gold count text for Top 33% and Top 66% rewards in the Sparta PvP UI for screen resolutions lower than 1920x1080. \n---------- \n- \n---------- \n \nOther Updates:\n---------- \n- Changes to Bahram's Lottery Gear: \n  - Bahram's Best Battle Armor: Now also grants +2.1% Movement Speed \n  - Bahram's Branded Arm Guard: Cost increase reduced to +15.8%, from +19.8%. Movement Speed increase increased to +10.8%, from +8.8%. \n \n \n- Changes to Moe's Mystorium: \n - The droprates for higher rarities of Sacks of Coin (uncommon, rare and epic rarities) in the "Lucky Chest" of Moe's Mystorium have been significantly increased. The droprate for "Coin" has been significantly reduced. Three new tiers of Sack of Coins (Legendary, 50,000, 75,000 and 100,000c) have been added to Lucky Chests. \n - Drop rates for Moe's Mystorium exclusive items are increased so they drop more frequently. We also increased the price of each Moe’s chest. All together, Moe’s chests will cost about twice as much but drop legendary items about three times as much. We also increased the drop rates of epic and rare items to make up for the increase in price, too. \n \n \n- Various fixes to the Chinese, Brazilian Portuguese and Spanish languages. \n---------- \n \nXLive Changes: \n---------- \n- \n---------- \n \nBackend Changes: \n---------- \n- \n----------</string>
 		<!-- == -->
 	</language>
 </stringtable>
