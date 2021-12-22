@@ -41,16 +41,9 @@
 	<ProtoUnitOverride name="Gr_Cav_Sarissophoroi">
 		<MaxVelocity>9.0000</MaxVelocity>
 		<MaxRunVelocity>13.5000</MaxRunVelocity>
-		<Cost resourcetype="Gold">55.0000</Cost>
+		<Cost resourcetype="Gold">50.0000</Cost>
 		<MaxHitpoints>420.0000</MaxHitpoints>
 		<Armor type ='Ranged' value ='0.4000'/>
-		<ProtoAction>
-			<Name>RangedAttack</Name>
-			<Damage>11.000000</Damage>
-			<MaxRange>6.000000</MaxRange>
-			<DamageBonus type="AbstractArcher">3.549999</DamageBonus>
-			<DamageBonus type="UnitTypeVillager1">1.200000</DamageBonus>
-		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Cav_Podromos">
 		<MaxHitpoints>400.0000</MaxHitpoints>
@@ -539,6 +532,7 @@
 		<MaxRunVelocity>10.5000</MaxRunVelocity>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Arc_Bowman">
+		<MaxHitpoints>115.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<MaxRange>18.000000</MaxRange>
@@ -565,7 +559,6 @@
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Cav_Lancer">
-		<MaxHitpoints>420.0000</MaxHitpoints>
 		<MaxVelocity>9.0000</MaxVelocity>
 		<MaxRunVelocity>13.50000</MaxRunVelocity>
 		<Armor type ='Hand' value ='0.4000'/>
@@ -733,6 +726,7 @@
 			<Name>RangedAttack</Name>
 			<Damage>7.000000</Damage>
 		</ProtoAction>
+		<TargetSpeedBoostResist>1.4200</TargetSpeedBoostResist>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Inf_Chief">
 		<Cost resourcetype="Food">200.0000</Cost>
@@ -1031,10 +1025,20 @@
 	<ProtoUnitOverride name="Ro_Shp_Enneris">
 		<Cost resourcetype ='Wood'>200.0000</Cost>
 		<Cost resourcetype ='Gold'>150.0000</Cost>
-		<TrainPoints>27.0000</TrainPoints>
+		<TrainPoints>30.0000</TrainPoints>
+		<Armor type="Siege" value="0.3000"/>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<DamageBonus type ='Ship'>2.250000</DamageBonus>
+			<Damage>20.000000</Damage>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>20.000000</Damage>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>RangedAttack2</Name>
+			<Damage>20.000000</Damage>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<!-- ===============================-->

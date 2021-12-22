@@ -519,7 +519,14 @@
     "norse": {
         "military": [
             [],
-            [],
+            [
+                {
+                    "tech": "No_Ct_UnitThrowingAxeman1",
+                    "stats": {
+                        "SnareResist": "0.30"
+                    }
+                }
+            ],
             [],
             []
         ],
