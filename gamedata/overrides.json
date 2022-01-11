@@ -15,15 +15,15 @@
                     "stats": {
                         "ConvertResist": "2.00"
                     }
-                }
-            ],
-            [
+                },
                 {
                     "tech": "GrE_GreekUnitBalista1",
                     "stats": {
                         "ConvertResist": "2.00"
                     }
-                },
+                }
+            ],
+            [
                 {
                     "tech": "GrE_GreekUnitPalitonon1",
                     "stats": {
@@ -132,6 +132,18 @@
                     "stats": {
                         "ConvertResist": "2.00"
                     }
+                },
+                {
+                    "tech": "Eg_Ct_UnitCatapult1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
+                },
+                {
+                    "tech": "Eg_Ct_UnitTrebuchet1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
                 }
             ],
             [
@@ -150,18 +162,6 @@
                         "c": 35
                     }
                 },
-                {
-                    "tech": "Eg_Ct_UnitCatapult1",
-                    "stats": {
-                        "ConvertResist": "2.00"
-                    }
-                },
-                {
-                    "tech": "Eg_Ct_UnitTrebuchet1",
-                    "stats": {
-                        "ConvertResist": "2.00"
-                    }
-                }
             ]
         ],
         "economy": [
@@ -256,17 +256,17 @@
                     "stats": {
                         "ConvertResist": "2.00"
                     }
+                },
+                {
+                    "tech": "Pe_Ct_UnitPalintonin1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
                 }
             ],
             [
                 {
                     "tech": "Pe_Ct_UnitWarWagon1",
-                    "stats": {
-                        "ConvertResist": "2.00"
-                    }
-                },
-                {
-                    "tech": "Pe_Ct_UnitPalintonin1",
                     "stats": {
                         "ConvertResist": "2.00"
                     }
@@ -602,6 +602,12 @@
                     "stats": {
                         "SnareResist": "0.50"
                     }
+                },
+                {
+                    "tech": "Ba_Ct_UnitPalintonin1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
                 }
             ],
             [
@@ -611,13 +617,8 @@
                         "r": 4,
                         "c": 6
                     }
-                },
-                {
-                    "tech": "Ba_Ct_UnitPalintonin1",
-                    "stats": {
-                        "ConvertResist": "2.00"
-                    }
                 }
+                
             ]
         ],
         "economy": [
