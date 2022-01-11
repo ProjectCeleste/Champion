@@ -15,17 +15,11 @@
                     "stats": {
                         "ConvertResist": "2.00"
                     }
-                },
-                {
-                    "tech": "GrE_GreekUnitBalista1",
-                    "stats": {
-                        "ConvertResist": "2.00"
-                    }
                 }
             ],
             [
                 {
-                    "tech": "GrE_GreekUnitPalitonon1",
+                    "tech": "GrE_GreekUnitBalista1",
                     "stats": {
                         "ConvertResist": "2.00"
                     }
@@ -106,6 +100,12 @@
                         "r": 4,
                         "c": 53
                     }
+                },
+                {
+                    "tech": "GrE_GreekUnitPalitonon1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
                 }
             ]
         ]
@@ -132,18 +132,6 @@
                     "stats": {
                         "ConvertResist": "2.00"
                     }
-                },
-                {
-                    "tech": "Eg_Ct_UnitCatapult1",
-                    "stats": {
-                        "ConvertResist": "2.00"
-                    }
-                },
-                {
-                    "tech": "Eg_Ct_UnitTrebuchet1",
-                    "stats": {
-                        "ConvertResist": "2.00"
-                    }
                 }
             ],
             [
@@ -160,6 +148,18 @@
                     "pos": {
                         "r": 6,
                         "c": 35
+                    }
+                },
+                {
+                    "tech": "Eg_Ct_UnitCatapult1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
+                },
+                {
+                    "tech": "Eg_Ct_UnitTrebuchet1",
+                    "stats": {
+                        "ConvertResist": "2.00"
                     }
                 }
             ]
@@ -253,12 +253,6 @@
             [
                 {
                     "tech": "Pe_Ct_UnitBatteringRam1",
-                    "stats": {
-                        "ConvertResist": "2.00"
-                    }
-                },
-                {
-                    "tech": "Pe_Ct_UnitPalintonin1",
                     "stats": {
                         "ConvertResist": "2.00"
                     }
@@ -367,6 +361,12 @@
                     "pos": {
                         "r": 4,
                         "c": 45
+                    }
+                },
+                {
+                    "tech": "Pe_Ct_UnitPalintonin1",
+                    "stats": {
+                        "ConvertResist": "2.00"
                     }
                 }
             ]
@@ -602,12 +602,6 @@
                     "stats": {
                         "SnareResist": "0.50"
                     }
-                },
-                {
-                    "tech": "Ba_Ct_UnitPalintonin1",
-                    "stats": {
-                        "ConvertResist": "2.00"
-                    }
                 }
             ],
             [
@@ -618,7 +612,6 @@
                         "c": 6
                     }
                 }
-                
             ]
         ],
         "economy": [
@@ -688,7 +681,14 @@
                     }
                 }
             ],
-            []
+            [
+                {
+                    "tech": "Ba_Ct_UnitPalintonin1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
+                }
+            ]
         ]
     },
     "norse": {
@@ -890,12 +890,6 @@
                     "stats": {
                         "ConvertResist": "2.00"
                     }
-                },
-                {
-                    "tech": "Ro_Ct_UnitPalintonon1",
-                    "stats": {
-                        "ConvertResist": "2.00"
-                    }
                 }
             ]
         ],
@@ -985,7 +979,14 @@
                     }
                 }
             ],
-            []
+            [
+                {
+                    "tech": "Ro_Ct_UnitPalintonon1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
+                }
+            ]
         ]
     }
 }
