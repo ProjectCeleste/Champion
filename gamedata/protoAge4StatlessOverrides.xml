@@ -219,8 +219,9 @@
 			<ImpactEffect>effects\impacts\arrow</ImpactEffect>
 			<DamageBonus type="AbstractArcher">1.500000</DamageBonus>
 		</ProtoAction>
-		<Cost resourcetype="Wood">200.0000</Cost>
+		<Cost resourcetype="Wood">225.0000</Cost>
 		<Cost resourcetype="Food">0.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
 		<MaxVelocity>6.5000</MaxVelocity>
 		<MaxRunVelocity>9.7500</MaxRunVelocity>
 		<TrainPoints>22.0000</TrainPoints>
@@ -428,8 +429,9 @@
 		<MaxHitpoints>450.0000</MaxHitpoints>
 		<MaxVelocity>5.5000</MaxVelocity>
 		<MaxRunVelocity>8.2500</MaxRunVelocity>
-		<Cost resourcetype="Food">80.0000</Cost>
-		<Cost resourcetype="Gold">60.0000</Cost>
+		<AreaDamageArmor>0.2000</AreaDamageArmor>
+		<Cost resourcetype="Food">85.0000</Cost>
+		<Cost resourcetype="Gold">75.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Spc_Druid">
 		<Tactics>pvp_druid.tactics</Tactics>
@@ -491,10 +493,11 @@
 		<LOS>10.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Arc_Slinger">
-		<Armor type="Ranged" value="0.4000"/>
+		<MaxHitpoints>100.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>7.000000</Damage>
+			<MaxRange>18.000000</MaxRange>
 			<DamageBonus type ='AbstractArcher'>4.000000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
@@ -642,7 +645,7 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Inf_ShieldBearer">
 		<TrainPoints>15.0000</TrainPoints>
-		<MaxHitpoints>210.0000</MaxHitpoints>
+		<MaxHitpoints>225.0000</MaxHitpoints>
 		<Armor type="Hand" value="0.2000"/>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Bldg_Dock">
@@ -782,7 +785,6 @@
 		<LOS>44.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Cav_WarDog">
-		<Cost resourcetype="Food">20.0000</Cost>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<Damage>5.000000</Damage>
@@ -794,12 +796,13 @@
 			<Name>MeleeAttack</Name>
 			<DamageBonus type ='Huntable'>2.500000</DamageBonus>
 			<DamageBonus type ='Deer'>10.000000</DamageBonus>
-			<DamageBonus type ='AbstractCavalry'>1.500000</DamageBonus>
+			<DamageBonus type ='AbstractCavalry'>1.750000</DamageBonus>
 			<DamageBonus type ='Antelope'>10.000000</DamageBonus>
 			<DamageBonus type ='DeerAlpine'>10.000000</DamageBonus>
 			<DamageBonus type ='Camel'>10.000000</DamageBonus>
 		</ProtoAction>
 		<Tactics>pvp_wardog.tactics</Tactics>
+		<Armor type="Cavalry" value="0.3000"/>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Bldg_House">
 		<MaxHitpoints>1250.0000</MaxHitpoints>
@@ -854,16 +857,17 @@
 		<MaxHitpoints>440.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Cav_Decurion">
-		<MaxHitpoints>720.0000</MaxHitpoints>
+		<MaxHitpoints>730.0000</MaxHitpoints>
 		<TrainPoints>21.0000</TrainPoints>
+		<ConvertResist>1.2500</ConvertResist>
 		<Armor type ='Ranged' value ='0.4000'/>
-		<Cost resourcetype="Food">70.0000</Cost>
+		<Cost resourcetype="Food">65.0000</Cost>
 		<Cost resourcetype="Gold">90.0000</Cost>
 		<MaxVelocity>8.5000</MaxVelocity>
 		<MaxRunVelocity>12.75000</MaxRunVelocity>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<Damage>23.000000</Damage>
+			<Damage>21.000000</Damage>
 			<ROF>0.000000</ROF>
 			<DamageType>Cavalry</DamageType>
 			<ImpactEffect>effects\impacts\sword</ImpactEffect>
@@ -932,11 +936,13 @@
 		<MaxVelocity>6.5000</MaxVelocity>
 		<MaxRunVelocity>9.75000</MaxRunVelocity>
 		<MaxHitpoints>500.0000</MaxHitpoints>
+		<ConvertResist>1.2500</ConvertResist>
 		<Armor type="Siege" value="0.5000"/>
 		<Armor type ='Ranged' value ='0.2000'/>
 		<Armor type ='Hand' value ='0.4000'/>
 		<Cost resourcetype="Food">65.0000</Cost>
 		<Cost resourcetype="Gold">115.0000</Cost>
+		<TrainPoints>23.0000</TrainPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Inf_Aquilifer">
 		<MaxVelocity>6.5000</MaxVelocity>
@@ -1304,38 +1310,38 @@
 	<!-- ================-->
 	<!-- Markets -->
 	<ProtoUnitOverride name="Gr_Bldg_Market">
-		<Cost resourcetype ='Wood'>350.0000</Cost>
-		<MaxHitpoints>4500.0000</MaxHitpoints>
+		<Cost resourcetype ='Wood'>300.0000</Cost>
+		<MaxHitpoints>4000.0000</MaxHitpoints>
 		<BuildPoints>60.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Bldg_Market">
-		<Cost resourcetype ='Wood'>350.0000</Cost>
-		<MaxHitpoints>4500.0000</MaxHitpoints>
+		<Cost resourcetype ='Wood'>300.0000</Cost>
+		<MaxHitpoints>4000.0000</MaxHitpoints>
 		<BuildPoints>60.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Bldg_Market">
-		<Cost resourcetype ='Wood'>350.0000</Cost>
-		<MaxHitpoints>4500.0000</MaxHitpoints>
+		<Cost resourcetype ='Wood'>300.0000</Cost>
+		<MaxHitpoints>4000.0000</MaxHitpoints>
 		<BuildPoints>60.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Bldg_Market">
-		<Cost resourcetype ='Wood'>350.0000</Cost>
-		<MaxHitpoints>4500.0000</MaxHitpoints>
+		<Cost resourcetype ='Wood'>300.0000</Cost>
+		<MaxHitpoints>4000.0000</MaxHitpoints>
 		<BuildPoints>60.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Bldg_Market">
-		<Cost resourcetype ='Wood'>350.0000</Cost>
-		<MaxHitpoints>4500.0000</MaxHitpoints>
+		<Cost resourcetype ='Wood'>300.0000</Cost>
+		<MaxHitpoints>4000.0000</MaxHitpoints>
 		<BuildPoints>60.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Bldg_Market">
-		<Cost resourcetype ='Wood'>350.0000</Cost>
-		<MaxHitpoints>4500.0000</MaxHitpoints>
+		<Cost resourcetype ='Wood'>300.0000</Cost>
+		<MaxHitpoints>4000.0000</MaxHitpoints>
 		<BuildPoints>60.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_Market">
-		<Cost resourcetype ='Wood'>350.0000</Cost>
-		<MaxHitpoints>4500.0000</MaxHitpoints>
+		<Cost resourcetype ='Wood'>300.0000</Cost>
+		<MaxHitpoints>4000.0000</MaxHitpoints>
 		<BuildPoints>60.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<!-- ================-->
@@ -1502,6 +1508,7 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Spc_PriestPtah">
 		<MaxHitpoints>150.0000</MaxHitpoints>
+		<AreaDamageArmor>0.4000</AreaDamageArmor>
 		<TrainPoints>30.0000</TrainPoints>
 		<ProtoAction>
 			<Name>Convert</Name>
@@ -1772,6 +1779,16 @@
 		<Armor type="Hand" value="0.0000"/>
 		<MaxHitpoints>285.0000</MaxHitpoints>
 		<TrainPoints>15.0000</TrainPoints>
+		<ProtoAction>
+			<Name>BuildingAttack</Name>
+			<DamageBonus type ='Building'>2.000000</DamageBonus>
+			<Damage>54.000000</Damage>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>54.000000</Damage>
+			<DamageBonus type ='Building'>2.000000</DamageBonus>
+		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Sie_BatteringRam">
 		<Cost resourcetype="Wood">150.0000</Cost>
@@ -2256,97 +2273,90 @@
 	<!-- Guard Towers -->
 	<ProtoUnitOverride name="Gr_Bldg_GuardTower">
 		<MaxHitpoints>1250.0000</MaxHitpoints>
-		<BuildPoints>60.0000</BuildPoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>28.000000</Damage>
 			<MaxRange>28.000000</MaxRange>
 			<MinRange>3.000000</MinRange>
 		</ProtoAction>
-		<Cost resourcetype="Wood">150.0000</Cost>
-		<Cost resourcetype="Stone">75.0000</Cost>
+		<Cost resourcetype="Wood">175.0000</Cost>
+		<Cost resourcetype="Stone">50.0000</Cost>
 		<!-- <Cost resourcetype="Wood">100.0000</Cost>
 		<Cost resourcetype="Stone">50.0000</Cost> -->
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Bldg_GuardTower">
 		<MaxHitpoints>1250.0000</MaxHitpoints>
-		<BuildPoints>60.0000</BuildPoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>28.000000</Damage>
 			<MaxRange>28.000000</MaxRange>
 			<MinRange>3.000000</MinRange>
 		</ProtoAction>
-		<Cost resourcetype="Wood">150.0000</Cost>
-		<Cost resourcetype="Stone">75.0000</Cost>
+		<Cost resourcetype="Wood">175.0000</Cost>
+		<Cost resourcetype="Stone">50.0000</Cost>
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Bldg_GuardTower">
 		<MaxHitpoints>1250.0000</MaxHitpoints>
-		<BuildPoints>60.0000</BuildPoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>28.000000</Damage>
 			<MaxRange>28.000000</MaxRange>
 			<MinRange>3.000000</MinRange>
 		</ProtoAction>
-		<Cost resourcetype="Wood">150.0000</Cost>
-		<Cost resourcetype="Stone">75.0000</Cost>
+		<Cost resourcetype="Wood">175.0000</Cost>
+		<Cost resourcetype="Stone">50.0000</Cost>
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Bldg_GuardTower">
 		<MaxHitpoints>1250.0000</MaxHitpoints>
-		<BuildPoints>60.0000</BuildPoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>28.000000</Damage>
 			<MaxRange>28.000000</MaxRange>
 			<MinRange>3.000000</MinRange>
 		</ProtoAction>
-		<Cost resourcetype="Wood">150.0000</Cost>
-		<Cost resourcetype="Stone">75.0000</Cost>
+		<Cost resourcetype="Wood">175.0000</Cost>
+		<Cost resourcetype="Stone">50.0000</Cost>
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Bldg_GuardTower">
 		<MaxHitpoints>1250.0000</MaxHitpoints>
-		<BuildPoints>60.0000</BuildPoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>28.000000</Damage>
 			<MaxRange>28.000000</MaxRange>
 			<MinRange>3.000000</MinRange>
 		</ProtoAction>
-		<Cost resourcetype="Wood">150.0000</Cost>
-		<Cost resourcetype="Stone">75.0000</Cost>
+		<Cost resourcetype="Wood">175.0000</Cost>
+		<Cost resourcetype="Stone">50.0000</Cost>
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Bldg_GuardTower">
 		<MaxHitpoints>1250.0000</MaxHitpoints>
-		<BuildPoints>60.0000</BuildPoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>28.000000</Damage>
 			<MaxRange>28.000000</MaxRange>
 			<MinRange>3.000000</MinRange>
 		</ProtoAction>
-		<Cost resourcetype="Wood">150.0000</Cost>
-		<Cost resourcetype="Stone">75.0000</Cost>
+		<Cost resourcetype="Wood">175.0000</Cost>
+		<Cost resourcetype="Stone">50.0000</Cost>
 		<!-- <Cost resourcetype="Wood">50.0000</Cost>
 		<Cost resourcetype="Stone">100.0000</Cost> -->
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_GuardTower">
 		<MaxHitpoints>1250.0000</MaxHitpoints>
-		<BuildPoints>60.0000</BuildPoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>28.000000</Damage>
 			<MaxRange>28.000000</MaxRange>
 			<MinRange>3.000000</MinRange>
 		</ProtoAction>
-		<Cost resourcetype="Wood">150.0000</Cost>
-		<Cost resourcetype="Stone">75.0000</Cost>
+		<Cost resourcetype="Wood">175.0000</Cost>
+		<Cost resourcetype="Stone">50.0000</Cost>
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<!-- ================-->

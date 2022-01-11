@@ -18,6 +18,8 @@
 		<targetground>1</targetground>
 		<maxspread>2.0</maxspread>
 		<spreadfactor>0.075</spreadfactor>
+		<damageflags>Gaia Enemy</damageflags>
+		<damagearea>1.000000</damagearea>
 	</action>
 	<action>
 		<!-- This is actually the anti-building attack -->
@@ -36,6 +38,8 @@
 		<hitpercent>1.0</hitpercent>
 		<hitpercenttype>CriticalAttack</hitpercenttype>
 		<active>0</active>
+		<damageflags>Gaia Enemy</damageflags>
+		<damagearea>3.000000</damagearea>
 	</action>
 	<!-- <action>
 		//This is actually the anti-building attack

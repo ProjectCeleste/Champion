@@ -5044,6 +5044,8 @@
 		<InitialHitpoints>280.0000</InitialHitpoints>
 		<MaxHitpoints>280.0000</MaxHitpoints>
 		<LOS>39.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<ProjectileProtoUnit>Proj_Bolt</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
@@ -5134,6 +5136,8 @@
 		<InitialHitpoints>600.0000</InitialHitpoints>
 		<MaxHitpoints>600.0000</MaxHitpoints>
 		<LOS>35.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<ProjectileProtoUnit>Proj_CatRock</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>38.0000</TrainPoints>
@@ -5221,6 +5225,8 @@
 		<InitialHitpoints>440.0000</InitialHitpoints>
 		<MaxHitpoints>440.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>22.0000</TrainPoints>
 		<RepairPoints>10.0000</RepairPoints>
@@ -5944,6 +5950,8 @@
 		<Tech row ='1' page ='0' column ='4'>TechMarketTribute2</Tech>
 		<Tech row ='0' page ='0' column ='4'>TechMarketExchance1</Tech>
 		<Tech row ='0' page ='0' column ='4'>TechMarketExchance2</Tech>
+		<!-- Edit Added -->
+		<Tech row ='1' page ='0' column ='5'>PVP_TechMarketArmor1</Tech>
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
 		<Flag>HasGatherPoint</Flag>
@@ -6894,6 +6902,8 @@
 		<InitialHitpoints>140.0000</InitialHitpoints>
 		<MaxHitpoints>140.0000</MaxHitpoints>
 		<LOS>34.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -7269,6 +7279,8 @@
 		<InitialHitpoints>350.0000</InitialHitpoints>
 		<MaxHitpoints>350.0000</MaxHitpoints>
 		<LOS>48.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<ProjectileProtoUnit>Proj_CatRock</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
@@ -8383,6 +8395,8 @@
 		<InitialHitpoints>430.0000</InitialHitpoints>
 		<MaxHitpoints>430.0000</MaxHitpoints>
 		<LOS>27.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
@@ -9050,6 +9064,8 @@
 		<InitialHitpoints>765.0000</InitialHitpoints>
 		<MaxHitpoints>765.0000</MaxHitpoints>
 		<LOS>27.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<ProjectileProtoUnit>Proj_CatRock_Giant</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>60.0000</TrainPoints>
@@ -10068,6 +10084,8 @@
 		<InitialHitpoints>180.0000</InitialHitpoints>
 		<MaxHitpoints>180.0000</MaxHitpoints>
 		<LOS>15.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -12515,6 +12533,8 @@
 		<InitialHitpoints>180.0000</InitialHitpoints>
 		<MaxHitpoints>180.0000</MaxHitpoints>
 		<LOS>24.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -12612,6 +12632,8 @@
 		<InitialHitpoints>200.0000</InitialHitpoints>
 		<MaxHitpoints>200.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -12709,6 +12731,8 @@
 		<InitialHitpoints>120.0000</InitialHitpoints>
 		<MaxHitpoints>120.0000</MaxHitpoints>
 		<LOS>34.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -19018,6 +19042,8 @@
 		<Tech row ='1' page ='0' column ='4'>TechMarketTribute2</Tech>
 		<Tech row ='0' page ='0' column ='4'>TechMarketExchance1</Tech>
 		<Tech row ='0' page ='0' column ='4'>TechMarketExchance2</Tech>
+		<!-- Edit Added -->
+		<Tech row ='1' page ='0' column ='5'>PVP_TechMarketArmor1</Tech>
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
 		<Flag>HasGatherPoint</Flag>
@@ -20725,6 +20751,8 @@
 		<InitialHitpoints>500.0000</InitialHitpoints>
 		<MaxHitpoints>500.0000</MaxHitpoints>
 		<LOS>27.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>31.0000</TrainPoints>
 		<RepairPoints>10.0000</RepairPoints>
@@ -20809,6 +20837,8 @@
 		<InitialHitpoints>320.0000</InitialHitpoints>
 		<MaxHitpoints>320.0000</MaxHitpoints>
 		<LOS>39.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<ProjectileProtoUnit>Proj_CatRock</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>36.0000</TrainPoints>
@@ -20899,6 +20929,8 @@
 		<InitialHitpoints>350.0000</InitialHitpoints>
 		<MaxHitpoints>350.0000</MaxHitpoints>
 		<LOS>48.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<ProjectileProtoUnit>Proj_CatRock</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>60.0000</TrainPoints>
@@ -28746,6 +28778,8 @@
 		<InitialHitpoints>440.0000</InitialHitpoints>
 		<MaxHitpoints>440.0000</MaxHitpoints>
 		<LOS>27.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>0.0000</TrainPoints>
 		<RepairPoints>10.0000</RepairPoints>
@@ -28822,6 +28856,8 @@
 		<InitialHitpoints>141.0000</InitialHitpoints>
 		<MaxHitpoints>141.0000</MaxHitpoints>
 		<LOS>24.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>0.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -29174,6 +29210,8 @@
 		<InitialHitpoints>440.0000</InitialHitpoints>
 		<MaxHitpoints>440.0000</MaxHitpoints>
 		<LOS>27.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>0.0000</TrainPoints>
 		<RepairPoints>10.0000</RepairPoints>
@@ -29251,6 +29289,8 @@
 		<InitialHitpoints>440.0000</InitialHitpoints>
 		<MaxHitpoints>440.0000</MaxHitpoints>
 		<LOS>27.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>0.0000</TrainPoints>
 		<RepairPoints>10.0000</RepairPoints>
@@ -29328,6 +29368,8 @@
 		<InitialHitpoints>440.0000</InitialHitpoints>
 		<MaxHitpoints>440.0000</MaxHitpoints>
 		<LOS>27.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>0.0000</TrainPoints>
 		<RepairPoints>10.0000</RepairPoints>
@@ -30449,6 +30491,8 @@
 		<InitialHitpoints>141.0000</InitialHitpoints>
 		<MaxHitpoints>141.0000</MaxHitpoints>
 		<LOS>24.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>0.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -30539,6 +30583,8 @@
 		<InitialHitpoints>141.0000</InitialHitpoints>
 		<MaxHitpoints>141.0000</MaxHitpoints>
 		<LOS>24.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>0.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -30629,6 +30675,8 @@
 		<InitialHitpoints>141.0000</InitialHitpoints>
 		<MaxHitpoints>141.0000</MaxHitpoints>
 		<LOS>24.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>0.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -33371,6 +33419,8 @@
 		<InitialHitpoints>430.0000</InitialHitpoints>
 		<MaxHitpoints>430.0000</MaxHitpoints>
 		<LOS>27.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
@@ -33467,6 +33517,8 @@
 		<InitialHitpoints>430.0000</InitialHitpoints>
 		<MaxHitpoints>430.0000</MaxHitpoints>
 		<LOS>27.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
@@ -33563,6 +33615,8 @@
 		<InitialHitpoints>430.0000</InitialHitpoints>
 		<MaxHitpoints>430.0000</MaxHitpoints>
 		<LOS>27.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
@@ -44101,6 +44155,8 @@
 		<InitialHitpoints>130.0000</InitialHitpoints>
 		<MaxHitpoints>130.0000</MaxHitpoints>
 		<LOS>18.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -44189,6 +44245,8 @@
 		<InitialHitpoints>140.0000</InitialHitpoints>
 		<MaxHitpoints>140.0000</MaxHitpoints>
 		<LOS>34.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -45403,6 +45461,8 @@
 		<Tech row ='0' page ='0' column ='4'>TechMarketExchance1</Tech>
 		<Tech row ='0' page ='0' column ='4'>TechMarketExchance2</Tech>
 		<Tech row ='1' page ='0' column ='3'>CeltTechCaravan1</Tech>
+		<!-- Edit Added -->
+		<Tech row ='1' page ='0' column ='5'>PVP_TechMarketArmor1</Tech>
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
 		<Flag>HasGatherPoint</Flag>
@@ -46300,6 +46360,8 @@
 		<InitialHitpoints>250.0000</InitialHitpoints>
 		<MaxHitpoints>250.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
 		<Bounty>4.0000</Bounty>
@@ -55835,6 +55897,8 @@
 		<InitialHitpoints>440.0000</InitialHitpoints>
 		<MaxHitpoints>440.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>22.0000</TrainPoints>
 		<RepairPoints>10.0000</RepairPoints>
@@ -55922,6 +55986,8 @@
 		<InitialHitpoints>400.0000</InitialHitpoints>
 		<MaxHitpoints>400.0000</MaxHitpoints>
 		<LOS>27.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
@@ -56009,6 +56075,8 @@
 		<InitialHitpoints>350.0000</InitialHitpoints>
 		<MaxHitpoints>350.0000</MaxHitpoints>
 		<LOS>48.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<ProjectileProtoUnit>Proj_CatRock</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
@@ -56280,6 +56348,8 @@
 		<!-- <InitialHitpoints>120.0000</InitialHitpoints>
 		<MaxHitpoints>120.0000</MaxHitpoints> -->
 		<LOS>34.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -57837,6 +57907,8 @@
 		<Tech row ='0' page ='0' column ='4'>TechMarketExchance1</Tech>
 		<Tech row ='0' page ='0' column ='4'>TechMarketExchance2</Tech>
 		<Tech row ='1' page ='0' column ='3'>PersiaTechCaravan1</Tech>
+		<!-- Edit Added -->
+		<Tech row ='1' page ='0' column ='5'>PVP_TechMarketArmor1</Tech>
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
 		<Flag>HasGatherPoint</Flag>
@@ -65236,6 +65308,8 @@
 		<InitialHitpoints>200.0000</InitialHitpoints>
 		<MaxHitpoints>200.0000</MaxHitpoints>
 		<LOS>41.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -65329,6 +65403,8 @@
 		<InitialHitpoints>750.0000</InitialHitpoints>
 		<MaxHitpoints>750.0000</MaxHitpoints>
 		<LOS>34.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -65941,6 +66017,8 @@
 		<InitialHitpoints>290.0000</InitialHitpoints>
 		<MaxHitpoints>290.0000</MaxHitpoints>
 		<LOS>43.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<ProjectileProtoUnit>Proj_Hammer</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
@@ -70864,6 +70942,8 @@
 		<InitialHitpoints>141.0000</InitialHitpoints>
 		<MaxHitpoints>141.0000</MaxHitpoints>
 		<LOS>34.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -71298,6 +71378,8 @@
 		<InitialHitpoints>141.0000</InitialHitpoints>
 		<MaxHitpoints>141.0000</MaxHitpoints>
 		<LOS>34.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -71392,6 +71474,8 @@
 		<InitialHitpoints>141.0000</InitialHitpoints>
 		<MaxHitpoints>141.0000</MaxHitpoints>
 		<LOS>34.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -71629,6 +71713,8 @@
 		<InitialHitpoints>900.0000</InitialHitpoints>
 		<MaxHitpoints>900.0000</MaxHitpoints>
 		<LOS>24.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<AllowedAge>0</AllowedAge>
 		<VisualScale>1.2500</VisualScale>
@@ -81809,6 +81895,8 @@
 		<InitialHitpoints>141.0000</InitialHitpoints>
 		<MaxHitpoints>141.0000</MaxHitpoints>
 		<LOS>34.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -81904,6 +81992,8 @@
 		<InitialHitpoints>141.0000</InitialHitpoints>
 		<MaxHitpoints>141.0000</MaxHitpoints>
 		<LOS>34.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -81999,6 +82089,8 @@
 		<InitialHitpoints>141.0000</InitialHitpoints>
 		<MaxHitpoints>141.0000</MaxHitpoints>
 		<LOS>34.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -84818,6 +84910,8 @@
 		<InitialHitpoints>350.0000</InitialHitpoints>
 		<MaxHitpoints>350.0000</MaxHitpoints>
 		<LOS>48.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<ProjectileProtoUnit>Proj_CatRock</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
@@ -84910,6 +85004,8 @@
 		<InitialHitpoints>140.0000</InitialHitpoints>
 		<MaxHitpoints>140.0000</MaxHitpoints>
 		<LOS>34.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -85548,6 +85644,8 @@
 		<Tech row ='1' page ='0' column ='4'>TechMarketTribute2</Tech>
 		<Tech row ='0' page ='0' column ='4'>TechMarketExchance1</Tech>
 		<Tech row ='0' page ='0' column ='4'>TechMarketExchance2</Tech>
+		<!-- Edit Added -->
+		<Tech row ='1' page ='0' column ='5'>PVP_TechMarketArmor1</Tech>
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
 		<Flag>HasGatherPoint</Flag>
@@ -86768,6 +86866,8 @@
 		<InitialHitpoints>800.0000</InitialHitpoints>
 		<MaxHitpoints>800.0000</MaxHitpoints>
 		<LOS>27.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>35.0000</TrainPoints>
 		<RepairPoints>10.0000</RepairPoints>
@@ -87543,6 +87643,8 @@
 		<InitialHitpoints>250.0000</InitialHitpoints>
 		<MaxHitpoints>250.0000</MaxHitpoints>
 		<LOS>24.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>0.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -87716,6 +87818,8 @@
 		<InitialHitpoints>350.0000</InitialHitpoints>
 		<MaxHitpoints>350.0000</MaxHitpoints>
 		<LOS>48.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<ProjectileProtoUnit>Proj_CatRock</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
@@ -90473,6 +90577,8 @@
 		<InitialHitpoints>130.0000</InitialHitpoints>
 		<MaxHitpoints>130.0000</MaxHitpoints>
 		<LOS>18.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -90826,6 +90932,8 @@
 		<InitialHitpoints>180.0000</InitialHitpoints>
 		<MaxHitpoints>180.0000</MaxHitpoints>
 		<LOS>15.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -91235,6 +91343,8 @@
 		<InitialHitpoints>180.0000</InitialHitpoints>
 		<MaxHitpoints>180.0000</MaxHitpoints>
 		<LOS>15.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -93390,6 +93500,8 @@
 		<InitialHitpoints>260.0000</InitialHitpoints>
 		<MaxHitpoints>260.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>10.0000</TrainPoints>
 		<Bounty>4.0000</Bounty>
@@ -93482,6 +93594,8 @@
 		<InitialHitpoints>290.0000</InitialHitpoints>
 		<MaxHitpoints>290.0000</MaxHitpoints>
 		<LOS>43.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<ProjectileProtoUnit>Proj_Log</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
@@ -93579,6 +93693,8 @@
 		<InitialHitpoints>250.0000</InitialHitpoints>
 		<MaxHitpoints>250.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -93863,6 +93979,8 @@
 		<!-- <InitialHitpoints>120.0000</InitialHitpoints>
 		<MaxHitpoints>120.0000</MaxHitpoints> -->
 		<LOS>20.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -94818,6 +94936,8 @@
 		<Tech row ='1' page ='0' column ='4'>TechMarketTribute2</Tech>
 		<Tech row ='0' page ='0' column ='4'>TechMarketExchance1</Tech>
 		<Tech row ='0' page ='0' column ='4'>TechMarketExchance2</Tech>
+		<!-- Edit Added -->
+		<Tech row ='1' page ='0' column ='5'>PVP_TechMarketArmor1</Tech>
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
 		<Flag>HasGatherPoint</Flag>
@@ -98715,6 +98835,8 @@
 		<InitialHitpoints>140.0000</InitialHitpoints>
 		<MaxHitpoints>140.0000</MaxHitpoints>
 		<LOS>34.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -107611,6 +107733,8 @@
 		<InitialHitpoints>200.0000</InitialHitpoints>
 		<MaxHitpoints>200.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -111826,6 +111950,8 @@
 		<InitialHitpoints>350.0000</InitialHitpoints>
 		<MaxHitpoints>350.0000</MaxHitpoints>
 		<LOS>124.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<ProjectileProtoUnit>Proj_Snowball</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
@@ -115007,6 +115133,8 @@
 		<Tech row ='0' page ='0' column ='5'>TechMarketTribute2</Tech>
 		<Tech row ='0' page ='0' column ='4'>RomanTechAbacus</Tech>
 		<Tech row ='1' page ='0' column ='3'>RomanTechCaravan1</Tech>
+		<!-- Edit Added -->
+		<Tech row ='1' page ='0' column ='5'>PVP_TechMarketArmor1</Tech>
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
 		<Flag>HasGatherPoint</Flag>
@@ -116103,6 +116231,8 @@
 		<InitialHitpoints>140.0000</InitialHitpoints>
 		<MaxHitpoints>140.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -117337,6 +117467,7 @@
 		<InitialHitpoints>650.0000</InitialHitpoints>
 		<MaxHitpoints>650.0000</MaxHitpoints>
 		<LOS>22.0000</LOS>
+		<ConvertResist>2.0000</ConvertResist>
 		<ProjectileProtoUnit>Proj_Pilum</ProjectileProtoUnit>
 		<RechargeTime>15.0000</RechargeTime>
 		<UnitAIType>HandCombative</UnitAIType>
@@ -117445,6 +117576,7 @@
 		<InitialHitpoints>800.0000</InitialHitpoints>
 		<MaxHitpoints>800.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
 		<BuildLimit>10</BuildLimit>
@@ -117631,6 +117763,8 @@
 		<InitialHitpoints>440.0000</InitialHitpoints>
 		<MaxHitpoints>440.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>22.0000</TrainPoints>
 		<RepairPoints>10.0000</RepairPoints>
@@ -117719,6 +117853,8 @@
 		<!-- <InitialHitpoints>150.0000</InitialHitpoints>
 		<MaxHitpoints>150.0000</MaxHitpoints> -->
 		<LOS>25.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<ProjectileProtoUnit>Proj_ScorpioBolt</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>21.0000</TrainPoints>
@@ -117811,6 +117947,8 @@
 		<InitialHitpoints>250.0000</InitialHitpoints>
 		<MaxHitpoints>250.0000</MaxHitpoints>
 		<LOS>39.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<ProjectileProtoUnit>Proj_CatRock</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>28.0000</TrainPoints>
@@ -117901,6 +118039,8 @@
 		<InitialHitpoints>350.0000</InitialHitpoints>
 		<MaxHitpoints>350.0000</MaxHitpoints>
 		<LOS>48.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<ProjectileProtoUnit>Proj_CatRock</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
@@ -117993,6 +118133,8 @@
 		<InitialHitpoints>140.0000</InitialHitpoints>
 		<MaxHitpoints>140.0000</MaxHitpoints>
 		<LOS>34.0000</LOS>
+		<!-- Edit Added -->
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>

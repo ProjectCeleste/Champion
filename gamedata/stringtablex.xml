@@ -8698,13 +8698,17 @@
 		<string _locid="59025">Gift of Balor</string>
 		<string _locid="59027">Improves &lt;color=0.32 0.65 1.0&gt;Druid&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Augur&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Healing Rate&lt;/color&gt;</string>
 		<string _locid="59028">Gift of Sequana</string>
-		<string _locid="59029">Grants &lt;color=0.32 0.65 1.0&gt;Augur&lt;/color&gt; the ability to sacrifice animals for a &lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt; boost. Affects all &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt; for a short period of time.</string>
+		<string _locid="59029">Grants &lt;color=0.32 0.65 1.0&gt;Augur&lt;/color&gt; the ability to sacrifice animals for a &lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt; boost. Affects all &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt; for a short period of time. \n● Duration: 45s\n● Cooldown: 1m30s</string>
+		<!-- <string _locid="59029">Grants &lt;color=0.32 0.65 1.0&gt;Augur&lt;/color&gt; the ability to sacrifice animals for a &lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt; boost. Affects all &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt; for a short period of time.</string> -->
 		<string _locid="59030">Rite of Damara</string>
-		<string _locid="59033">Grants &lt;color=0.32 0.65 1.0&gt;Augur&lt;/color&gt; the ability to sacrifice animals for a &lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt; boost. Affects all &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; units for a short period of time.</string>
+		<string _locid="59033">Grants &lt;color=0.32 0.65 1.0&gt;Augur&lt;/color&gt; the ability to sacrifice animals for a &lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt; boost. Affects all &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; units for a short period of time. \n● Duration: 45s\n● Cooldown: 1m30s</string>
+		<!-- <string _locid="59033">Grants &lt;color=0.32 0.65 1.0&gt;Augur&lt;/color&gt; the ability to sacrifice animals for a &lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt; boost. Affects all &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; units for a short period of time.</string> -->
 		<string _locid="59034">Rite of Andrasta</string>
-		<string _locid="59035">Grants &lt;color=0.32 0.65 1.0&gt;Augur&lt;/color&gt; the ability to sacrifice animals for a &lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt; boost. Affects all &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; units for a short period of time.</string>
+		<string _locid="59035">Grants &lt;color=0.32 0.65 1.0&gt;Augur&lt;/color&gt; the ability to sacrifice animals for a &lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt; boost. Affects all &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; units for a short period of time. \n● Duration: 45s\n● Cooldown: 1m30s</string>
+		<!-- <string _locid="59035">Grants &lt;color=0.32 0.65 1.0&gt;Augur&lt;/color&gt; the ability to sacrifice animals for a &lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt; boost. Affects all &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; units for a short period of time.</string> -->
 		<string _locid="59036">Rite of Rudiobus</string>
-		<string _locid="59037">Grants &lt;color=0.32 0.65 1.0&gt;Augur&lt;/color&gt; the ability to sacrifice animals for a &lt;color=0.0 1.0 0.0&gt;+50% Damage vs. Buildings&lt;/color&gt; boost. Affects all &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; units for a short period of time.</string>
+		<string _locid="59037">Grants &lt;color=0.32 0.65 1.0&gt;Augur&lt;/color&gt; the ability to sacrifice animals for a &lt;color=0.0 1.0 0.0&gt;+50% Damage vs. Buildings&lt;/color&gt; boost. Affects all &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; units for a short period of time. \n● Duration: 45s\n● Cooldown: 1m30s</string>
+		<!-- <string _locid="59037">Grants &lt;color=0.32 0.65 1.0&gt;Augur&lt;/color&gt; the ability to sacrifice animals for a &lt;color=0.0 1.0 0.0&gt;+50% Damage vs. Buildings&lt;/color&gt; boost. Affects all &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; units for a short period of time.</string> -->
 		<string _locid="59038">Rite of Ratis</string>
 		<string _locid="59039">Increases &lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt; movement speed.*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
 		<string _locid="59040">Furor Celtica</string>
@@ -9718,10 +9722,14 @@
 		<string _locid="60204">Sacrifice Infantry Damage Boost </string>
 		<string _locid="60206">Sacrifice Infantry Siege Damage Boost</string>
 		<string _locid="60208">Sacrifice Training Boost</string>
-		<string _locid="60209">Rite of Damara - Reduces training time of all units by 20%</string>
+		<string _locid="60209">Rite of Damara - Reduces training time of all units by 30% \n● Duration: 45s\n● Cooldown: 1m30s</string>
+		<string _locid="60210">Rite of Andrasta - Increases damage of all military units by 15% \n● Duration: 45s\n● Cooldown: 1m30s</string>
+		<string _locid="60211">Rite of Rudiobus - Increases movement speed of all military units by 15% \n● Duration: 45s\n● Cooldown: 1m30s</string>
+		<string _locid="60212">Rite of Ratis - Increases damage against Buildings by all military units by 50% \n● Duration: 45s\n● Cooldown: 1m30s</string>
+		<!-- <string _locid="60209">Rite of Damara - Reduces training time of all units by 20%</string>
 		<string _locid="60210">Rite of Andrasta - Increases damage of all military units by 15%</string>
 		<string _locid="60211">Rite of Rudiobus - Increases movement speed of all military units by 15%</string>
-		<string _locid="60212">Rite of Ratis - Increases damage against Buildings by all military units by 50%</string>
+		<string _locid="60212">Rite of Ratis - Increases damage against Buildings by all military units by 50%</string> -->
 		<string _locid="60213">Reinforced Construction</string>
 		<string _locid="60214">Walls of the Mountain</string>
 		<string _locid="60215">Cloth Armor</string>
@@ -12090,7 +12098,8 @@
 		<string _locid="63000">Freelancer&apos;s Relentless Arrows</string>
 		<string _locid="63001" symbol="cStringGearCannotBeEquipped">Cannot be equipped</string>
 		<string _locid="63017">Click for more information about the Skirmish Hall Booster Pack</string>
-		<string _locid="63029">Increases &lt;color=0.32 0.65 1.0&gt;Sparabara&lt;/color&gt; pierce armor and crush armor, but decreases their melee-infantry armor.*&lt;color=0.0 1.0 0.0&gt;+180% Crush Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Pierce Armor&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-10% Melee-Infantry Armor&lt;/color&gt;</string>
+		<string _locid="63029">Increases &lt;color=0.32 0.65 1.0&gt;Sparabara&lt;/color&gt; pierce armor and crush armor, but decreases their melee-infantry armor.*&lt;color=0.0 1.0 0.0&gt;+180% Crush Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+30% Pierce Armor&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-10% Melee-Infantry Armor&lt;/color&gt;</string>
+		<!-- <string _locid="63029">Increases &lt;color=0.32 0.65 1.0&gt;Sparabara&lt;/color&gt; pierce armor and crush armor, but decreases their melee-infantry armor.*&lt;color=0.0 1.0 0.0&gt;+180% Crush Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Pierce Armor&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-10% Melee-Infantry Armor&lt;/color&gt;</string> -->
 		<string _locid="63030">Shield Wall</string>
 		<string _locid="63409">Sparta Champion Mode is Here!</string>
 		<string _locid="63410">Full PvP access at any level! All units and tech unlocked! Gear for visuals, not stats!</string>
@@ -16999,7 +17008,7 @@
 		<string _locid="110041">Improves &lt;color=0.32 0.65 1.0&gt;Raider&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Snare Resistance &lt;/color&gt;</string>
 		<string _locid="110042">Increases capacity of &lt;color=0.32 0.65 1.0&gt;Gold Mine&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+5 Villager Capacity&lt;/color&gt;</string>
 		<string _locid="110043">Gold Rush</string>
-		<string _locid="110044">Improves &lt;color=0.32 0.65 1.0&gt;Elephant Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Crush Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110044">Improves &lt;color=0.32 0.65 1.0&gt;Elephant Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Crush Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110045">Reduces training time of &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt;, but changes their cost to Gold.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-35 Food Cost&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;+35 Gold Cost&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Can Be Toggled On/Off&lt;/color&gt;</string>
 		<string _locid="110046">Activate Paid Labor - Villagers train in 30% less time, but changes their cost to Gold</string>
 		<string _locid="110047">Improves &lt;color=0.32 0.65 1.0&gt;Berserker&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+4 Health Regen. Per Second&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Charge&lt;/color&gt;</string>
@@ -17014,7 +17023,7 @@
 		<string _locid="110056">Noble Rhapsode</string>
 		<string _locid="110057">Improves &lt;color=0.32 0.65 1.0&gt;Camel Rider&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;</string>
 		<string _locid="110058">Improves &lt;color=0.32 0.65 1.0&gt;Chariot Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-25% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;</string>
-		<string _locid="110059">Improves &lt;color=0.32 0.65 1.0&gt;War Elephant&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Conversion Resistance&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110059">Improves &lt;color=0.32 0.65 1.0&gt;War Elephant&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110060">Improves &lt;color=0.32 0.65 1.0&gt;Throwing Axeman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Ignore Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Attack Rate&lt;/color&gt;</string>
 		<string _locid="110061">Improves &lt;color=0.32 0.65 1.0&gt;Palintonon&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Line-of-Sight&lt;/color&gt;</string>
 		<string _locid="110062">Improves &lt;color=0.32 0.65 1.0&gt;Horseman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Splash Damage Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Snare&lt;/color&gt;</string>
@@ -17121,7 +17130,7 @@
 		<string _locid="110163">Improves &lt;color=0.32 0.65 1.0&gt;Mounted Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Snare&lt;/color&gt;</string>
 		<string _locid="110164">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Snare Resistance&lt;/color&gt;</string>
 		<string _locid="110165">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Line-of-Sight&lt;/color&gt;</string>
-		<string _locid="110166">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110166">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110167">Improves &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110168">Improves &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Bonus Damage Immunity&lt;/color&gt;</string>
 		<string _locid="110169">Converts enemy units, heals friendly units</string>
@@ -17149,7 +17158,7 @@
 		<string _locid="110191">Gift of Morrigan</string>
 		<string _locid="110192">Improves &lt;color=0.32 0.65 1.0&gt;Druid&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Damage Boost While Healing&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Larger Area Heal&lt;/color&gt;</string>
 		<string _locid="110193">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-100% Gold Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Attack Rate&lt;/color&gt;</string>
-		<string _locid="110194">Improves &lt;color=0.32 0.65 1.0&gt;Shield Bearer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Crush Armor&lt;/color&gt;</string>
+		<string _locid="110194">Improves &lt;color=0.32 0.65 1.0&gt;Shield Bearer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Crush Armor&lt;/color&gt;</string>
 		<string _locid="110195">Increases attack range of &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;, but decreases their health.*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-10% Health&lt;/color&gt;</string>
 		<string _locid="110196">Improves &lt;color=0.32 0.65 1.0&gt;Priest&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Healing Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Conversion Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;</string>
 		<string _locid="110197">Improves &lt;color=0.32 0.65 1.0&gt;Ox Cart&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ability to Garrison 8 &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+2 Health Regen. Per Second&lt;/color&gt;</string>
@@ -17160,7 +17169,7 @@
 		<string _locid="110202">Improves &lt;color=0.32 0.65 1.0&gt;Swanship&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-25% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage Protection&lt;/color&gt;</string>
 		<string _locid="110203">Improves &lt;color=0.32 0.65 1.0&gt;Mounted Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-50% Gold Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+30% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;</string>
 		<string _locid="110204">Strong mounted Archer with small area damage, effective against Ranged</string>
-		<string _locid="110205">Improves &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Health&lt;/color&gt;</string>
+		<string _locid="110205">Improves all &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt; except &lt;color=0.32 0.65 1.0&gt;Walls&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+35% Health&lt;/color&gt;</string>
 		<string _locid="110206">Trains Chief and Priest units, researches advanced upgrades</string>
 		<string _locid="110207">Improves Egyptian &lt;color=0.32 0.65 1.0&gt;Priest&lt;/color&gt; units.*&lt;color=0.0 1.0 0.0&gt;+40% Healing Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Empower Rate&lt;/color&gt;</string>
 		<string _locid="110208">Improves &lt;color=0.32 0.65 1.0&gt;Wall&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Health&lt;/color&gt;</string>
@@ -17187,6 +17196,8 @@
 		<string _locid="110229">Improves &lt;color=0.32 0.65 1.0&gt;Sarissophoroi&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110230">Improves &lt;color=0.32 0.65 1.0&gt;Chariot Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+30% Line-of-Sight&lt;/color&gt;</string>
 		<string _locid="110231">Improves &lt;color=0.32 0.65 1.0&gt;Engineer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+35% Buildings Construction Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+100% Siege Repair Rate&lt;/color&gt;</string>
+		<string _locid="110232">Fortified Market</string>
+		<string _locid="110233">Improves &lt;color=0.32 0.65 1.0&gt;Market&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+35% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+35% Melee-Infantry Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+35% Melee-Cavalry Armor&lt;/color&gt;</string>
 		<!-- ====================================================-->
 		<!-- Celeste New PvP Maps -->
 		<string _locid="130001" symbol="cStringMarshlands">Marshlands</string>
@@ -18588,6 +18599,7 @@
 		<string _locid="201268">Select All Spearmen</string>
 		<string _locid="201269">Select All Land Military (no Scouts or Priests)</string>
 		<string _locid="201270">Find Templum</string>
+		<string _locid="201271">Research Fortified Market (Champion Mode)</string>
 		<!-- ====================================================-->
 		<!-- New Server Tooltips (202001-205000) -->
 		<!-- ==================================================== -->

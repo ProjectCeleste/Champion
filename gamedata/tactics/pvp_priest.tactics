@@ -71,6 +71,7 @@
 		<action>Convert</action>
 		<action>Convert2</action>
 		<attacktype>LogicalTypeRangedUnitsAttack</attacktype>
+		<autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype>
 		<attackresponsetype>LogicalTypePriestUnitsAttack</attackresponsetype>
 		<runaway>0</runaway>
 		<autoretarget>1</autoretarget>

@@ -50,6 +50,14 @@
                     }
                 },
                 {
+                    "tech": "PVP_TechMarketArmor1",
+                    "icon": "Celeste/UserInterface/Icons/techs/RomanCapTechFortification_Default.webp",
+                    "pos": {
+                        "r": 4,
+                        "c": 39
+                    }
+                },
+                {
                     "tech": "PVP_TechFishingBoat3",
                     "pos": {
                         "r": 2,
@@ -153,6 +161,14 @@
                     }
                 },
                 {
+                    "tech": "PVP_TechMarketArmor1",
+                    "icon": "Celeste/UserInterface/Icons/techs/RomanCapTechFortification_Default.webp",
+                    "pos": {
+                        "r": 4,
+                        "c": 39
+                    }
+                },
+                {
                     "tech": "PVP_TechFishingBoat3",
                     "pos": {
                         "r": 2,
@@ -165,7 +181,14 @@
             [],
             [],
             [],
-            []
+            [
+                {
+                    "tech": "Eg_Ct_UnitPriestPtah1",
+                    "stats": {
+                        "SplashDamageArmor": "0.40"
+                    }
+                }
+            ]
         ]
     },
     "persia": {
@@ -219,6 +242,14 @@
                         "r": 4,
                         "c": 20
                     }
+                },
+                {
+                    "tech": "PVP_TechMarketArmor1",
+                    "icon": "Celeste/UserInterface/Icons/techs/RomanCapTechFortification_Default.webp",
+                    "pos": {
+                        "r": 4,
+                        "c": 39
+                    }
                 }
             ]
         ],
@@ -265,7 +296,14 @@
             [],
             [],
             [],
-            []
+            [
+                {
+                    "tech": "Ce_Ct_UnitChampion1",
+                    "stats": {
+                        "SplashDamageArmor": "0.20"
+                    }
+                }
+            ]
         ],
         "economy": [
             [
@@ -325,6 +363,14 @@
                     "pos": {
                         "r": 1,
                         "c": 28
+                    }
+                },
+                {
+                    "tech": "PVP_TechMarketArmor1",
+                    "icon": "Celeste/UserInterface/Icons/techs/RomanCapTechFortification_Default.webp",
+                    "pos": {
+                        "r": 4,
+                        "c": 39
                     }
                 }
             ]
@@ -506,6 +552,14 @@
                         "r": 4,
                         "c": 31
                     }
+                },
+                {
+                    "tech": "PVP_TechMarketArmor1",
+                    "icon": "Celeste/UserInterface/Icons/techs/RomanCapTechFortification_Default.webp",
+                    "pos": {
+                        "r": 4,
+                        "c": 39
+                    }
                 }
             ]
         ],
@@ -564,6 +618,14 @@
                     "pos": {
                         "r": 4,
                         "c": 24
+                    }
+                },
+                {
+                    "tech": "PVP_TechMarketArmor1",
+                    "icon": "Celeste/UserInterface/Icons/techs/RomanCapTechFortification_Default.webp",
+                    "pos": {
+                        "r": 4,
+                        "c": 39
                     }
                 }
             ]
@@ -729,6 +791,14 @@
                     "pos": {
                         "r": 4,
                         "c": 24
+                    }
+                },
+                {
+                    "tech": "PVP_TechMarketArmor1",
+                    "icon": "Celeste/UserInterface/Icons/techs/RomanCapTechFortification_Default.webp",
+                    "pos": {
+                        "r": 4,
+                        "c": 39
                     }
                 }
             ]
