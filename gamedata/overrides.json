@@ -9,9 +9,28 @@
                     "stats": {
                         "SplashDamageArmor": "0.20"
                     }
+                },
+                {
+                    "tech": "GrE_GreekUnitRam1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
                 }
             ],
-            []
+            [
+                {
+                    "tech": "GrE_GreekUnitBalista1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
+                },
+                {
+                    "tech": "GrE_GreekUnitPalitonon1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
+                }
+            ]
         ],
         "economy": [
             [
@@ -72,7 +91,10 @@
             [
                 {
                     "tech": "GrE_GreekUnitPriest1",
-                    "desc": "Converts enemy units, heals friendly units"
+                    "desc": "Converts enemy units, heals friendly units",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
                 }
             ],
             [
@@ -104,6 +126,12 @@
                     "stats": {
                         "SnareResist": "0.75"
                     }
+                },
+                {
+                    "tech": "Eg_Ct_UnitSiegeTower1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
                 }
             ],
             [
@@ -120,6 +148,18 @@
                     "pos": {
                         "r": 6,
                         "c": 35
+                    }
+                },
+                {
+                    "tech": "Eg_Ct_UnitCatapult1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
+                },
+                {
+                    "tech": "Eg_Ct_UnitTrebuchet1",
+                    "stats": {
+                        "ConvertResist": "2.00"
                     }
                 }
             ]
@@ -179,13 +219,28 @@
         ],
         "utility": [
             [],
-            [],
-            [],
+            [
+                {
+                    "tech": "Eg_Ct_UnitPriestRa1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
+                }
+            ],
+            [
+                {
+                    "tech": "Eg_Ct_UnitPriestSet1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
+                }
+            ],
             [
                 {
                     "tech": "Eg_Ct_UnitPriestPtah1",
                     "stats": {
-                        "SplashDamageArmor": "0.40"
+                        "SplashDamageArmor": "0.40",
+                        "ConvertResist": "2.00"
                     }
                 }
             ]
@@ -195,8 +250,28 @@
         "military": [
             [],
             [],
-            [],
-            []
+            [
+                {
+                    "tech": "Pe_Ct_UnitBatteringRam1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
+                }
+            ],
+            [
+                {
+                    "tech": "Pe_Ct_UnitWarWagon1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
+                },
+                {
+                    "tech": "Pe_Ct_UnitPalintonin1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
+                }
+            ]
         ],
         "economy": [
             [
@@ -277,6 +352,12 @@
                         "r": 4,
                         "c": 25
                     }
+                },
+                {
+                    "tech": "Pe_Ct_UnitMagus1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
                 }
             ],
             [
@@ -295,12 +376,25 @@
         "military": [
             [],
             [],
-            [],
+            [
+                {
+                    "tech": "Ce_Ct_UnitRam1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
+                }
+            ],
             [
                 {
                     "tech": "Ce_Ct_UnitChampion1",
                     "stats": {
                         "SplashDamageArmor": "0.20"
+                    }
+                },
+                {
+                    "tech": "Ce_Ct_UnitPalintonon1",
+                    "stats": {
+                        "ConvertResist": "2.00"
                     }
                 }
             ]
@@ -393,6 +487,12 @@
                         "r": 7,
                         "c": 40
                     }
+                },
+                {
+                    "tech": "Ce_Ct_UnitDruid1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
                 }
             ],
             [
@@ -436,6 +536,12 @@
                         "r": 4,
                         "c": 54
                     }
+                },
+                {
+                    "tech": "Ce_Ct_UnitDruidAuger1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
                 }
             ],
             [
@@ -473,7 +579,8 @@
                 {
                     "tech": "Ba_Ct_UnitSiegeTower1",
                     "stats": {
-                        "DamageArea": 2.0
+                        "DamageArea": 2.0,
+                        "ConvertResist": "2.00"
                     }
                 },
                 {
@@ -503,6 +610,12 @@
                     "pos": {
                         "r": 4,
                         "c": 6
+                    }
+                },
+                {
+                    "tech": "Ba_Ct_UnitPalintonin1",
+                    "stats": {
+                        "ConvertResist": "2.00"
                     }
                 }
             ]
@@ -566,7 +679,14 @@
         "utility": [
             [],
             [],
-            [],
+            [
+                {
+                    "tech": "Ba_Ct_UnitPriest1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
+                }
+            ],
             []
         ]
     },
@@ -581,8 +701,22 @@
                     }
                 }
             ],
-            [],
-            []
+            [
+                {
+                    "tech": "No_Ct_UnitRam1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
+                }
+            ],
+            [
+                {
+                    "tech": "No_Ct_UnitStoneThrower1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
+                }
+            ]
         ],
         "economy": [
             [
@@ -663,12 +797,18 @@
                     "tech": "No_Ct_UnitSeer1",
                     "pos": {
                         "r": 4
+                    },
+                    "stats": {
+                        "ConvertResist": "2.00"
                     }
                 },
                 {
                     "tech": "No_Ct_UnitBard1",
                     "pos": {
                         "r": 4
+                    },
+                    "stats": {
+                        "ConvertResist": "2.00"
                     }
                 },
                 {
@@ -709,7 +849,7 @@
                     "tech": "Ro_Ct_UnitDecurion1",
                     "stats": {
                         "BuildLimit": "8",
-                        "ConvertResist": "2.00"
+                        "ConvertResist": "1.25"
                     }
                 }
             ],
@@ -723,6 +863,18 @@
                 {
                     "tech": "Ro_Ct_UnitCenturion1",
                     "stats": {
+                        "ConvertResist": "1.25"
+                    }
+                },
+                {
+                    "tech": "Ro_Ct_UnitBatteringRam1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
+                },
+                {
+                    "tech": "Ro_Ct_UnitScorpio1",
+                    "stats": {
                         "ConvertResist": "2.00"
                     }
                 }
@@ -731,6 +883,18 @@
                 {
                     "tech": "PVP_RomanTechLegionary_Upgrade2",
                     "icon": "Celeste/UserInterface/Icons/techs/c05/c05_military_techtree/c05_unitstartechbellumromanum_Normal_ua.webp"
+                },
+                {
+                    "tech": "Ro_Ct_UnitOnager1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
+                },
+                {
+                    "tech": "Ro_Ct_UnitPalintonon1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
                 }
             ]
         ],
@@ -806,7 +970,20 @@
         "utility": [
             [],
             [],
-            [],
+            [
+                {
+                    "tech": "Ro_Ct_UnitClinicus1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
+                },
+                {
+                    "tech": "Ro_Ct_UnitPriest1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
+                }
+            ],
             []
         ]
     }
