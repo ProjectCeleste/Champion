@@ -12529,10 +12529,10 @@
 		<string _locid="64153">Prehistoric Helm</string>
 		<string _locid="64154">Vanity Helm</string>
 		<string _locid="64155">Construction Helm</string>
-		<string _locid="64156">Travel to the Sparta region, where you can battle against other players in Champion PvP.</string>
+		<string _locid="64156">Travel to the &lt;color=1.0 1.0 0.0&gt;Sparta&lt;/color&gt; region, where you can battle against other players in &lt;color=1.0 1.0 0.0&gt;Champion PvP&lt;/color&gt;.</string>
 		<!-- <string _locid="64156">Travel to the Sparta region, where you can battle against other players in Standard and Champion PvP.</string> -->
-		<string _locid="64157">Travel to the Cyprus region, where you can access the Skirmish Hall Booster, plus high-level and Legendary quests.</string>
-		<string _locid="64158">Travel to the Crete region, where you can access the Defense of Crete Booster.</string>
+		<string _locid="64157">Travel to the &lt;color=1.0 1.0 0.0&gt;Cyprus&lt;/color&gt; region, where you can access the &lt;color=1.0 1.0 0.0&gt;Skirmish Hall&lt;/color&gt; Game Mode, plus high-level and Legendary quests.</string>
+		<string _locid="64158">Travel to the &lt;color=1.0 1.0 0.0&gt;Crete&lt;/color&gt; region, where you can access the &lt;color=1.0 1.0 0.0&gt;Defense of Crete&lt;/color&gt; Game Mode.</string>
 		<!-- <string _locid="64158">Travel to the Crete region, where you can access the Defense of Crete Booster and its demo.</string> -->
 		<string _locid="64161">Production</string>
 		<string _locid="64162">Sells vanity for Empire Points</string>
@@ -12789,7 +12789,8 @@
 		<string _locid="64422">A statue of Winged Victory</string>
 		<string _locid="64423">Statue of Winged Victory</string>
 		<string _locid="64424">Van_Cap_EP_StatueWingedVictory__</string>
-		<string _locid="64425">Travel to your Capital City.</string>
+		<string _locid="64425">Travel to your &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt;.</string>
+		<!-- <string _locid="64425">Travel to your Capital City.</string> -->
 		<string _locid="64426" symbol="cStringMaxHealthIcon">&lt;icon=&quot;(16)(UserInterface/Icons/UnitStats/US_MaxHealth_ua)&quot;&gt;</string>
 		<string _locid="64427" symbol="cStringMeleeInfDPSIcon">&lt;icon=&quot;(16)(UserInterface/Icons/UnitStats/US_MeleeDPS_ua)&quot;&gt;</string>
 		<string _locid="64428" symbol="cStringRangedDPSIcon">&lt;icon=&quot;(16)(UserInterface/Icons/UnitStats/US_RangeDPS_ua)&quot;&gt;</string>
@@ -14079,7 +14080,8 @@
 		<string _locid="65772">Campaign of Thebes</string>
 		<string _locid="65773">War of Sicilia</string>
 		<string _locid="65774">War of Corinth</string>
-		<string _locid="65776">Travel to Vanity Island, where you can purchase visual upgrades for your units and city.</string>
+		<string _locid="65776">Travel to &lt;color=1.0 1.0 0.0&gt;Vanity Island&lt;/color&gt;, where you can purchase visual upgrades for your units and city.</string>
+		<!-- <string _locid="65776">Travel to Vanity Island, where you can purchase visual upgrades for your units and city.</string> -->
 		<string _locid="65777">A statue of Ptah</string>
 		<string _locid="65778">A statue of Ptah</string>
 		<string _locid="65779">Ptah Statue</string>
@@ -17052,7 +17054,7 @@
 		<string _locid="110085">Call of Ratis</string>
 		<string _locid="110086">Improves &lt;color=0.32 0.65 1.0&gt;Fortress&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-30% Build Time&lt;/color&gt;</string>
 		<string _locid="110087">Ptolemy&apos;s Masonry</string>
-		<string _locid="110088">Increases &lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt; building construction speed.*&lt;color=0.0 1.0 0.0&gt;+50% Building Construction Speed&lt;/color&gt;</string>
+		<string _locid="110088">Increases &lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt; construction speed for all &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt; except &lt;color=0.32 0.65 1.0&gt;Fortress&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+80% Construction Speed&lt;/color&gt;</string>
 		<string _locid="110089">Hammer of Thor</string>
 		<string _locid="110090">Reinforced Guard Tower</string>
 		<string _locid="110091">Improves &lt;color=0.32 0.65 1.0&gt;Merchant Transport&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Gold Trade&lt;/color&gt;</string>
@@ -17198,6 +17200,7 @@
 		<string _locid="110231">Improves &lt;color=0.32 0.65 1.0&gt;Engineer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+35% Buildings Construction Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+100% Siege Repair Rate&lt;/color&gt;</string>
 		<string _locid="110232">Fortified Market</string>
 		<string _locid="110233">Improves &lt;color=0.32 0.65 1.0&gt;Market&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+35% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+35% Melee-Infantry Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+35% Melee-Cavalry Armor&lt;/color&gt;</string>
+		<string _locid="110234">Improves &lt;color=0.32 0.65 1.0&gt;Harjar&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Melee-Infantry Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Splash Damage Armor&lt;/color&gt;</string>
 		<!-- ====================================================-->
 		<!-- Celeste New PvP Maps -->
 		<string _locid="130001" symbol="cStringMarshlands">Marshlands</string>
@@ -17215,6 +17218,16 @@
 		<string _locid="130013" symbol="cStringSpartaMapPool">Ranked Map Pool</string>
 		<string _locid="130014" symbol="cStringTiny">Tiny</string>
 		<string _locid="130015" symbol="cStringConnectedRivers">Connected Rivers</string>
+		<string _locid="130016" symbol="cStringAcropolis">Acropolis</string>
+		<string _locid="130017" symbol="cStringBanditHideout">Bandit Hideout</string>
+		<string _locid="130018" symbol="cStringCampLagoon">Camp Lagoon</string>
+		<string _locid="130019" symbol="cStringFourLakes">Four Lakes</string>
+		<string _locid="130020" symbol="cStringHillFort">Hillfort</string>
+		<string _locid="130021" symbol="cStringOverpass">Overpass</string>
+		<string _locid="130022" symbol="cStringRiverNile">River Nile</string>
+		<string _locid="130023" symbol="cStringSpiralValley">Spiral Valley</string>
+		<string _locid="130024" symbol="cStringTeutoburgForest">Teutoburg Forest</string>
+		<string _locid="130025" symbol="cStringGrasslands">Grasslands</string>
 		<!-- ====================================================-->
 		<!-- Moes Rework -->
 		<string _locid="131000">Exclusive Gear!</string>
@@ -17297,7 +17310,7 @@
 		<string _locid="140225" symbol="cStringReforgeNoLongerTradable">Do you want to reforge this item? It will no longer be tradeable.</string>
 		<string _locid="140226" symbol="cStringReforgeNotEnoughEmpirePoints">You have insufficient Empire Points to reforge this item.</string>
 		<string _locid="140227" symbol="cStringReforgeNotEnoughSpartaPoints">You have insufficient Sparta Points to reforge this item.</string>
-		<string _locid="140228">Drag and drop any Legendary Item of your choice to give it new statistics. All new statistics shall be within the ranges shown below. Once you reforge your item, it cannot be traded anymore.\n \nThe cost for reforging goes up every time you do it, so spend wisely! \nRemember, Store-bought Items, Questline Completion Rewards and Event Legendary Gear cannot be reforged.</string>
+		<string _locid="140228">Drag and drop any Legendary Item of your choice to give it new statistics. All new statistics shall be within the ranges shown below. Once you reforge your item, it cannot be traded anymore.\n \nThe cost for reforging goes up every time you do it, so spend wisely! \nRemember, Store-bought Items, Questline Completion Rewards and Event Legendary Gear (with the exception of craftable ones) cannot be reforged.</string>
 		<string _locid="140229">Power Level</string>
 		<!-- ==================================================== -->
 		<!-- New PvP UI + New Empire Points Icon + Other UI replacements -->
@@ -18238,8 +18251,8 @@
 		<string _locid="200001">Play Offline</string>
 		<!-- ==================================================== -->
 		<!-- New Region Shortcuts -->
-		<string _locid="200100">Travel to the Tarsos region, where you can access Bahram&apos;s Lottery, plus high-level and Legendary quests.</string>
-		<string _locid="200101">Travel to the City of Rome region, where you can access high-level and Legendary quests. (and more coming soon!)</string>
+		<string _locid="200100">Travel to the &lt;color=1.0 1.0 0.0&gt;Tarsos&lt;/color&gt; region, where you can access Bahram&apos;s Lottery, plus high-level and Legendary quests.</string>
+		<string _locid="200101">Travel to the &lt;color=1.0 1.0 0.0&gt;City of Rome&lt;/color&gt; region, where you can access high-level and Legendary quests. (and more coming soon!)</string>
 		<string _locid="200102">Italy</string>
 		<string _locid="200103">India</string>
 		<string _locid="200104">Celtica</string>
@@ -18854,6 +18867,7 @@
 		<string _locid="207002">Sells decoration blueprints</string>
 		<string _locid="207003">Unit Blueprints</string>
 		<string _locid="207004">Gn_Cap_VanityStore10__Units</string>
+		<string _locid="207005">NPC_PVP_Badari_Fortress__</string>
 		<!-- ====================================================-->
 		<!-- Quickplay UI Elements (208001-208050) -->
 		<string _locid="208001">Maximum number of Players in the Party for this mode</string>
@@ -19153,10 +19167,10 @@
 		<!-- Stack Size Info Tooltips (210001-210500) -->
 		<string _locid="210001">Sack of Coin</string>
 		<string _locid="210002">Used to craft items and construct city buildings \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10&lt;/color&gt;</string>
-		<string _locid="210003">Used to craft items and construct city buildings \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;100&lt;/color&gt;</string>
-		<string _locid="210004">Used to craft items and construct city buildings \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;250&lt;/color&gt;</string>
-		<string _locid="210005">Used to craft items and construct city buildings \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;500&lt;/color&gt;</string>
-		<string _locid="210006">Used to craft items and construct city buildings \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;1000&lt;/color&gt;</string>
+		<string _locid="210003">Used to craft items and construct city buildings \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;250&lt;/color&gt;</string>
+		<string _locid="210004">Used to craft items and construct city buildings \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;500&lt;/color&gt;</string>
+		<string _locid="210005">Used to craft items and construct city buildings \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;750&lt;/color&gt;</string>
+		<string _locid="210006">Used to craft items and construct city buildings \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;1500&lt;/color&gt;</string>
 		<!-- == -->
 		<string _locid="210501">Effective against Ships and Buildings</string>
 		<string _locid="210502">Effective against Ships and Buildings</string>
@@ -19316,7 +19330,7 @@
 		<string _locid="300033" symbol="cStringSpartaLocked">In order to play PvP, you need to unlock the Sparta region. Speak to the City Ambassador in your Capital City and complete the &quot;Sparta!&quot; quest.</string>
 		<string _locid="300034" symbol="cStringSkirmishLocked">In order to play Skirmish, you need to unlock the Cyprus region. Speak to Marcus Pollux in your Capital City and complete the &quot;Skirmish Awaits!&quot; quest.</string>
 		<string _locid="300035" symbol="cStringCreteLocked">In order to play Defense of Crete Mode, you need to unlock the Crete region. Speak to Marcus Pollux in your Capital City and complete the &quot;King Minos Needs You!&quot; quest.</string>
-		<string _locid="300036" symbol="cStringNoReforge">You cannot reforge this item. Non-Legendary items, store-bought items, Event items and Questline completion reward items cannot be reforged.</string>
+		<string _locid="300036" symbol="cStringNoReforge">You cannot reforge this item. Non-Legendary items, store-bought items, Event items (with the exception of craftable ones) and Questline completion reward items cannot be reforged.</string>
 		<string _locid="300037" symbol="cStringConvertMaxRange">Conversion Maximum Range:</string>
 		<string _locid="300038" symbol="cStringHealMaxRange">Healing Maximum Range:</string>
 		<string _locid="300039" symbol="cStringIgnoreArmorEffect">Ignore Armor: %s%.1f%%</string>
@@ -19526,6 +19540,24 @@
 		<string _locid="306007">Health: +66.9%</string>
 		<string _locid="306008">Damage: +14.3%</string>
 		<string _locid="306009">You need to be level 40 to access this quest.</string>
+		<!-- ==================================================== -->
+		<!--- Extra Region Travel Shortcuts UI (307000-307999) -->
+		<string _locid="307000">Open the additional travel shortcuts panel.</string>
+		<string _locid="307001">Close the additional travel shortcuts panel.</string>
+		<string _locid="307002">Travel to the &lt;color=1.0 1.0 0.0&gt;Carthage&lt;/color&gt; region, where you can find the &lt;color=1.0 0.0 0.0&gt;Legion of Carthage&lt;/color&gt; Alliance.</string>
+		<string _locid="307003">Travel to the &lt;color=1.0 1.0 0.0&gt;Delos&lt;/color&gt; region, where you can find the &lt;color=0.27 0.78 1.0&gt;Delian League&lt;/color&gt; Alliance.</string>
+		<string _locid="307004">Travel to the &lt;color=1.0 1.0 0.0&gt;Farafra Oasis&lt;/color&gt; region, where you can find the &lt;color=0.0 1.0 0.0&gt;Council of Imhotep&lt;/color&gt; Alliance.</string>
+		<string _locid="307005">Travel to the &lt;color=1.0 1.0 0.0&gt;Haunted Isle&lt;/color&gt; region, where you can access limited-time content during the &lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt;.</string>
+		<string _locid="307006">Travel to the &lt;color=1.0 1.0 0.0&gt;Ice King&apos;s Fortress&lt;/color&gt; region, where you can access limited-time content during the &lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt;.</string>
+		<string _locid="307007">Travel to the &lt;color=1.0 1.0 0.0&gt;Rhakotis&lt;/color&gt; region, where you can access high-level and Legendary quests, as well as limited-time content during the &lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt;.</string>
+		<string _locid="307008">Travel to the &lt;color=1.0 1.0 0.0&gt;Argos&lt;/color&gt; region.</string>
+		<string _locid="307009">Travel to the &lt;color=1.0 1.0 0.0&gt;Babylon&lt;/color&gt; region.</string>
+		<string _locid="307010">Travel to the &lt;color=1.0 1.0 0.0&gt;Northern Hold&lt;/color&gt; region.</string>
+		<string _locid="307011">Travel to the &lt;color=1.0 1.0 0.0&gt;Athens&lt;/color&gt; region.</string>
+		<string _locid="307012">Travel to the &lt;color=1.0 1.0 0.0&gt;Well of Urd&lt;/color&gt; region.</string>
+		<string _locid="307013">Travel to the &lt;color=1.0 1.0 0.0&gt;Lodi&lt;/color&gt; region.</string>
+		<string _locid="307014">Travel to the &lt;color=1.0 1.0 0.0&gt;Zabol&lt;/color&gt; region.</string>
+		<string _locid="307015">Travel to the &lt;color=1.0 1.0 0.0&gt;Pataliputra&lt;/color&gt; region.</string>
 		<!-- ==================================================== -->
 		<!-- ==================================================== -->
 		<!--- Roman Strings (400001-500000) -->
@@ -20270,6 +20302,10 @@
 		<string _locid="440326">This building must be placed close to the &lt;color=1.0 1.0 0.0&gt;Rock of Saturnalia&lt;/color&gt;.</string>
 		<string _locid="440327">Saturnalia Princeps</string>
 		<string _locid="440328">Father Cronus</string>
+		<!-- Indian Civilization -->
+		<string _locid="500214" symbol="cStringCivNameIndian">Indian</string>
+		<string _locid="500215">Favorably located along the Silk Road between impassable mountains and lush jungles, the Indians connect the wonders of the Greeks and Egyptians with the advancements of the Chinese.\n \nThe Indians endure through the Ages positioned at the forefront of technology.\n \nAmass Food with abundant Plantations or train various elephants including the massive Juggernaut at the Mahout Camp.\n \nDevote offerings at the Shrine to spawn helpful monkeys.\n \nReact to any situation by researching specialized Choose One Technologies.\n \nAdvance through the Ages and control the world with the Indians!\n \n \n</string>
+		<string _locid="500216">Knowledge is Power!</string>
 		<!-- Game News UI (600000-699999) -->
 		<string _locid="600000">What&apos;s New?</string>
 		<string _locid="600001">Change Log</string>

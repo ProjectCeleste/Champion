@@ -1,6 +1,16 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 
 <tactics>
+	<!-- Bringing the build action to the top so it shows the correct build time in the UI -->
+	<action>
+		<name>Build</name>
+		<type>Build</type>
+		<anim>Build</anim>
+		<maxrange>0.2</maxrange>
+		<rate type="UnitTypeBldgFortress">1.0</rate>
+		<rate type="UnitTypeBldgTower">1.0</rate>
+		<rate type="Building">1.0</rate>
+	</action>
 	<action>
 		<name stringid="58251">MeleeAttack</name>
 		<type>Attack</type>
@@ -41,13 +51,13 @@
 		<active>0</active>
 		<damageflags>Gaia Enemy</damageflags>
 	</action>
-	<action>
+	<!-- <action>
 		<name>Build</name>
 		<type>Build</type>
 		<anim>Build</anim>
 		<maxrange>0.2</maxrange>
 		<rate type="Building">1.0</rate>
-	</action>
+	</action> -->
 	<action>
 		<name>Heal</name>
 		<type>Heal</type>

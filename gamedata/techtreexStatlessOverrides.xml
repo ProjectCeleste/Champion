@@ -253,6 +253,7 @@
 	<Tech name="No_Ct_BldgGreatHall1">PVP_No_Ct_BldgGreatHall1</Tech>
 	<Tech name="NorseTechStoneThrower_Upgrade1">PVP_NorseTechStoneThrower_Upgrade1</Tech>
 	<Tech name="No_Ct_UnitSkirmisher1">PVP_No_Ct_UnitSkirmisher1</Tech>
+	<Tech name="NorseTechAxeman_Upgrade1">PVP_NorseTechAxeman_Upgrade1</Tech>
 	<!-- RO -->
 	<Tech name="RomanCapAge3">PVP_RomanCapAge3</Tech>
 	<Tech name="RomanCapAge4">PVP_RomanCapAge4</Tech>

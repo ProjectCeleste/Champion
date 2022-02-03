@@ -6,19 +6,19 @@
 	<!-- Map 2 -->
 	<map displayNameID="62843">Core\Skirmish\EqualFooting</map>
 	<!-- Map 3 -->
-	<map displayNameID="62846">Core\Skirmish\MountainCrossing</map>
+	<map displayNameID="130018">Core\Skirmish\CampLagoon</map>
 	<!-- Map 4 -->
-	<map displayNameID="130010">Core\Skirmish\GhostLake</map>
+	<map displayNameID="130019">Core\Skirmish\FourLakes</map>
 	<!-- Map 5 -->
-	<map displayNameID="57844">Core\Skirmish\Oasis</map>
+	<map displayNameID="130024">Core\Skirmish\Grasslands</map>
 	<!-- Map 6 -->
 	<map displayNameID="62847">Core\Skirmish\SwampPass</map>
 	<!-- Map 7 -->
-	<map displayNameID="57839">Core\Skirmish\BigIsland</map>
+	<map displayNameID="130024">Core\Skirmish\TeutoburgForest</map>
 	<!-- Map 8 -->
 	<map displayNameID="57845">Core\Skirmish\ShelteredPass</map>
 	<!-- Map 9 -->
-	<map displayNameID="62853">Core\Skirmish\BanditCanyon</map>
+	<map displayNameID="130016">Core\Skirmish\Acropolis</map>
 	<!-- Map 10 -->
 	<map displayNameID="57838">Core\Skirmish\Arabia</map>
 	<!-- ====== -->
@@ -54,5 +54,15 @@
 	<map displayNameID="130009">Core\Skirmish\WateringHole</map>
 	<map displayNameID="130010">Core\Skirmish\GhostLake</map>
 	<map displayNameID="130011">Core\Skirmish\Tundra</map>
+	<map displayNameID="130016">Core\Skirmish\Acropolis</map>
+	<map displayNameID="130017">Core\Skirmish\BanditHideout</map>
+	<map displayNameID="130018">Core\Skirmish\CampLagoon</map>
+	<map displayNameID="130019">Core\Skirmish\FourLakes</map>
+	<map displayNameID="130020">Core\Skirmish\HillFort</map>
+	<map displayNameID="130021">Core\Skirmish\Overpass</map>
+	<map displayNameID="130022">Core\Skirmish\RiverNile</map>
+	<map displayNameID="130023">Core\Skirmish\SpiralValley</map>
+	<map displayNameID="130024">Core\Skirmish\TeutoburgForest</map>
+	<map displayNameID="130024">Core\Skirmish\Grasslands</map>
 	-->
 </randomMaps>

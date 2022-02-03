@@ -1,6 +1,16 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 
 <tactics>
+	<!-- Bringing the build action to the top so it shows the correct build time in the UI -->
+	<action>
+		<name>Build</name>
+		<type>Build</type>
+		<anim>Build</anim>
+		<maxrange>0.2</maxrange>
+		<rate type="UnitTypeBldgStorehouse">1.0</rate>
+		<rate type="UnitTypeBldgTower">1.0</rate>
+		<rate type="UnitTypeBldgWatchPost">1.0</rate>
+	</action>
 	<action>
 		<name stringid="58250">RangedAttack</name>
 		<type>Attack</type>
@@ -41,7 +51,7 @@
 		<maxrange>5.0</maxrange>
 		<rate type="AbstractNugget">0.1</rate>
 	</action>
-	<action>
+	<!-- <action>
 		<name>Build</name>
 		<type>Build</type>
 		<anim>Build</anim>
@@ -49,7 +59,7 @@
 		<rate type="UnitTypeBldgStorehouse">1.0</rate>
 		<rate type="UnitTypeBldgTower">1.0</rate>
 		<rate type="UnitTypeBldgWatchPost">1.0</rate>
-	</action>
+	</action> -->
 	<tactic>
 		Melee
 		<action priority="100">RangedAttack</action>

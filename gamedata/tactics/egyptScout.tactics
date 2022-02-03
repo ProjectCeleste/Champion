@@ -1,6 +1,14 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 
 <tactics>
+	<!-- Bringing the build action to the top so it shows the correct build time in the UI -->
+	<action>
+		<name>Build</name>
+		<type>Build</type>
+		<anim>Build</anim>
+		<maxrange>0.2</maxrange>
+		<rate type="UnitTypeBldgWatchPost">1.0</rate>
+	</action>
 	<action>
 		<name stringid="58250">RangedAttack</name>
 		<type>Attack</type>
@@ -34,13 +42,13 @@
 		<rate type="LogicalTypeHealed">0.0 </rate>
 		<persistent>1</persistent>
 	</action>
-	<action>
+	<!-- <action>
 		<name>Build</name>
 		<type>Build</type>
 		<anim>Build</anim>
 		<maxrange>0.2</maxrange>
 		<rate type="UnitTypeBldgWatchPost">1.0</rate>
-	</action>
+	</action> -->
 	<action>
 		<name>Discover</name>
 		<type>Discover</type>

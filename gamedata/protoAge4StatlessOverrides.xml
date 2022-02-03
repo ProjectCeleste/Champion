@@ -425,13 +425,13 @@
 		<BuildPoints>20.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Inf_Champion">
-		<TrainPoints>18.0000</TrainPoints>
+		<TrainPoints>22.0000</TrainPoints>
 		<MaxHitpoints>450.0000</MaxHitpoints>
 		<MaxVelocity>5.5000</MaxVelocity>
 		<MaxRunVelocity>8.2500</MaxRunVelocity>
 		<AreaDamageArmor>0.2000</AreaDamageArmor>
 		<Cost resourcetype="Food">85.0000</Cost>
-		<Cost resourcetype="Gold">75.0000</Cost>
+		<Cost resourcetype="Gold">80.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Spc_Druid">
 		<Tactics>pvp_druid.tactics</Tactics>
@@ -530,6 +530,8 @@
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Civ_OxCart">
+		<Cost resourcetype="Food">40.0000</Cost>
+		<Cost resourcetype="Wood">40.0000</Cost>
 		<MaxHitpoints>500.0000</MaxHitpoints>
 		<MaxVelocity>7.0000</MaxVelocity>
 		<MaxRunVelocity>10.5000</MaxRunVelocity>
@@ -669,18 +671,31 @@
 	<!-- Non-shared Norse - NO -->
 	<!-- ===============================-->
 	<ProtoUnitOverride name="No_Inf_Axeman">
+		<Armor type="Ranged" value="0.2000"/>
 		<TrainPoints>18.0000</TrainPoints>
+		<Tactics>pvp_harjar.tactics</Tactics>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>11.000000</Damage>
+			<ROF>0.000000</ROF>
+			<DamageType>Hand</DamageType>
+			<ImpactEffect>effects\impacts\sword</ImpactEffect>
+			<DamageBonus type ='AbstractInfantry'>2.000000</DamageBonus>
+		</ProtoAction>
 		<ProtoAction>
 			<Name>Build</Name>
-			<Rate type="Building">0.500000</Rate>
+			<Rate type="UnitTypeBldgFortress">0.428570</Rate>
+			<Rate type="UnitTypeBldgTower">0.500000</Rate>
+			<Rate type="Building">0.666666</Rate>
 		</ProtoAction>
-		<Armor type="Ranged" value="0.2000"/>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Inf_Berserker">
 		<TrainPoints>24.0000</TrainPoints>
 		<ProtoAction>
 			<Name>Build</Name>
-			<Rate type="Building">0.500000</Rate>
+			<Rate type="UnitTypeBldgFortress">0.428570</Rate>
+			<Rate type="UnitTypeBldgTower">0.500000</Rate>
+			<Rate type="Building">0.666666</Rate>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
@@ -706,7 +721,9 @@
 		<MaxRunVelocity>12.0000</MaxRunVelocity>
 		<ProtoAction>
 			<Name>Build</Name>
-			<Rate type="Building">0.500000</Rate>
+			<Rate type="UnitTypeBldgFortress">0.428570</Rate>
+			<Rate type="UnitTypeBldgTower">0.500000</Rate>
+			<Rate type="Building">0.666666</Rate>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
@@ -723,11 +740,21 @@
 		<TrainPoints>14.0000</TrainPoints>
 		<ProtoAction>
 			<Name>Build</Name>
-			<Rate type="Building">0.500000</Rate>
+			<Rate type="UnitTypeBldgFortress">0.428570</Rate>
+			<Rate type="UnitTypeBldgTower">0.500000</Rate>
+			<Rate type="Building">0.666666</Rate>
 		</ProtoAction>
+		<Tactics>pvp_norsethrowingaxeman.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>7.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MaxRange>10.000000</MaxRange>
+			<DamageType>Hand</DamageType>
+			<MaxHeight>2.000000</MaxHeight>
+			<ImpactEffect>effects\impacts\meleelite</ImpactEffect>
+			<DamageBonus type ='AbstractArcher'>2.000000</DamageBonus>
+			<DamageBonus type ='AbstractInfantry'>3.000000</DamageBonus>
 		</ProtoAction>
 		<TargetSpeedBoostResist>1.4200</TargetSpeedBoostResist>
 	</ProtoUnitOverride>
@@ -736,7 +763,9 @@
 		<Cost resourcetype="Gold">200.0000</Cost>
 		<ProtoAction>
 			<Name>Build</Name>
-			<Rate type="Building">1.200000</Rate>
+			<Rate type="UnitTypeBldgFortress">0.428570</Rate>
+			<Rate type="UnitTypeBldgTower">0.500000</Rate>
+			<Rate type="Building">0.666666</Rate>
 		</ProtoAction>
 		<Tactics>pvp_norsechief.tactics</Tactics>
 		<ProtoAction>
@@ -1178,7 +1207,9 @@
 		<Armor type ='Cavalry' value ='0.4000'/>
 		<ProtoAction>
 			<Name>Build</Name>
-			<Rate type="Building">0.500000</Rate>
+			<Rate type="UnitTypeBldgFortress">0.428570</Rate>
+			<Rate type="UnitTypeBldgTower">0.500000</Rate>
+			<Rate type="Building">0.666666</Rate>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Inf_Spearman">
@@ -2183,21 +2214,21 @@
 	<!-- ================-->
 	<!-- Fire Ships -->
 	<ProtoUnitOverride name="Gr_Shp_FireShip">
-		<Armor type ='Ranged' value ='0.7000'/>
+		<Armor type ='Ranged' value ='0.6000'/>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<DamageBonus type ='Ship'>2.500000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Shp_FireShip">
-		<Armor type ='Ranged' value ='0.7000'/>
+		<Armor type ='Ranged' value ='0.6000'/>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<DamageBonus type ='Ship'>2.500000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Shp_FireShip">
-		<Armor type ='Ranged' value ='0.7000'/>
+		<Armor type ='Ranged' value ='0.6000'/>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<DamageBonus type ='Ship'>2.500000</DamageBonus>
