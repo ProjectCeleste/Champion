@@ -65,6 +65,8 @@ export default {
             return "Normal"
           case 3:
             return '<span class="text-positive">High</span>'
+          case 4:
+            return '<span class="text-positive">Very High</span>'
           default:
             return "DEFAULT"
         }

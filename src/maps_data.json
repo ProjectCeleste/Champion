@@ -250,5 +250,137 @@
             "s": 2,
             "f": 0
         }
+    },
+    "Acropolis": {
+        "n": "Acropolis",
+        "s": 1,
+        "r": {
+            "b": 3,
+            "h": 3,
+            "w": 2,
+            "g": 2,
+            "s": 2,
+            "f": 2
+        }
+    },
+    "BanditHideout": {
+        "n": "Bandit Hideout",
+        "s": 1,
+        "r": {
+            "b": 2,
+            "h": 3,
+            "w": 2,
+            "g": 3,
+            "s": 2,
+            "f": 0
+        }
+    },
+    "CampLagoon": {
+        "n": "Camp Lagoon",
+        "s": 1,
+        "r": {
+            "b": 1,
+            "h": 1,
+            "w": 3,
+            "g": 3,
+            "s": 3,
+            "f": 1
+        }
+    },
+    "BanditHideout": {
+        "n": "Bandit Hideout",
+        "s": 1,
+        "r": {
+            "b": 2,
+            "h": 3,
+            "w": 1,
+            "g": 2,
+            "s": 2,
+            "f": 0
+        }
+    },
+    "FourLakes": {
+        "n": "Four Lakes",
+        "s": 2,
+        "r": {
+            "b": 1,
+            "h": 1,
+            "w": 2,
+            "g": 3,
+            "s": 2,
+            "f": 2
+        }
+    },
+    "Grasslands": {
+        "n": "Grasslands",
+        "s": 2,
+        "r": {
+            "b": 3,
+            "h": 3,
+            "w": 2,
+            "g": 3,
+            "s": 2,
+            "f": 0
+        }
+    },
+    "RiverNile": {
+        "n": "River Nile",
+        "s": 2,
+        "r": {
+            "b": 1,
+            "h": 2,
+            "w": 1,
+            "g": 2,
+            "s": 2,
+            "f": 4
+        }
+    },
+    "SpiralValley": {
+        "n": "Spiral Valley",
+        "s": 1,
+        "r": {
+            "b": 3,
+            "h": 3,
+            "w": 2,
+            "g": 3,
+            "s": 2,
+            "f": 0
+        }
+    },
+    "Overpass": {
+        "n": "Overpass",
+        "s": 2,
+        "r": {
+            "b": 3,
+            "h": 2,
+            "w": 3,
+            "g": 3,
+            "s": 2,
+            "f": 0
+        }
+    },
+    "HillFort": {
+        "n": "Hillfort",
+        "s": 2,
+        "r": {
+            "b": 1,
+            "h": 1,
+            "w": 1,
+            "g": 4,
+            "s": 2,
+            "f": 0
+        }
+    },
+    "TeutoburgForest": {
+        "n": "Teutoburg Forest",
+        "s": 1,
+        "r": {
+            "b": 2,
+            "h": 2,
+            "w": 3,
+            "g": 2,
+            "s": 2,
+            "f": 0
+        }
     }
 }
