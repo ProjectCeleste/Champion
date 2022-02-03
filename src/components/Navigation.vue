@@ -17,12 +17,6 @@
       @click="openMaps = !openMaps"
       @click.stop="openCivs = openPatchnotes = false"
     ></div>
-    <div
-      title="PvP Balance Patches"
-      class="nav-button patchnotes-button"
-      @click="openPatchnotes = !openPatchnotes"
-      @click.stop="openCivs = openMaps = false"
-    ></div>
     <a
       title="Join the PvP Discord!"
       href="https://discord.gg/ecMmsTE"
@@ -94,14 +88,6 @@ export default {
       }
     }
 
-    &.patchnotes-button {
-      background-image: url("~@/assets/img/Patch_Notes-Normal.webp");
-
-      &:hover {
-        cursor: pointer;
-        background-image: url("~@/assets/img/Patch_Notes-Hover.webp");
-      }
-    }
 
     &.discord-button {
       background-image: url("~@/assets/img/DiscordV2-Normal.webp");
