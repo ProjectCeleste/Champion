@@ -2883,7 +2883,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>3</grantinglevel>
 		<ranks>
-			<rank tech="Eg_Ct_BldgGuardTower1" cost="0" descid="700051"/>
+			<rank tech="Eg_Ct_BldgGuardTower1" cost="0" descid="703117"/>
 		</ranks>
 	</equipment>
 	<equipment version="0" id="246">
@@ -3210,7 +3210,7 @@
 		<grantedatlevel>false</grantedatlevel>
 		<grantinglevel>0</grantinglevel>
 		<ranks>
-			<rank tech="Eg_Ct_BldgTownCenter1" cost="0" descid="700378"/>
+			<rank tech="Eg_Ct_BldgTownCenter1" cost="0" descid="703115"/>
 		</ranks>
 	</equipment>
 	<equipment version="0" id="270">
@@ -14774,7 +14774,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>7</grantinglevel>
 		<ranks>
-			<rank tech="Ro_Ct_BldgFortress1" cost="0" descid="701212"/>
+			<rank tech="Ro_Ct_BldgFortress1" cost="0" descid="703118"/>
 		</ranks>
 	</equipment>
 	<equipment version="0" id="1303">
@@ -14832,7 +14832,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>3</grantinglevel>
 		<ranks>
-			<rank tech="Ro_Ct_BldgGuardTower1" cost="0" descid="700051"/>
+			<rank tech="Ro_Ct_BldgGuardTower1" cost="0" descid="703116"/>
 		</ranks>
 	</equipment>
 	<equipment version="0" id="1306">

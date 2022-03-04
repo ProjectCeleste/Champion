@@ -19966,8 +19966,10 @@
 	<Tech name="PVP_PersiaTechSparabaraArmor1" type="Normal">
 		<DBID>5004</DBID>
 		<DisplayNameID>63030</DisplayNameID>
-		<Cost resourcetype="Food">150.0000</Cost>
-		<Cost resourcetype="Gold">150.0000</Cost>
+		<Cost resourcetype="Food">125.0000</Cost>
+		<Cost resourcetype="Gold">125.0000</Cost>
+		<!-- <Cost resourcetype="Food">150.0000</Cost>
+		<Cost resourcetype="Gold">150.0000</Cost> -->
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C04ShieldWall_ua</Icon>
@@ -33599,12 +33601,12 @@
 			<Effect type="Data" action="SelfHeal" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
 				<Target type="ProtoUnit">AbstractInfantry</Target>
 			</Effect>
-			<Effect type="Data" action="SelfHeal" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
+			<!-- <Effect type="Data" action="SelfHeal" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
 				<Target type="ProtoUnit">UnitTypeScout1</Target>
 			</Effect>
 			<Effect type="Data" action="SelfHeal" amount="1.0000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
 				<Target type="ProtoUnit">UnitTypeScout1</Target>
-			</Effect>
+			</Effect> -->
 		</Effects>
 	</Tech>
 	<Tech name="PVP_GreekTechHypaspist_Upgrade1" type="Normal">
@@ -44821,4 +44823,2351 @@
 			</Effect>
 		</Effects>
 	</Tech>
+	<Tech name="Global_GameMode_Deathmatch" type="Normal">
+		<DBID>6783</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Flag>IsAward</Flag>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="ResearchPoints" relativity="Assign">
+				<Target type="TechAll"/>
+			</Effect>
+			<Effect type="Data" amount="0.0000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="TechAll"/>
+			</Effect>
+			<Effect type="Data" amount="20.0000" scaling="0.0000" subtype="BuildLimit" relativity="Assign">
+				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
+			</Effect>
+			<Effect type="Data" amount="8.0000" scaling="0.0000" subtype="BuildLimit" relativity="Assign">
+				<Target type="ProtoUnit">UnitTypeBldgFortress</Target>
+			</Effect>
+			<Effect type="Data" action="Convert" amount="0.5000" scaling="0.0000" subtype="WorkRate" unittype="StandardConvertable" relativity="Percent">
+				<Target type="ProtoUnit">AbstractPriest</Target>
+			</Effect>
+			<Effect type="Data" action="Convert" amount="0.5000" scaling="0.0000" subtype="WorkRate" unittype="ConvertableInfantry" relativity="Percent">
+				<Target type="ProtoUnit">AbstractPriest</Target>
+			</Effect>
+			<Effect type="Data" action="Convert" amount="0.5000" scaling="0.0000" subtype="WorkRate" unittype="ConvertableCavalry" relativity="Percent">
+				<Target type="ProtoUnit">AbstractPriest</Target>
+			</Effect>
+			<Effect type="Data" action="Convert" amount="0.5000" scaling="0.0000" subtype="WorkRate" unittype="ConvertableSiege" relativity="Percent">
+				<Target type="ProtoUnit">AbstractPriest</Target>
+			</Effect>
+			<Effect type="Data" action="Heal" amount="2.0000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Percent">
+				<Target type="ProtoUnit">AbstractPriest</Target>
+			</Effect>
+			<Effect type="Data" action="AreaHeal" amount="2.0000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Percent">
+				<Target type="ProtoUnit">AbstractPriest</Target>
+			</Effect>
+			<!-- Civ Development Tag: This must be adjusted when new civs are added PF2K 2022/02/18 -->
+			<!-- == -->
+			<Effect type="TechStatus" status="obtainable">PVP_GreekTechDeathmatch_Age1</Effect>
+			<Effect type="TechStatus" status="obtainable">GreekTechDeathmatch_Age1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_EgyptTechDeathmatch_Age1</Effect>
+			<Effect type="TechStatus" status="obtainable">EgyptTechDeathmatch_Age1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_CeltTechDeathmatch_Age1</Effect>
+			<Effect type="TechStatus" status="obtainable">CeltTechDeathmatch_Age1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_PersiaTechDeathmatch_Age1</Effect>
+			<Effect type="TechStatus" status="obtainable">PersiaTechDeathmatch_Age1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_RomanTechDeathmatch_Age1</Effect>
+			<Effect type="TechStatus" status="obtainable">RomanTechDeathmatch_Age1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_BabylonTechDeathmatch_Age1</Effect>
+			<Effect type="TechStatus" status="obtainable">BabylonTechDeathmatch_Age1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_NorseTechDeathmatch_Age1</Effect>
+			<Effect type="TechStatus" status="obtainable">NorseTechDeathmatch_Age1</Effect>
+			<!-- <Effect type="TechStatus" status="obtainable">PVP_IndiaTechDeathmatch_Age1</Effect>
+			<Effect type="TechStatus" status="obtainable">IndiaTechDeathmatch_Age1</Effect> -->
+		</Effects>
+	</Tech>
+	<Tech name="Global_GameMode_Lightning" type="Normal">
+		<DBID>6784</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Flag>IsAward</Flag>
+		<Effects>
+			<!-- Gather Rates -->
+			<Effect type="Data" action="Gather" amount="5.0000" scaling="0.0000" subtype="WorkRate" unittype="AbstractFruit" relativity="Percent">
+				<Target type="ProtoUnit">AbstractVillager</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="5.0000" scaling="0.0000" subtype="WorkRate" unittype="Huntable" relativity="Percent">
+				<Target type="ProtoUnit">AbstractVillager</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="5.0000" scaling="0.0000" subtype="WorkRate" unittype="Herdable" relativity="Percent">
+				<Target type="ProtoUnit">AbstractVillager</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="5.0000" scaling="0.0000" subtype="WorkRate" unittype="AbstractFarm" relativity="Percent">
+				<Target type="ProtoUnit">AbstractVillager</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="5.0000" scaling="0.0000" subtype="WorkRate" unittype="Tree" relativity="Percent">
+				<Target type="ProtoUnit">AbstractVillager</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="5.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">AbstractVillager</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="5.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Bldg_GoldMine</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="5.0000" scaling="0.0000" subtype="WorkRate" unittype="Stone" relativity="Percent">
+				<Target type="ProtoUnit">AbstractVillager</Target>
+			</Effect>
+			<Effect type="Data" action="Trade" amount="5.0000" scaling="0.0000" subtype="WorkRate" unittype="AbstractTownCenter" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeCaravan1</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="5.0000" scaling="0.0000" subtype="WorkRate" unittype="AbstractFish" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipFishing1</Target>
+			</Effect>
+			<Effect type="Data" action="Trade" amount="5.0000" scaling="0.0000" subtype="WorkRate" unittype="AbstractDock" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+			<!-- Carry Capacities -->
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="CarryCapacity" resource="Food" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="CarryCapacity" resource="Wood" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="CarryCapacity" resource="Stone" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" amount="450.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">UnitTypeCaravan1</Target>
+			</Effect>
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="CarryCapacity" resource="Food" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipFishing1</Target>
+			</Effect>
+			<Effect type="Data" amount="450.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+			<!-- Build and Train Points -->
+			<Effect type="Data" amount="0.2000" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
+				<Target type="ProtoUnit">Building</Target>
+			</Effect>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeCaravan1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipFishing1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+			<!-- Build Limits -->
+			<Effect type="Data" amount="25.0000" scaling="0.0000" subtype="BuildLimit" relativity="Assign">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="BuildLimit" relativity="Assign">
+				<Target type="ProtoUnit">UnitTypeCaravan1</Target>
+			</Effect>
+			<Effect type="Data" amount="15.0000" scaling="0.0000" subtype="BuildLimit" relativity="Assign">
+				<Target type="ProtoUnit">UnitTypeShipFishing1</Target>
+			</Effect>
+			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="BuildLimit" relativity="Assign">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+			<Effect type="Data" amount="5.0000" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Bldg_Ziggurat</Target>
+			</Effect>
+			<Effect type="Data" amount="0.2000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Civ_OxCart</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="2.0000" scaling="0.0000" subtype="WorkRate" unittype="Food" relativity="Absolute">
+				<Target type="ProtoUnit">Ba_Bldg_Garden</Target>
+			</Effect>
+			<Effect type="Data" amount="0.2000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
+			</Effect>
+			<Effect type="Data" amount="5.0000" scaling="0.0000" subtype="BuildLimit" relativity="Assign">
+				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
+			</Effect>
+			<!-- <Effect type="Data" amount="0.2000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect> -->
+			<!-- <Effect type="Data" amount="3.0000" scaling="0.0000" subtype="BuildLimit" relativity="Assign">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect> -->
+		</Effects>
+	</Tech>
+	<!-- ================== -->
+	<Tech name="GreekTechDeathmatch_Age1" type="Normal">
+		<DBID>6785</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">GreekCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
+			<Effect type="TechStatus" status="active">TechHunting1</Effect>
+			<Effect type="TechStatus" status="active">TechLoom1</Effect>
+			<Effect type="TechStatus" status="obtainable">GreekTechDeathmatch_Age2</Effect>
+			<Effect type="TechStatus" status="obtainable">GreekTechDeathmatch_Age3</Effect>
+			<Effect type="TechStatus" status="obtainable">GreekTechDeathmatch_Age4</Effect>
+			<Effect type="TechStatus" status="unobtainable">GrE_GreekBldgWonder1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="GreekTechDeathmatch_Age2" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">GreekCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">GreekTechSpearman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">GreekTechBarracksUpgrade1</Effect>
+			<Effect type="TechStatus" status="active">GreekTechArcheryUpgrade1</Effect>
+			<Effect type="TechStatus" status="active">GreekTechStablesUpgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherGold1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherFarm1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherStone1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechFishingBoat1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTownWatch1</Effect>
+			<Effect type="TechStatus" status="active">TechWheelbarrow1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor1</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechArmorWall1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechMurderHoles</Effect>
+			<Effect type="TechStatus" status="active">TechPhilosophy</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="GreekTechDeathmatch_Age3" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">GreekCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">GreekTechHypaspist_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">GreekTechToxotai_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">GreekTechSarissophoroi_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">GreekTechBarracksUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">GreekTechArcheryUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">GreekTechStablesUpgrade2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood2</Effect>
+			<Effect type="TechStatus" status="active">TechGatherGold2</Effect>
+			<Effect type="TechStatus" status="active">TechGatherFarm2</Effect>
+			<Effect type="TechStatus" status="active">TechGatherStone2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechFishingBoat2</Effect>
+			<Effect type="TechStatus" status="active">GreekTechTrireme_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechMarketExchance2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechWheelbarrow2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor2</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTower2</Effect>
+			<Effect type="TechStatus" status="active">TechArmorWall2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechBuildingHitpoints1</Effect>
+			<Effect type="TechStatus" status="active">TechConscription</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="GreekTechDeathmatch_Age4" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">GreekCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">GreekTechHoplite_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">GreekTechGastrophes_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">GreekTechPeltast_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">GreekTechHippikon_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">GreekTechPodromos_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">GreekTechRam_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">GreekTechBallista_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">GreekTechBarracksUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">GreekTechArcheryUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">GreekTechStablesUpgrade3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechFishingBoat3</Effect>
+			<Effect type="TechStatus" status="active">GreekTechCatTrireme_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">GreekTechFireShip_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechCaravan1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor3</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTower3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGreekFire</Effect>
+			<Effect type="TechStatus" status="active">GreekTechPriestRange1</Effect>
+			<Effect type="TechStatus" status="active">GreekTechPalintonon_Upgrade1</Effect>
+		</Effects>
+	</Tech>
+	<!-- ====== -->
+	<Tech name="PVP_GreekTechDeathmatch_Age1" type="Normal">
+		<DBID>6786</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TechStatus status="Unobtainable">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">GreekCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">PVP_TechHunting1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechLoom1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_GreekTechDeathmatch_Age2</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_GreekTechDeathmatch_Age3</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_GreekTechDeathmatch_Age4</Effect>
+			<Effect type="TechStatus" status="unobtainable">GrE_GreekBldgWonder1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_GreekTechDeathmatch_Age2" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+			<TechStatus status="Unobtainable">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">GreekCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">PVP_GreekTechSpearman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_GreekTechBarracksUpgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_GreekTechArcheryUpgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_GreekTechStablesUpgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherGold1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherFarm1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherStone1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechFishingBoat1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTownWatch1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechWheelbarrow1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechScoutHPRegen1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor1</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechArmorWall1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechMurderHoles</Effect>
+			<Effect type="TechStatus" status="active">TechPhilosophy</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_GreekTechDeathmatch_Age3" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Unobtainable">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">GreekCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">PVP_GreekTechHypaspist_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">GreekTechToxotai_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_GreekTechSarissophoroi_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_GreekTechBarracksUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">PVP_GreekTechArcheryUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">PVP_GreekTechStablesUpgrade2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechGatherWood2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherGold2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherFarm2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherStone2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechFishingBoat2</Effect>
+			<Effect type="TechStatus" status="active">GreekTechTrireme_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechMarketExchance2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechWheelbarrow2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor2</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechTower2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechArmorWall2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechBuildingHitpoints1</Effect>
+			<Effect type="TechStatus" status="active">TechConscription</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_GreekTechDeathmatch_Age4" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Unobtainable">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">GreekCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">PVP_GreekTechHoplite_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_GreekTechGastrophes_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_GreekTechPeltast_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">GreekTechHippikon_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_GreekTechPodromos_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_GreekTechRam_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_GreekTechBallista_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_GreekTechBarracksUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">PVP_GreekTechArcheryUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">PVP_GreekTechStablesUpgrade3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechGatherWood3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechFishingBoat3</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechUtilityBoat_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">GreekTechCatTrireme_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">GreekTechFireShip_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechCaravan1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechMarketArmor1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor3</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechTower3</Effect>
+			<Effect type="TechStatus" status="active">PVP_GreekTechArmorWall3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGreekFire</Effect>
+			<Effect type="TechStatus" status="active">PVP_GreekTechPriestRange1</Effect>
+			<Effect type="TechStatus" status="active">PVP_GreekTechPalintonon_Upgrade1</Effect>
+		</Effects>
+	</Tech>
+	<!-- ================== -->
+	<Tech name="EgyptTechDeathmatch_Age1" type="Normal">
+		<DBID>6786</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>2</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">EgyptCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="BuildPoints" relativity="Assign">
+				<Target type="ProtoUnit">Eg_Bldg_Temple1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.0000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Bldg_Temple1</Target>
+			</Effect>
+			<Effect type="Data" amount="5.0000" scaling="0.0000" subtype="BuildLimit" relativity="Assign">
+				<Target type="ProtoUnit">Eg_Bldg_Temple1</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="BuildPoints" relativity="Assign">
+				<Target type="ProtoUnit">Eg_Bldg_Temple2</Target>
+			</Effect>
+			<Effect type="Data" amount="0.0000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Bldg_Temple2</Target>
+			</Effect>
+			<Effect type="Data" amount="5.0000" scaling="0.0000" subtype="BuildLimit" relativity="Assign">
+				<Target type="ProtoUnit">Eg_Bldg_Temple2</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="BuildPoints" relativity="Assign">
+				<Target type="ProtoUnit">Eg_Bldg_Temple3</Target>
+			</Effect>
+			<Effect type="Data" amount="0.0000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Bldg_Temple3</Target>
+			</Effect>
+			<Effect type="Data" amount="5.0000" scaling="0.0000" subtype="BuildLimit" relativity="Assign">
+				<Target type="ProtoUnit">Eg_Bldg_Temple3</Target>
+			</Effect>
+			<Effect type="TechStatus" status="active">TechHunting1</Effect>
+			<Effect type="TechStatus" status="active">TechLoom1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
+			<Effect type="TechStatus" status="obtainable">EgyptTechDeathmatch_Age2</Effect>
+			<Effect type="TechStatus" status="obtainable">EgyptTechDeathmatch_Age3</Effect>
+			<Effect type="TechStatus" status="obtainable">EgyptTechDeathmatch_Age4</Effect>
+			<Effect type="TechStatus" status="unobtainable">Eg_Ct_BldgWonder1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="EgyptTechDeathmatch_Age2" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>2</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">EgyptCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">EgyptTechSpearman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">EgyptTechBarracksUpgrade1</Effect>
+			<Effect type="TechStatus" status="active">EgyptTechStablesUpgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherGold1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherFarm1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherStone1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechFishingBoat1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTownWatch1</Effect>
+			<Effect type="TechStatus" status="active">TechWheelbarrow1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechAllArmor1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechArmorWall1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">EgyptTechPriestHeal1</Effect>
+			<Effect type="TechStatus" status="active">EgyptTechPriestRange1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="EgyptTechDeathmatch_Age3" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>2</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">EgyptCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">EgyptTechAxeman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">EgyptTechSlinger_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">EgyptTechCamelRider_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">EgyptTechBarracksUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">EgyptTechStablesUpgrade2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood2</Effect>
+			<Effect type="TechStatus" status="active">TechGatherGold2</Effect>
+			<Effect type="TechStatus" status="active">TechGatherFarm2</Effect>
+			<Effect type="TechStatus" status="active">TechGatherStone2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechFishingBoat2</Effect>
+			<Effect type="TechStatus" status="active">EgyptTechTrireme_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechMarketExchance2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechWheelbarrow2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechAllArmor2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTower2</Effect>
+			<Effect type="TechStatus" status="active">TechArmorWall2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">EgyptTechPriestCost1</Effect>
+			<Effect type="TechStatus" status="active">EgyptTechPriesSpeed1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="EgyptTechDeathmatch_Age4" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>2</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">EgyptCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">EgyptTechChariotArcher_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">EgyptTechWarElephant_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">EgyptTechElephantArcher_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">EgyptTechSiegeTower_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">EgyptTechCatapult_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">EgyptTechTrebuchet_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">EgyptTechBarracksUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">EgyptTechStablesUpgrade3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherGold3</Effect>
+			<Effect type="TechStatus" status="active">TechGatherFarm3</Effect>
+			<Effect type="TechStatus" status="active">TechGatherStone3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechFishingBoat3</Effect>
+			<Effect type="TechStatus" status="active">EgyptTechCatTrireme_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">EgyptTechFireship_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechCaravan1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechAllArmor3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTower3</Effect>
+			<Effect type="TechStatus" status="active">TechArmorWall3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">EgyptTechPriestHp1</Effect>
+			<Effect type="TechStatus" status="active">EgyptTechPriestTrain1</Effect>
+		</Effects>
+	</Tech>
+	<!-- ====== -->
+	<Tech name="PVP_EgyptTechDeathmatch_Age1" type="Normal">
+		<DBID>6786</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>2</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TechStatus status="Unobtainable">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">EgyptCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="BuildPoints" relativity="Assign">
+				<Target type="ProtoUnit">Eg_Bldg_Temple1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.0000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Bldg_Temple1</Target>
+			</Effect>
+			<Effect type="Data" amount="5.0000" scaling="0.0000" subtype="BuildLimit" relativity="Assign">
+				<Target type="ProtoUnit">Eg_Bldg_Temple1</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="BuildPoints" relativity="Assign">
+				<Target type="ProtoUnit">Eg_Bldg_Temple2</Target>
+			</Effect>
+			<Effect type="Data" amount="0.0000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Bldg_Temple2</Target>
+			</Effect>
+			<Effect type="Data" amount="5.0000" scaling="0.0000" subtype="BuildLimit" relativity="Assign">
+				<Target type="ProtoUnit">Eg_Bldg_Temple2</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="BuildPoints" relativity="Assign">
+				<Target type="ProtoUnit">Eg_Bldg_Temple3</Target>
+			</Effect>
+			<Effect type="Data" amount="0.0000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Bldg_Temple3</Target>
+			</Effect>
+			<Effect type="Data" amount="5.0000" scaling="0.0000" subtype="BuildLimit" relativity="Assign">
+				<Target type="ProtoUnit">Eg_Bldg_Temple3</Target>
+			</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechHunting1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechLoom1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_EgyptTechDeathmatch_Age2</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_EgyptTechDeathmatch_Age3</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_EgyptTechDeathmatch_Age4</Effect>
+			<Effect type="TechStatus" status="unobtainable">Eg_Ct_BldgWonder1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_EgyptTechDeathmatch_Age2" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>2</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+			<TechStatus status="Unobtainable">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">EgyptCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">PVP_EgyptTechSpearman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_EgyptTechBarracksUpgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_EgyptTechStablesUpgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherGold1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherFarm1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherStone1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechFishingBoat1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTownWatch1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechWheelbarrow1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechScoutHPRegen1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechAllArmor1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechArmorWall1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_EgyptTechPriestHeal1</Effect>
+			<Effect type="TechStatus" status="active">EgyptTechPriestRange1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_EgyptTechDeathmatch_Age3" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>2</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Unobtainable">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">EgyptCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">PVP_EgyptTechAxeman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_EgyptTechSlinger_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_EgyptTechCamelRider_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_EgyptTechBarracksUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">PVP_EgyptTechStablesUpgrade2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechGatherWood2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherGold2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherFarm2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherStone2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechFishingBoat2</Effect>
+			<Effect type="TechStatus" status="active">EgyptTechTrireme_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechMarketExchance2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechWheelbarrow2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechAllArmor2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechTower2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechArmorWall2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">EgyptTechPriestCost1</Effect>
+			<Effect type="TechStatus" status="active">PVP_EgyptTechPriesSpeed1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_EgyptTechDeathmatch_Age4" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>2</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Unobtainable">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">EgyptCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">PVP_EgyptTechChariotArcher_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_EgyptTechWarElephant_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_EgyptTechElephantArcher_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_EgpytTechPtolemysMight1</Effect>
+			<Effect type="TechStatus" status="active">PVP_EgyptTechSiegeTower_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">EgyptTechCatapult_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_EgyptTechTrebuchet_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_EgyptTechBarracksUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">PVP_EgyptTechStablesUpgrade3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechGatherGold3</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherFarm3</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherStone3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechFishingBoat3</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechUtilityBoat_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">EgyptTechCatTrireme_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">EgyptTechFireship_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechCaravan1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechMarketArmor1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechAllArmor3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechTower3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">EgyptTechPriestHp1</Effect>
+			<Effect type="TechStatus" status="active">EgyptTechPriestTrain1</Effect>
+		</Effects>
+	</Tech>
+	<!-- ================== -->
+	<Tech name="CeltTechDeathmatch_Age1" type="Normal">
+		<DBID>6786</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>5</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">CeltCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="BuildPoints" relativity="Assign">
+				<Target type="ProtoUnit">Ce_Bldg_House</Target>
+			</Effect>
+			<Effect type="TechStatus" status="active">TechHunting1</Effect>
+			<Effect type="TechStatus" status="active">TechLoom1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
+			<Effect type="TechStatus" status="obtainable">CeltTechDeathmatch_Age2</Effect>
+			<Effect type="TechStatus" status="obtainable">CeltTechDeathmatch_Age3</Effect>
+			<Effect type="TechStatus" status="obtainable">CeltTechDeathmatch_Age4</Effect>
+			<Effect type="TechStatus" status="unobtainable">Ce_Ct_BldgWonder1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="CeltTechDeathmatch_Age2" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>5</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">CeltCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">CeltTechSpearman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">CeltTechBarracksUpgrade1</Effect>
+			<Effect type="TechStatus" status="active">CeltTechArcheryUpgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherGold1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherFarm1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherStone1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechFishingBoat1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTownWatch1</Effect>
+			<Effect type="TechStatus" status="active">TechWheelbarrow1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor1</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechArmorWall1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">CeltTechDruidHPDamage</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="CeltTechDeathmatch_Age3" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>5</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">CeltCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">CeltTechSwordsman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">CeltTechSlinger_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">CeltTechBarracksUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">CeltTechArcheryUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">CeltTechStablesUpgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood2</Effect>
+			<Effect type="TechStatus" status="active">TechGatherFarm2</Effect>
+			<Effect type="TechStatus" status="active">TechGatherStone2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechFishingBoat2</Effect>
+			<Effect type="TechStatus" status="active">CeltTechWarship_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechMarketExchance2</Effect>
+			<Effect type="TechStatus" status="active">CeltTechCaravan1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechWheelbarrow2</Effect>
+			<Effect type="TechStatus" status="active">CeltTechVillager1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor2</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTower2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">CeltTechDruidHeal</Effect>
+			<Effect type="TechStatus" status="active">CeltTechBardHallSpeed1</Effect>
+			<Effect type="TechStatus" status="active">CeltTechBardHallHP1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="CeltTechDeathmatch_Age4" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>5</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">CeltCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">CeltTechWoadraider_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">CeltTechChampion_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">CeltTechBowman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">CeltTechHorseman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">CeltTechCarpentom_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">CeltTechRam_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">CeltTechPalintonon_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">CeltTechBarracksUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">CeltTechArcheryUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">CeltTechStablesUpgrade2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood3</Effect>
+			<Effect type="TechStatus" status="active">TechGatherFarm3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechCargoUtilityBoat1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechCaravan1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute2</Effect>
+			<Effect type="TechStatus" status="active">TechMarketArmor1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor3</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">CeltTechBardHallDamage1</Effect>
+		</Effects>
+	</Tech>
+	<!-- ====== -->
+	<Tech name="PVP_CeltTechDeathmatch_Age1" type="Normal">
+		<DBID>6786</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>5</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TechStatus status="Unobtainable">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">CeltCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="BuildPoints" relativity="Assign">
+				<Target type="ProtoUnit">Ce_Bldg_House</Target>
+			</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechHunting1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechLoom1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_CeltTechDeathmatch_Age2</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_CeltTechDeathmatch_Age3</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_CeltTechDeathmatch_Age4</Effect>
+			<Effect type="TechStatus" status="unobtainable">Ce_Ct_BldgWonder1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_CeltTechDeathmatch_Age2" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>5</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+			<TechStatus status="Unobtainable">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">CeltCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">PVP_CeltTechSpearman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_CeltTechBarracksUpgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_CeltTechArcheryUpgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherGold1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherFarm1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherStone1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechFishingBoat1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTownWatch1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechWheelbarrow1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechScoutHPRegen1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor1</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechArmorWall1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_CeltTechDruidHPDamage</Effect>
+			<Effect type="TechStatus" status="active">PVP_CeltTechBardHallSpeed1</Effect>
+			<Effect type="TechStatus" status="active">PVP_CeltTechBardHallHP1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_CeltTechDeathmatch_Age3" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>5</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Unobtainable">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">CeltCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">PVP_CeltTechSwordsman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_CeltTechSlinger_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_CeltTechBarracksUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">PVP_CeltTechArcheryUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">PVP_CeltTechStablesUpgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechGatherWood2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherFarm2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherStone2</Effect>
+			<Effect type="TechStatus" status="active">PVP_CeltTechGoldmine1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechFishingBoat2</Effect>
+			<Effect type="TechStatus" status="active">PVP_CeltTechWarship_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechMarketExchance2</Effect>
+			<Effect type="TechStatus" status="active">PVP_CeltTechCaravan1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechWheelbarrow2</Effect>
+			<Effect type="TechStatus" status="active">PVP_CeltTechVillager1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor2</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechTower2</Effect>
+			<Effect type="TechStatus" status="active">PVP_CeltTechArmorWall2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_CeltTechDruidHeal</Effect>
+			<Effect type="TechStatus" status="active">PVP_CeltTechBardHallDamage1</Effect>
+			<Effect type="TechStatus" status="active">PVP_CeltTechBardHallSpeed2</Effect>
+			<Effect type="TechStatus" status="active">PVP_CeltTechBardHallHP2</Effect>
+			<Effect type="TechStatus" status="active">PVP_CeltTechRam_Upgrade2</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_CeltTechDeathmatch_Age4" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>5</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Unobtainable">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">CeltCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">CeltTechWoadraider_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_CeltTechChampion_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_CeltTechBowman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_CeltTechHorseman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_CeltTechCarpentom_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">CeltTechRam_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_CeltTechPalintonon_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_CeltTechBarracksUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">PVP_CeltTechArcheryUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">PVP_CeltTechStablesUpgrade2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechGatherWood3</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherFarm3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechUtilityBoat_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechCargoUtilityBoat1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechCaravan1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechMarketArmor1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor3</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_CeltTechSacredDeer_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_CeltTechBardHallDamage2</Effect>
+		</Effects>
+	</Tech>
+	<!-- ================== -->
+	<Tech name="PersiaTechDeathmatch_Age1" type="Normal">
+		<DBID>6786</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>6</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">PersiaCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">TechHunting1</Effect>
+			<Effect type="TechStatus" status="active">TechLoom1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechStorehouse1</Effect>
+			<Effect type="TechStatus" status="obtainable">PersiaTechDeathmatch_Age2</Effect>
+			<Effect type="TechStatus" status="obtainable">PersiaTechDeathmatch_Age3</Effect>
+			<Effect type="TechStatus" status="obtainable">PersiaTechDeathmatch_Age4</Effect>
+			<Effect type="TechStatus" status="unobtainable">Pe_Ct_BldgWonder1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PersiaTechDeathmatch_Age2" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>6</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">PersiaCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">PersiaTechSparabara_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechBarracksUpgrade1</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechArcheryUpgrade1</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechStablesUpgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherGold1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherFarm1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherStone1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechFishingBoat1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTownWatch1</Effect>
+			<Effect type="TechStatus" status="active">TechWheelbarrow1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor1</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechArmorWall1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PersiaTechDeathmatch_Age3" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>6</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">PersiaCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">PersiaTechSpearman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechBowman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechAsabara_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechBarracksUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechArcheryUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechStablesUpgrade2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood2</Effect>
+			<Effect type="TechStatus" status="active">TechGatherGold2</Effect>
+			<Effect type="TechStatus" status="active">TechGatherFarm2</Effect>
+			<Effect type="TechStatus" status="active">TechGatherStone2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PersiaTechGalley_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechMarketExchance2</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechCaravan1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechWheelbarrow2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor2</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTower2</Effect>
+			<Effect type="TechStatus" status="active">TechArmorWall2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PersiaTechSparabaraArmor1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PersiaTechDeathmatch_Age4" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>6</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">PersiaCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">PersiaTechImmortal_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechTakabara_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechCataphract_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechMountedArcher_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechBatteringRam_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechWarWagon_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechBarracksUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechArcheryUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechStablesUpgrade3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherGold3</Effect>
+			<Effect type="TechStatus" status="active">TechGatherFarm3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PersiaTechMangonelGalley_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechRamShip_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechCaravan1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor3</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PersiaTechZorostrianConvert1</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechPalintonon_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechArcRange1</Effect>
+		</Effects>
+	</Tech>
+	<!-- ====== -->
+	<Tech name="PVP_PersiaTechDeathmatch_Age1" type="Normal">
+		<DBID>6786</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>6</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TechStatus status="Unobtainable">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">PersiaCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">PVP_TechHunting1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechLoom1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechStorehouse1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_PersiaTechDeathmatch_Age2</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_PersiaTechDeathmatch_Age3</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_PersiaTechDeathmatch_Age4</Effect>
+			<Effect type="TechStatus" status="unobtainable">Pe_Ct_BldgWonder1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_PersiaTechDeathmatch_Age2" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>6</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+			<TechStatus status="Unobtainable">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">PersiaCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">PVP_PersiaTechSparabara_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_PersiaTechBarracksUpgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_PersiaTechArcheryUpgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_PersiaTechStablesUpgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherGold1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherFarm1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherStone1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechFishingBoat1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTownWatch1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechWheelbarrow1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechScoutHPRegen1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor1</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechArmorWall1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_PersiaTechDeathmatch_Age3" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>6</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Unobtainable">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">PersiaCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">PersiaTechSpearman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechBowman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_PersiaTechAsabara_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_PersiaTechBarracksUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">PVP_PersiaTechArcheryUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">PVP_PersiaTechStablesUpgrade2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechGatherWood2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherGold2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherFarm2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherStone2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_PersiaTechFishingBoat2</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechGalley_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechMarketExchance2</Effect>
+			<Effect type="TechStatus" status="active">PVP_PersiaTechCaravan1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechWheelbarrow2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor2</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechTower2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechArmorWall2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_PersiaTechSparabaraArmor1</Effect>
+			<Effect type="TechStatus" status="active">PVP_PersiaTechArcRange1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_PersiaTechDeathmatch_Age4" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>6</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Unobtainable">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">PersiaCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">PVP_PersiaTechImmortal_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_PersiaTechTakabara_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_PersiaTechCataphract_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_PersiaTechMountedArcher_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_PersiaTechBatteringRam_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechWarWagon_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_PersiaTechBarracksUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">PVP_PersiaTechArcheryUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">PVP_PersiaTechStablesUpgrade3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechGatherGold3</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherFarm3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechUtilityBoat_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechMangonelGalley_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechRamShip_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechCaravan1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechMarketArmor1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor3</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_PersiaTechTower3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_PersiaTechZorostrianConvert1</Effect>
+			<Effect type="TechStatus" status="active">PVP_PersiaTechPalintonon_Upgrade1</Effect>
+		</Effects>
+	</Tech>
+	<!-- ================== -->
+	<Tech name="RomanTechDeathmatch_Age1" type="Normal">
+		<DBID>6786</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">RomanCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">TechHunting1</Effect>
+			<Effect type="TechStatus" status="active">TechLoom1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
+			<Effect type="TechStatus" status="obtainable">RomanTechDeathmatch_Age2</Effect>
+			<Effect type="TechStatus" status="obtainable">RomanTechDeathmatch_Age3</Effect>
+			<Effect type="TechStatus" status="obtainable">RomanTechDeathmatch_Age4</Effect>
+			<Effect type="TechStatus" status="unobtainable">Ro_Ct_BldgWonder1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechDeathmatch_Age2" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">RomanCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">RomanTechSpearman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">RomanTechBarracksUpgrade1</Effect>
+			<Effect type="TechStatus" status="active">RomanTechAuxiliaCampUpgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherGold1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherFarm1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherStone1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechFishingBoat1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">RomanTechAbacus</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTownWatch1</Effect>
+			<Effect type="TechStatus" status="active">TechWheelbarrow1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor1</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechArmorWall1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">RomanTechSPQR</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechDeathmatch_Age3" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">RomanCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">RomanTechLegionary_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">RomanTechSlinger_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">RomanTechDecurion_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">RomanTechPraesidium</Effect>
+			<Effect type="TechStatus" status="active">RomanTechBarracksUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">RomanTechAuxiliaCampUpgrade2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood2</Effect>
+			<Effect type="TechStatus" status="active">TechGatherGold2</Effect>
+			<Effect type="TechStatus" status="active">TechGatherFarm2</Effect>
+			<Effect type="TechStatus" status="active">TechGatherStone2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">RomanTechLiburnian_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">RomanTechCaravan1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechWheelbarrow2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor2</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTower2</Effect>
+			<Effect type="TechStatus" status="active">TechArmorWall2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">RomanTechAqueducts</Effect>
+			<Effect type="TechStatus" status="active">RomanTechBolster</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="RomanTechDeathmatch_Age4" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">RomanCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">RomanTechEques_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">RomanTechLegionary_Upgrade2</Effect>
+			<Effect type="TechStatus" status="active">RomanTechHorseman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">RomanTechBowman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">RomanTechCenturion_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">RomanTechPrimusPilus_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">RomanTechAquilifer_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">RomanTechBatteringRam_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">RomanTechScorpio_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">RomanTechOnager_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">RomanTechBarracksUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">RomanTechAuxiliaCampUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">RomanTechOfficerTentUpgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherStone3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">RomanTechEnneris_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechCaravan1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor3</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTower3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">RomanTechArchConstruction</Effect>
+			<Effect type="TechStatus" status="active">RomanTechMarianReformation</Effect>
+			<Effect type="TechStatus" status="active">RomanTechHerbalMedicine</Effect>
+			<Effect type="TechStatus" status="active">RomanTechPriest1</Effect>
+			<Effect type="TechStatus" status="active">RomanTechPalintonon_Upgrade1</Effect>
+		</Effects>
+	</Tech>
+	<!-- ====== -->
+	<Tech name="PVP_RomanTechDeathmatch_Age1" type="Normal">
+		<DBID>6786</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TechStatus status="Unobtainable">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">RomanCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">PVP_TechHunting1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechLoom1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_RomanTechDeathmatch_Age2</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_RomanTechDeathmatch_Age3</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_RomanTechDeathmatch_Age4</Effect>
+			<Effect type="TechStatus" status="unobtainable">Ro_Ct_BldgWonder1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_RomanTechDeathmatch_Age2" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+			<TechStatus status="Unobtainable">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">RomanCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">RomanTechSpearman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_RomanTechPraesidium</Effect>
+			<Effect type="TechStatus" status="active">PVP_RomanTechBarracksUpgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_RomanTechAuxiliaCampUpgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherGold1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherFarm1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherStone1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechFishingBoat1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">RomanTechAbacus</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTownWatch1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechWheelbarrow1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechScoutHPRegen1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor1</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechArmorWall1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_RomanTechSPQR</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_RomanTechDeathmatch_Age3" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Unobtainable">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">RomanCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">PVP_RomanTechLegionary_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">RomanTechSlinger_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_RomanTechDecurion_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_RomanTechBarracksUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">PVP_RomanTechAuxiliaCampUpgrade2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechGatherWood2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherGold2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherFarm2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherStone2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_PersiaTechFishingBoat2</Effect>
+			<Effect type="TechStatus" status="active">RomanTechLiburnian_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_RomanTechCaravan1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechWheelbarrow2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor2</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechTower2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechArmorWall2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">RomanTechAqueducts</Effect>
+			<Effect type="TechStatus" status="active">PVP_RomanTechBolster</Effect>
+			<Effect type="TechStatus" status="active">PVP_RomanTechCivilEngineering</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_RomanTechDeathmatch_Age4" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Unobtainable">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">RomanCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">PVP_RomanTechEques_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_RomanTechLegionary_Upgrade2</Effect>
+			<Effect type="TechStatus" status="active">PVP_RomanTechHorseman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">RomanTechBowman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">RomanTechCenturion_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">RomanTechPrimusPilus_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">RomanTechAquilifer_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_RomanTechBatteringRam_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_RomanTechScorpio_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">RomanTechOnager_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_RomanTechBarracksUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">PVP_RomanTechAuxiliaCampUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">PVP_RomanTechOfficerTentUpgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechGatherStone3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechUtilityBoat_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">RomanTechEnneris_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechCaravan1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechMarketArmor1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor3</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechTower3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">RomanTechArchConstruction</Effect>
+			<Effect type="TechStatus" status="active">PVP_RomanTechMarianReformation</Effect>
+			<Effect type="TechStatus" status="active">PVP_RomanTechHerbalMedicine</Effect>
+			<Effect type="TechStatus" status="active">RomanTechPriest1</Effect>
+			<Effect type="TechStatus" status="active">PVP_RomanTechPalintonon_Upgrade1</Effect>
+		</Effects>
+	</Tech>
+	<!-- ================== -->
+	<!-- ====== -->
+	<Tech name="BabylonTechDeathmatch_Age1" type="Normal">
+		<DBID>6786</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>22</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">BabylonCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="BuildPoints" relativity="Assign">
+				<Target type="ProtoUnit">Ba_Bldg_Ziggurat</Target>
+			</Effect>
+			<Effect type="Data" amount="0.0000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Bldg_Ziggurat</Target>
+			</Effect>
+			<Effect type="Data" amount="5.0000" scaling="0.0000" subtype="BuildLimit" relativity="Assign">
+				<Target type="ProtoUnit">Ba_Bldg_Ziggurat</Target>
+			</Effect>
+			<Effect type="TechStatus" status="active">TechHunting1</Effect>
+			<Effect type="TechStatus" status="active">TechLoom1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
+			<Effect type="TechStatus" status="obtainable">BabylonTechDeathmatch_Age2</Effect>
+			<Effect type="TechStatus" status="obtainable">BabylonTechDeathmatch_Age3</Effect>
+			<Effect type="TechStatus" status="obtainable">BabylonTechDeathmatch_Age4</Effect>
+			<Effect type="TechStatus" status="unobtainable">Ba_Ct_BldgWonder1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="BabylonTechDeathmatch_Age2" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>22</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">BabylonCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">BabylonTechSpearman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechBarracksUpgrade1</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechArcheryUpgrade1</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechStablesUpgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherGold1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherFarm1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherStone1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechFishingBoat1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTownWatch1</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechOxCart1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor1</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">BabylonTechArmorWall1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">BabylonTechConservation1</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechPharmacology1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="BabylonTechDeathmatch_Age3" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>22</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">BabylonCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">BabylonTechShieldBearer_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechSlinger_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechBowman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechLancer_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechBarracksUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechArcheryUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechStablesUpgrade2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood2</Effect>
+			<Effect type="TechStatus" status="active">TechGatherGold2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechFishingBoat2</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechBireme_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechMarketExchance2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">BabylonTechOxCart2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor2</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTower2</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechArmorWall2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">BabylonTechCultivation1</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechIronWheels1</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechGarden_Upgrade1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="BabylonTechDeathmatch_Age4" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>22</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">BabylonCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">BabylonTechSapper_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechRoyalGuard_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechWarChariot_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechMountedArcher_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechChariotArcher_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechSiegeTower_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechBarracksUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechArcheryUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechStablesUpgrade3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechUtilityBoat_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechRamShip_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechCaravan1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor3</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTower3</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechArmorWall3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">BabylonTechArithmetic1</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechTotalWar1</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechPriest1</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechGarden_Upgrade2</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechPalintonon_Upgrade1</Effect>
+		</Effects>
+	</Tech>
+	<!-- ====== -->
+	<Tech name="PVP_BabylonTechDeathmatch_Age1" type="Normal">
+		<DBID>6786</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>22</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TechStatus status="Unobtainable">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">BabylonCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="BuildPoints" relativity="Assign">
+				<Target type="ProtoUnit">Ba_Bldg_Ziggurat</Target>
+			</Effect>
+			<Effect type="Data" amount="0.0000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Bldg_Ziggurat</Target>
+			</Effect>
+			<Effect type="Data" amount="5.0000" scaling="0.0000" subtype="BuildLimit" relativity="Assign">
+				<Target type="ProtoUnit">Ba_Bldg_Ziggurat</Target>
+			</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechHunting1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechLoom1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_BabylonTechDeathmatch_Age2</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_BabylonTechDeathmatch_Age3</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_BabylonTechDeathmatch_Age4</Effect>
+			<Effect type="TechStatus" status="unobtainable">Ba_Ct_BldgWonder1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_BabylonTechDeathmatch_Age2" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>22</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+			<TechStatus status="Unobtainable">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">BabylonCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechSpearman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechBarracksUpgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechArcheryUpgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechStablesUpgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherGold1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherFarm1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherStone1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechFishingBoat1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTownWatch1</Effect>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechOxCart1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechScoutHPRegen1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor1</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_BabylonTechArmorWall1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">BabylonTechConservation1</Effect>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechPharmacology1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_BabylonTechDeathmatch_Age3" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>22</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Unobtainable">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">BabylonCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechShieldBearer_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechSlinger_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechBowman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechLancer_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechBarracksUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechArcheryUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechStablesUpgrade2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechGatherWood2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherGold2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherStone2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechFishingBoat2</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechBireme_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechMarketExchance2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_BabylonTechOxCart2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor2</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechTower2</Effect>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechArmorWall2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_BabylonTechCultivation1</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechIronWheels1</Effect>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechGarden_Upgrade1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_BabylonTechDeathmatch_Age4" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>22</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Unobtainable">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">BabylonCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechSapper_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechRoyalGuard_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechWarChariot_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechMountedArcher_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechChariotArcher_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechSiegeTower_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechBarracksUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechArcheryUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechStablesUpgrade3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechGatherWood3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechUtilityBoat_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechRamShip_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechCaravan1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechMarketArmor1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor3</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechTower3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">BabylonTechArithmetic1</Effect>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechTotalWar1</Effect>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechPriest1</Effect>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechGarden_Upgrade2</Effect>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechPalintonon_Upgrade1</Effect>
+		</Effects>
+	</Tech>
+	<!-- ================== -->
+	<!-- ====== -->
+	<Tech name="NorseTechDeathmatch_Age1" type="Normal">
+		<DBID>6786</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>24</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">NorseCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">TechHunting1</Effect>
+			<Effect type="TechStatus" status="active">TechLoom1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
+			<Effect type="TechStatus" status="obtainable">NorseTechDeathmatch_Age2</Effect>
+			<Effect type="TechStatus" status="obtainable">NorseTechDeathmatch_Age3</Effect>
+			<Effect type="TechStatus" status="obtainable">NorseTechDeathmatch_Age4</Effect>
+			<Effect type="TechStatus" status="unobtainable">No_Ct_BldgWonder1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="NorseTechDeathmatch_Age2" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>24</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">NorseCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">NorseTechSpearman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">NorseTechBarracksUpgrade1</Effect>
+			<Effect type="TechStatus" status="active">NorseTechArcheryUpgrade1</Effect>
+			<Effect type="TechStatus" status="active">NorseTechStablesUpgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherGold1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherFarm1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherStone1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechFishingBoat1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTownWatch1</Effect>
+			<Effect type="TechStatus" status="active">TechWheelbarrow1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor1</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechArmorWall1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">NorseTechWarDog_Upgrade1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="NorseTechDeathmatch_Age3" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>24</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">NorseCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">NorseTechThrowingAxeman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">NorseTechSkirmisher_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">NorseTechRaider_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">NorseTechBarracksUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">NorseTechArcheryUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">NorseTechStablesUpgrade2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood2</Effect>
+			<Effect type="TechStatus" status="active">TechGatherGold2</Effect>
+			<Effect type="TechStatus" status="active">TechGatherFarm2</Effect>
+			<Effect type="TechStatus" status="active">TechGatherStone2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechFishingBoat2</Effect>
+			<Effect type="TechStatus" status="active">NorseTechLongship_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechMarketExchance2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechWheelbarrow2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor2</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTower2</Effect>
+			<Effect type="TechStatus" status="active">TechArmorWall2</Effect>
+			<Effect type="TechStatus" status="active">NorseTechBurningPitch1</Effect>
+			<!-- == -->
+		</Effects>
+	</Tech>
+	<Tech name="NorseTechDeathmatch_Age4" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>24</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">NorseCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">NorseTechAxeman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">NorseTechUlfhednar_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">NorseTechBerserker_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">NorseTechBowman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">NorseTechHorseman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">NorseTechRam_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">NorseTechStoneThrower_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">NorseTechBarracksUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">NorseTechArcheryUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">NorseTechStablesUpgrade3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood3</Effect>
+			<Effect type="TechStatus" status="active">TechGatherFarm3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechFishingBoat3</Effect>
+			<Effect type="TechStatus" status="active">NorseTechFireShip_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechCaravan1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor3</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTower3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">NorseTechSeer1</Effect>
+			<Effect type="TechStatus" status="active">NorseTechChief1</Effect>
+			<Effect type="TechStatus" status="active">NorseTechBard1</Effect>
+		</Effects>
+	</Tech>
+	<!-- ====== -->
+	<Tech name="PVP_NorseTechDeathmatch_Age1" type="Normal">
+		<DBID>6786</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>24</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TechStatus status="Unobtainable">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">NorseCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">PVP_TechHunting1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechLoom1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_NorseTechDeathmatch_Age2</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_NorseTechDeathmatch_Age3</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_NorseTechDeathmatch_Age4</Effect>
+			<Effect type="TechStatus" status="unobtainable">No_Ct_BldgWonder1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_NorseTechDeathmatch_Age2" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>24</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+			<TechStatus status="Unobtainable">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">NorseCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">PVP_NorseTechSpearman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_NorseTechBarracksUpgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_NorseTechArcheryUpgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_NorseTechStablesUpgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherGold1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherFarm1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherStone1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechFishingBoat1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTownWatch1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechWheelbarrow1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechScoutHPRegen1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor1</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechArmorWall1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_NorseTechWarDog_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_NorseTechHammerOfThor1</Effect>
+			<Effect type="TechStatus" status="active">PVP_NorseTechTowerFreyja1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_NorseTechDeathmatch_Age3" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>24</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Unobtainable">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">NorseCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">PVP_NorseTechThrowingAxeman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_NorseTechSkirmisher_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_NorseTechRaider_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_NorseTechBarracksUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">PVP_NorseTechArcheryUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">PVP_NorseTechStablesUpgrade2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechGatherWood2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherGold2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherFarm2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherStone2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechFishingBoat2</Effect>
+			<Effect type="TechStatus" status="active">NorseTechLongship_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechMarketExchance2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechWheelbarrow2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor2</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechTower2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechArmorWall2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_NorseTechWarDog_Upgrade2</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_NorseTechDeathmatch_Age4" type="Normal">
+		<DBID>6787</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>24</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Unobtainable">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">NorseCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">PVP_NorseTechAxeman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_NorseTechUlfhednar_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_NorseTechBerserker_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_NorseTechBowman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">NorseTechHorseman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_NorseTechRam_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_NorseTechStoneThrower_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_NorseTechBarracksUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">PVP_NorseTechArcheryUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">PVP_NorseTechStablesUpgrade3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechGatherWood3</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherFarm3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechFishingBoat3</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechUtilityBoat_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">NorseTechFireShip_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechCaravan1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechMarketArmor1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor3</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechTower3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_NorseTechSeer1</Effect>
+			<Effect type="TechStatus" status="active">NorseTechChief1</Effect>
+			<Effect type="TechStatus" status="active">PVP_NorseTechBard1</Effect>
+		</Effects>
+	</Tech>
+	<!-- ================== -->
+	<Tech name="IndiaTechDeathmatch_Age1" type="Normal"/>
+	<Tech name="IndiaTechDeathmatch_Age2" type="Normal"/>
+	<Tech name="IndiaTechDeathmatch_Age3" type="Normal"/>
+	<Tech name="IndiaTechDeathmatch_Age4" type="Normal"/>
+	<!-- ====== -->
+	<Tech name="PVP_IndiaTechDeathmatch_Age1" type="Normal"/>
+	<Tech name="PVP_IndiaTechDeathmatch_Age2" type="Normal"/>
+	<Tech name="PVP_IndiaTechDeathmatch_Age3" type="Normal"/>
+	<Tech name="PVP_IndiaTechDeathmatch_Age4" type="Normal"/>
+	<!-- ================== -->
 </TechTree>

@@ -1984,7 +1984,7 @@
 		<string _locid="49113" symbol="cStringBrowserScenarioGame">%s -- Scenario</string>
 		<string _locid="49121" symbol="cStringViewHomeCityText">View Home City</string>
 		<string _locid="49151">Trains Villagers, resource drop site</string>
-		<string _locid="49152">Trains Villagers, resource drop site, increases population limit by 20</string>
+		<string _locid="49152">Trains Villagers, resource drop site, increases population limit by 20, provides garrison for Villagers</string>
 		<string _locid="49153">Town Center</string>
 		<string _locid="49154">Gr_Bldg_TownCenter__</string>
 		<string _locid="49177">Clubman</string>
@@ -2138,8 +2138,8 @@
 		<string _locid="49797">Long-range attack with area damage, effective against Buildings</string>
 		<string _locid="49798">Ballista Trireme</string>
 		<string _locid="49799">Gr_Shp_CatTrireme__</string>
-		<string _locid="49800">Strong defensive Building, trains advanced units</string>
-		<string _locid="49801">Strong defensive Building, trains advanced units</string>
+		<string _locid="49800">Strong defensive Building, trains advanced units, provides garrison for Villagers</string>
+		<string _locid="49801">Strong defensive Building, trains advanced units, provides garrison for Villagers</string>
 		<string _locid="49802">Fortress</string>
 		<string _locid="49803">Gr_Bldg_Fortress__</string>
 		<string _locid="49804">Long-range attack with small area damage, very effective against Buildings</string>
@@ -2910,28 +2910,40 @@
 		<string _locid="52455">Sells general goods</string>
 		<string _locid="52456">General Store</string>
 		<string _locid="52457">Gr_Cap_BasicStore01__General</string>
-		<string _locid="52465">Crafting Hall that specializes in Archery skills</string>
-		<string _locid="52466">Crafting Hall that specializes in Archery skills</string>
+		<string _locid="52465">Crafting School that creates equipment and consumables related to Ranged units</string>
+		<string _locid="52466">Crafting School that creates equipment and consumables related to Ranged units</string>
+		<!-- <string _locid="52465">Crafting Hall that specializes in Archery skills</string>
+		<string _locid="52466">Crafting Hall that specializes in Archery skills</string> -->
 		<string _locid="52467">Archery School</string>
 		<string _locid="52468">Gn_CraftHall_HuntingLodge__</string>
-		<string _locid="52469">Crafting Hall that specializes in Cavalry skills</string>
-		<string _locid="52470">Crafting Hall that specializes in Cavalry skills</string>
+		<string _locid="52469">Crafting School that creates equipment and consumables related to Cavalry units</string>
+		<string _locid="52470">Crafting School that creates equipment and consumables related to Cavalry units</string>
+		<!-- <string _locid="52469">Crafting Hall that specializes in Cavalry skills</string>
+		<string _locid="52470">Crafting Hall that specializes in Cavalry skills</string> -->
 		<string _locid="52471">Cavalry School</string>
 		<string _locid="52472">Gn_CraftHall_CavalryHall__</string>
-		<string _locid="52473">Crafting Hall that specializes in Infantry skills</string>
-		<string _locid="52474">Crafting Hall that specializes in Infantry skills</string>
+		<string _locid="52473">Crafting School that creates equipment and consumables related to Infantry units</string>
+		<string _locid="52474">Crafting School that creates equipment and consumables related to Infantry units</string>
+		<!-- <string _locid="52473">Crafting Hall that specializes in Infantry skills</string>
+		<string _locid="52474">Crafting Hall that specializes in Infantry skills</string> -->
 		<string _locid="52475">Infantry School</string>
 		<string _locid="52476">Gr_CraftHall_MilitaryCollege__</string>
-		<string _locid="52477">Crafting Hall that specializes in Siege skills</string>
-		<string _locid="52478">Crafting Hall that specializes in Siege skills</string>
+		<string _locid="52477">Crafting School that creates equipment and consumables related to Siege units</string>
+		<string _locid="52478">Crafting School that creates equipment and consumables related to Siege units</string>
+		<!-- <string _locid="52477">Crafting Hall that specializes in Siege skills</string>
+		<string _locid="52478">Crafting Hall that specializes in Siege skills</string> -->
 		<string _locid="52479">Engineering School</string>
 		<string _locid="52480">Gn_CraftHall_EngineeringCollege__</string>
-		<string _locid="52481">Crafting Hall that specializes in Building and Ship skills</string>
-		<string _locid="52482">Crafting Hall that specializes in Building and Ship skills</string>
+		<string _locid="52481">Crafting School that creates equipment and consumables related to Ships and Buildings</string>
+		<string _locid="52482">Crafting School that creates equipment and consumables related to Ships and Buildings</string>
+		<!-- <string _locid="52481">Crafting Hall that specializes in Building and Ship skills</string>
+		<string _locid="52482">Crafting Hall that specializes in Building and Ship skills</string> -->
 		<string _locid="52483">Construction School</string>
 		<string _locid="52484">Gn_CraftHall_BuildersHall__</string>
-		<string _locid="52485">Crafting Hall that specializes in Villagers&apos; skills</string>
-		<string _locid="52486">Crafting Hall that specializes in Villagers&apos; skills</string>
+		<string _locid="52485">Crafting School that creates equipment and consumables related to Villagers</string>
+		<string _locid="52486">Crafting School that creates equipment and consumables related to Villagers</string>
+		<!-- <string _locid="52485">Crafting Hall that specializes in Villagers&apos; skills</string>
+		<string _locid="52486">Crafting Hall that specializes in Villagers&apos; skills</string> -->
 		<string _locid="52487">Craftsmen School</string>
 		<string _locid="52488">Gn_CraftHall_GuildHall__</string>
 		<string _locid="52493">Produces Stone Blocks and other Materials</string>
@@ -3004,8 +3016,10 @@
 		<string _locid="52623">Camel</string>
 		<string _locid="52624" symbol="cStringConfirmTraitEditorApplyOverwrite">Do you want to replace this equipment? It will permanently bind the new item to your city.</string>
 		<string _locid="52625" symbol="cStringQuestRewardXP">%s XP</string>
-		<string _locid="52627">Crafting Hall that specializes in Priests&apos; skills</string>
-		<string _locid="52628">Crafting Hall that specializes in Priests&apos; skills</string>
+		<string _locid="52627">Crafting School that creates equipment and consumables related to Priest units</string>
+		<string _locid="52628">Crafting School that creates equipment and consumables related to Priest units</string>
+		<!-- <string _locid="52627">Crafting Hall that specializes in Priests&apos; skills</string>
+		<string _locid="52628">Crafting Hall that specializes in Priests&apos; skills</string> -->
 		<string _locid="52629">Grand Temple</string>
 		<string _locid="52630">Eg_CraftHall_GrandTemple__</string>
 		<string _locid="52631" symbol="cStringDamageOverTimeRate">%1s %2s damage over time rate by %3.0f</string>
@@ -3052,8 +3066,10 @@
 		<string _locid="52687">Send messages, Coin, or items to other players</string>
 		<string _locid="52688">Embassy</string>
 		<string _locid="52689">Gr_Cap_Embassy__</string>
-		<string _locid="52694">Crafting Hall that specializes in Priest skills</string>
-		<string _locid="52695">Crafting Hall that specializes in Priest skills</string>
+		<string _locid="52694">Crafting School that creates equipment and consumables related to Priest units</string>
+		<string _locid="52695">Crafting School that creates equipment and consumables related to Priest units</string>
+		<!-- <string _locid="52694">Crafting Hall that specializes in Priest skills</string>
+		<string _locid="52695">Crafting Hall that specializes in Priest skills</string> -->
 		<string _locid="52696">Religion School</string>
 		<string _locid="52697">Gn_CraftHall_GrandTemple__</string>
 		<string _locid="52698">Quick match PvP Building</string>
@@ -4028,8 +4044,8 @@
 		<string _locid="53875">Unlimited source of Food</string>
 		<string _locid="53876">Farm</string>
 		<string _locid="53877">Eg_Bldg_Farm__</string>
-		<string _locid="53878">Strong defensive Building, trains Elephants and advanced units</string>
-		<string _locid="53879">Strong defensive Building, trains Elephants and advanced units</string>
+		<string _locid="53878">Strong defensive Building, trains Elephants and advanced units, provides garrison for Villagers and Priestesses of Ra</string>
+		<string _locid="53879">Strong defensive Building, trains Elephants and advanced units, provides garrison for Villagers and Priestesses of Ra</string>
 		<string _locid="53880">Fortress</string>
 		<string _locid="53881">Eg_Bldg_Fortress__</string>
 		<string _locid="53882">Defensive Building and garrison</string>
@@ -4123,7 +4139,7 @@
 		<string _locid="53970">Ship Accessory</string>
 		<string _locid="53971">Reinforced Hull</string>
 		<string _locid="53972">Trains Villagers, resource drop site</string>
-		<string _locid="53973">Trains Villagers, resource drop site, increases population limit by 20</string>
+		<string _locid="53973">Trains Villagers, resource drop site, increases population limit by 20, provides garrison for Villagers and Priestesses of Ra</string>
 		<string _locid="53974">Town Center</string>
 		<string _locid="53975">Eg_Bldg_TownCenter__</string>
 		<string _locid="53976">Great Pyramid</string>
@@ -5711,7 +5727,7 @@
 		<string _locid="55715">Create equipment and consumables related to cavalry.</string>
 		<string _locid="55716">Create equipment and consumables related to infantry.</string>
 		<string _locid="55717">Create equipment and consumables related to siege.</string>
-		<string _locid="55718">Create equipment and consumables related to boats and buildings.</string>
+		<string _locid="55718">Create equipment and consumables related to ships and buildings.</string>
 		<string _locid="55719">Create equipment and consumables related to gatherers.</string>
 		<string _locid="55720">Create equipment and consumables related to priests.</string>
 		<string _locid="55721">Choose Crafting Schools at the Crafting Hall</string>
@@ -5820,7 +5836,8 @@
 		<string _locid="55827" symbol="cStringAdvancedItem">[Advanced]</string>
 		<string _locid="55828">Drag your consumables here for quick and easy access while on quests. Right-click to remove them.</string>
 		<string _locid="55829">Your Luggage Here!</string>
-		<string _locid="55830" symbol="cStringTransportDisplay">Can transport %d units</string>
+		<string _locid="55830" symbol="cStringTransportDisplay">Can transport &lt;color=1.0 1.0 0.0&gt;%d&lt;/color&gt; units</string>
+		<!-- <string _locid="55830" symbol="cStringTransportDisplay">Can transport %d units</string> -->
 		<string _locid="55831">Seagull flock</string>
 		<string _locid="55832">Seagull flock</string>
 		<string _locid="55833">Seagull Flock</string>
@@ -7342,8 +7359,10 @@
 		<string _locid="57384">Aggressive</string>
 		<string _locid="57385">Pack</string>
 		<string _locid="57386">Unpack</string>
-		<string _locid="57387" symbol="cStringMouseoverMailRead">Click to move to your inventory</string>
-		<string _locid="57388" symbol="cStringMouseoverMailCompose">Click to return to your inventory</string>
+		<string _locid="57387" symbol="cStringMouseoverMailRead">Right-click to move to your inventory</string>
+		<string _locid="57388" symbol="cStringMouseoverMailCompose">Right-click to return to your inventory</string>
+		<!-- <string _locid="57387" symbol="cStringMouseoverMailRead">Click to move to your inventory</string>
+		<string _locid="57388" symbol="cStringMouseoverMailCompose">Click to return to your inventory</string>-->
 		<string _locid="57389">MAIL</string>
 		<string _locid="57390" symbol="cStringLoginDialogLoginTitle">Logging In</string>
 		<string _locid="57391" symbol="cStringLoginDialogDeletingCity">Deleting City</string>
@@ -8204,7 +8223,7 @@
 		<string _locid="58489">Caravan</string>
 		<string _locid="58490">Ce_Civ_Caravan__</string>
 		<string _locid="58491">Trains Villagers, resource drop site</string>
-		<string _locid="58492">Trains Villagers, resource drop site, increases population limit by 20</string>
+		<string _locid="58492">Trains Villagers, resource drop site, increases population limit by 20, provides garrison for Villagers</string>
 		<string _locid="58493">Town Center</string>
 		<string _locid="58494">Ce_Bldg_TownCenter__</string>
 		<string _locid="58495">Trains Ships, resource drop site</string>
@@ -8235,8 +8254,8 @@
 		<string _locid="58520">Exchanges resources, trains Caravans</string>
 		<string _locid="58521">Market</string>
 		<string _locid="58522">Ce_Bldg_Market__</string>
-		<string _locid="58523">Defensive building and garrison</string>
-		<string _locid="58524">Defensive building, provides garrison for Villagers</string>
+		<string _locid="58523">Defensive Building and garrison</string>
+		<string _locid="58524">Defensive Building, provides garrison for Villagers</string>
 		<string _locid="58525">Guard Tower</string>
 		<string _locid="58526">Ce_Bldg_GuardTower__</string>
 		<string _locid="58527">Researches unit upgrades</string>
@@ -8259,8 +8278,8 @@
 		<string _locid="58544">Researches Infantry upgrades</string>
 		<string _locid="58545">Bard Hall</string>
 		<string _locid="58546">Ce_Bldg_BardHall__</string>
-		<string _locid="58547">Strong defensive Building, trains advanced units</string>
-		<string _locid="58548">Strong defensive Building, trains advanced units</string>
+		<string _locid="58547">Strong defensive Building, trains advanced units, provides garrison for Villagers</string>
+		<string _locid="58548">Strong defensive Building, trains advanced units, provides garrison for Villagers</string>
 		<string _locid="58549">Fortress</string>
 		<string _locid="58550">Ce_Bldg_Fortress__</string>
 		<string _locid="58551">Defensive boundary</string>
@@ -8751,8 +8770,10 @@
 		<string _locid="59100">Star Bonus Fortress Damage upgrade 1</string>
 		<string _locid="59102">Star Bonus Market Trickle upgrade 1</string>
 		<string _locid="59104">Star Caravan Speed upgrade 1</string>
-		<string _locid="59105">Crafting hall that specializes in Accessory skills</string>
-		<string _locid="59106">Crafting hall that specializes in Accessory skills</string>
+		<string _locid="59105">Crafting School that creates equipment and consumables exclusive to the Celtic civilization</string>
+		<string _locid="59106">Crafting School that creates equipment and consumables exclusive to the Celtic civilization</string>
+		<!-- <string _locid="59105">Crafting hall that specializes in Accessory skills</string>
+		<string _locid="59106">Crafting hall that specializes in Accessory skills</string> -->
 		<string _locid="59107">Metalworking School</string>
 		<string _locid="59108">Gn_CraftHall_MetalWorking__</string>
 		<string _locid="59109">Metalworking</string>
@@ -10452,8 +10473,8 @@
 		<string _locid="61007">Unlimited source of Food</string>
 		<string _locid="61008">Farm</string>
 		<string _locid="61009">Pe_Bldg_Farm__</string>
-		<string _locid="61010">Strong defensive Building, trains advanced units</string>
-		<string _locid="61011">Strong defensive Building, trains advanced units</string>
+		<string _locid="61010">Strong defensive Building, trains advanced units, provides garrison for Villagers</string>
+		<string _locid="61011">Strong defensive Building, trains advanced units, provides garrison for Villagers</string>
 		<string _locid="61012">Fortress</string>
 		<string _locid="61013">Pe_Bldg_Fortress__</string>
 		<string _locid="61014">Star Tech: Cyrus&apos; Might upgrade 1</string>
@@ -10487,7 +10508,7 @@
 		<string _locid="61042">Storehouse</string>
 		<string _locid="61043">Pe_Bldg_StoreHouse__</string>
 		<string _locid="61048">Trains Villagers, resource drop site</string>
-		<string _locid="61049">Trains Villagers, resource drop site, increases population limit by 20</string>
+		<string _locid="61049">Trains Villagers, resource drop site, increases population limit by 20, provides garrison for Villagers</string>
 		<string _locid="61050">Town Center</string>
 		<string _locid="61051">Pe_Bldg_TownCenter__</string>
 		<string _locid="61052">Gate of All Nations</string>
@@ -12106,7 +12127,8 @@
 		<string _locid="63411">Full access at any level! </string>
 		<string _locid="63412">All units and tech unlocked! </string>
 		<string _locid="63413">Gear for visuals, not stats!</string>
-		<string _locid="63570" symbol="cStringNoStatGear">This item only provides a visual upgrade while in Champion PvP</string>
+		<string _locid="63570" symbol="cStringNoStatGear">This item only provides a visual upgrade while in Champion Mode</string>
+		<!-- <string _locid="63570" symbol="cStringNoStatGear">This item only provides a visual upgrade while in Champion PvP</string> -->
 		<string _locid="63584">Ally Defeated!</string>
 		<string _locid="63585">Enemy Defeated!</string>
 		<string _locid="63586">Ally Wonder Under Construction</string>
@@ -12236,7 +12258,7 @@
 		<string _locid="63818">Con_Inf_WolfBerserker__</string>
 		<string _locid="63819">Gathers wood</string>
 		<string _locid="63820">Gathers wood</string>
-		<string _locid="63821">Elephant Gatherer</string>
+		<string _locid="63821">Wood Gathering Elephant</string>
 		<string _locid="63822">Con_Civ_WoodElephant__</string>
 		<string _locid="63823">Good all-around combat ship</string>
 		<string _locid="63824">Good all-around combat ship</string>
@@ -12408,7 +12430,7 @@
 		<string _locid="64032">Villager</string>
 		<string _locid="64033">A01_Civ_Villager__</string>
 		<string _locid="64034">Trains Villagers, resource drop site</string>
-		<string _locid="64035">Trains Villagers, resource drop site, increases population limit by 20</string>
+		<string _locid="64035">Trains Villagers, resource drop site, increases population limit by 20, provides garrison for Villagers</string>
 		<string _locid="64036">League Hall</string>
 		<string _locid="64037">A01_Bldg_TownCenter__</string>
 		<string _locid="64038">Converts enemy units, heals friendly units out of combat</string>
@@ -12444,11 +12466,11 @@
 		<string _locid="64068">Villager</string>
 		<string _locid="64069">A03_Civ_Villager__</string>
 		<string _locid="64070">Trains Villagers, resource drop site</string>
-		<string _locid="64071">Trains Villagers, resource drop site, increases population limit by 20</string>
+		<string _locid="64071">Trains Villagers, resource drop site, increases population limit by 20, provides garrison for Villagers</string>
 		<string _locid="64072">Council Hall</string>
 		<string _locid="64073">A02_Bldg_TownCenter__</string>
 		<string _locid="64074">Trains Villagers, resource drop site</string>
-		<string _locid="64075">Trains Villagers, resource drop site, increases population limit by 20</string>
+		<string _locid="64075">Trains Villagers, resource drop site, increases population limit by 20, provides garrison for Villagers</string>
 		<string _locid="64076">Legion Hall</string>
 		<string _locid="64077">A03_Bldg_TownCenter__</string>
 		<string _locid="64078" symbol="cStringMailExpiresOn">Expires on</string>
@@ -14287,8 +14309,8 @@
 		<string _locid="65979">Converts enemy units, heals friendly units out of combat</string>
 		<string _locid="65980">Priest</string>
 		<string _locid="65981">Ba_Spc_Priest__</string>
-		<string _locid="65982">Trains Villagers, resource drop site</string>
-		<string _locid="65983">Trains Villagers, resource drop site, increases population limit by 20</string>
+		<string _locid="65982">Trains Villagers and Ox Carts, resource drop site</string>
+		<string _locid="65983">Trains Villagers and Ox Carts, resource drop site, increases population limit by 20, provides garrison for Villagers</string>
 		<string _locid="65984">Town Center</string>
 		<string _locid="65985">Ba_Bldg_TownCenter__</string>
 		<string _locid="65986">Trains Ships, resource drop site</string>
@@ -14344,8 +14366,8 @@
 		<string _locid="66035">Researches advanced upgrades</string>
 		<string _locid="66036">Academy</string>
 		<string _locid="66037">Ba_Bldg_Academy__</string>
-		<string _locid="66038">Strong defensive Building, trains advanced units</string>
-		<string _locid="66039">Strong defensive Building, trains advanced units</string>
+		<string _locid="66038">Strong defensive Building, trains advanced units, provides garrison for Villagers</string>
+		<string _locid="66039">Strong defensive Building, trains advanced units, provides garrison for Villagers</string>
 		<string _locid="66040">Fortress</string>
 		<string _locid="66041">Ba_Bldg_Fortress__</string>
 		<string _locid="66042">Hanging Gardens</string>
@@ -15443,7 +15465,7 @@
 		<string _locid="67140">War Dog</string>
 		<string _locid="67141">No_Cav_WarDog__</string>
 		<string _locid="67142">Trains Villagers, resource drop site</string>
-		<string _locid="67143">Trains Villagers, resource drop site, increases population limit by 20</string>
+		<string _locid="67143">Trains Villagers, resource drop site, increases population limit by 20, provides garrison for Villagers</string>
 		<string _locid="67144">Town Center</string>
 		<string _locid="67145">No_Bldg_TownCenter__</string>
 		<string _locid="67146">Trains Ships, resource drop site</string>
@@ -15498,8 +15520,8 @@
 		<string _locid="67195">Researches advanced upgrades</string>
 		<string _locid="67196">Pen</string>
 		<string _locid="67197">No_Bldg_Pen__</string>
-		<string _locid="67198">Strong defensive Building, trains advanced units</string>
-		<string _locid="67199">Strong defensive Building, trains advanced units</string>
+		<string _locid="67198">Strong defensive Building, trains advanced units, provides garrison for Villagers</string>
+		<string _locid="67199">Strong defensive Building, trains advanced units, provides garrison for Villagers</string>
 		<string _locid="67200">Fortress</string>
 		<string _locid="67201">No_Bldg_Fortress__</string>
 		<string _locid="67202">Dragonship</string>
@@ -17328,7 +17350,8 @@
 		<!-- Bahram's Lottery -->
 		<string _locid="140280">Bahram&apos;s Lottery</string>
 		<string _locid="140281">Welcome to Bahram&apos;s Lottery! Every week, one lucky ticket will win the Jackpot! \n\n\n The more tickets I sell, the more money you win! Soon you may be as rich as me! \n\n\n\n As a good friend once told me, we are the architects of our own fortune. If you do not play with Bahram, then you cannot win from Bahram!</string>
-		<string _locid="140282">Previous Winner</string>
+		<string _locid="140282">Last Week&apos;s Jackpot</string>
+		<!-- <string _locid="140282">Previous Winner</string> -->
 		<string _locid="140283">Player1Name</string>
 		<string _locid="140284">Player1Amount</string>
 		<string _locid="140285">Player2Name</string>
@@ -18143,7 +18166,7 @@
 		<string _locid="191011">Top 33%:</string>
 		<string _locid="191012">Top 66%:</string>
 		<string _locid="191013">Participation:</string>
-		<string _locid="191014">Rewards are sent to your &lt;color=1.0 1.0 0.0&gt;Mail Box&lt;/color&gt; at the end of the Season.</string>
+		<string _locid="191014">Rewards are sent to your &lt;color=1.0 1.0 0.0&gt;Mail Box&lt;/color&gt; at the end of the season.</string>
 		<string _locid="191015">Victories</string>
 		<string _locid="191016">Defeats</string>
 		<string _locid="191017">You need a score of at least %d to qualify for these rewards</string>
@@ -19174,6 +19197,21 @@
 		<!-- == -->
 		<string _locid="210501">Effective against Ships and Buildings</string>
 		<string _locid="210502">Effective against Ships and Buildings</string>
+		<!-- Arena Additional Strings -->
+		<string _locid="210503">Available game modes are:\n \n&lt;color=1.0 1.0 0.0&gt;Standard&lt;/color&gt;: Win by destroying all enemy Town Centers\n&lt;color=1.0 1.0 0.0&gt;Deathmatch&lt;/color&gt;: Start with high resources\n&lt;color=1.0 1.0 0.0&gt;Lightning&lt;/color&gt;: Play at high speed \n \n(See the additional information panel for details.)</string>
+		<string _locid="210504">Civilizations that start with 200 Food, 200 Wood, 150 Gold and 0 Stone: \n ● Greeks \n ● Egyptians \n ● Persians \n ● Celts \n ● Indians \n------ \nCivilizations that start with 250 Food, 150 Wood, 150 Gold and 0 Stone: \n ● Romans \n ● Babylonians \n ● Norse</string>
+		<string _locid="210505">Game Modes</string>
+		<string _locid="210506">Toggle Additional Information Panel</string>
+		<string _locid="210507">The default game mode. Destroy all enemy Town Centers to win.</string>
+		<string _locid="210508">Start with high resources and quickly build an army.</string>
+		<string _locid="210509">Play at high speed, with limited number of economy units.</string>
+		<string _locid="210510">Selecting the "Random" option will randomly select one of the other starting resource options.</string>
+		<string _locid="210511">Starting Resources</string>
+		<string _locid="210512">Standard/Lightning</string>
+		<!-- Deathmatch Mode Rules -->
+		<string _locid="210513">● Players start with 20,000 Food, 20,000 Wood, 15,000 Gold and 10,000 Stone (with other resource options being 7,500/7,500/5,000/2,500, 30,000/30,000/22,500/15,000 and 999,999/999,999/999,999/999,999) \n● Aging Up is instant (Egyptians and Babylonians build their Age Up buildings instantly). \n● ALL Upgrades are completely free and research instantly upon meeting the prerequisites. \n● ALL Priest units heal and convert twice as fast. \n● Guard Towers have a Build Limit of 20, Fortresses have a Build Limit of 8. \n● Wonders are disabled. \n● Babylonian Ziggurats and Egyptian Temples are free and build instantly, but have a Build Limit of 5 each. \n● Celtic Houses build instantly.</string>
+		<!-- Lightning Mode Rules -->
+		<string _locid="210514">● Players start with standard resource amounts. \n● All Buildings build 5x as fast (excluding Babylonian Ziggurats and Egyptian Temples). \n● All Economic units train 2x as fast. \n● All Economic units have Build Limits: \n   - Villagers: 25 \n   - Caravans: 10 \n   - Fishing Boats: 15 \n   - Merchant Transports: 10 \n   - Roman Engineers: 5 \n   - Indian Gatherer Elephants: 3. \n● Villagers (and Gatherer Elephants) gather all resources 5x faster and carry 2x as much. \n● Caravans trade for 5x more Gold and carry 450 additional gold per trip (for a total of 750 Gold per trip). \n● Fishing Boats gather Fish 5x faster and carry 2x more. \n● Merchant Transports trade for 5x more Gold and carry 450 additional gold per trip (for a total of 750 Gold per trip).</string>
 		<!-- ====================================================-->
 		<!-- Ranked Seasonal Progress (210600-210799) -->
 		<!-- ====================================================-->
@@ -19334,6 +19372,10 @@
 		<string _locid="300037" symbol="cStringConvertMaxRange">Conversion Maximum Range:</string>
 		<string _locid="300038" symbol="cStringHealMaxRange">Healing Maximum Range:</string>
 		<string _locid="300039" symbol="cStringIgnoreArmorEffect">Ignore Armor: %s%.1f%%</string>
+		<string _locid="300040" symbol="cStringUntradeable">CANNOT TRADE</string>
+		<string _locid="300041" symbol="cStringConsumableBarConsumableContext">Click to use from consumable bar</string>
+		<string _locid="300042" symbol="cStringTradeAdd">Right-click to add to trade</string>
+		<string _locid="300043" symbol="cStringGarrisonDisplay">Can garrison &lt;color=1.0 1.0 0.0&gt;%d&lt;/color&gt; units</string>
 		<!-- ====================================================-->
 		<!-- PDLC Store Fix (301000-301999) -->
 		<string _locid="301000">Exclusive Advisors</string>
@@ -19755,8 +19797,8 @@
 		<string _locid="400189">Breaks down items into Materials</string>
 		<string _locid="400190">Roman Forge</string>
 		<string _locid="400191">Ro_Cap_BasicStoreRome05__RomanForge</string>
-		<string _locid="400192">Trains Villagers and Engineers, resource drop site</string>
-		<string _locid="400193">Trains Villagers and Engineers, resource drop site, increases population limit by 20</string>
+		<string _locid="400192">Trains Villagers and Engineers, resource drop site, provides garrison for Villagers and Engineers</string>
+		<string _locid="400193">Trains Villagers and Engineers, resource drop site, increases population limit by 20, provides garrison for Villagers and Engineers</string>
 		<string _locid="400194">Env_PersiaRocks__</string>
 		<string _locid="400195">Persian Flagpole</string>
 		<string _locid="400196">Van_Cap_Flagpole4__Persian</string>
@@ -19765,6 +19807,10 @@
 		<string _locid="400199">A beautiful Persian carpet</string>
 		<string _locid="400200">Persian Carpet</string>
 		<string _locid="400201">Env_PersianCarpets_</string>
+		<string _locid="400202">Defensive Building, provides garrison for Villagers and Engineers</string>
+		<string _locid="400203">Defensive Building, provides garrison for Villagers and Engineers</string>
+		<string _locid="400204">Strong defensive Building, trains advanced units, provides garrison for Villagers and Engineers</string>
+		<string _locid="400205">Strong defensive Building, trains advanced units, provides garrison for Villagers and Engineers</string>
 		<!-- ==================================================== -->
 		<!-- Units (410001-420000) -->
 		<!-- ==================================================== -->
@@ -20314,7 +20360,7 @@
 		<string _locid="600004">Visit Discord</string>
 		<string _locid="600005">Visit our Forums and Discord for the latest updates and information!</string>
 		<!-- This is the patch notes string -->
-		<string _locid="600006">- Winter Event 2021 now available. \n \nBalance Changes:\n---------- \n- \n\n---------- \n \nSparta PvP Updates:\n---------- \n- \n---------- \n \nQuest Updates: \n---------- \n- \n---------- \n \nBugfixes: \n---------- \n - Fixed an issue where Great Axes with the Snare effect did not properly grant Norse Throwing Axemen Snare. (Affected Items: Brann's Boar-Slaying Battle Axe, Legendary Whirlwind Axe, Platanos' War Axe, Limb Chopper) \n - Fixed an issue where certain upgrades or effects that reduce the population count of a unit would incorrectly calculate total remaining population if other units' corpses are present on the map at the moment the population count is recalculated. \n---------- \n \nChampion Mode:\n----------\n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldGreece4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Greeks&lt;/color&gt;: \n  - Hoplite: Gold cost reverted back to 40g, from 35g. \n  - Sarissophoroi: DPS increased to 12, from 11. Bonus vs Ranged reduced to 3.0x, from 3.5x. Bonus vs Villagers removed, from 1.2x. \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldEgypt4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Egyptians&lt;/color&gt;: \n  - \n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC03_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Celts&lt;/color&gt;: \n  - \n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC04_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Persians&lt;/color&gt;: \n  - Mounted Archer: Movement Speed increased to 8.5, from 8. َAttack Speed increased by 50%, Attack Damage reduced by 33% (No change in DPS with this change). DPS increased to 10, from 8. Bonus vs Cavalry reduced to 4.0x, from 5.0x. \n  - Mounted Archer Champion: Now grants +30% Bonus vs Cavalry, from +20%. \n\n------ \n\n- &lt;icon=&quot;(8)(Celeste/UserInterface/Avatar/RegionShieldC05_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Romans&lt;/color&gt;: \n  - Praetorium: Cost increased to 225w, from 200w. \n  - Praesidium Upgrade: Now grants +20% Health, from +50%. Cost increased to 200w/100s, from 150w. \n  - Legionary: Hitpoints reduced to 240, from 250. \n  - Decurion: Cost reduced to 70f/90g, from 75f/95g. Hitpoints reduced to 720, from 750. Baseline Health Regeneration reduced to 0.5 Health Per Second, from 1.5. \n  - Decurion Champion: Now also grants +1 Health Regen. Per Second. Cost increased to 350g, from 300g. \n  - Centurion: Melee-Infantry Armor reduced to 0.40, from 0.50. Pierce Armor reduced to 0.20, from 0.30. Cost increased to 65f/115g, from 65f/110g. \n  - Engineer: Training Time increased to 15 seconds, from 10. Cost increased to 40f/40w, from 35f/35w. Build and Repair Rate reduced to 1.25, from 1.35. \n  - Bolster: Now increases Engineers' Build Rate by +35%, from +50%. Cost increased to 175w/175g, from 125w/125g. \n  - Clinicus: Cost increased to 125g, from 100g. \n  - Enneris: DPS reduced to 20, from 27. Training Time increased to 30s, from 27s. Crush Armor increased to 0.30, from 0.00\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC06_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Babylonians&lt;/color&gt;: \n  - Bowman: Hitpoints increased to 115, from 110. \n  - Lancer: Hitpoints increased to 430, from 420. \n  - Mounted Archer: Movement Speed increased to 8.5, from 8. َAttack Speed increased by 50%, Attack Damage reduced by 33% (No change in DPS with this change). DPS increased to 9, from 7. Bonus vs Cavalry reduced to 4.75x, from 6.0x. \n------  \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC07_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Norse&lt;/color&gt;: \n  - Throwing Axeman: Now has 0.30 baseline Snare Resistance. \n------  \n- &lt;icon=&quot;(8)(UserInterface/Quest/QuestType_Global_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Global Changes&lt;/color&gt;: \n \n  - Merchant Transport: Cost increased to 200w, from 150w. Hitpoints reduced to 500, from 600. Attack Range reduced to 12, from 18. \n  - Fishing Boat: Attack Range reduced to 12, from 18. \n---------- \n \nArt Updates: \n---------- \n-  \n---------- \n \nUI Updates: \n- \n---------- \n- \n---------- \n \nOther Updates:\n---------- \n- \n---------- \n \nXLive Changes: \n---------- \n- \n---------- \n \nBackend Changes: \n---------- \n- Added the ability to reward players with Recipes as part of Quest rewards. \n----------</string>
+		<string _locid="600006">&lt;icon=&quot;(8)(Celeste/UserInterface/Game_Modes/Arena/Setting_GameMode_Deathmatch)&quot;&gt; Deathmatch and &lt;icon=&quot;(8)(Celeste/UserInterface/Game_Modes/Arena/Setting_GameMode_Lightning)&quot;&gt; Lightning game modes now available in the Arena. Details about these two game modes will be made available in a separate blog. \n \n- Balance Changes:\n---------- \n-  \n\n---------- \n \n- Map Updates: \n---------- \n- Hillfort: Optimized Gold Deposit and Stone Mine spawns. \n- Teutoburg Forest: Added a guaranteed hunt patch per player. Increased the map size scaling in games larger than 1v1. \n---------- \n \nSparta PvP Updates:\n---------- \n- \n---------- \n \nBugfixes: \n---------- \n - Fixed an issue where the Roman Engineer was not disabled as intended in the "Tiny" PvP map. \n \n---------- \nChampion Mode:\n----------\n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldGreece4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Greeks&lt;/color&gt;: \n  - \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldEgypt4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Egyptians&lt;/color&gt;: \n  - \n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC03_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Celts&lt;/color&gt;: \n  - \n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC04_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Persians&lt;/color&gt;: \n  - Asabara: Bonus Damage vs Ranged increased to 1.75x, from 1.5x. \n  - Spearman: Bonus Damage vs Cavalry increased to 3.75x, from 3.5x. Cost reduced to 35f/30g, from 40f/30g. \n  - Ram Ship: Bonus Damage vs Ships reduced to 2.5x, from 3.0x. \n  - Shield Wall: Upgrade cost reduced to 125f/125g, from 150f/150g. \n\n------ \n\n- &lt;icon=&quot;(8)(Celeste/UserInterface/Avatar/RegionShieldC05_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Romans&lt;/color&gt;: \n  - \n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC06_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Babylonians&lt;/color&gt;: \n  - Ram Ship: Bonus Damage vs Ships reduced to 2.5x, from 3.0x. \n------  \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC07_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Norse&lt;/color&gt;: \n  - Spearman: Bonus Damage vs Cavalry increased to 2.75x, from 2.5x. \n  - Skirmisher: Hitpoints increased to 115, from 110.  \n  - Raider: Bonus Damage vs Ranged increased to 2.25x, from 2.0x. Baseline Snare Resistance increased to 0.30, from 0.20. \n------  \n- &lt;icon=&quot;(8)(UserInterface/Quest/QuestType_Global_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Global Changes&lt;/color&gt;: \n \n  - \n---------- \n \nArt Updates: \n---------- \n-  \n---------- \n \nUI Updates: \n-  \n---------- \n- Improved the Skirmish Hall Hero Selection interface. \n- Upated the hover-over tooltips for all Crafting Schools (Engineering School, Metalworking School, etc.) to display correct information. \n- Added several new tooltips for unit garrison information. Units and buildings that can garrison other units now display their maximum garrison capacity on their hover-over tooltips. \n- Updated the Champion Mode gear statistic tooltip to mention "Champion Mode" instead of "Champion PvP". \n- Optimized the minimap terrain colors for the Tundra terrain set for better readability. \n- "Train Only Town Center Units" optional objective renamed to "Train Only Town Center and Economy Units" for better accuracy. \n---------- \n \nOther Updates:\n---------- \n-  \n---------- \n \nXLive Changes: \n---------- \n- \n---------- \n \nBackend Changes: \n---------- \n- \n----------</string>
 		<!-- == -->
 	</language>
 </stringtable>

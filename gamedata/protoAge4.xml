@@ -53818,8 +53818,10 @@
 		<PlacementFile>QuestGiverBldg.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\WarCouncil_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarWarCouncil_ua</PortraitIcon>
-		<RolloverTextID>60454</RolloverTextID>
-		<ShortRolloverTextID>60453</ShortRolloverTextID>
+		<RolloverTextID>208009</RolloverTextID>
+		<ShortRolloverTextID>208009</ShortRolloverTextID>
+		<!-- <RolloverTextID>60454</RolloverTextID>
+		<ShortRolloverTextID>60453</ShortRolloverTextID> -->
 		<InitialHitpoints>10000.0000</InitialHitpoints>
 		<MaxHitpoints>10000.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
@@ -114199,8 +114201,8 @@
 		<PlacementFile>watchtower.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Fortress64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarFort_ua</PortraitIcon>
-		<RolloverTextID>66039</RolloverTextID>
-		<ShortRolloverTextID>66038</ShortRolloverTextID>
+		<RolloverTextID>400204</RolloverTextID>
+		<ShortRolloverTextID>400205</ShortRolloverTextID>
 		<InitialHitpoints>8500.0000</InitialHitpoints>
 		<MaxHitpoints>8500.0000</MaxHitpoints>
 		<LOS>44.0000</LOS>
@@ -115267,8 +115269,8 @@
 		<PlacementFile>watchtower.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Tower64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarTower_ua</PortraitIcon>
-		<RolloverTextID>66011</RolloverTextID>
-		<ShortRolloverTextID>66010</ShortRolloverTextID>
+		<RolloverTextID>400202</RolloverTextID>
+		<ShortRolloverTextID>400203</ShortRolloverTextID>
 		<InitialHitpoints>1200.0000</InitialHitpoints>
 		<MaxHitpoints>1200.0000</MaxHitpoints>
 		<LOS>32.0000</LOS>

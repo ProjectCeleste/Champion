@@ -67,7 +67,7 @@
 		<string _locid="700144">Saddle Bags</string>
 		<string _locid="700145">Improves &lt;color=0.32 0.65 1.0&gt;Caravan&lt;/color&gt; trading.*&lt;color=0.0 1.0 0.0&gt;+20% Gold Trade&lt;/color&gt;</string>
 		<string _locid="700146">Fortress</string>
-		<string _locid="700147">A strong defensive building. Trains &lt;color=0.32 0.65 1.0&gt;Palintonons&lt;/color&gt; and Advisor units.</string>
+		<string _locid="700147">A strong defensive building. Trains &lt;color=0.32 0.65 1.0&gt;Palintonons&lt;/color&gt; and Advisor units. Provides garrison for &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;.</string>
 		<string _locid="700148">Palintonon</string>
 		<string _locid="700149">A superior long-range Siege unit, the Palintonon reduces heavy defenses to rubble in a matter of seconds.</string>
 		<string _locid="700158">Academy</string>
@@ -137,7 +137,7 @@
 		<string _locid="700367">Improves &lt;color=0.32 0.65 1.0&gt;Priest&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Conversion Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;</string>
 		<string _locid="700376">A resource drop site, used to shorten gathering distances.</string>
 		<string _locid="700377">Town Center</string>
-		<string _locid="700378">Trains &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;. Provides a resource drop site. Increases population limit by 20.</string>
+		<string _locid="700378">Trains &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;. Provides a resource drop site. Increases population limit by 20. Provides garrison for &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;.</string>
 		<string _locid="700379">Villager</string>
 		<string _locid="700380">A basic worker unit, the Villager gathers resources, builds Buildings, and repairs damaged Buildings and Siege units.</string>
 		<string _locid="700381">Slinger</string>
@@ -165,7 +165,7 @@
 		<string _locid="700421">Hurling boulders across the battlefield, the Catapult lays waste to both Ranged units and Buildings.</string>
 		<string _locid="700422">Catapult Champion</string>
 		<string _locid="700423">Improves &lt;color=0.32 0.65 1.0&gt;Catapult&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Damage&lt;/color&gt;</string>
-		<string _locid="700430">A strong defensive building. Trains &lt;color=0.32 0.65 1.0&gt;War Elephants&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Elephant Archers&lt;/color&gt;, and Advisor units.</string>
+		<string _locid="700430">A strong defensive building. Trains &lt;color=0.32 0.65 1.0&gt;War Elephants&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Elephant Archers&lt;/color&gt;, and Advisor units. Provides garrison for &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Priestesses of Ra&lt;/color&gt;.</string>
 		<string _locid="700431">War Academy</string>
 		<string _locid="700432">Temple of Ra</string>
 		<string _locid="700434">Temple of Set</string>
@@ -283,7 +283,7 @@
 		<string _locid="700636">Heavily armored, the Champion shrugs off most attacks while cleaving its foes, dealing area damage to other enemies nearby.</string>
 		<string _locid="700637">A durable chariot, the Carpentom excels at defeating other large Ranged units.</string>
 		<string _locid="700638">Feared for its mobility and power, the Woad Raider charges into battle with a devastating attack.</string>
-		<string _locid="700639">A strong defensive building. Trains &lt;color=0.32 0.65 1.0&gt;Rams&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Stone Throwers&lt;/color&gt;, and Advisor units.</string>
+		<string _locid="700639">A strong defensive building. Trains &lt;color=0.32 0.65 1.0&gt;Rams&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Stone Throwers&lt;/color&gt;, and Advisor units. Provides garrison for &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;.</string>
 		<string _locid="700640">Garrisons and protects &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt; for more efficient gathering of Gold.*&lt;color=0.0 1.0 0.0&gt;+50% Gold Conservation&lt;/color&gt;</string>
 		<string _locid="700641">Adept in both combat and healing, the Druid also boosts the damage of friendly injured units. \n\n(Boosts the damage of nearby friendly units by 20% while healing them.)</string>
 		<!-- <string _locid="700641">Adept in both combat and healing, the Druid also boosts the damage of friendly injured units.</string> -->
@@ -604,17 +604,17 @@
 		<string _locid="701183">Farbjoðr</string>
 		<string _locid="701185">Dragging a giant boulder by hand, the Farbjoðr makes quick work of any Building in its way.</string>
 		<string _locid="701186">Farbjoðr Champion</string>
-		<string _locid="701209">A strong defensive building. Trains &lt;color=0.32 0.65 1.0&gt;Farbjoðr&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Log Throwers&lt;/color&gt;.</string>
+		<string _locid="701209">A strong defensive building. Trains &lt;color=0.32 0.65 1.0&gt;Farbjoðr&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Log Throwers&lt;/color&gt;. Provides garrison for &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;.</string>
 		<!-- ORG <string _locid="701209">A strong defensive building. Trains &lt;color=0.32 0.65 1.0&gt;Farbjoðr&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Log Throwers&lt;/color&gt;, and Advisor units.</string> -->
 		<string _locid="701210">The most basic military unit, the Spearman excels at overcoming Cavalry. Builds military and defensive &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.</string>
 		<string _locid="701211">Trains &lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Slinger&lt;/color&gt; units.</string>
-		<string _locid="701212">A strong defensive building. Trains &lt;color=0.32 0.65 1.0&gt;Palintonons&lt;/color&gt;.</string>
+		<string _locid="701212">A strong defensive building. Trains &lt;color=0.32 0.65 1.0&gt;Palintonons&lt;/color&gt;. Provides garrison for &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;.</string>
 		<!-- EDIT ADDED FOR BABYLONIAN FORTRESS -->
 		<string _locid="701213">Increases population limit by 5. \n\nRequired for advancing civilization to Bronze, Silver and Golden Age. \n\nNumber of Houses required: \n\n- &lt;color=0.94 0.51 0.23&gt;Bronze Age&lt;/color&gt;: 3 \n\n- &lt;color=0.58 0.74 0.81&gt;Silver Age&lt;/color&gt;: 8 \n\n- &lt;color=0.92 0.64 0.19&gt;Golden Age&lt;/color&gt;: 20</string>
 		<!-- Norse Raven -->
 		<string _locid="701214">Raven</string>
 		<string _locid="701215">Summoned by the Seer, the Raven flies around and gathers critical information.\nIt can bypass land obstacles and can only be attacked by units with a ranged attack.</string>
-		<string _locid="701216">Trains &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt; and  &lt;color=0.32 0.65 1.0&gt;Ox Carts&lt;/color&gt;. Provides a resource drop site. Increases population limit by 20.</string>
+		<string _locid="701216">Trains &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt; and  &lt;color=0.32 0.65 1.0&gt;Ox Carts&lt;/color&gt;. Provides a resource drop site. Increases population limit by 20. Provides garrison for &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;.</string>
 		<!-- ====================================================-->
 		<!--  Roman Strings (703001-705000) -->
 		<!-- ====================================================-->
@@ -733,6 +733,10 @@
 		<string _locid="703111">Improves &lt;color=0.32 0.65 1.0&gt;Clinicus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Area Heal&lt;/color&gt;</string>
 		<string _locid="703112">Roma Invicta</string>
 		<string _locid="703113">Improves &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Centurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Aquilifer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Primus Pilus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+4&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+4&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Centurion&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+2&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Aquilifer&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;</string>
-		<string _locid="703114">Trains &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt; and  &lt;color=0.32 0.65 1.0&gt;Engineers&lt;/color&gt;. Provides a resource drop site. Increases population limit by 20.</string>
+		<string _locid="703114">Trains &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Engineers&lt;/color&gt;. Provides a resource drop site. Increases population limit by 20. Provides garrison for &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Engineers&lt;/color&gt;.</string>
+		<string _locid="703115">Trains &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;. Provides a resource drop site. Increases population limit by 20. Provides garrison for &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Priestesses of Ra&lt;/color&gt;.</string>
+		<string _locid="703116">A basic defensive building. Provides garrison for &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Engineers&lt;/color&gt;.</string>
+		<string _locid="703117">A basic defensive building. Provides garrison for &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Priestesses of Ra&lt;/color&gt;.</string>
+		<string _locid="703118">A strong defensive building. Trains &lt;color=0.32 0.65 1.0&gt;Palintonons&lt;/color&gt;. Provides garrison for &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Engineers&lt;/color&gt;.</string>
 	</language>
 </stringtable>

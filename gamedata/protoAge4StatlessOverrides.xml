@@ -285,6 +285,7 @@
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<Damage>19.000000</Damage>
+			<DamageBonus type ='AbstractArcher'>1.750000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Arc_MountedArcher">
@@ -363,7 +364,7 @@
 		<Cost resourcetype="Wood">125.0000</Cost>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<DamageBonus type ='Ship'>3.000000</DamageBonus>
+			<DamageBonus type ='Ship'>2.500000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<!-- ===============================-->
@@ -664,7 +665,7 @@
 		<Cost resourcetype="Wood">125.0000</Cost>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<DamageBonus type ='Ship'>3.000000</DamageBonus>
+			<DamageBonus type ='Ship'>2.500000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<!-- ===============================-->
@@ -784,6 +785,7 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Arc_Skirmisher">
 		<Cost resourcetype="Wood">40.0000</Cost>
+		<MaxHitpoints>115.0000</MaxHitpoints>
 		<Armor type="Ranged" value="0.2000"/>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -840,7 +842,11 @@
 		<MaxVelocity>9.5000</MaxVelocity>
 		<MaxRunVelocity>14.25000</MaxRunVelocity>
 		<TrainPoints>14.5000</TrainPoints>
-		<TargetSpeedBoostResist>1.2500</TargetSpeedBoostResist>
+		<TargetSpeedBoostResist>1.4200</TargetSpeedBoostResist>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<DamageBonus type ='AbstractArcher'>2.250000</DamageBonus>
+		</ProtoAction>
 	</ProtoUnitOverride>
 	<!-- ===============================-->
 	<!-- Non-shared Romans - RO -->
@@ -1154,11 +1160,12 @@
 		<Armor type ='Cavalry' value ='0.4000'/>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Inf_Spearman">
+		<Cost resourcetype="Food">35.0000</Cost>
 		<TrainPoints>15.0000</TrainPoints>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<Damage>12.000000</Damage>
-			<DamageBonus type="AbstractCavalry">3.500000</DamageBonus>
+			<DamageBonus type="AbstractCavalry">3.750000</DamageBonus>
 			<DamageType>Hand</DamageType>
 			<ImpactEffect>effects\impacts\meleelite</ImpactEffect>
 		</ProtoAction>
@@ -1198,7 +1205,7 @@
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<Damage>10.000000</Damage>
-			<DamageBonus type="AbstractCavalry">2.500000</DamageBonus>
+			<DamageBonus type="AbstractCavalry">2.750000</DamageBonus>
 			<DamageType>Hand</DamageType>
 			<ImpactEffect>effects\impacts\meleelite</ImpactEffect>
 		</ProtoAction>
