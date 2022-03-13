@@ -935,9 +935,12 @@
 		<Armor type="Cavalry" value="0.3000"/>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_Millarium">
-		<BuildPoints>13.6000</BuildPoints>
-		<Cost resourcetype ='Wood'>15.0000</Cost>
+		<BuildPoints>20.0000</BuildPoints>
+		<Cost resourcetype ='Wood'>50.0000</Cost>
 		<LOS>15.0000</LOS>
+		<Tactics>pvp_millarium.tactics</Tactics>
+		<RolloverTextID>110235</RolloverTextID>
+		<ShortRolloverTextID>110235</ShortRolloverTextID>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_OfficerTent">
 		<Cost resourcetype ='Wood'>225.0000</Cost>
@@ -949,7 +952,7 @@
 			<Damage>13.000000</Damage>
 			<ROF>0.000000</ROF>
 			<MinRange>5.000000</MinRange>
-			<MaxRange>20.000000</MaxRange>
+			<MaxRange>22.000000</MaxRange>
 			<DamageArea>1.000000</DamageArea>
 			<DamageFlags>Gaia Enemy</DamageFlags>
 			<DamageType>Siege</DamageType>
@@ -961,9 +964,8 @@
 		</ProtoAction>
 		<MaxVelocity>5.0000</MaxVelocity>
 		<MaxRunVelocity>7.5000</MaxRunVelocity>
-		<Cost resourcetype ='Wood'>150.0000</Cost>
-		<Cost resourcetype="Gold">75.0000</Cost>
-		<TrainPoints>22.0000</TrainPoints>
+		<Cost resourcetype ='Wood'>125.0000</Cost>
+		<Cost resourcetype="Gold">70.0000</Cost>
 		<Armor type ='Ranged' value ='0.7000'/>
 		<Armor type ='Hand' value ='0.0000'/>
 	</ProtoUnitOverride>
@@ -1022,9 +1024,10 @@
 		<Cost resourcetype="Gold">100.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Arc_Slinger">
+		<MaxHitpoints>95.0000</MaxHitpoints>
 		<LOS>22.0000</LOS>
 		<Cost resourcetype="Wood">35.0000</Cost>
-		<Cost resourcetype="Gold">20.0000</Cost>
+		<Cost resourcetype="Gold">15.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Arc_Bowman">
 		<MaxHitpoints>140.0000</MaxHitpoints>
@@ -1081,6 +1084,9 @@
 			<Name>RangedAttack2</Name>
 			<Damage>20.000000</Damage>
 		</ProtoAction>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ro_Bldg_AuxiliaCamp">
+		<Cost resourcetype="Wood">175.0000</Cost>
 	</ProtoUnitOverride>
 	<!-- ===============================-->
 	<!-- Shared UNITS -->
@@ -1704,7 +1710,7 @@
 		<MaxHitpoints>150.0000</MaxHitpoints>
 		<Armor type="Cavalry" value="0.2000"/>
 		<LOS>34.0000</LOS>
-		<Cost resourcetype="Gold">70.0000</Cost>
+		<Cost resourcetype="Gold">50.0000</Cost>
 		<ProtoAction>
 			<Name>Convert</Name>
 			<MaxRange>30.000000</MaxRange>
@@ -1839,6 +1845,7 @@
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Civ_Engineer">
+		<MaxHitpoints>250.0000</MaxHitpoints>
 		<TrainPoints>15.0000</TrainPoints>
 		<Cost resourcetype="Food">40.0000</Cost>
 		<Cost resourcetype="Wood">40.0000</Cost>
@@ -1847,6 +1854,11 @@
 			<DamageBonus type="UnitTypeBldgStorehouse">0.500000</DamageBonus>
 			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
 			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
+			<Damage>8.000000</Damage>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>BuildingAttack</Name>
+			<Damage>8.000000</Damage>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>Build</Name>
@@ -2812,6 +2824,6 @@
 		<MaxVelocity>20.0000</MaxVelocity>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Proj_ScorpioBolt">
-		<MaxVelocity>35.0000</MaxVelocity>
+		<MaxVelocity>40.0000</MaxVelocity>
 	</ProtoUnitOverride>
 </ProtoUnitOverrides>

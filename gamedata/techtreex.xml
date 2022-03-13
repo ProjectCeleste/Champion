@@ -2677,6 +2677,12 @@
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!-- EDIT ORG 1.06 -->
+			<Effect type="Data" action="Gather" amount="1.2000" scaling="0.0000" subtype="Yield" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Bldg_GoldMine</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.0900" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Bldg_GoldMine</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Erastos_R" type="Normal">
@@ -4527,6 +4533,12 @@
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!-- EDIT ORG 1.09 -->
+			<Effect type="Data" action="Gather" amount="1.2700" scaling="0.0000" subtype="Yield" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Bldg_GoldMine</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Bldg_GoldMine</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Kleon_R" type="Normal">
@@ -4547,6 +4559,12 @@
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!-- EDIT ORG 1.12 -->
+			<Effect type="Data" action="Gather" amount="1.3400" scaling="0.0000" subtype="Yield" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Bldg_GoldMine</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Bldg_GoldMine</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Kleon_E" type="Normal">
@@ -4567,6 +4585,12 @@
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!-- EDIT ORG 1.15 -->
+			<Effect type="Data" action="Gather" amount="1.4000" scaling="0.0000" subtype="Yield" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Bldg_GoldMine</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.2000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Bldg_GoldMine</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Agathon_U" type="Normal">
@@ -34562,7 +34586,7 @@
 				<Target type="ProtoUnit">Gr_Bldg_TownCenter</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechScoutHPRegen1</Effect>
-			<Effect type="TechStatus" status="obtainable">PVP_TechMarketArmor1</Effect>
+			<Effect type="TechStatus" status="unobtainable">PVP_TechMarketArmor1</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_GreekTechArmorWall3</Effect>
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
@@ -34593,7 +34617,7 @@
 				<Target type="ProtoUnit">Eg_Bldg_TownCenter</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechScoutHPRegen1</Effect>
-			<Effect type="TechStatus" status="obtainable">PVP_TechMarketArmor1</Effect>
+			<Effect type="TechStatus" status="unobtainable">PVP_TechMarketArmor1</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_EgyptTechAge1_Shadow</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_EgyptTechAge2_Shadow</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_EgyptTechAge3_Shadow</Effect>
@@ -34641,7 +34665,7 @@
 				<Target type="ProtoUnit">Pe_Bldg_TownCenter</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechScoutHPRegen1</Effect>
-			<Effect type="TechStatus" status="obtainable">PVP_TechMarketArmor1</Effect>
+			<Effect type="TechStatus" status="unobtainable">PVP_TechMarketArmor1</Effect>
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
@@ -34671,7 +34695,7 @@
 				<Target type="ProtoUnit">Ce_Bldg_TownCenter</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechScoutHPRegen1</Effect>
-			<Effect type="TechStatus" status="obtainable">PVP_TechMarketArmor1</Effect>
+			<Effect type="TechStatus" status="unobtainable">PVP_TechMarketArmor1</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_CeltTechArmorWall2</Effect>
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
@@ -34706,7 +34730,7 @@
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechGatherStone2</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechScoutHPRegen1</Effect>
-			<Effect type="TechStatus" status="obtainable">PVP_TechMarketArmor1</Effect>
+			<Effect type="TechStatus" status="unobtainable">PVP_TechMarketArmor1</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_BabylonTechAge2_Shadow</Effect>
 			<!-- Garden Rework -->
 			<Effect type="TechStatus" status="unobtainable">BabylonTechGarden01</Effect>
@@ -34784,7 +34808,7 @@
 				<Target type="ProtoUnit">No_Bldg_TownCenter</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechScoutHPRegen1</Effect>
-			<Effect type="TechStatus" status="obtainable">PVP_TechMarketArmor1</Effect>
+			<Effect type="TechStatus" status="unobtainable">PVP_TechMarketArmor1</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_NorseTechWarDog_Upgrade2</Effect>
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
@@ -38594,7 +38618,7 @@
 				<Target type="ProtoUnit">Ro_Bldg_TownCenter</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechScoutHPRegen1</Effect>
-			<Effect type="TechStatus" status="obtainable">PVP_TechMarketArmor1</Effect>
+			<Effect type="TechStatus" status="unobtainable">PVP_TechMarketArmor1</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_RomanTechCivilEngineering</Effect>
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
@@ -38806,9 +38830,9 @@
 	<Tech name="PVP_RomanTechCivilEngineering" type="Normal">
 		<DBID>7088</DBID>
 		<DisplayNameID>420079</DisplayNameID>
-		<Cost resourcetype="Wood">125.0000</Cost>
-		<Cost resourcetype="Gold">125.0000</Cost>
-		<ResearchPoints>60.0000</ResearchPoints>
+		<Cost resourcetype="Wood">50.0000</Cost>
+		<Cost resourcetype="Gold">50.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C05TechPVPCivilEngineering_ua</Icon>
 		<RolloverTextID>420080</RolloverTextID>
@@ -44353,8 +44377,8 @@
 	<Tech name="PVP_RomanTechSPQR" type="Normal">
 		<DBID>5761</DBID>
 		<DisplayNameID>420050</DisplayNameID>
-		<Cost resourcetype="Wood">175.0000</Cost>
-		<Cost resourcetype="Gold">175.0000</Cost>
+		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Gold">150.0000</Cost>
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C05TechSPQR_ua</Icon>
@@ -44860,6 +44884,18 @@
 			<Effect type="Data" action="AreaHeal" amount="2.0000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Percent">
 				<Target type="ProtoUnit">AbstractPriest</Target>
 			</Effect>
+			<Effect type="Data" amount="0.6667" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
+				<Target type="ProtoUnit">Building</Target>
+			</Effect>
+			<Effect type="Data" amount="3.0000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeBldgMarket</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeBldgFortress</Target>
+			</Effect>
 			<!-- Civ Development Tag: This must be adjusted when new civs are added PF2K 2022/02/18 -->
 			<!-- == -->
 			<Effect type="TechStatus" status="obtainable">PVP_GreekTechDeathmatch_Age1</Effect>
@@ -45009,7 +45045,7 @@
 		<Effects>
 			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
 			<Effect type="TechStatus" status="active">TechHunting1</Effect>
-			<Effect type="TechStatus" status="active">TechLoom1</Effect>
+			 <Effect type="TechStatus" status="unobtainable">TechLoom1</Effect>
 			<Effect type="TechStatus" status="obtainable">GreekTechDeathmatch_Age2</Effect>
 			<Effect type="TechStatus" status="obtainable">GreekTechDeathmatch_Age3</Effect>
 			<Effect type="TechStatus" status="obtainable">GreekTechDeathmatch_Age4</Effect>
@@ -45040,7 +45076,7 @@
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechFishingBoat1</Effect>
 			<!-- == -->
-			<Effect type="TechStatus" status="active">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechMarketExchance1</Effect>
 			<Effect type="TechStatus" status="active">TechMarketTribute1</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechTownWatch1</Effect>
@@ -45084,7 +45120,7 @@
 			<Effect type="TechStatus" status="active">TechFishingBoat2</Effect>
 			<Effect type="TechStatus" status="active">GreekTechTrireme_Upgrade1</Effect>
 			<!-- == -->
-			<Effect type="TechStatus" status="active">TechMarketExchance2</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechMarketExchance2</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechWheelbarrow2</Effect>
 			<!-- == -->
@@ -45157,7 +45193,7 @@
 		</Prereqs>
 		<Effects>
 			<Effect type="TechStatus" status="active">PVP_TechHunting1</Effect>
-			<Effect type="TechStatus" status="active">PVP_TechLoom1</Effect>
+			<Effect type="TechStatus" status="unobtainable">PVP_TechLoom1</Effect>
 			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_GreekTechDeathmatch_Age2</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_GreekTechDeathmatch_Age3</Effect>
@@ -45189,7 +45225,7 @@
 			<!-- == -->
 			<Effect type="TechStatus" status="active">PVP_TechFishingBoat1</Effect>
 			<!-- == -->
-			<Effect type="TechStatus" status="active">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechMarketExchance1</Effect>
 			<Effect type="TechStatus" status="active">TechMarketTribute1</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechTownWatch1</Effect>
@@ -45234,7 +45270,7 @@
 			<Effect type="TechStatus" status="active">PVP_TechFishingBoat2</Effect>
 			<Effect type="TechStatus" status="active">GreekTechTrireme_Upgrade1</Effect>
 			<!-- == -->
-			<Effect type="TechStatus" status="active">TechMarketExchance2</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechMarketExchance2</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">PVP_TechWheelbarrow2</Effect>
 			<!-- == -->
@@ -45336,8 +45372,14 @@
 			<Effect type="Data" amount="5.0000" scaling="0.0000" subtype="BuildLimit" relativity="Assign">
 				<Target type="ProtoUnit">Eg_Bldg_Temple3</Target>
 			</Effect>
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Spc_PriestSet</Target>
+			</Effect>
+			<Effect type="Data" amount="3.0000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Spc_PriestPtah</Target>
+			</Effect>
 			<Effect type="TechStatus" status="active">TechHunting1</Effect>
-			<Effect type="TechStatus" status="active">TechLoom1</Effect>
+			 <Effect type="TechStatus" status="unobtainable">TechLoom1</Effect>
 			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
 			<Effect type="TechStatus" status="obtainable">EgyptTechDeathmatch_Age2</Effect>
 			<Effect type="TechStatus" status="obtainable">EgyptTechDeathmatch_Age3</Effect>
@@ -45368,7 +45410,7 @@
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechFishingBoat1</Effect>
 			<!-- == -->
-			<Effect type="TechStatus" status="active">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechMarketExchance1</Effect>
 			<Effect type="TechStatus" status="active">TechMarketTribute1</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechTownWatch1</Effect>
@@ -45410,7 +45452,7 @@
 			<Effect type="TechStatus" status="active">TechFishingBoat2</Effect>
 			<Effect type="TechStatus" status="active">EgyptTechTrireme_Upgrade1</Effect>
 			<!-- == -->
-			<Effect type="TechStatus" status="active">TechMarketExchance2</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechMarketExchance2</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechWheelbarrow2</Effect>
 			<!-- == -->
@@ -45508,7 +45550,7 @@
 				<Target type="ProtoUnit">Eg_Bldg_Temple3</Target>
 			</Effect>
 			<Effect type="TechStatus" status="active">PVP_TechHunting1</Effect>
-			<Effect type="TechStatus" status="active">PVP_TechLoom1</Effect>
+			<Effect type="TechStatus" status="unobtainable">PVP_TechLoom1</Effect>
 			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_EgyptTechDeathmatch_Age2</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_EgyptTechDeathmatch_Age3</Effect>
@@ -45539,7 +45581,7 @@
 			<!-- == -->
 			<Effect type="TechStatus" status="active">PVP_TechFishingBoat1</Effect>
 			<!-- == -->
-			<Effect type="TechStatus" status="active">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechMarketExchance1</Effect>
 			<Effect type="TechStatus" status="active">TechMarketTribute1</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechTownWatch1</Effect>
@@ -45582,7 +45624,7 @@
 			<Effect type="TechStatus" status="active">PVP_TechFishingBoat2</Effect>
 			<Effect type="TechStatus" status="active">EgyptTechTrireme_Upgrade1</Effect>
 			<!-- == -->
-			<Effect type="TechStatus" status="active">TechMarketExchance2</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechMarketExchance2</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">PVP_TechWheelbarrow2</Effect>
 			<!-- == -->
@@ -45658,7 +45700,7 @@
 				<Target type="ProtoUnit">Ce_Bldg_House</Target>
 			</Effect>
 			<Effect type="TechStatus" status="active">TechHunting1</Effect>
-			<Effect type="TechStatus" status="active">TechLoom1</Effect>
+			 <Effect type="TechStatus" status="unobtainable">TechLoom1</Effect>
 			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
 			<Effect type="TechStatus" status="obtainable">CeltTechDeathmatch_Age2</Effect>
 			<Effect type="TechStatus" status="obtainable">CeltTechDeathmatch_Age3</Effect>
@@ -45689,7 +45731,7 @@
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechFishingBoat1</Effect>
 			<!-- == -->
-			<Effect type="TechStatus" status="active">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechMarketExchance1</Effect>
 			<Effect type="TechStatus" status="active">TechMarketTribute1</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechTownWatch1</Effect>
@@ -45730,7 +45772,7 @@
 			<Effect type="TechStatus" status="active">TechFishingBoat2</Effect>
 			<Effect type="TechStatus" status="active">CeltTechWarship_Upgrade1</Effect>
 			<!-- == -->
-			<Effect type="TechStatus" status="active">TechMarketExchance2</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechMarketExchance2</Effect>
 			<Effect type="TechStatus" status="active">CeltTechCaravan1</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechWheelbarrow2</Effect>
@@ -45804,7 +45846,7 @@
 				<Target type="ProtoUnit">Ce_Bldg_House</Target>
 			</Effect>
 			<Effect type="TechStatus" status="active">PVP_TechHunting1</Effect>
-			<Effect type="TechStatus" status="active">PVP_TechLoom1</Effect>
+			<Effect type="TechStatus" status="unobtainable">PVP_TechLoom1</Effect>
 			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_CeltTechDeathmatch_Age2</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_CeltTechDeathmatch_Age3</Effect>
@@ -45835,7 +45877,7 @@
 			<!-- == -->
 			<Effect type="TechStatus" status="active">PVP_TechFishingBoat1</Effect>
 			<!-- == -->
-			<Effect type="TechStatus" status="active">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechMarketExchance1</Effect>
 			<Effect type="TechStatus" status="active">TechMarketTribute1</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechTownWatch1</Effect>
@@ -45880,7 +45922,7 @@
 			<Effect type="TechStatus" status="active">PVP_TechFishingBoat2</Effect>
 			<Effect type="TechStatus" status="active">PVP_CeltTechWarship_Upgrade1</Effect>
 			<!-- == -->
-			<Effect type="TechStatus" status="active">TechMarketExchance2</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechMarketExchance2</Effect>
 			<Effect type="TechStatus" status="active">PVP_CeltTechCaravan1</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">PVP_TechWheelbarrow2</Effect>
@@ -45956,7 +45998,7 @@
 		</Prereqs>
 		<Effects>
 			<Effect type="TechStatus" status="active">TechHunting1</Effect>
-			<Effect type="TechStatus" status="active">TechLoom1</Effect>
+			 <Effect type="TechStatus" status="unobtainable">TechLoom1</Effect>
 			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
 			<Effect type="TechStatus" status="active">PersiaTechStorehouse1</Effect>
 			<Effect type="TechStatus" status="obtainable">PersiaTechDeathmatch_Age2</Effect>
@@ -45989,7 +46031,7 @@
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechFishingBoat1</Effect>
 			<!-- == -->
-			<Effect type="TechStatus" status="active">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechMarketExchance1</Effect>
 			<Effect type="TechStatus" status="active">TechMarketTribute1</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechTownWatch1</Effect>
@@ -46029,7 +46071,7 @@
 			<!-- == -->
 			<Effect type="TechStatus" status="active">PersiaTechGalley_Upgrade1</Effect>
 			<!-- == -->
-			<Effect type="TechStatus" status="active">TechMarketExchance2</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechMarketExchance2</Effect>
 			<Effect type="TechStatus" status="active">PersiaTechCaravan1</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechWheelbarrow2</Effect>
@@ -46099,7 +46141,7 @@
 		</Prereqs>
 		<Effects>
 			<Effect type="TechStatus" status="active">PVP_TechHunting1</Effect>
-			<Effect type="TechStatus" status="active">PVP_TechLoom1</Effect>
+			<Effect type="TechStatus" status="unobtainable">PVP_TechLoom1</Effect>
 			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
 			<Effect type="TechStatus" status="active">PersiaTechStorehouse1</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_PersiaTechDeathmatch_Age2</Effect>
@@ -46132,7 +46174,7 @@
 			<!-- == -->
 			<Effect type="TechStatus" status="active">PVP_TechFishingBoat1</Effect>
 			<!-- == -->
-			<Effect type="TechStatus" status="active">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechMarketExchance1</Effect>
 			<Effect type="TechStatus" status="active">TechMarketTribute1</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechTownWatch1</Effect>
@@ -46174,7 +46216,7 @@
 			<Effect type="TechStatus" status="active">PVP_PersiaTechFishingBoat2</Effect>
 			<Effect type="TechStatus" status="active">PersiaTechGalley_Upgrade1</Effect>
 			<!-- == -->
-			<Effect type="TechStatus" status="active">TechMarketExchance2</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechMarketExchance2</Effect>
 			<Effect type="TechStatus" status="active">PVP_PersiaTechCaravan1</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">PVP_TechWheelbarrow2</Effect>
@@ -46248,7 +46290,7 @@
 		</Prereqs>
 		<Effects>
 			<Effect type="TechStatus" status="active">TechHunting1</Effect>
-			<Effect type="TechStatus" status="active">TechLoom1</Effect>
+			 <Effect type="TechStatus" status="unobtainable">TechLoom1</Effect>
 			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
 			<Effect type="TechStatus" status="obtainable">RomanTechDeathmatch_Age2</Effect>
 			<Effect type="TechStatus" status="obtainable">RomanTechDeathmatch_Age3</Effect>
@@ -46397,7 +46439,7 @@
 		</Prereqs>
 		<Effects>
 			<Effect type="TechStatus" status="active">PVP_TechHunting1</Effect>
-			<Effect type="TechStatus" status="active">PVP_TechLoom1</Effect>
+			<Effect type="TechStatus" status="unobtainable">PVP_TechLoom1</Effect>
 			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_RomanTechDeathmatch_Age2</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_RomanTechDeathmatch_Age3</Effect>
@@ -46560,8 +46602,11 @@
 			<Effect type="Data" amount="5.0000" scaling="0.0000" subtype="BuildLimit" relativity="Assign">
 				<Target type="ProtoUnit">Ba_Bldg_Ziggurat</Target>
 			</Effect>
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Spc_Priest</Target>
+			</Effect>
 			<Effect type="TechStatus" status="active">TechHunting1</Effect>
-			<Effect type="TechStatus" status="active">TechLoom1</Effect>
+			 <Effect type="TechStatus" status="unobtainable">TechLoom1</Effect>
 			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
 			<Effect type="TechStatus" status="obtainable">BabylonTechDeathmatch_Age2</Effect>
 			<Effect type="TechStatus" status="obtainable">BabylonTechDeathmatch_Age3</Effect>
@@ -46593,7 +46638,7 @@
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechFishingBoat1</Effect>
 			<!-- == -->
-			<Effect type="TechStatus" status="active">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechMarketExchance1</Effect>
 			<Effect type="TechStatus" status="active">TechMarketTribute1</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechTownWatch1</Effect>
@@ -46636,7 +46681,7 @@
 			<Effect type="TechStatus" status="active">TechFishingBoat2</Effect>
 			<Effect type="TechStatus" status="active">BabylonTechBireme_Upgrade1</Effect>
 			<!-- == -->
-			<Effect type="TechStatus" status="active">TechMarketExchance2</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechMarketExchance2</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">BabylonTechOxCart2</Effect>
 			<!-- == -->
@@ -46720,7 +46765,7 @@
 				<Target type="ProtoUnit">Ba_Bldg_Ziggurat</Target>
 			</Effect>
 			<Effect type="TechStatus" status="active">PVP_TechHunting1</Effect>
-			<Effect type="TechStatus" status="active">PVP_TechLoom1</Effect>
+			<Effect type="TechStatus" status="unobtainable">PVP_TechLoom1</Effect>
 			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_BabylonTechDeathmatch_Age2</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_BabylonTechDeathmatch_Age3</Effect>
@@ -46752,7 +46797,7 @@
 			<!-- == -->
 			<Effect type="TechStatus" status="active">PVP_TechFishingBoat1</Effect>
 			<!-- == -->
-			<Effect type="TechStatus" status="active">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechMarketExchance1</Effect>
 			<Effect type="TechStatus" status="active">TechMarketTribute1</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechTownWatch1</Effect>
@@ -46797,7 +46842,7 @@
 			<Effect type="TechStatus" status="active">PVP_TechFishingBoat2</Effect>
 			<Effect type="TechStatus" status="active">BabylonTechBireme_Upgrade1</Effect>
 			<!-- == -->
-			<Effect type="TechStatus" status="active">TechMarketExchance2</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechMarketExchance2</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">PVP_BabylonTechOxCart2</Effect>
 			<!-- == -->
@@ -46873,7 +46918,7 @@
 		</Prereqs>
 		<Effects>
 			<Effect type="TechStatus" status="active">TechHunting1</Effect>
-			<Effect type="TechStatus" status="active">TechLoom1</Effect>
+			 <Effect type="TechStatus" status="unobtainable">TechLoom1</Effect>
 			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
 			<Effect type="TechStatus" status="obtainable">NorseTechDeathmatch_Age2</Effect>
 			<Effect type="TechStatus" status="obtainable">NorseTechDeathmatch_Age3</Effect>
@@ -46905,7 +46950,7 @@
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechFishingBoat1</Effect>
 			<!-- == -->
-			<Effect type="TechStatus" status="active">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechMarketExchance1</Effect>
 			<Effect type="TechStatus" status="active">TechMarketTribute1</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechTownWatch1</Effect>
@@ -46948,7 +46993,7 @@
 			<Effect type="TechStatus" status="active">TechFishingBoat2</Effect>
 			<Effect type="TechStatus" status="active">NorseTechLongship_Upgrade1</Effect>
 			<!-- == -->
-			<Effect type="TechStatus" status="active">TechMarketExchance2</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechMarketExchance2</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechWheelbarrow2</Effect>
 			<!-- == -->
@@ -47020,7 +47065,7 @@
 		</Prereqs>
 		<Effects>
 			<Effect type="TechStatus" status="active">PVP_TechHunting1</Effect>
-			<Effect type="TechStatus" status="active">PVP_TechLoom1</Effect>
+			<Effect type="TechStatus" status="unobtainable">PVP_TechLoom1</Effect>
 			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_NorseTechDeathmatch_Age2</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_NorseTechDeathmatch_Age3</Effect>
@@ -47052,7 +47097,7 @@
 			<!-- == -->
 			<Effect type="TechStatus" status="active">PVP_TechFishingBoat1</Effect>
 			<!-- == -->
-			<Effect type="TechStatus" status="active">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechMarketExchance1</Effect>
 			<Effect type="TechStatus" status="active">TechMarketTribute1</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechTownWatch1</Effect>
@@ -47098,7 +47143,7 @@
 			<Effect type="TechStatus" status="active">PVP_TechFishingBoat2</Effect>
 			<Effect type="TechStatus" status="active">NorseTechLongship_Upgrade1</Effect>
 			<!-- == -->
-			<Effect type="TechStatus" status="active">TechMarketExchance2</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechMarketExchance2</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">PVP_TechWheelbarrow2</Effect>
 			<!-- == -->

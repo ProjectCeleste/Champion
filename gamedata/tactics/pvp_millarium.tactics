@@ -12,7 +12,7 @@
 		<!-- <maxrange>24</maxrange> -->
 		<persistent>1</persistent>
 		<modifytype>Speed</modifytype>
-		<modifymultiplier>1.15</modifymultiplier>
+		<modifymultiplier>1.30</modifymultiplier>
 		<modifyabstracttype>Military</modifyabstracttype>
 		<modelattachment>celeste\effects\gameplay\buffs\millarium_unitbuff_01.xml</modelattachment>
 		<modelattachmentbone>GRANNYROOTBONE</modelattachmentbone>
@@ -28,7 +28,7 @@
 		<!-- <maxrange>24</maxrange> -->
 		<persistent>1</persistent>
 		<modifytype>Speed</modifytype>
-		<modifymultiplier>1.15</modifymultiplier>
+		<modifymultiplier>1.30</modifymultiplier>
 		<modifyabstracttype>UnitTypeVillager1</modifyabstracttype>
 		<modelattachment>celeste\effects\gameplay\buffs\millarium_unitbuff_01.xml</modelattachment>
 		<modelattachmentbone>GRANNYROOTBONE</modelattachmentbone>
@@ -45,7 +45,7 @@
 		<!-- <maxrange>24</maxrange> -->
 		<persistent>1</persistent>
 		<modifytype>Speed</modifytype>
-		<modifymultiplier>1.10</modifymultiplier>
+		<modifymultiplier>1.15</modifymultiplier>
 		<modifyabstracttype>AbstractVillager</modifyabstracttype>
 		<modelattachment>celeste\effects\gameplay\buffs\millarium_unitbuff_01.xml</modelattachment>
 		<modelattachmentbone>GRANNYROOTBONE</modelattachmentbone>
@@ -59,7 +59,7 @@
 		<!-- <maxrange>24</maxrange> -->
 		<persistent>1</persistent>
 		<modifytype>Speed</modifytype>
-		<modifymultiplier>1.08</modifymultiplier>
+		<modifymultiplier>1.12</modifymultiplier>
 		<modifyabstracttype>AbstractVillager</modifyabstracttype>
 		<modelattachment>celeste\effects\gameplay\buffs\millarium_unitbuff_01.xml</modelattachment>
 		<modelattachmentbone>GRANNYROOTBONE</modelattachmentbone>
@@ -73,7 +73,7 @@
 		<!-- <maxrange>24</maxrange> -->
 		<persistent>1</persistent>
 		<modifytype>Speed</modifytype>
-		<modifymultiplier>1.06</modifymultiplier>
+		<modifymultiplier>1.09</modifymultiplier>
 		<modifyabstracttype>AbstractVillager</modifyabstracttype>
 		<modelattachment>celeste\effects\gameplay\buffs\millarium_unitbuff_01.xml</modelattachment>
 		<modelattachmentbone>GRANNYROOTBONE</modelattachmentbone>
@@ -87,7 +87,7 @@
 		<!-- <maxrange>24</maxrange> -->
 		<persistent>1</persistent>
 		<modifytype>Speed</modifytype>
-		<modifymultiplier>1.04</modifymultiplier>
+		<modifymultiplier>1.06</modifymultiplier>
 		<modifyabstracttype>AbstractVillager</modifyabstracttype>
 		<modelattachment>celeste\effects\gameplay\buffs\millarium_unitbuff_01.xml</modelattachment>
 		<modelattachmentbone>GRANNYROOTBONE</modelattachmentbone>

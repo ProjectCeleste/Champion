@@ -116180,12 +116180,6 @@
 		<Command row ='0' page ='10' column ='0'>Repair</Command>
 		<Tactics>engineer.tactics</Tactics>
 		<ProtoAction>
-			<Name>BuildingAttack</Name>
-			<Damage>5.000000</Damage>
-			<ROF>0.000000</ROF>
-			<DamageType>Hand</DamageType>
-		</ProtoAction>
-		<ProtoAction>
 			<Name>Build</Name>
 			<Rate type ='Building'>1.350000</Rate>
 			<!-- <Rate type ='Building'>1.250000</Rate> -->
@@ -116203,6 +116197,7 @@
 			<Name>BuildingAttack</Name>
 			<Damage>5.000000</Damage>
 			<Active>1</Active>
+			<ROF>0.000000</ROF>
 			<DamageBonus type ='AbstractArtillery'>6.000000</DamageBonus>
 			<DamageType>Hand</DamageType>
 		</ProtoAction>
