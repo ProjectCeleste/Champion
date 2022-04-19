@@ -22,6 +22,15 @@
 		<maxrange>2</maxrange>
 		<rate type="Tree">1.0 </rate>
 	</action>
+	<!-- EDIT ADDED -->
+	<action>
+		<name stringid="57824">SelfHeal</name>
+		<type>Heal</type>
+		<active>0</active>
+		<maxrange>12</maxrange>
+		<rate type="LogicalTypeHealed">0.0 </rate>
+		<persistent>1</persistent>
+	</action>
 	<tactic>
 		Normal
 		<speedmodifier>1.0</speedmodifier>
@@ -31,6 +40,8 @@
 		<action>Gather</action>
 		<action>Discover</action>
 		<action>Hunting</action>
+		<!-- EDIT ADDED -->
+		<action>SelfHeal</action>
 		<action priority="90">ChopAttack</action>
 		<action priority="75">RangedAttack</action>
 		<action priority="35">BuildingAttack</action>

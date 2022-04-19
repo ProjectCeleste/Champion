@@ -1337,7 +1337,8 @@
 		<string _locid="37068">Camera and Chat</string>
 		<string _locid="37069">Camera Settings</string>
 		<string _locid="37070">Enable Easy Drag Military</string>
-		<string _locid="37071">Drag select will select only military units</string>
+		<string _locid="37071">Drag select will select only military units \n \nCtrl + Alt + Drag will select only economy units, regardless of which option is selected</string>
+		<!-- <string _locid="37071">Drag select will select only military units</string> -->
 		<string _locid="37072">Scroll Speed</string>
 		<string _locid="37073">Adjust the scroll speed</string>
 		<string _locid="37074">Obscured Unit Alpha</string>
@@ -19460,7 +19461,7 @@
 		<string _locid="304013">Summons a Norse Melee Scout and a Norse Ranged Scout</string>
 		<string _locid="304014">Indian Recon Man</string>
 		<string _locid="304015">Summons an Indian Scout</string>
-		<!-- Water Wells (304100-304119) -->
+		<!-- Water Wells (304100-304130) -->
 		<string _locid="304100">A beautiful water well</string>
 		<string _locid="304101">Greek Water Well</string>
 		<string _locid="304102">Van_Cap_EP_GR_Well_</string>
@@ -19478,6 +19479,23 @@
 		<string _locid="304115">Van_Cap_EP_NO_Well_</string>
 		<string _locid="304116">Indian Water Well</string>
 		<string _locid="304117">Van_Cap_EP_IN_Well_</string>
+		<!-- Capital City Towers (304131-304150) -->
+		<string _locid="304131">Greek Guard Tower</string>
+		<string _locid="304132">Van_Cap_EP_GR_GuardTower1</string>
+		<string _locid="304133">Egyptian Guard Tower</string>
+		<string _locid="304134">Van_Cap_EP_EG_GuardTower1</string>
+		<string _locid="304135">Celtic Guard Tower</string>
+		<string _locid="304136">Van_Cap_EP_CE_GuardTower1</string>
+		<string _locid="304137">Persian Guard Tower</string>
+		<string _locid="304138">Van_Cap_EP_PE_GuardTower1</string>
+		<string _locid="304139">Roman Guard Tower</string>
+		<string _locid="304140">Van_Cap_EP_RO_GuardTower1</string>
+		<string _locid="304141">Babylonian Guard Tower</string>
+		<string _locid="304142">Van_Cap_EP_BA_GuardTower1</string>
+		<string _locid="304143">Norse Guard Tower</string>
+		<string _locid="304144">Van_Cap_EP_NO_GuardTower1</string>
+		<string _locid="304145">Indian Guard Tower</string>
+		<string _locid="304146">Van_Cap_EP_IN_GuardTower1</string>
 		<!-- ==================================================== -->
 		<!--- Civ Overview UI (305000-305999) -->
 		<string _locid="305000">Civ Overview</string>
@@ -19948,7 +19966,7 @@
 		<string _locid="420051">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-10% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-10% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+35% Gold Conservation&lt;/color&gt;</string>
 		<!-- <string _locid="420051">Reduces &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; cost and training time.*&lt;color=0.0 1.0 0.0&gt;-10% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-10% Training Time&lt;/color&gt;</string> -->
 		<string _locid="420052">Aqueducts</string>
-		<string _locid="420053">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Engineer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+3 Health Regen. Per Second&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Health&lt;/color&gt;</string>
+		<string _locid="420053">Improves &lt;color=0.32 0.65 1.0&gt;Roman Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Engineer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+3 Health Regen. Per Second&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Health&lt;/color&gt;</string>
 		<string _locid="420054">Arch Construction</string>
 		<string _locid="420055">Improves &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-35% Stone Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Crush Armor&lt;/color&gt;</string>
 		<string _locid="420056">Enhanced Fortifications</string>
@@ -20361,7 +20379,7 @@
 		<string _locid="600004">Visit Discord</string>
 		<string _locid="600005">Visit our Forums and Discord for the latest updates and information!</string>
 		<!-- This is the patch notes string -->
-		<string _locid="600006">&lt;icon=&quot;(8)(Celeste/UserInterface/Game_Modes/Arena/Setting_GameMode_Deathmatch)&quot;&gt; Deathmatch and &lt;icon=&quot;(8)(Celeste/UserInterface/Game_Modes/Arena/Setting_GameMode_Lightning)&quot;&gt; Lightning game modes now available in the Arena. Details about these two game modes will be made available in a separate blog. \n \n- Balance Changes:\n---------- \n-  \n\n---------- \n \n- Map Updates: \n---------- \n- Hillfort: Optimized Gold Deposit and Stone Mine spawns. \n- Teutoburg Forest: Added a guaranteed hunt patch per player. Increased the map size scaling in games larger than 1v1. \n---------- \n \nSparta PvP Updates:\n---------- \n- \n---------- \n \nBugfixes: \n---------- \n - Fixed an issue where the Roman Engineer was not disabled as intended in the "Tiny" PvP map. \n \n---------- \nChampion Mode:\n----------\n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldGreece4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Greeks&lt;/color&gt;: \n  - \n\n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldEgypt4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Egyptians&lt;/color&gt;: \n  - \n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC03_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Celts&lt;/color&gt;: \n  - \n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC04_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Persians&lt;/color&gt;: \n  - Asabara: Bonus Damage vs Ranged increased to 1.75x, from 1.5x. \n  - Spearman: Bonus Damage vs Cavalry increased to 3.75x, from 3.5x. Cost reduced to 35f/30g, from 40f/30g. \n  - Ram Ship: Bonus Damage vs Ships reduced to 2.5x, from 3.0x. \n  - Shield Wall: Upgrade cost reduced to 125f/125g, from 150f/150g. \n\n------ \n\n- &lt;icon=&quot;(8)(Celeste/UserInterface/Avatar/RegionShieldC05_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Romans&lt;/color&gt;: \n  - \n------ \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC06_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Babylonians&lt;/color&gt;: \n  - Ram Ship: Bonus Damage vs Ships reduced to 2.5x, from 3.0x. \n------  \n\n- &lt;icon=&quot;(8)(UserInterface/Avatar/RegionShieldC07_4_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Norse&lt;/color&gt;: \n  - Spearman: Bonus Damage vs Cavalry increased to 2.75x, from 2.5x. \n  - Skirmisher: Hitpoints increased to 115, from 110.  \n  - Raider: Bonus Damage vs Ranged increased to 2.25x, from 2.0x. Baseline Snare Resistance increased to 0.30, from 0.20. \n------  \n- &lt;icon=&quot;(8)(UserInterface/Quest/QuestType_Global_ua)&quot;&gt; \n&lt;color=1.0 1.0 0.0&gt;Global Changes&lt;/color&gt;: \n \n  - \n---------- \n \nArt Updates: \n---------- \n-  \n---------- \n \nUI Updates: \n-  \n---------- \n- Improved the Skirmish Hall Hero Selection interface. \n- Upated the hover-over tooltips for all Crafting Schools (Engineering School, Metalworking School, etc.) to display correct information. \n- Added several new tooltips for unit garrison information. Units and buildings that can garrison other units now display their maximum garrison capacity on their hover-over tooltips. \n- Updated the Champion Mode gear statistic tooltip to mention "Champion Mode" instead of "Champion PvP". \n- Optimized the minimap terrain colors for the Tundra terrain set for better readability. \n- "Train Only Town Center Units" optional objective renamed to "Train Only Town Center and Economy Units" for better accuracy. \n---------- \n \nOther Updates:\n---------- \n-  \n---------- \n \nXLive Changes: \n---------- \n- \n---------- \n \nBackend Changes: \n---------- \n- \n----------</string>
+		<string _locid="600006">Balance Changes:\n----------\n- Roman Aqueducts Upgrade: Now only affects Roman Villagers and Engineers. (Specifically Roman Villagers and no other Villager type unit)\n- Esfandiyar's Divine Breastplate: Health stat increased to +59.6% (base stats), from +52.3%. This affects existing and future items.\n----------\n\nSparta PvP Updates:\n----------\n-\n----------\n\nMap Updates:\n----------\n-\n----------\n\nQuest Updates:\n----------\n- Legendary: Fabii, You're a Rich Man: Optional objective timer increased to 10 minutes, from 8. Several difficulty adjustments added.\n- Legendary: Don't Let Me Down: Optional objective timer increased to 35 minutes, from 30.\n- Legendary: Get Back: Manlius Vulso health lowered.\n- Legendary: Battle of the Allia: Optional objective timer increased to 35 minutes, from 30. Sulpicius Camerinus Cornutus and Maelius Capitolinus health lowered, area damage removed. Several difficulty adjustments added. Difficulty rating lowered to 3-star, from 4-star. Rewards adjusted.\n- Treasures of the Nile Quest Pack (Valley of the Kings, etc.): Pre-placed units reverted back to non-Elite status.\n- All Sparta Challenge Quests (including the classic ones) are now played in Champion Mode. There have been several adjustments to the original Quests to make them suitable for Champion Mode.\n- Two additional Sparta Challenge Quests now available: Challenge: Double or Nothing and Challenge: Triple of Nothing.\n----------\n\nBugfixes:\n----------\n- Single-player-only quests can now be launched via the Quest Map even if the "co-op" option is enabled. (It will still launch in singe player mode)\n- Fixed an issue where Heavy Spear of the Ice King was reforgeable.\n- Fixed an issue where the Norse Chief was unable to construct Buildings.\n- Fixed an issue where the Roman Aqueducts upgrade affected non-Roman Villagers.\n----------\n\nChampion Mode:\n----------\n- Greeks:\n	-\n- Egyptians\n	-\n- Celts:\n	-\n- Persians:\n	-\n- Romans:\n	-\n- Babylonians:\n	-\n- Norse:\n	-\n- Global Changes:\n	-\n----------\n\nArt Updates:\n----------\n-\n----------\n\nUI Updates:\n----------\n- Adjusted the Market Trade Preview display so that numbers do not overlap when several Town Centers are built close to each other.\n----------\n\nOther Updates:\n----------\n- Having a Wonder built on more than one team in a PvP game (1v1, 2v2 or FFA) will now pause the Wonder victory countdown timer until only one team controls a Wonder.\n- Ctrl + Alt + Drag now selects economy units only (Villagers, Caravans, etc.). This feature works both with Easy Drag Military enabled and disabled.\n- Added various fixes to missing and incorrect texts in German, Chinese, Spanish, Italian, Brazilian Portuguese and French versions.\n----------\n\nXLive Changes:\n----------\n-\n----------\n\nBackend Changes:\n----------\n-\n----------</string>
 		<!-- == -->
 	</language>
 </stringtable>

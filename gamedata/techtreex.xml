@@ -38338,7 +38338,7 @@
 				<Target type="ProtoUnit">Ro_Civ_Villager</Target>
 			</Effect>
 			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
-				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+				<Target type="ProtoUnit">Ro_Civ_Villager</Target>
 			</Effect>
 			<Effect type="Data" action="SelfHeal" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
 				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
