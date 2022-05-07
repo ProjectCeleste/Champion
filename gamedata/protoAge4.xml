@@ -45923,7 +45923,7 @@
 		<Tech row ='1' page ='0' column ='0'>CeltTechDruidHPDamage</Tech>
 		<Tech row ='1' page ='0' column ='1'>CeltTechDruidHeal</Tech>
 		<Tech row ='1' page ='0' column ='2'>PVP_CeltTechSacredDeer_Upgrade1</Tech>
-		<Tech row ='1' page ='0' column ='2'>PVP_CeltTechDruidDamageBuff</Tech>
+		<Tech row ='1' page ='0' column ='0'>PVP_CeltTechDruidDamageBuff</Tech>
 		<!-- EDIT ADDED -->
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>

@@ -516,6 +516,7 @@
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Inf_LongSwordsman">
+		<MaxHitpoints>215.0000</MaxHitpoints>
 		<TrainPoints>16.5000</TrainPoints>
 	</ProtoUnitOverride>
 	<!-- ===============================-->
@@ -754,8 +755,8 @@
 			<DamageType>Hand</DamageType>
 			<MaxHeight>2.000000</MaxHeight>
 			<ImpactEffect>effects\impacts\meleelite</ImpactEffect>
-			<DamageBonus type ='AbstractArcher'>2.000000</DamageBonus>
-			<DamageBonus type ='AbstractInfantry'>3.000000</DamageBonus>
+			<DamageBonus type ='AbstractArcher'>2.250000</DamageBonus>
+			<DamageBonus type ='AbstractInfantry'>3.250000</DamageBonus>
 		</ProtoAction>
 		<TargetSpeedBoostResist>1.4200</TargetSpeedBoostResist>
 	</ProtoUnitOverride>
@@ -833,7 +834,7 @@
 			<DamageBonus type ='Camel'>10.000000</DamageBonus>
 		</ProtoAction>
 		<Tactics>pvp_wardog.tactics</Tactics>
-		<Armor type="Cavalry" value="0.3000"/>
+		<Armor type="Cavalry" value="0.2000"/>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Bldg_House">
 		<MaxHitpoints>1250.0000</MaxHitpoints>
@@ -845,7 +846,7 @@
 		<TargetSpeedBoostResist>1.4200</TargetSpeedBoostResist>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<DamageBonus type ='AbstractArcher'>2.250000</DamageBonus>
+			<DamageBonus type ='AbstractArcher'>2.000000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<!-- ===============================-->
@@ -949,7 +950,7 @@
 		<Tactics>pvp_scorpio.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>13.000000</Damage>
+			<Damage>14.000000</Damage>
 			<ROF>0.000000</ROF>
 			<MinRange>5.000000</MinRange>
 			<MaxRange>22.000000</MaxRange>
@@ -959,13 +960,13 @@
 			<Projectile>Proj_ScorpioBolt</Projectile>
 			<MaxHeight>2.000000</MaxHeight>
 			<ImpactEffect>effects\impacts\siege4</ImpactEffect>
-			<DamageBonus type ='AbstractInfantry'>2.500000</DamageBonus>
-			<DamageBonus type="AbstractArcher">2.000000</DamageBonus>
+			<DamageBonus type ='AbstractInfantry'>2.750000</DamageBonus>
+			<DamageBonus type="AbstractArcher">2.250000</DamageBonus>
 		</ProtoAction>
 		<MaxVelocity>5.0000</MaxVelocity>
 		<MaxRunVelocity>7.5000</MaxRunVelocity>
 		<Cost resourcetype ='Wood'>125.0000</Cost>
-		<Cost resourcetype="Gold">70.0000</Cost>
+		<Cost resourcetype="Gold">65.0000</Cost>
 		<Armor type ='Ranged' value ='0.7000'/>
 		<Armor type ='Hand' value ='0.0000'/>
 	</ProtoUnitOverride>
@@ -1699,7 +1700,7 @@
 		</ProtoAction>
 		<ProtoAction>
 			<Name>Heal</Name>
-			<Rate type ='LogicalTypeHealed'>15.000000</Rate>
+			<Rate type ='LogicalTypeHealed'>18.000000</Rate>
 			<MaxRange>12.000000</MaxRange>
 		</ProtoAction>
 		<Tactics>pvp_bard.tactics</Tactics>

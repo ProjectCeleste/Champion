@@ -9,7 +9,7 @@
 		<rate type="LogicalTypeHealed">5.0 </rate>
 		<anim>Heal</anim>
 		<timer>5.0</timer>
-		<damagebonus type="Unit">1.15</damagebonus>
+		<damagebonus type="Unit">1.13</damagebonus>
 		<aoe/>
 		<aoehealradius>4.0</aoehealradius>
 		<affectstargetsincombat/>

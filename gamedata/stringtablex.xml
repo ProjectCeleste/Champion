@@ -17049,7 +17049,7 @@
 		<string _locid="110057">Improves &lt;color=0.32 0.65 1.0&gt;Camel Rider&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;</string>
 		<string _locid="110058">Improves &lt;color=0.32 0.65 1.0&gt;Chariot Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-25% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;</string>
 		<string _locid="110059">Improves &lt;color=0.32 0.65 1.0&gt;War Elephant&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110060">Improves &lt;color=0.32 0.65 1.0&gt;Throwing Axeman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Ignore Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Attack Rate&lt;/color&gt;</string>
+		<string _locid="110060">Improves &lt;color=0.32 0.65 1.0&gt;Throwing Axeman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Ignore Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Attack Rate&lt;/color&gt;</string>
 		<string _locid="110061">Improves &lt;color=0.32 0.65 1.0&gt;Palintonon&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Line-of-Sight&lt;/color&gt;</string>
 		<string _locid="110062">Improves &lt;color=0.32 0.65 1.0&gt;Horseman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Splash Damage Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Snare&lt;/color&gt;</string>
 		<string _locid="110063">Improves &lt;color=0.32 0.65 1.0&gt;Hypaspist&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Health&lt;/color&gt;</string>
@@ -17181,7 +17181,7 @@
 		<string _locid="110189">Improves &lt;color=0.32 0.65 1.0&gt;Farbjoðr&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Snare Resistance&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ability to Attack Mobile Units&lt;/color&gt;</string>
 		<string _locid="110190">Improves &lt;color=0.32 0.65 1.0&gt;Castellum&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ranged Attack&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ability to Garrison 5 &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;\n(Garrisoned &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;&lt;color=0.0 1.0 0.0&gt; Increase Ranged Attack Damage and Maximum Range)&lt;/color&gt;</string>
 		<string _locid="110191">Gift of Morrigan</string>
-		<string _locid="110192">Improves &lt;color=0.32 0.65 1.0&gt;Druid&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Damage Boost While Healing&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Larger Area Heal&lt;/color&gt;</string>
+		<string _locid="110192">Improves &lt;color=0.32 0.65 1.0&gt;Druid&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Damage Boost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Larger Area Heal&lt;/color&gt;</string>
 		<string _locid="110193">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-100% Gold Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Attack Rate&lt;/color&gt;</string>
 		<string _locid="110194">Improves &lt;color=0.32 0.65 1.0&gt;Shield Bearer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Crush Armor&lt;/color&gt;</string>
 		<string _locid="110195">Increases attack range of &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;, but decreases their health.*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-10% Health&lt;/color&gt;</string>
@@ -17190,7 +17190,7 @@
 		<string _locid="110198">Improves &lt;color=0.32 0.65 1.0&gt;Ox Cart&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+4 Transport Capacity&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110199">Improves &lt;color=0.32 0.65 1.0&gt;Hoplite&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Snare&lt;/color&gt;</string>
 		<string _locid="110200">Improves &lt;color=0.32 0.65 1.0&gt;Ulfheðinn&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Snare&lt;/color&gt;</string>
-		<string _locid="110201">Improves &lt;color=0.32 0.65 1.0&gt;Long Swordsman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Melee-Infantry Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+30% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+30% Splash Damage Armor&lt;/color&gt;</string>
+		<string _locid="110201">Improves &lt;color=0.32 0.65 1.0&gt;Long Swordsman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+35% Melee-Infantry Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+35% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+35% Splash Damage Armor&lt;/color&gt;</string>
 		<string _locid="110202">Improves &lt;color=0.32 0.65 1.0&gt;Swanship&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-25% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage Protection&lt;/color&gt;</string>
 		<string _locid="110203">Improves &lt;color=0.32 0.65 1.0&gt;Mounted Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-50% Gold Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+30% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;</string>
 		<string _locid="110204">Strong mounted Archer with small area damage, effective against Ranged</string>
@@ -18638,6 +18638,7 @@
 		<string _locid="201269">Select All Land Military (no Scouts or Priests)</string>
 		<string _locid="201270">Find Templum</string>
 		<string _locid="201271">Research Fortified Market (Champion Mode)</string>
+		<string _locid="201272">Research Gift of Morrigan (Champion Mode)</string>
 		<!-- ====================================================-->
 		<!-- New Server Tooltips (202001-205000) -->
 		<!-- ==================================================== -->

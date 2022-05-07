@@ -542,6 +542,29 @@
                     "stats": {
                         "ConvertResist": "2.00"
                     }
+                },
+                {
+                    "tech": "PVP_CeltTechDruidDamageBuff",
+                    "icon": "Celeste/UserInterface/Icons/techs/CeltCapTechMorrigansVengeance.webp",
+                    "iconHover": "Celeste/UserInterface/Icons/techs/MorrigansVengeance.webp",
+                    "pos": {
+                        "r": 2,
+                        "c": 25
+                    }
+                },
+                {
+                    "tech": "CeltTechDruidSacrifice1",
+                    "pos": {
+                        "r": 7,
+                        "c": 25
+                    }
+                },
+                {
+                    "tech": "CeltTechDruidSacrifice4",
+                    "pos": {
+                        "r": 7,
+                        "c": 29
+                    }
                 }
             ],
             [

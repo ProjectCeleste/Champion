@@ -2,5 +2,6 @@
 	"PVP_CeltTechArmorWall2": "utility",
 	"PVP_GreekTechArmorWall3": "utility",
 	"PVP_NorseTechWarDog_Upgrade2": "utility",
-	"PVP_TechMarketArmor1": "economy"
+	"PVP_TechMarketArmor1": "economy",
+	"PVP_CeltTechDruidDamageBuff": "utility"
 }

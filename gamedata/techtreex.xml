@@ -33432,7 +33432,7 @@
 			<!-- <Effect type="Data" action="RangedAttack" amount="0.7500" scaling="0.0000" subtype="TargetSpeedBoost" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
 			</Effect> -->
-			<Effect type="Data" action="RangedAttack" amount="1.1500" scaling="0.0000" subtype="Haste" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
 			</Effect>
 			<!-- <Effect type="Data" action="RangedAttack" amount="1.1000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
@@ -36312,7 +36312,7 @@
 				<Target type="ProtoUnit">Ce_Bldg_SacredGrove</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_CeltTechSacredDeer_Upgrade1</Effect>
-			<!-- <Effect type="TechStatus" status="obtainable">PVP_CeltTechDruidDamageBuff</Effect> -->
+			<Effect type="TechStatus" status="obtainable">PVP_CeltTechDruidDamageBuff</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="PVP_EgyptTechAge1_Shadow" type="Normal">
@@ -43806,8 +43806,8 @@
 	<Tech name="PVP_CeltTechDruidDamageBuff" type="Normal">
 		<DBID>7310</DBID>
 		<DisplayNameID>110191</DisplayNameID>
-		<Cost resourcetype="Food">250.0000</Cost>
-		<Cost resourcetype="Gold">400.0000</Cost>
+		<Cost resourcetype="Food">150.0000</Cost>
+		<Cost resourcetype="Gold">200.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C03TechPVPGiftOfMorrigan_ua</Icon>
@@ -43815,7 +43815,8 @@
 		<ContentPack>5</ContentPack>
 		<Flag>IsAward</Flag>
 		<Prereqs>
-			<SpecificAge>Age3</SpecificAge>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">PVP_CeltTechDruidHPDamage</TechStatus>
 		</Prereqs>
 		<Effects>
 			<Effect type="Data" action="AreaHeal" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
@@ -43958,7 +43959,7 @@
 	<Tech name="PVP_CeltTechSwordsman_Upgrade1" type="Normal">
 		<DBID>7316</DBID>
 		<DisplayNameID>64672</DisplayNameID>
-		<Cost resourcetype="Gold">400.0000</Cost>
+		<Cost resourcetype="Gold">450.0000</Cost>
 		<ResearchPoints>40.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C03TechLongswordsmanChampion_ua</Icon>
@@ -43969,13 +43970,13 @@
 			<SpecificAge>Age2</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Armor" damagetype="Hand" relativity="Percent">
+			<Effect type="Data" amount="1.3500" scaling="0.0000" subtype="Armor" damagetype="Hand" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Inf_LongSwordsman</Target>
 			</Effect>
-			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
+			<Effect type="Data" amount="1.3500" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Inf_LongSwordsman</Target>
 			</Effect>
-			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="AreaDamageReduction" relativity="Percent">
+			<Effect type="Data" amount="1.3500" scaling="0.0000" subtype="AreaDamageReduction" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Inf_LongSwordsman</Target>
 			</Effect>
 			<Effect type="SetName" proto="Ce_Inf_LongSwordsman" culture="none" newName="64673"/>
@@ -45937,6 +45938,7 @@
 			<Effect type="TechStatus" status="active">PVP_CeltTechArmorWall2</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">PVP_CeltTechDruidHeal</Effect>
+			<Effect type="TechStatus" status="active">PVP_CeltTechDruidDamageBuff</Effect>
 			<Effect type="TechStatus" status="active">PVP_CeltTechBardHallDamage1</Effect>
 			<Effect type="TechStatus" status="active">PVP_CeltTechBardHallSpeed2</Effect>
 			<Effect type="TechStatus" status="active">PVP_CeltTechBardHallHP2</Effect>
