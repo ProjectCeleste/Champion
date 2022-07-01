@@ -28,7 +28,8 @@
 		<trackrating>14</trackrating>
 		<!-- <trackrating>10</trackrating> -->
 		<rate type="All">1.0 </rate>
-		<targetspeedboost>1.00</targetspeedboost>
+		<targetspeedboost>0.90</targetspeedboost>
+		<!-- <targetspeedboost>1.00</targetspeedboost> -->
 		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>
 		<hitpercent>1.0</hitpercent>
 		<hitpercenttype>CriticalAttack</hitpercenttype>

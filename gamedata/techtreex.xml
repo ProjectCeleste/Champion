@@ -16872,7 +16872,7 @@
 		<Flag>IsAward</Flag>
 		<Prereqs>
 			<SpecificAge>Age2</SpecificAge>
-			<TechStatus status="Active">Pe_Ct_UnitCaravan1</TechStatus>
+			<!-- <TechStatus status="Active">Pe_Ct_UnitCaravan1</TechStatus> -->
 		</Prereqs>
 		<Effects>
 			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
@@ -20302,11 +20302,13 @@
 	<Tech name="PVP_GreekCapAge4" type="Normal">
 		<DBID>5118</DBID>
 		<DisplayNameID>63882</DisplayNameID>
-		<Cost resourcetype="Food">1000.0000</Cost>
-		<Cost resourcetype="Wood">1000.0000</Cost>
-		<Cost resourcetype="Gold">1000.0000</Cost>
-		<Cost resourcetype="Stone">600.0000</Cost>
-		<ResearchPoints>75.0000</ResearchPoints>
+		<Cost resourcetype="Food">1200.0000</Cost>
+		<Cost resourcetype="Wood">1200.0000</Cost>
+		<Cost resourcetype="Gold">1200.0000</Cost>
+		<Cost resourcetype="Stone">800.0000</Cost>
+		<!-- EDIT ORG 1000/1000/1000/600 -->
+		<ResearchPoints>100.0000</ResearchPoints>
+		<!-- EDIT ORG 75 -->
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
 		<RolloverTextID>63881</RolloverTextID>
@@ -20332,11 +20334,13 @@
 	<Tech name="PVP_PersiaCapAge4" type="Normal">
 		<DBID>5119</DBID>
 		<DisplayNameID>63884</DisplayNameID>
-		<Cost resourcetype="Food">1000.0000</Cost>
-		<Cost resourcetype="Wood">1000.0000</Cost>
-		<Cost resourcetype="Gold">1000.0000</Cost>
-		<Cost resourcetype="Stone">600.0000</Cost>
-		<ResearchPoints>75.0000</ResearchPoints>
+		<Cost resourcetype="Food">1200.0000</Cost>
+		<Cost resourcetype="Wood">1200.0000</Cost>
+		<Cost resourcetype="Gold">1200.0000</Cost>
+		<Cost resourcetype="Stone">800.0000</Cost>
+		<!-- EDIT ORG 1000/1000/1000/600 -->
+		<ResearchPoints>100.0000</ResearchPoints>
+		<!-- EDIT ORG 75 -->
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
 		<RolloverTextID>63883</RolloverTextID>
@@ -20362,10 +20366,10 @@
 	<Tech name="PVP_CeltCapAge4" type="Normal">
 		<DBID>5120</DBID>
 		<DisplayNameID>63886</DisplayNameID>
-		<Cost resourcetype="Food">1200.0000</Cost>
-		<Cost resourcetype="Gold">1200.0000</Cost>
-		<Cost resourcetype="Stone">600.0000</Cost>
-		<ResearchPoints>80.0000</ResearchPoints>
+		<Cost resourcetype="Food">1500.0000</Cost>
+		<Cost resourcetype="Gold">1500.0000</Cost>
+		<Cost resourcetype="Stone">800.0000</Cost>
+		<ResearchPoints>100.0000</ResearchPoints>
 		<!--EDIT ORG 65-->
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
@@ -27621,10 +27625,12 @@
 	<Tech name="PVP_GreekCapAge3" type="Normal">
 		<DBID>5465</DBID>
 		<DisplayNameID>66635</DisplayNameID>
-		<Cost resourcetype="Food">300.0000</Cost>
-		<Cost resourcetype="Wood">300.0000</Cost>
-		<Cost resourcetype="Gold">300.0000</Cost>
-		<ResearchPoints>60.0000</ResearchPoints>
+		<Cost resourcetype="Food">400.0000</Cost>
+		<Cost resourcetype="Wood">400.0000</Cost>
+		<Cost resourcetype="Gold">400.0000</Cost>
+		<!-- EDIT 300/300/300 -->
+		<ResearchPoints>80.0000</ResearchPoints>
+		<!-- EDIT 60 -->
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL3_ua</Icon>
 		<RolloverTextID>66634</RolloverTextID>
@@ -27650,9 +27656,9 @@
 	<Tech name="PVP_CeltCapAge3" type="Normal">
 		<DBID>5466</DBID>
 		<DisplayNameID>66637</DisplayNameID>
-		<Cost resourcetype="Food">400.0000</Cost>
-		<Cost resourcetype="Gold">400.0000</Cost>
-		<ResearchPoints>60.0000</ResearchPoints>
+		<Cost resourcetype="Food">500.0000</Cost>
+		<Cost resourcetype="Gold">500.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
 		<!-- EDIT ORG 50-->
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL3_ua</Icon>
@@ -27682,10 +27688,12 @@
 	<Tech name="PVP_PersiaCapAge3" type="Normal">
 		<DBID>5467</DBID>
 		<DisplayNameID>66639</DisplayNameID>
-		<Cost resourcetype="Food">300.0000</Cost>
-		<Cost resourcetype="Wood">300.0000</Cost>
-		<Cost resourcetype="Gold">300.0000</Cost>
-		<ResearchPoints>60.0000</ResearchPoints>
+		<Cost resourcetype="Food">400.0000</Cost>
+		<Cost resourcetype="Wood">400.0000</Cost>
+		<Cost resourcetype="Gold">400.0000</Cost>
+		<!-- EDIT 300/300/300 -->
+		<ResearchPoints>80.0000</ResearchPoints>
+		<!-- EDIT 60 -->
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL3_ua</Icon>
 		<RolloverTextID>66638</RolloverTextID>
@@ -27711,10 +27719,12 @@
 	<Tech name="PVP_BabylonCapAge3" type="Normal">
 		<DBID>5468</DBID>
 		<DisplayNameID>66641</DisplayNameID>
-		<Cost resourcetype="Food">300.0000</Cost>
-		<Cost resourcetype="Wood">300.0000</Cost>
-		<Cost resourcetype="Gold">300.0000</Cost>
-		<ResearchPoints>60.0000</ResearchPoints>
+		<Cost resourcetype="Food">400.0000</Cost>
+		<Cost resourcetype="Wood">400.0000</Cost>
+		<Cost resourcetype="Gold">400.0000</Cost>
+		<!-- EDIT 300/300/300 -->
+		<ResearchPoints>80.0000</ResearchPoints>
+		<!-- EDIT 60 -->
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL3_ua</Icon>
 		<RolloverTextID>66142</RolloverTextID>
@@ -27836,11 +27846,13 @@
 	<Tech name="PVP_BabylonCapAge4" type="Normal">
 		<DBID>5475</DBID>
 		<DisplayNameID>66660</DisplayNameID>
-		<Cost resourcetype="Food">1000.0000</Cost>
-		<Cost resourcetype="Wood">1000.0000</Cost>
-		<Cost resourcetype="Gold">1000.0000</Cost>
-		<Cost resourcetype="Stone">600.0000</Cost>
-		<ResearchPoints>75.0000</ResearchPoints>
+		<Cost resourcetype="Food">1200.0000</Cost>
+		<Cost resourcetype="Wood">1200.0000</Cost>
+		<Cost resourcetype="Gold">1200.0000</Cost>
+		<Cost resourcetype="Stone">800.0000</Cost>
+		<!-- EDIT ORG 1000/1000/1000/600 -->
+		<ResearchPoints>100.0000</ResearchPoints>
+		<!-- EDIT ORG 75 -->
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
 		<RolloverTextID>66144</RolloverTextID>
@@ -30805,10 +30817,12 @@
 	<Tech name="PVP_NorseCapAge3" type="Normal">
 		<DBID>5642</DBID>
 		<DisplayNameID>67650</DisplayNameID>
-		<Cost resourcetype="Food">300.0000</Cost>
-		<Cost resourcetype="Wood">300.0000</Cost>
-		<Cost resourcetype="Gold">300.0000</Cost>
-		<ResearchPoints>60.0000</ResearchPoints>
+		<Cost resourcetype="Food">400.0000</Cost>
+		<Cost resourcetype="Wood">400.0000</Cost>
+		<Cost resourcetype="Gold">400.0000</Cost>
+		<!-- EDIT 300/300/300 -->
+		<ResearchPoints>80.0000</ResearchPoints>
+		<!-- EDIT 60 -->
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL3_ua</Icon>
 		<RolloverTextID>67649</RolloverTextID>
@@ -30858,11 +30872,13 @@
 	<Tech name="PVP_NorseCapAge4" type="Normal">
 		<DBID>5644</DBID>
 		<DisplayNameID>67654</DisplayNameID>
-		<Cost resourcetype="Food">1000.0000</Cost>
-		<Cost resourcetype="Wood">1000.0000</Cost>
-		<Cost resourcetype="Gold">1000.0000</Cost>
-		<Cost resourcetype="Stone">600.0000</Cost>
-		<ResearchPoints>75.0000</ResearchPoints>
+		<Cost resourcetype="Food">1200.0000</Cost>
+		<Cost resourcetype="Wood">1200.0000</Cost>
+		<Cost resourcetype="Gold">1200.0000</Cost>
+		<Cost resourcetype="Stone">800.0000</Cost>
+		<!-- EDIT ORG 1000/1000/1000/600 -->
+		<ResearchPoints>100.0000</ResearchPoints>
+		<!-- EDIT ORG 75 -->
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
 		<RolloverTextID>67653</RolloverTextID>
@@ -32373,9 +32389,9 @@
 			</Effect>
 			<!--EDIT ORG 1.2500-->
 			<Effect type="SetName" proto="Eg_Inf_Axeman" culture="none" newName="68583"/>
-			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+			<!-- <Effect type="Data" amount="1.0500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Inf_Axeman</Target>
-			</Effect>
+			</Effect> -->
 			<!-- EDIT ORG 1.10 -->
 		</Effects>
 	</Tech>
@@ -32889,10 +32905,10 @@
 			<SpecificAge>Age2</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="-35.0000" scaling="0.0000" subtype="Cost" resource="Food" relativity="Absolute">
+			<Effect type="Data" amount="-40.0000" scaling="0.0000" subtype="Cost" resource="Food" relativity="Absolute">
 				<Target type="ProtoUnit">Pe_Civ_Villager</Target>
 			</Effect>
-			<Effect type="Data" amount="35.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Absolute">
+			<Effect type="Data" amount="40.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">Pe_Civ_Villager</Target>
 			</Effect>
 			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
@@ -32929,7 +32945,7 @@
 	<Tech name="PVP_EgyptTechElephantArcher_Upgrade1" type="Normal">
 		<DBID>5744</DBID>
 		<DisplayNameID>64560</DisplayNameID>
-		<Cost resourcetype="Gold">1000.0000</Cost>
+		<Cost resourcetype="Gold">800.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\EgyptTechElephantArcherS_ua</Icon>
@@ -32943,12 +32959,13 @@
 			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Arc_ElephantArcher</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Armor" damagetype="Siege" relativity="Percent">
+			<!-- <Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Armor" damagetype="Siege" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Arc_ElephantArcher</Target>
+			</Effect> -->
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Arc_ElephantArcher</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
-				<Target type="ProtoUnit">Eg_Arc_ElephantArcher</Target>
-			</Effect>
+			<!-- EDIT ORG 1.25 -->
 			<Effect type="SetName" proto="Eg_Arc_ElephantArcher" culture="none" newName="64561"/>
 		</Effects>
 	</Tech>
@@ -33876,7 +33893,7 @@
 				<Target type="ProtoUnit">No_Arc_Bowman</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
-			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">No_Arc_Bowman</Target>
 			</Effect>
 		</Effects>
@@ -34548,7 +34565,7 @@
 		<DBID>5809</DBID>
 		<DisplayNameID>110094</DisplayNameID>
 		<Cost resourcetype="Food">25.0000</Cost>
-		<Cost resourcetype="Gold">25.0000</Cost>
+		<Cost resourcetype="Wood">25.0000</Cost>
 		<ResearchPoints>15.0000</ResearchPoints>
 		<!-- EDIT ORG 20 -->
 		<Status>UNOBTAINABLE</Status>
@@ -34586,8 +34603,9 @@
 				<Target type="ProtoUnit">Gr_Bldg_TownCenter</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechScoutHPRegen1</Effect>
-			<Effect type="TechStatus" status="unobtainable">PVP_TechMarketArmor1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_TechMarketArmor1</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_GreekTechArmorWall3</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_GreekTechWonder01</Effect>
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
@@ -34617,7 +34635,7 @@
 				<Target type="ProtoUnit">Eg_Bldg_TownCenter</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechScoutHPRegen1</Effect>
-			<Effect type="TechStatus" status="unobtainable">PVP_TechMarketArmor1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_TechMarketArmor1</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_EgyptTechAge1_Shadow</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_EgyptTechAge2_Shadow</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_EgyptTechAge3_Shadow</Effect>
@@ -34627,6 +34645,7 @@
 			<Effect type="TechStatus" status="obtainable">PVP_EgyptTechTemple1_Shadow</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_EgyptTechTemple2_Shadow</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_EgyptTechTemple3_Shadow</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_EgyptTechWonder01</Effect>
 			<Effect type="Data" action="SpawnPriestess" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
 				<Target type="ProtoUnit">Eg_Bldg_Temple1</Target>
 			</Effect>
@@ -34665,7 +34684,8 @@
 				<Target type="ProtoUnit">Pe_Bldg_TownCenter</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechScoutHPRegen1</Effect>
-			<Effect type="TechStatus" status="unobtainable">PVP_TechMarketArmor1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_TechMarketArmor1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_PersiaTechWonder01</Effect>
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
@@ -34695,8 +34715,9 @@
 				<Target type="ProtoUnit">Ce_Bldg_TownCenter</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechScoutHPRegen1</Effect>
-			<Effect type="TechStatus" status="unobtainable">PVP_TechMarketArmor1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_TechMarketArmor1</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_CeltTechArmorWall2</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_CeltTechWonder01</Effect>
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
@@ -34730,8 +34751,9 @@
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechGatherStone2</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechScoutHPRegen1</Effect>
-			<Effect type="TechStatus" status="unobtainable">PVP_TechMarketArmor1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_TechMarketArmor1</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_BabylonTechAge2_Shadow</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_BabylonTechWonder01</Effect>
 			<!-- Garden Rework -->
 			<Effect type="TechStatus" status="unobtainable">BabylonTechGarden01</Effect>
 			<Effect type="TechStatus" status="unobtainable">BabylonTechGarden02</Effect>
@@ -34808,8 +34830,9 @@
 				<Target type="ProtoUnit">No_Bldg_TownCenter</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechScoutHPRegen1</Effect>
-			<Effect type="TechStatus" status="unobtainable">PVP_TechMarketArmor1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_TechMarketArmor1</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_NorseTechWarDog_Upgrade2</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_NorseTechWonder01</Effect>
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
@@ -38500,10 +38523,12 @@
 	<Tech name="PVP_RomanCapAge3" type="Normal">
 		<DBID>7076</DBID>
 		<DisplayNameID>67650</DisplayNameID>
-		<Cost resourcetype="Food">300.0000</Cost>
-		<Cost resourcetype="Wood">300.0000</Cost>
-		<Cost resourcetype="Gold">300.0000</Cost>
-		<ResearchPoints>60.0000</ResearchPoints>
+		<Cost resourcetype="Food">400.0000</Cost>
+		<Cost resourcetype="Wood">400.0000</Cost>
+		<Cost resourcetype="Gold">400.0000</Cost>
+		<!-- EDIT 300/300/300 -->
+		<ResearchPoints>80.0000</ResearchPoints>
+		<!-- EDIT 60 -->
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL3_ua</Icon>
 		<RolloverTextID>67649</RolloverTextID>
@@ -38535,11 +38560,13 @@
 	<Tech name="PVP_RomanCapAge4" type="Normal">
 		<DBID>7077</DBID>
 		<DisplayNameID>67654</DisplayNameID>
-		<Cost resourcetype="Food">1000.0000</Cost>
-		<Cost resourcetype="Wood">1000.0000</Cost>
-		<Cost resourcetype="Gold">1000.0000</Cost>
-		<Cost resourcetype="Stone">600.0000</Cost>
-		<ResearchPoints>75.0000</ResearchPoints>
+		<Cost resourcetype="Food">1200.0000</Cost>
+		<Cost resourcetype="Wood">1200.0000</Cost>
+		<Cost resourcetype="Gold">1200.0000</Cost>
+		<Cost resourcetype="Stone">800.0000</Cost>
+		<!-- EDIT ORG 1000/1000/1000/600 -->
+		<ResearchPoints>100.0000</ResearchPoints>
+		<!-- EDIT ORG 75 -->
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
 		<RolloverTextID>67653</RolloverTextID>
@@ -38618,8 +38645,9 @@
 				<Target type="ProtoUnit">Ro_Bldg_TownCenter</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechScoutHPRegen1</Effect>
-			<Effect type="TechStatus" status="unobtainable">PVP_TechMarketArmor1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_TechMarketArmor1</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_RomanTechCivilEngineering</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_RomanTechWonder01</Effect>
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
@@ -39727,10 +39755,10 @@
 			<TypeCount unit="Ba_Bldg_Garden" count="1.0000" state="aliveState,buildingState" operator="gte"/>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Absolute">
+			<Effect type="Data" amount="15.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_Garden</Target>
 			</Effect>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Absolute">
+			<Effect type="Data" amount="15.0000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_Garden</Target>
 			</Effect>
 		</Effects>
@@ -39746,10 +39774,10 @@
 			<TypeCount unit="Ba_Bldg_Garden" count="2.0000" state="aliveState,buildingState" operator="gte"/>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Absolute">
+			<Effect type="Data" amount="15.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_Garden</Target>
 			</Effect>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Absolute">
+			<Effect type="Data" amount="15.0000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_Garden</Target>
 			</Effect>
 		</Effects>
@@ -39765,10 +39793,10 @@
 			<TypeCount unit="Ba_Bldg_Garden" count="3.0000" state="aliveState,buildingState" operator="gte"/>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Absolute">
+			<Effect type="Data" amount="15.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_Garden</Target>
 			</Effect>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Absolute">
+			<Effect type="Data" amount="15.0000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_Garden</Target>
 			</Effect>
 		</Effects>
@@ -39784,10 +39812,10 @@
 			<TypeCount unit="Ba_Bldg_Garden" count="4.0000" state="aliveState,buildingState" operator="gte"/>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Absolute">
+			<Effect type="Data" amount="15.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_Garden</Target>
 			</Effect>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Absolute">
+			<Effect type="Data" amount="15.0000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_Garden</Target>
 			</Effect>
 		</Effects>
@@ -39803,10 +39831,10 @@
 			<TypeCount unit="Ba_Bldg_Garden" count="5.0000" state="aliveState,buildingState" operator="gte"/>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Absolute">
+			<Effect type="Data" amount="15.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_Garden</Target>
 			</Effect>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Absolute">
+			<Effect type="Data" amount="15.0000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_Garden</Target>
 			</Effect>
 		</Effects>
@@ -39822,10 +39850,10 @@
 			<TypeCount unit="Ba_Bldg_Garden" count="6.0000" state="aliveState,buildingState" operator="gte"/>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Absolute">
+			<Effect type="Data" amount="15.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_Garden</Target>
 			</Effect>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Absolute">
+			<Effect type="Data" amount="15.0000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_Garden</Target>
 			</Effect>
 		</Effects>
@@ -39841,10 +39869,10 @@
 			<TypeCount unit="Ba_Bldg_Garden" count="7.0000" state="aliveState,buildingState" operator="gte"/>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Absolute">
+			<Effect type="Data" amount="15.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_Garden</Target>
 			</Effect>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Absolute">
+			<Effect type="Data" amount="15.0000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_Garden</Target>
 			</Effect>
 		</Effects>
@@ -39860,10 +39888,10 @@
 			<TypeCount unit="Ba_Bldg_Garden" count="8.0000" state="aliveState,buildingState" operator="gte"/>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Absolute">
+			<Effect type="Data" amount="15.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_Garden</Target>
 			</Effect>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Absolute">
+			<Effect type="Data" amount="15.0000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_Garden</Target>
 			</Effect>
 		</Effects>
@@ -39879,10 +39907,10 @@
 			<TypeCount unit="Ba_Bldg_Garden" count="9.0000" state="aliveState,buildingState" operator="gte"/>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Absolute">
+			<Effect type="Data" amount="15.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_Garden</Target>
 			</Effect>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Absolute">
+			<Effect type="Data" amount="15.0000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_Garden</Target>
 			</Effect>
 		</Effects>
@@ -39898,10 +39926,10 @@
 			<TypeCount unit="Ba_Bldg_Garden" count="10.0000" state="aliveState,buildingState" operator="gte"/>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Absolute">
+			<Effect type="Data" amount="15.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_Garden</Target>
 			</Effect>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Absolute">
+			<Effect type="Data" amount="15.0000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_Garden</Target>
 			</Effect>
 		</Effects>
@@ -39917,10 +39945,10 @@
 			<TypeCount unit="Ba_Bldg_Garden" count="11.0000" state="aliveState,buildingState" operator="gte"/>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Absolute">
+			<Effect type="Data" amount="15.0000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_Garden</Target>
 			</Effect>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Absolute">
+			<Effect type="Data" amount="15.0000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_Garden</Target>
 			</Effect>
 		</Effects>
@@ -44076,6 +44104,18 @@
 			<Effect type="Data" amount="0.7407" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">AbstractWall</Target>
 			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Armor" damagetype="Hand" relativity="Percent">
+				<Target type="ProtoUnit">Building</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
+				<Target type="ProtoUnit">Building</Target>
+			</Effect>
+			<Effect type="Data" amount="0.9090" scaling="0.0000" subtype="Armor" damagetype="Hand" relativity="Percent">
+				<Target type="ProtoUnit">AbstractWall</Target>
+			</Effect>
+			<Effect type="Data" amount="0.9090" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
+				<Target type="ProtoUnit">AbstractWall</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="PVP_No_Ct_BldgGreatHall1" type="Normal">
@@ -44212,7 +44252,7 @@
 			<Effect action="AreaHeal" amount="1.00" relativity="Absolute" subtype="ActionEnable" type="Data">
 				<Target type="ProtoUnit">Ro_Spc_Clinicus</Target>
 			</Effect>
-			<Effect type="Data" action="AreaHeal" amount="0.6000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Percent">
+			<Effect type="Data" action="AreaHeal" amount="0.7500" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Spc_Clinicus</Target>
 			</Effect>
 		</Effects>
@@ -47217,4 +47257,230 @@
 	<Tech name="PVP_IndiaTechDeathmatch_Age3" type="Normal"/>
 	<Tech name="PVP_IndiaTechDeathmatch_Age4" type="Normal"/>
 	<!-- ================== -->
+	<Tech name="PVP_GreekTechWonder01" type="Normal">
+		<DBID>6796</DBID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TypeCount unit="Gr_Bldg_Wonder" count="1.0000" state="aliveState" operator="gte"/>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.6667" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">AbstractArtillery</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
+				<Target type="ProtoUnit">Building</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_EgyptTechWonder01" type="Normal">
+		<DBID>6797</DBID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
+		<ContentPack>2</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TypeCount unit="Eg_Bldg_Wonder" count="1.0000" state="aliveState" operator="gte"/>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.6667" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">AbstractArtillery</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
+				<Target type="ProtoUnit">Building</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_CeltTechWonder01" type="Normal">
+		<DBID>6798</DBID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
+		<ContentPack>5</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TypeCount unit="Ce_Bldg_Wonder" count="1.0000" state="aliveState" operator="gte"/>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.6667" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">AbstractArtillery</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
+				<Target type="ProtoUnit">Building</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_PersiaTechWonder01" type="Normal">
+		<DBID>6799</DBID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
+		<ContentPack>6</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TypeCount unit="Pe_Bldg_Wonder" count="1.0000" state="aliveState" operator="gte"/>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.6667" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">AbstractArtillery</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
+				<Target type="ProtoUnit">Building</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_RomanTechWonder01" type="Normal">
+		<DBID>6800</DBID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
+		<ContentPack>11</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TypeCount unit="Ro_Bldg_Wonder" count="1.0000" state="aliveState" operator="gte"/>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.6667" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">AbstractArtillery</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
+				<Target type="ProtoUnit">Building</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_BabylonTechWonder01" type="Normal">
+		<DBID>6801</DBID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
+		<ContentPack>22</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TypeCount unit="Ba_Bldg_Wonder" count="1.0000" state="aliveState" operator="gte"/>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.6667" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">AbstractArtillery</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
+				<Target type="ProtoUnit">Building</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_NorseTechWonder01" type="Normal">
+		<DBID>6802</DBID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
+		<ContentPack>24</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TypeCount unit="No_Bldg_Wonder" count="1.0000" state="aliveState" operator="gte"/>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.6667" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">AbstractArtillery</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
+				<Target type="ProtoUnit">Building</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_IndiaTechWonder01" type="Normal"/>
+	<Tech name="PVP_Eg_Ct_UnitChariotArcher1" type="Normal">
+		<DBID>6804</DBID>
+		<DisplayNameID>54757</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>2</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Eg_Arc_ChariotArcher</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="0.7500" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Arc_ChariotArcher</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.3333" scaling="0.0000" subtype="Damage" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Arc_ChariotArcher</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_Ba_Ct_UnitChariotArcher1" type="Normal">
+		<DBID>6805</DBID>
+		<DisplayNameID>66152</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>22</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">Ba_Arc_ChariotArcher</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="0.7500" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_ChariotArcher</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.3333" scaling="0.0000" subtype="Damage" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_ChariotArcher</Target>
+			</Effect>
+		</Effects>
+	</Tech>
 </TechTree>

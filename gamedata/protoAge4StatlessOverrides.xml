@@ -35,7 +35,8 @@
 		<Cost resourcetype="Wood">35.0000</Cost>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>10.500000</Damage>
+			<Damage>8.000000</Damage>
+			<DamageBonus type ='AbstractInfantry'>2.750000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Cav_Sarissophoroi">
@@ -76,7 +77,7 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Bldg_Temple">
 		<Cost resourcetype="Wood">150.0000</Cost>
-		<BuildPoints>30.0000</BuildPoints>
+		<BuildPoints>25.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Arc_Peltast">
 		<ProtoAction>
@@ -111,7 +112,7 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Bldg_Academy">
 		<Cost resourcetype="Wood">150.0000</Cost>
-		<BuildPoints>30.0000</BuildPoints>
+		<BuildPoints>25.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<!-- ===============================-->
 	<!-- Non-shared Egyptians - EG -->
@@ -145,12 +146,18 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Bldg_Temple2">
 		<RolloverTextID>110158</RolloverTextID>
-		<Cost resourcetype="Wood">300.0000</Cost>
-		<Cost resourcetype="Gold">300.0000</Cost>
-		<Cost resourcetype="Food">300.0000</Cost>
+		<BuildPoints>120.0000</BuildPoints>
+		<Cost resourcetype="Wood">400.0000</Cost>
+		<Cost resourcetype="Gold">400.0000</Cost>
+		<Cost resourcetype="Food">400.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Bldg_Temple3">
 		<RolloverTextID>110159</RolloverTextID>
+		<BuildPoints>250.0000</BuildPoints>
+		<Cost resourcetype="Wood">1200.0000</Cost>
+		<Cost resourcetype="Gold">1200.0000</Cost>
+		<Cost resourcetype="Food">1200.0000</Cost>
+		<Cost resourcetype="Stone">800.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Inf_Axeman">
 		<MaxHitpoints>195.0000</MaxHitpoints>
@@ -161,7 +168,7 @@
 		<Tactics>pvp_axeman.tactics</Tactics>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<Damage>8.500000</Damage>
+			<Damage>9.000000</Damage>
 			<ROF>0.000000</ROF>
 			<DamageFlags>Gaia Enemy</DamageFlags>
 			<DamageType>Hand</DamageType>
@@ -221,7 +228,7 @@
 		</ProtoAction>
 		<Cost resourcetype="Wood">225.0000</Cost>
 		<Cost resourcetype="Food">0.0000</Cost>
-		<Cost resourcetype="Gold">100.0000</Cost>
+		<Cost resourcetype="Gold">75.0000</Cost>
 		<MaxVelocity>6.5000</MaxVelocity>
 		<MaxRunVelocity>9.7500</MaxRunVelocity>
 		<TrainPoints>22.0000</TrainPoints>
@@ -273,7 +280,8 @@
 	<ProtoUnitOverride name="Pe_Arc_Bowman">
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<DamageBonus type="AbstractInfantry">1.750000</DamageBonus>
+			<Damage>7.000000</Damage>
+			<DamageBonus type="AbstractInfantry">2.250000</DamageBonus>
 		</ProtoAction>
 		<MaxHitpoints>115.0000</MaxHitpoints>
 	</ProtoUnitOverride>
@@ -342,9 +350,10 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Bldg_ImmortalCamp">
 		<Cost resourcetype="Wood">175.0000</Cost>
+		<BuildPoints>35.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Bldg_WarAcademy">
-		<BuildPoints>30.0000</BuildPoints>
+		<BuildPoints>25.0000</BuildPoints>
 		<Cost resourcetype="Wood">150.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Sie_WarWagon">
@@ -353,19 +362,6 @@
 		<MaxRunVelocity>8.2500</MaxRunVelocity>
 		<Cost resourcetype="Wood">300.0000</Cost>
 		<TrainPoints>27.0000</TrainPoints>
-	</ProtoUnitOverride>
-	<ProtoUnitOverride name="Pe_Shp_Galley">
-		<PopulationCount>2</PopulationCount>
-	</ProtoUnitOverride>
-	<ProtoUnitOverride name="Pe_Shp_RamShip">
-		<MaxVelocity>8.5000</MaxVelocity>
-		<MaxRunVelocity>12.75000</MaxRunVelocity>
-		<Armor type="Ranged" value="0.7000"/>
-		<Cost resourcetype="Wood">125.0000</Cost>
-		<ProtoAction>
-			<Name>MeleeAttack</Name>
-			<DamageBonus type ='Ship'>2.500000</DamageBonus>
-		</ProtoAction>
 	</ProtoUnitOverride>
 	<!-- ===============================-->
 	<!-- Non-shared Celts - CE -->
@@ -477,14 +473,9 @@
 		<MaxVelocity>9.0000</MaxVelocity>
 		<MaxRunVelocity>13.5000</MaxRunVelocity>
 	</ProtoUnitOverride>
-	<ProtoUnitOverride name="Ce_Shp_Warship">
-		<MaxVelocity>10.0000</MaxVelocity>
-		<MaxRunVelocity>15.00000</MaxRunVelocity>
-		<MaxHitpoints>800.0000</MaxHitpoints>
-	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Bldg_BardHall">
 		<Cost resourcetype="Wood">150.0000</Cost>
-		<BuildPoints>30.0000</BuildPoints>
+		<BuildPoints>25.0000</BuildPoints>
 		<RolloverTextID>49716</RolloverTextID>
 		<ShortRolloverTextID>49715</ShortRolloverTextID>
 	</ProtoUnitOverride>
@@ -503,7 +494,7 @@
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Bldg_SacredGrove">
-		<BuildPoints>30.0000</BuildPoints>
+		<BuildPoints>25.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Arc_Bowman">
 		<RolloverTextID>65970</RolloverTextID>
@@ -511,8 +502,8 @@
 		<MaxHitpoints>110.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>11.000000</Damage>
-			<DamageBonus type="AbstractInfantry">1.250000</DamageBonus>
+			<Damage>8.000000</Damage>
+			<DamageBonus type="AbstractInfantry">1.500000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Inf_LongSwordsman">
@@ -524,6 +515,7 @@
 	<!-- ===============================-->
 	<ProtoUnitOverride name="Ba_Bldg_Garden">
 		<MaxHitpoints>750.0000</MaxHitpoints>
+		<RolloverTextID>110236</RolloverTextID>
 		<ProtoAction>
 			<Name>AutoGather</Name>
 			<Rate type ='Food'>0.250000</Rate>
@@ -537,14 +529,15 @@
 		<MaxHitpoints>500.0000</MaxHitpoints>
 		<MaxVelocity>7.0000</MaxVelocity>
 		<MaxRunVelocity>10.5000</MaxRunVelocity>
+		<TrainPoints>8.0000</TrainPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Arc_Bowman">
 		<MaxHitpoints>115.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<MaxRange>18.000000</MaxRange>
-			<Damage>9.000000</Damage>
-			<DamageBonus type ='AbstractInfantry'>2.250000</DamageBonus>
+			<Damage>6.500000</Damage>
+			<DamageBonus type ='AbstractInfantry'>3.250000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Arc_Slinger">
@@ -558,11 +551,11 @@
 		<TrainPoints>18.0000</TrainPoints>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<DamageBonus type="Building">3.000000</DamageBonus>
+			<DamageBonus type="Building">2.500000</DamageBonus>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>BuildingAttack</Name>
-			<DamageBonus type="Building">3.000000</DamageBonus>
+			<DamageBonus type="Building">2.500000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Cav_Lancer">
@@ -655,20 +648,6 @@
 	<ProtoUnitOverride name="Ba_Bldg_Dock">
 		<Cost resourcetype="Wood">175.0000</Cost>
 	</ProtoUnitOverride>
-	<ProtoUnitOverride name="Ba_Shp_Bireme">
-		<Cost resourcetype="Wood">100.0000</Cost>
-		<Cost resourcetype="Gold">100.0000</Cost>
-	</ProtoUnitOverride>
-	<ProtoUnitOverride name="Ba_Shp_RamShip">
-		<MaxVelocity>8.5000</MaxVelocity>
-		<MaxRunVelocity>12.75000</MaxRunVelocity>
-		<Armor type="Ranged" value="0.7000"/>
-		<Cost resourcetype="Wood">125.0000</Cost>
-		<ProtoAction>
-			<Name>MeleeAttack</Name>
-			<DamageBonus type ='Ship'>2.500000</DamageBonus>
-		</ProtoAction>
-	</ProtoUnitOverride>
 	<!-- ===============================-->
 	<!-- Non-shared Norse - NO -->
 	<!-- ===============================-->
@@ -708,8 +687,8 @@
 			<ImpactEffect>effects\impacts\sword</ImpactEffect>
 		</ProtoAction>
 		<Tactics>pvp_berserker.tactics</Tactics>
-		<Cost resourcetype ='Food'>85.0000</Cost>
-		<Cost resourcetype ='Gold'>115.0000</Cost>
+		<Cost resourcetype ='Food'>75.0000</Cost>
+		<Cost resourcetype ='Gold'>125.0000</Cost>
 		<Armor type="Ranged" value="0.4000"/>
 		<Armor type="Siege" value="0.3000"/>
 		<Armor type ='Hand' value ='0.2000'/>
@@ -756,13 +735,13 @@
 			<MaxHeight>2.000000</MaxHeight>
 			<ImpactEffect>effects\impacts\meleelite</ImpactEffect>
 			<DamageBonus type ='AbstractArcher'>2.250000</DamageBonus>
-			<DamageBonus type ='AbstractInfantry'>3.250000</DamageBonus>
+			<DamageBonus type ='AbstractInfantry'>3.500000</DamageBonus>
 		</ProtoAction>
 		<TargetSpeedBoostResist>1.4200</TargetSpeedBoostResist>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Inf_Chief">
-		<Cost resourcetype="Food">200.0000</Cost>
-		<Cost resourcetype="Gold">200.0000</Cost>
+		<Cost resourcetype="Food">250.0000</Cost>
+		<Cost resourcetype="Gold">250.0000</Cost>
 		<ProtoAction>
 			<Name>Build</Name>
 			<Rate type="UnitTypeBldgFortress">0.428570</Rate>
@@ -782,7 +761,7 @@
 		<TrainPoints>25.0000</TrainPoints>
 		<RolloverTextID>110188</RolloverTextID>
 		<ShortRolloverTextID>110188</ShortRolloverTextID>
-		<MaxHitpoints>1000.0000</MaxHitpoints>
+		<MaxHitpoints>900.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Arc_Skirmisher">
 		<Cost resourcetype="Wood">40.0000</Cost>
@@ -796,7 +775,7 @@
 			<DamageType>Ranged</DamageType>
 			<MaxHeight>2.000000</MaxHeight>
 			<ImpactEffect>effects\impacts\meleelite</ImpactEffect>
-			<DamageBonus type="AbstractArcher">3.500000</DamageBonus>
+			<DamageBonus type="AbstractArcher">3.750000</DamageBonus>
 		</ProtoAction>
 		<LOS>22.0000</LOS>
 		<TrainPoints>9.5000</TrainPoints>
@@ -804,10 +783,15 @@
 	<ProtoUnitOverride name="No_Arc_Bowman">
 		<TrainPoints>11.0000</TrainPoints>
 		<MaxHitpoints>140.0000</MaxHitpoints>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<Damage>7.500000</Damage>
+			<DamageBonus type="AbstractInfantry">2.750000</DamageBonus>
+		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Bldg_GreatHall">
 		<Cost resourcetype="Wood">150.0000</Cost>
-		<BuildPoints>30.0000</BuildPoints>
+		<BuildPoints>25.0000</BuildPoints>
 		<RolloverTextID>110206</RolloverTextID>
 		<ShortRolloverTextID>110206</ShortRolloverTextID>
 	</ProtoUnitOverride>
@@ -879,11 +863,11 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_Templum">
 		<Cost resourcetype="Wood">150.0000</Cost>
-		<BuildPoints>30.0000</BuildPoints>
+		<BuildPoints>25.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_Forum">
 		<Cost resourcetype="Wood">150.0000</Cost>
-		<BuildPoints>30.0000</BuildPoints>
+		<BuildPoints>25.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Cav_Eques">
 		<TrainPoints>23.0000</TrainPoints>
@@ -945,6 +929,7 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_OfficerTent">
 		<Cost resourcetype ='Wood'>225.0000</Cost>
+		<BuildPoints>35.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Sie_Scorpio">
 		<Tactics>pvp_scorpio.tactics</Tactics>
@@ -1020,10 +1005,6 @@
 	<ProtoUnitOverride name="Ro_Bldg_Dock">
 		<Cost resourcetype="Wood">175.0000</Cost>
 	</ProtoUnitOverride>
-	<ProtoUnitOverride name="Ro_Shp_Liburnian">
-		<Cost resourcetype="Wood">100.0000</Cost>
-		<Cost resourcetype="Gold">100.0000</Cost>
-	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Arc_Slinger">
 		<MaxHitpoints>95.0000</MaxHitpoints>
 		<LOS>22.0000</LOS>
@@ -1035,59 +1016,15 @@
 		<Cost resourcetype="Wood">40.0000</Cost>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>11.500000</Damage>
+			<Damage>8.500000</Damage>
 			<MaxRange>15.000000</MaxRange>
 			<DamageType>Ranged</DamageType>
-			<DamageBonus type ='AbstractInfantry'>1.750000</DamageBonus>
-		</ProtoAction>
-	</ProtoUnitOverride>
-	<ProtoUnitOverride name="Ro_Bldg_Barracks">
-		<Tactics>pvp_castellum.tactics</Tactics>
-		<ProtoAction>
-			<Name>RangedAttack</Name>
-			<Damage>10.000000</Damage>
-			<ROF>0.000000</ROF>
-			<MaxRange>12.000000</MaxRange>
-			<Active>0</Active>
-			<DamageType>Ranged</DamageType>
-			<DamageBonus type="AbstractPriest">2.000000</DamageBonus>
-			<Projectile>Proj_BoltCluster</Projectile>
-			<MaxHeight>2.000000</MaxHeight>
-		</ProtoAction>
-		<ProtoAction>
-			<!-- This is the Garrison Attack -->
-			<Name>MeleeAttack</Name>
-			<Damage>10.000000</Damage>
-			<ROF>0.000000</ROF>
-			<MaxRange>24.000000</MaxRange>
-			<Active>0</Active>
-			<DamageType>Ranged</DamageType>
-			<DamageBonus type="AbstractPriest">2.000000</DamageBonus>
-			<Projectile>Proj_BoltCluster</Projectile>
-			<MaxHeight>2.000000</MaxHeight>
-		</ProtoAction>
-	</ProtoUnitOverride>
-	<ProtoUnitOverride name="Ro_Shp_Enneris">
-		<Cost resourcetype ='Wood'>200.0000</Cost>
-		<Cost resourcetype ='Gold'>150.0000</Cost>
-		<TrainPoints>30.0000</TrainPoints>
-		<Armor type="Siege" value="0.3000"/>
-		<ProtoAction>
-			<Name>RangedAttack</Name>
-			<DamageBonus type ='Ship'>2.250000</DamageBonus>
-			<Damage>20.000000</Damage>
-		</ProtoAction>
-		<ProtoAction>
-			<Name>MeleeAttack</Name>
-			<Damage>20.000000</Damage>
-		</ProtoAction>
-		<ProtoAction>
-			<Name>RangedAttack2</Name>
-			<Damage>20.000000</Damage>
+			<DamageBonus type ='AbstractInfantry'>2.250000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_AuxiliaCamp">
 		<Cost resourcetype="Wood">175.0000</Cost>
+		<BuildPoints>35.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<!-- ===============================-->
 	<!-- Shared UNITS -->
@@ -1099,11 +1036,43 @@
 			<Name>Repair</Name>
 			<Rate type ='Ship'>0.500000</Rate>
 		</ProtoAction>
+		<ProtoAction>
+			<Name>Gather</Name>
+			<Rate type ='AbstractFruit'>0.750000</Rate>
+			<Rate type ='Con_Res_BerryBush_C'>0.750000</Rate>
+			<Rate type ='Herdable'>0.800000</Rate>
+			<Rate type ='Huntable'>1.050000</Rate>
+			<Rate type ='AbstractFarm'>0.750000</Rate>
+			<Rate type ='Economic'>1.000000</Rate>
+			<Rate type ='Tree'>0.800000</Rate>
+			<Rate type ='Gold'>0.800000</Rate>
+			<Rate type ='Stone'>0.800000</Rate>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>FishGather</Name>
+			<Rate type ='AbstractFish'>0.800000</Rate>
+		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Civ_Villager">
 		<ProtoAction>
 			<Name>Repair</Name>
 			<Rate type ='Ship'>0.500000</Rate>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>Gather</Name>
+			<Rate type ='AbstractFruit'>0.750000</Rate>
+			<Rate type ='Con_Res_BerryBush_C'>0.750000</Rate>
+			<Rate type ='Herdable'>0.800000</Rate>
+			<Rate type ='Huntable'>1.050000</Rate>
+			<Rate type ='AbstractFarm'>0.750000</Rate>
+			<Rate type ='Economic'>1.000000</Rate>
+			<Rate type ='Tree'>0.800000</Rate>
+			<Rate type ='Gold'>0.800000</Rate>
+			<Rate type ='Stone'>0.800000</Rate>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>FishGather</Name>
+			<Rate type ='AbstractFish'>0.800000</Rate>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Civ_Villager">
@@ -1111,18 +1080,66 @@
 			<Name>Repair</Name>
 			<Rate type ='Ship'>0.500000</Rate>
 		</ProtoAction>
+		<ProtoAction>
+			<Name>Gather</Name>
+			<Rate type ='AbstractFruit'>0.750000</Rate>
+			<Rate type ='Con_Res_BerryBush_C'>0.750000</Rate>
+			<Rate type ='Herdable'>0.800000</Rate>
+			<Rate type ='Huntable'>1.050000</Rate>
+			<Rate type ='AbstractFarm'>0.750000</Rate>
+			<Rate type ='Economic'>1.000000</Rate>
+			<Rate type ='Tree'>0.800000</Rate>
+			<Rate type ='Gold'>0.800000</Rate>
+			<Rate type ='Stone'>0.800000</Rate>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>FishGather</Name>
+			<Rate type ='AbstractFish'>0.800000</Rate>
+		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Civ_Villager">
 		<ProtoAction>
 			<Name>Repair</Name>
 			<Rate type ='Ship'>0.500000</Rate>
 		</ProtoAction>
+		<ProtoAction>
+			<Name>Gather</Name>
+			<Rate type ='AbstractFruit'>0.750000</Rate>
+			<Rate type ='Con_Res_BerryBush_C'>0.750000</Rate>
+			<Rate type ='Herdable'>0.800000</Rate>
+			<Rate type ='Huntable'>1.050000</Rate>
+			<Rate type ='AbstractFarm'>0.750000</Rate>
+			<Rate type ='Economic'>1.000000</Rate>
+			<Rate type ='Tree'>0.800000</Rate>
+			<Rate type ='Gold'>0.800000</Rate>
+			<Rate type ='Stone'>0.800000</Rate>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>FishGather</Name>
+			<Rate type ='AbstractFish'>0.800000</Rate>
+		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Civ_Villager">
-		<TrainPoints>15.5100</TrainPoints>
+		<TrainPoints>16.0000</TrainPoints>
 		<ProtoAction>
 			<Name>Repair</Name>
 			<Rate type ='Ship'>0.500000</Rate>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>Gather</Name>
+			<Rate type ='AbstractFruit'>0.750000</Rate>
+			<Rate type ='Con_Res_BerryBush_C'>0.750000</Rate>
+			<Rate type ='Herdable'>0.800000</Rate>
+			<Rate type ='Huntable'>1.050000</Rate>
+			<Rate type ='AbstractFarm'>0.750000</Rate>
+			<Rate type ='Economic'>1.000000</Rate>
+			<Rate type ='Tree'>0.800000</Rate>
+			<Rate type ='Gold'>0.800000</Rate>
+			<Rate type ='Stone'>0.800000</Rate>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>FishGather</Name>
+			<Rate type ='AbstractFish'>0.800000</Rate>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Civ_Villager">
@@ -1130,11 +1147,43 @@
 			<Name>Repair</Name>
 			<Rate type ='Ship'>0.500000</Rate>
 		</ProtoAction>
+		<ProtoAction>
+			<Name>Gather</Name>
+			<Rate type ='AbstractFruit'>0.750000</Rate>
+			<Rate type ='Con_Res_BerryBush_C'>0.750000</Rate>
+			<Rate type ='Herdable'>0.800000</Rate>
+			<Rate type ='Huntable'>1.050000</Rate>
+			<Rate type ='AbstractFarm'>0.750000</Rate>
+			<Rate type ='Economic'>1.000000</Rate>
+			<Rate type ='Tree'>0.800000</Rate>
+			<Rate type ='Gold'>0.800000</Rate>
+			<Rate type ='Stone'>0.800000</Rate>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>FishGather</Name>
+			<Rate type ='AbstractFish'>0.800000</Rate>
+		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Civ_Villager">
 		<ProtoAction>
 			<Name>Repair</Name>
 			<Rate type ='Ship'>0.500000</Rate>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>Gather</Name>
+			<Rate type ='AbstractFruit'>0.750000</Rate>
+			<Rate type ='Con_Res_BerryBush_C'>0.750000</Rate>
+			<Rate type ='Herdable'>0.800000</Rate>
+			<Rate type ='Huntable'>1.050000</Rate>
+			<Rate type ='AbstractFarm'>0.750000</Rate>
+			<Rate type ='Economic'>1.000000</Rate>
+			<Rate type ='Tree'>0.800000</Rate>
+			<Rate type ='Gold'>0.800000</Rate>
+			<Rate type ='Stone'>0.800000</Rate>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>FishGather</Name>
+			<Rate type ='AbstractFish'>0.800000</Rate>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<!-- ================-->
@@ -1392,10 +1441,11 @@
 	<!-- ================-->
 	<!-- Fishing Boats -->
 	<ProtoUnitOverride name="Gr_Civ_FishingBoat">
+		<MaxHitpoints>150.0000</MaxHitpoints>
 		<LOS>26.0000</LOS>
 		<ProtoAction>
 			<Name>Gather</Name>
-			<Rate type="AbstractFish">1.600000</Rate>
+			<Rate type="AbstractFish">1.300000</Rate>
 		</ProtoAction>
 		<!-- EDIT ADDED -->
 		<ProtoAction>
@@ -1407,13 +1457,15 @@
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<MaxRange>12.000000</MaxRange>
+			<Damage>4.000000</Damage>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Civ_FishingBoat">
+		<MaxHitpoints>150.0000</MaxHitpoints>
 		<LOS>26.0000</LOS>
 		<ProtoAction>
 			<Name>Gather</Name>
-			<Rate type="AbstractFish">1.600000</Rate>
+			<Rate type="AbstractFish">1.300000</Rate>
 		</ProtoAction>
 		<!-- EDIT ADDED -->
 		<ProtoAction>
@@ -1425,35 +1477,20 @@
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<MaxRange>12.000000</MaxRange>
-		</ProtoAction>
-	</ProtoUnitOverride>
-	<ProtoUnitOverride name="Pe_Civ_FishingBoat">
-		<LOS>26.0000</LOS>
-		<ProtoAction>
-			<Name>Gather</Name>
-			<Rate type="AbstractFish">1.600000</Rate>
-		</ProtoAction>
-		<!-- EDIT ADDED -->
-		<ProtoAction>
-			<Name>Repair</Name>
-			<Rate type ='Ship'>0.300000</Rate>
-			<Rate type ='Building'>0.500000</Rate>
-			<Type>Repair</Type>
-		</ProtoAction>
-		<ProtoAction>
-			<Name>RangedAttack</Name>
-			<MaxRange>12.000000</MaxRange>
+			<Damage>4.000000</Damage>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Civ_FishingBoat">
+		<MaxHitpoints>150.0000</MaxHitpoints>
 		<LOS>26.0000</LOS>
 		<ProtoAction>
 			<Name>Gather</Name>
-			<Rate type="AbstractFish">1.600000</Rate>
+			<Rate type="AbstractFish">1.300000</Rate>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<MaxRange>12.000000</MaxRange>
+			<Damage>4.000000</Damage>
 		</ProtoAction>
 		<!-- EDIT ADDED -->
 		<ProtoAction>
@@ -1465,13 +1502,15 @@
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<MaxRange>12.000000</MaxRange>
+			<Damage>4.000000</Damage>
 		</ProtoAction>
 	</ProtoUnitOverride>
-	<ProtoUnitOverride name="Ba_Civ_FishingBoat">
+	<ProtoUnitOverride name="Pe_Civ_FishingBoat">
+		<MaxHitpoints>150.0000</MaxHitpoints>
 		<LOS>26.0000</LOS>
 		<ProtoAction>
 			<Name>Gather</Name>
-			<Rate type="AbstractFish">1.600000</Rate>
+			<Rate type="AbstractFish">1.300000</Rate>
 		</ProtoAction>
 		<!-- EDIT ADDED -->
 		<ProtoAction>
@@ -1483,31 +1522,15 @@
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<MaxRange>12.000000</MaxRange>
-		</ProtoAction>
-	</ProtoUnitOverride>
-	<ProtoUnitOverride name="No_Civ_FishingBoat">
-		<LOS>26.0000</LOS>
-		<ProtoAction>
-			<Name>Gather</Name>
-			<Rate type="AbstractFish">1.600000</Rate>
-		</ProtoAction>
-		<!-- EDIT ADDED -->
-		<ProtoAction>
-			<Name>Repair</Name>
-			<Rate type ='Ship'>0.300000</Rate>
-			<Rate type ='Building'>0.500000</Rate>
-			<Type>Repair</Type>
-		</ProtoAction>
-		<ProtoAction>
-			<Name>RangedAttack</Name>
-			<MaxRange>12.000000</MaxRange>
+			<Damage>4.000000</Damage>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Civ_FishingBoat">
+		<MaxHitpoints>150.0000</MaxHitpoints>
 		<LOS>26.0000</LOS>
 		<ProtoAction>
 			<Name>Gather</Name>
-			<Rate type="AbstractFish">1.600000</Rate>
+			<Rate type="AbstractFish">1.300000</Rate>
 		</ProtoAction>
 		<!-- EDIT ADDED -->
 		<ProtoAction>
@@ -1519,6 +1542,47 @@
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<MaxRange>12.000000</MaxRange>
+			<Damage>4.000000</Damage>
+		</ProtoAction>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ba_Civ_FishingBoat">
+		<MaxHitpoints>150.0000</MaxHitpoints>
+		<LOS>26.0000</LOS>
+		<ProtoAction>
+			<Name>Gather</Name>
+			<Rate type="AbstractFish">1.300000</Rate>
+		</ProtoAction>
+		<!-- EDIT ADDED -->
+		<ProtoAction>
+			<Name>Repair</Name>
+			<Rate type ='Ship'>0.300000</Rate>
+			<Rate type ='Building'>0.500000</Rate>
+			<Type>Repair</Type>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<MaxRange>12.000000</MaxRange>
+			<Damage>4.000000</Damage>
+		</ProtoAction>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="No_Civ_FishingBoat">
+		<MaxHitpoints>150.0000</MaxHitpoints>
+		<LOS>26.0000</LOS>
+		<ProtoAction>
+			<Name>Gather</Name>
+			<Rate type="AbstractFish">1.300000</Rate>
+		</ProtoAction>
+		<!-- EDIT ADDED -->
+		<ProtoAction>
+			<Name>Repair</Name>
+			<Rate type ='Ship'>0.300000</Rate>
+			<Rate type ='Building'>0.500000</Rate>
+			<Type>Repair</Type>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<MaxRange>12.000000</MaxRange>
+			<Damage>4.000000</Damage>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<!-- ================-->
@@ -1724,19 +1788,19 @@
 		<MaxRunVelocity>10.50000</MaxRunVelocity>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Spc_Clinicus">
-		<Cost resourcetype="Gold">125.0000</Cost>
+		<Cost resourcetype="Gold">110.0000</Cost>
 		<MaxHitpoints>150.0000</MaxHitpoints>
 		<MaxVelocity>7.0000</MaxVelocity>
 		<MaxRunVelocity>10.50000</MaxRunVelocity>
 		<Tactics>pvp_clinicus.tactics</Tactics>
 		<ProtoAction>
 			<Name>Heal</Name>
-			<Rate type ='LogicalTypeHealed'>30.000000</Rate>
+			<Rate type ='LogicalTypeHealed'>24.000000</Rate>
 			<MaxRange>18.000000</MaxRange>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>AreaHeal</Name>
-			<Rate type ='LogicalTypeHealed'>30.000000</Rate>
+			<Rate type ='LogicalTypeHealed'>24.000000</Rate>
 			<MaxRange>18.000000</MaxRange>
 			<Active>0</Active>
 		</ProtoAction>
@@ -1954,12 +2018,14 @@
 	<!-- ================-->
 	<!-- Palintonons and Stone and Log Throwers -->
 	<ProtoUnitOverride name="Pe_Sie_Palintonon">
+		<Cost resourcetype="Wood">300.0000</Cost>
+		<Cost resourcetype="Gold">200.0000</Cost>
 		<Armor type="Siege" value="0.4000"/>
 		<MaxHitpoints>390.0000</MaxHitpoints>
 		<Tactics>pvp_palintonon.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>58.000000</Damage>
+			<Damage>31.000000</Damage>
 			<ROF>0.000000</ROF>
 			<MinRange>15.000000</MinRange>
 			<MaxRange>50.000000</MaxRange>
@@ -1968,17 +2034,19 @@
 			<DamageType>Siege</DamageType>
 			<Projectile>Proj_CatRock</Projectile>
 			<ImpactEffect>effects\impacts\siege2</ImpactEffect>
-			<DamageBonus type="Building">4.000000</DamageBonus>
+			<DamageBonus type="Building">7.500000</DamageBonus>
 		</ProtoAction>
 		<LOS>48.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Sie_Palintonon">
+		<Cost resourcetype="Wood">300.0000</Cost>
+		<Cost resourcetype="Gold">200.0000</Cost>
 		<Armor type="Siege" value="0.4000"/>
 		<MaxHitpoints>390.0000</MaxHitpoints>
 		<Tactics>pvp_palintonon.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>58.000000</Damage>
+			<Damage>31.000000</Damage>
 			<ROF>0.000000</ROF>
 			<MinRange>15.000000</MinRange>
 			<MaxRange>50.000000</MaxRange>
@@ -1987,18 +2055,20 @@
 			<DamageType>Siege</DamageType>
 			<Projectile>Proj_CatRock</Projectile>
 			<ImpactEffect>effects\impacts\siege2</ImpactEffect>
-			<DamageBonus type="Building">4.000000</DamageBonus>
+			<DamageBonus type="Building">7.500000</DamageBonus>
 		</ProtoAction>
 		<LOS>48.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Sie_Trebuchet">
+		<Cost resourcetype="Wood">300.0000</Cost>
+		<Cost resourcetype="Gold">200.0000</Cost>
 		<Armor type="Siege" value="0.4000"/>
 		<MaxHitpoints>390.0000</MaxHitpoints>
 		<TrainPoints>45.0000</TrainPoints>
 		<Tactics>pvp_palintonon.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>58.000000</Damage>
+			<Damage>31.000000</Damage>
 			<ROF>0.000000</ROF>
 			<MinRange>15.000000</MinRange>
 			<MaxRange>50.000000</MaxRange>
@@ -2007,17 +2077,19 @@
 			<DamageType>Siege</DamageType>
 			<Projectile>Proj_CatRock</Projectile>
 			<ImpactEffect>effects\impacts\siege2</ImpactEffect>
-			<DamageBonus type="Building">4.000000</DamageBonus>
+			<DamageBonus type="Building">7.500000</DamageBonus>
 		</ProtoAction>
 		<LOS>48.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Sie_Palintonon">
+		<Cost resourcetype="Wood">300.0000</Cost>
+		<Cost resourcetype="Gold">200.0000</Cost>
 		<Armor type="Siege" value="0.4000"/>
 		<MaxHitpoints>390.0000</MaxHitpoints>
 		<Tactics>pvp_palintonon.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>58.000000</Damage>
+			<Damage>31.000000</Damage>
 			<ROF>0.000000</ROF>
 			<MinRange>15.000000</MinRange>
 			<MaxRange>50.000000</MaxRange>
@@ -2026,7 +2098,7 @@
 			<DamageType>Siege</DamageType>
 			<Projectile>Proj_CatRock</Projectile>
 			<ImpactEffect>effects\impacts\siege2</ImpactEffect>
-			<DamageBonus type="Building">4.000000</DamageBonus>
+			<DamageBonus type="Building">7.500000</DamageBonus>
 		</ProtoAction>
 		<LOS>48.0000</LOS>
 	</ProtoUnitOverride>
@@ -2037,19 +2109,19 @@
 		<LOS>48.0000</LOS>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>58.000000</Damage>
+			<Damage>49.000000</Damage>
 			<ROF>0.000000</ROF>
 			<MinRange>13.000000</MinRange>
-			<MaxRange>46.000000</MaxRange>
+			<MaxRange>44.000000</MaxRange>
 			<DamageFlags>Gaia Enemy</DamageFlags>
 			<DamageType>Siege</DamageType>
 			<Projectile>Proj_Hammer</Projectile>
 			<ImpactEffect>effects\impacts\siege3</ImpactEffect>
-			<DamageBonus type="Building">2.500000</DamageBonus>
+			<DamageBonus type="Building">3.750000</DamageBonus>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<DamageBonus type="AbstractInfantry">2.750000</DamageBonus>
+			<DamageBonus type="AbstractInfantry">3.250000</DamageBonus>
 		</ProtoAction>
 		<Tactics>pvp_stonethrower.tactics</Tactics>
 		<TrainPoints>25.0000</TrainPoints>
@@ -2066,19 +2138,19 @@
 		<LOS>48.0000</LOS>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>58.000000</Damage>
+			<Damage>49.000000</Damage>
 			<ROF>0.000000</ROF>
 			<MinRange>13.000000</MinRange>
-			<MaxRange>46.000000</MaxRange>
+			<MaxRange>44.000000</MaxRange>
 			<DamageFlags>Gaia Enemy</DamageFlags>
 			<DamageType>Siege</DamageType>
 			<Projectile>Proj_Hammer</Projectile>
 			<ImpactEffect>effects\impacts\siege3</ImpactEffect>
-			<DamageBonus type="Building">2.500000</DamageBonus>
+			<DamageBonus type="Building">3.750000</DamageBonus>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<DamageBonus type="AbstractInfantry">2.750000</DamageBonus>
+			<DamageBonus type="AbstractInfantry">3.250000</DamageBonus>
 		</ProtoAction>
 		<Tactics>pvp_stonethrower.tactics</Tactics>
 		<TrainPoints>25.0000</TrainPoints>
@@ -2089,12 +2161,14 @@
 		<Armor type ='Siege' value ='0.2000'/>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Sie_Palintonon">
+		<Cost resourcetype="Wood">300.0000</Cost>
+		<Cost resourcetype="Gold">200.0000</Cost>
 		<Armor type="Siege" value="0.4000"/>
 		<MaxHitpoints>390.0000</MaxHitpoints>
 		<Tactics>pvp_palintonon.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>58.000000</Damage>
+			<Damage>31.000000</Damage>
 			<ROF>0.000000</ROF>
 			<MinRange>15.000000</MinRange>
 			<MaxRange>50.000000</MaxRange>
@@ -2103,7 +2177,7 @@
 			<DamageType>Siege</DamageType>
 			<Projectile>Proj_CatRock</Projectile>
 			<ImpactEffect>effects\impacts\siege2</ImpactEffect>
-			<DamageBonus type="Building">4.000000</DamageBonus>
+			<DamageBonus type="Building">7.500000</DamageBonus>
 		</ProtoAction>
 		<LOS>48.0000</LOS>
 	</ProtoUnitOverride>
@@ -2118,11 +2192,12 @@
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<MaxRange>12.000000</MaxRange>
+			<Damage>10.000000</Damage>
 		</ProtoAction>
 		<MaxVelocity>6.5000</MaxVelocity>
 		<MaxRunVelocity>9.75000</MaxRunVelocity>
 		<Cost resourcetype="Wood">200.0000</Cost>
-		<MaxHitpoints>500.0000</MaxHitpoints>
+		<MaxHitpoints>250.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Civ_UtilityBoat">
 		<PopulationCount>1</PopulationCount>
@@ -2133,11 +2208,12 @@
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<MaxRange>12.000000</MaxRange>
+			<Damage>10.000000</Damage>
 		</ProtoAction>
 		<MaxVelocity>6.5000</MaxVelocity>
 		<MaxRunVelocity>9.75000</MaxRunVelocity>
 		<Cost resourcetype="Wood">200.0000</Cost>
-		<MaxHitpoints>500.0000</MaxHitpoints>
+		<MaxHitpoints>250.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Civ_UtilityBoat">
 		<PopulationCount>1</PopulationCount>
@@ -2148,11 +2224,12 @@
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<MaxRange>12.000000</MaxRange>
+			<Damage>10.000000</Damage>
 		</ProtoAction>
 		<MaxVelocity>6.5000</MaxVelocity>
 		<MaxRunVelocity>9.75000</MaxRunVelocity>
 		<Cost resourcetype="Wood">200.0000</Cost>
-		<MaxHitpoints>500.0000</MaxHitpoints>
+		<MaxHitpoints>250.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Civ_UtilityBoat">
 		<PopulationCount>1</PopulationCount>
@@ -2163,41 +2240,12 @@
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<MaxRange>12.000000</MaxRange>
+			<Damage>10.000000</Damage>
 		</ProtoAction>
 		<MaxVelocity>6.5000</MaxVelocity>
 		<MaxRunVelocity>9.75000</MaxRunVelocity>
 		<Cost resourcetype="Wood">200.0000</Cost>
-		<MaxHitpoints>500.0000</MaxHitpoints>
-	</ProtoUnitOverride>
-	<ProtoUnitOverride name="Ba_Civ_UtilityBoat">
-		<PopulationCount>1</PopulationCount>
-		<ProtoAction>
-			<Name>Trade</Name>
-			<Rate type ='AbstractDock'>1.30000</Rate>
-		</ProtoAction>
-		<ProtoAction>
-			<Name>RangedAttack</Name>
-			<MaxRange>12.000000</MaxRange>
-		</ProtoAction>
-		<MaxVelocity>6.5000</MaxVelocity>
-		<MaxRunVelocity>9.75000</MaxRunVelocity>
-		<Cost resourcetype="Wood">200.0000</Cost>
-		<MaxHitpoints>500.0000</MaxHitpoints>
-	</ProtoUnitOverride>
-	<ProtoUnitOverride name="No_Civ_UtilityBoat">
-		<PopulationCount>1</PopulationCount>
-		<ProtoAction>
-			<Name>Trade</Name>
-			<Rate type ='AbstractDock'>1.30000</Rate>
-		</ProtoAction>
-		<ProtoAction>
-			<Name>RangedAttack</Name>
-			<MaxRange>12.000000</MaxRange>
-		</ProtoAction>
-		<MaxVelocity>6.5000</MaxVelocity>
-		<MaxRunVelocity>9.75000</MaxRunVelocity>
-		<Cost resourcetype="Wood">200.0000</Cost>
-		<MaxHitpoints>500.0000</MaxHitpoints>
+		<MaxHitpoints>250.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Civ_UtilityBoat">
 		<PopulationCount>1</PopulationCount>
@@ -2208,25 +2256,61 @@
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<MaxRange>12.000000</MaxRange>
+			<Damage>10.000000</Damage>
 		</ProtoAction>
 		<MaxVelocity>6.5000</MaxVelocity>
 		<MaxRunVelocity>9.75000</MaxRunVelocity>
 		<Cost resourcetype="Wood">200.0000</Cost>
-		<MaxHitpoints>500.0000</MaxHitpoints>
+		<MaxHitpoints>250.0000</MaxHitpoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ba_Civ_UtilityBoat">
+		<PopulationCount>1</PopulationCount>
+		<ProtoAction>
+			<Name>Trade</Name>
+			<Rate type ='AbstractDock'>1.30000</Rate>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<MaxRange>12.000000</MaxRange>
+			<Damage>10.000000</Damage>
+		</ProtoAction>
+		<MaxVelocity>6.5000</MaxVelocity>
+		<MaxRunVelocity>9.75000</MaxRunVelocity>
+		<Cost resourcetype="Wood">200.0000</Cost>
+		<MaxHitpoints>250.0000</MaxHitpoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="No_Civ_UtilityBoat">
+		<PopulationCount>1</PopulationCount>
+		<ProtoAction>
+			<Name>Trade</Name>
+			<Rate type ='AbstractDock'>1.30000</Rate>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<MaxRange>12.000000</MaxRange>
+			<Damage>10.000000</Damage>
+		</ProtoAction>
+		<MaxVelocity>6.5000</MaxVelocity>
+		<MaxRunVelocity>9.75000</MaxRunVelocity>
+		<Cost resourcetype="Wood">200.0000</Cost>
+		<MaxHitpoints>250.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<!-- ================-->
 	<!-- Siege Ships -->
 	<ProtoUnitOverride name="Pe_Shp_MangonelGalley">
+		<MaxHitpoints>310.0000</MaxHitpoints>
 		<PopulationCount>5</PopulationCount>
 		<Cost resourcetype="Wood">400.0000</Cost>
 		<Cost resourcetype="Gold">250.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Shp_CatTrireme">
+		<MaxHitpoints>310.0000</MaxHitpoints>
 		<PopulationCount>5</PopulationCount>
 		<Cost resourcetype="Wood">400.0000</Cost>
 		<Cost resourcetype="Gold">250.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Shp_CatTrireme">
+		<MaxHitpoints>310.0000</MaxHitpoints>
 		<PopulationCount>5</PopulationCount>
 		<Cost resourcetype="Wood">400.0000</Cost>
 		<Cost resourcetype="Gold">250.0000</Cost>
@@ -2234,24 +2318,277 @@
 	<!-- ================-->
 	<!-- Fire Ships -->
 	<ProtoUnitOverride name="Gr_Shp_FireShip">
+		<MaxHitpoints>340.0000</MaxHitpoints>
 		<Armor type ='Ranged' value ='0.6000'/>
+		<Tactics>pvp_fireShip.tactics</Tactics>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<Damage>20.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MaxRange>10.000000</MaxRange>
+			<DamageType>Siege</DamageType>
+			<Projectile>Proj_Firepot</Projectile>
+			<MaxHeight>9.000000</MaxHeight>
+			<ImpactEffect>effects\impacts\fireship</ImpactEffect>
+			<Accuracy>1.000000</Accuracy>
+			<TrackRating>16.000000</TrackRating>
+		</ProtoAction>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<DamageBonus type ='Ship'>2.500000</DamageBonus>
+			<DamageBonus type ='Building'>2.000000</DamageBonus>
+			<ImpactEffect>effects\impacts\fireship</ImpactEffect>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Shp_FireShip">
+		<MaxHitpoints>340.0000</MaxHitpoints>
 		<Armor type ='Ranged' value ='0.6000'/>
+		<Tactics>pvp_fireShip.tactics</Tactics>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<Damage>20.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MaxRange>10.000000</MaxRange>
+			<DamageType>Siege</DamageType>
+			<Projectile>Proj_Firepot</Projectile>
+			<MaxHeight>9.000000</MaxHeight>
+			<ImpactEffect>effects\impacts\fireship</ImpactEffect>
+			<Accuracy>1.000000</Accuracy>
+			<TrackRating>16.000000</TrackRating>
+		</ProtoAction>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<DamageBonus type ='Ship'>2.500000</DamageBonus>
+			<DamageBonus type ='Building'>2.000000</DamageBonus>
+			<ImpactEffect>effects\impacts\fireship</ImpactEffect>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Shp_FireShip">
+		<MaxHitpoints>340.0000</MaxHitpoints>
 		<Armor type ='Ranged' value ='0.6000'/>
+		<Tactics>pvp_fireShip.tactics</Tactics>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<Damage>20.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MaxRange>10.000000</MaxRange>
+			<DamageType>Siege</DamageType>
+			<Projectile>Proj_Firepot</Projectile>
+			<MaxHeight>9.000000</MaxHeight>
+			<ImpactEffect>effects\impacts\fireship</ImpactEffect>
+			<Accuracy>1.000000</Accuracy>
+			<TrackRating>16.000000</TrackRating>
+		</ProtoAction>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<DamageBonus type ='Ship'>2.500000</DamageBonus>
+			<DamageBonus type ='Building'>2.000000</DamageBonus>
+			<ImpactEffect>effects\impacts\fireship</ImpactEffect>
+		</ProtoAction>
+	</ProtoUnitOverride>
+	<!-- ================-->
+	<!-- Anti-Ship Ships -->
+	<ProtoUnitOverride name="Pe_Shp_RamShip">
+		<MaxHitpoints>450.0000</MaxHitpoints>
+		<MaxVelocity>8.5000</MaxVelocity>
+		<MaxRunVelocity>12.75000</MaxRunVelocity>
+		<Armor type="Ranged" value="0.7000"/>
+		<Cost resourcetype="Wood">125.0000</Cost>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>15.000000</Damage>
+			<DamageBonus type ='Ship'>2.500000</DamageBonus>
+			<DamageBonus type ='Building'>5.000000</DamageBonus>
+		</ProtoAction>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ba_Shp_RamShip">
+		<MaxHitpoints>450.0000</MaxHitpoints>
+		<MaxVelocity>8.5000</MaxVelocity>
+		<MaxRunVelocity>12.75000</MaxRunVelocity>
+		<Armor type="Ranged" value="0.7000"/>
+		<Cost resourcetype="Wood">125.0000</Cost>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>15.000000</Damage>
+			<DamageBonus type ='Ship'>2.500000</DamageBonus>
+			<DamageBonus type ='Building'>5.000000</DamageBonus>
+		</ProtoAction>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ro_Shp_Enneris">
+		<Cost resourcetype ='Wood'>200.0000</Cost>
+		<Cost resourcetype ='Gold'>150.0000</Cost>
+		<TrainPoints>30.0000</TrainPoints>
+		<Armor type="Siege" value="0.3000"/>
+		<Tactics>pvp_Enneris.tactics</Tactics>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<DamageBonus type ='Ship'>2.250000</DamageBonus>
+			<Damage>20.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MaxRange>26.000000</MaxRange>
+			<DamageArea>1.000000</DamageArea>
+			<DamageType>Siege</DamageType>
+			<Projectile>Proj_BoltClusterLarge</Projectile>
+			<MaxHeight>9.000000</MaxHeight>
+			<ImpactEffect>effects\impacts\ship</ImpactEffect>
+			<Accuracy>1.000000</Accuracy>
+			<TrackRating>16.000000</TrackRating>
+		</ProtoAction>
+		<!-- This is actually the anti-building attack -->
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>20.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MaxRange>48.000000</MaxRange>
+			<DamageArea>0.000000</DamageArea>
+			<DamageFlags>Gaia Enemy</DamageFlags>
+			<DamageBonus type ='Building'>5.000000</DamageBonus>
+			<DamageType>Siege</DamageType>
+			<Projectile>Proj_Bolt</Projectile>
+			<MaxHeight>15.000000</MaxHeight>
+			<ImpactEffect>effects\impacts\siege1</ImpactEffect>
+			<Active>0</Active>
+		</ProtoAction>
+		<!-- Fix for Gear -->
+		<ProtoAction>
+			<Name>RangedAttack2</Name>
+			<Damage>20.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MaxRange>48.000000</MaxRange>
+			<DamageBonus type ='Building'>5.000000</DamageBonus>
+			<DamageType>Siege</DamageType>
+			<Projectile>Proj_Bolt</Projectile>
+			<MaxHeight>15.000000</MaxHeight>
+			<ImpactEffect>effects\impacts\siege1</ImpactEffect>
+			<Active>0</Active>
+		</ProtoAction>
+	</ProtoUnitOverride>
+	<!-- ================-->
+	<!-- Arrow Ships -->
+	<ProtoUnitOverride name="Gr_Shp_Trireme">
+		<MaxHitpoints>375.0000</MaxHitpoints>
+		<Tactics>pvp_combatShip.tactics</Tactics>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<Damage>25.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MaxRange>26.000000</MaxRange>
+			<DamageArea>1.000000</DamageArea>
+			<DamageType>Ranged</DamageType>
+			<Projectile>Proj_BoltCluster</Projectile>
+			<MaxHeight>9.000000</MaxHeight>
+			<ImpactEffect>effects\impacts\ship</ImpactEffect>
+			<Accuracy>1.000000</Accuracy>
+			<TrackRating>16.000000</TrackRating>
+		</ProtoAction>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Eg_Shp_Trireme">
+		<MaxHitpoints>375.0000</MaxHitpoints>
+		<Tactics>pvp_combatShip.tactics</Tactics>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<Damage>25.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MaxRange>26.000000</MaxRange>
+			<DamageArea>1.000000</DamageArea>
+			<DamageType>Ranged</DamageType>
+			<Projectile>Proj_BoltCluster</Projectile>
+			<MaxHeight>9.000000</MaxHeight>
+			<ImpactEffect>effects\impacts\ship</ImpactEffect>
+			<Accuracy>1.000000</Accuracy>
+			<TrackRating>16.000000</TrackRating>
+		</ProtoAction>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ce_Shp_Warship">
+		<MaxVelocity>10.0000</MaxVelocity>
+		<MaxRunVelocity>15.00000</MaxRunVelocity>
+		<MaxHitpoints>400.0000</MaxHitpoints>
+		<Tactics>pvp_combatShip.tactics</Tactics>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<Damage>30.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MaxRange>26.000000</MaxRange>
+			<DamageArea>1.000000</DamageArea>
+			<DamageType>Ranged</DamageType>
+			<Projectile>Proj_BoltCluster</Projectile>
+			<MaxHeight>9.000000</MaxHeight>
+			<ImpactEffect>effects\impacts\ship</ImpactEffect>
+			<Accuracy>1.000000</Accuracy>
+			<TrackRating>16.000000</TrackRating>
+		</ProtoAction>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Pe_Shp_Galley">
+		<PopulationCount>2</PopulationCount>
+		<MaxHitpoints>300.0000</MaxHitpoints>
+		<Tactics>pvp_combatShip.tactics</Tactics>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<Damage>25.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MaxRange>26.000000</MaxRange>
+			<DamageArea>1.000000</DamageArea>
+			<DamageType>Ranged</DamageType>
+			<Projectile>Proj_BoltCluster</Projectile>
+			<MaxHeight>9.000000</MaxHeight>
+			<ImpactEffect>effects\impacts\ship</ImpactEffect>
+			<Accuracy>1.000000</Accuracy>
+			<TrackRating>16.000000</TrackRating>
+		</ProtoAction>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ro_Shp_Liburnian">
+		<MaxHitpoints>300.0000</MaxHitpoints>
+		<Tactics>pvp_combatShip.tactics</Tactics>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<Damage>23.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MaxRange>26.000000</MaxRange>
+			<DamageArea>1.000000</DamageArea>
+			<DamageType>Ranged</DamageType>
+			<Projectile>Proj_BoltCluster</Projectile>
+			<MaxHeight>9.000000</MaxHeight>
+			<ImpactEffect>effects\impacts\ship</ImpactEffect>
+			<Accuracy>1.000000</Accuracy>
+			<TrackRating>16.000000</TrackRating>
+		</ProtoAction>
+		<Cost resourcetype="Wood">100.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ba_Shp_Bireme">
+		<MaxHitpoints>300.0000</MaxHitpoints>
+		<Tactics>pvp_combatShip.tactics</Tactics>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<Damage>23.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MaxRange>26.000000</MaxRange>
+			<DamageArea>1.000000</DamageArea>
+			<DamageType>Ranged</DamageType>
+			<Projectile>Proj_BoltCluster</Projectile>
+			<MaxHeight>9.000000</MaxHeight>
+			<ImpactEffect>effects\impacts\ship</ImpactEffect>
+			<Accuracy>1.000000</Accuracy>
+			<TrackRating>16.000000</TrackRating>
+		</ProtoAction>
+		<Cost resourcetype="Wood">100.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="No_Shp_Longship">
+		<MaxHitpoints>375.0000</MaxHitpoints>
+		<Tactics>pvp_combatShip.tactics</Tactics>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<Damage>25.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MaxRange>26.000000</MaxRange>
+			<DamageArea>1.000000</DamageArea>
+			<DamageType>Ranged</DamageType>
+			<Projectile>Proj_BoltCluster</Projectile>
+			<MaxHeight>9.000000</MaxHeight>
+			<ImpactEffect>effects\impacts\ship</ImpactEffect>
+			<Accuracy>1.000000</Accuracy>
+			<TrackRating>16.000000</TrackRating>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<!-- ===============================-->
@@ -2261,18 +2598,23 @@
 	<!-- Siege Workshops -->
 	<ProtoUnitOverride name="Gr_Bldg_SiegeWorkshop">
 		<Cost resourcetype="Wood">250.0000</Cost>
+		<BuildPoints>35.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Bldg_SiegeWorkshop">
 		<Cost resourcetype="Wood">250.0000</Cost>
+		<BuildPoints>35.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Bldg_SiegeWorkshop">
 		<Cost resourcetype="Wood">250.0000</Cost>
+		<BuildPoints>35.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Bldg_SiegeWorkshop">
 		<Cost resourcetype="Wood">250.0000</Cost>
+		<BuildPoints>35.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_SiegeWorkshop">
 		<Cost resourcetype="Wood">250.0000</Cost>
+		<BuildPoints>35.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<!-- ================-->
 	<!-- Watch Posts -->
@@ -2297,28 +2639,40 @@
 	<!-- ================-->
 	<!-- Fortresses -->
 	<ProtoUnitOverride name="Gr_Bldg_Fortress">
-		<MaxHitpoints>6750.0000</MaxHitpoints>
+		<Cost resourcetype="Wood">550.0000</Cost>
+		<Cost resourcetype="Stone">450.0000</Cost>
+		<MaxHitpoints>7250.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Bldg_Fortress">
-		<MaxHitpoints>5625.0000</MaxHitpoints>
+		<Cost resourcetype="Wood">450.0000</Cost>
+		<Cost resourcetype="Stone">550.0000</Cost>
+		<MaxHitpoints>6750.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Bldg_Fortress">
-		<MaxHitpoints>6750.0000</MaxHitpoints>
+		<Cost resourcetype="Wood">550.0000</Cost>
+		<Cost resourcetype="Stone">450.0000</Cost>
+		<MaxHitpoints>7250.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Bldg_Fortress">
-		<MaxHitpoints>6750.0000</MaxHitpoints>
+		<Cost resourcetype="Wood">550.0000</Cost>
+		<Cost resourcetype="Stone">450.0000</Cost>
+		<MaxHitpoints>7250.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Bldg_Fortress">
-		<MaxHitpoints>6750.0000</MaxHitpoints>
+		<Cost resourcetype="Wood">550.0000</Cost>
+		<Cost resourcetype="Stone">450.0000</Cost>
+		<MaxHitpoints>7250.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Bldg_Fortress">
-		<MaxHitpoints>6750.0000</MaxHitpoints>
-		<Cost resourcetype="Wood">300.0000</Cost>
-		<Cost resourcetype="Stone">400.0000</Cost>
+		<Cost resourcetype="Wood">450.0000</Cost>
+		<Cost resourcetype="Stone">550.0000</Cost>
+		<MaxHitpoints>7250.0000</MaxHitpoints>
 		<BuildPoints>180.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_Fortress">
-		<MaxHitpoints>6750.0000</MaxHitpoints>
+		<Cost resourcetype="Wood">550.0000</Cost>
+		<Cost resourcetype="Stone">450.0000</Cost>
+		<MaxHitpoints>7250.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<!-- ================-->
 	<!-- Guard Towers -->
@@ -2413,7 +2767,9 @@
 	<!-- ================-->
 	<!-- Town Centers -->
 	<ProtoUnitOverride name="Gr_Bldg_TownCenter">
-		<MaxHitpoints>4500.0000</MaxHitpoints>
+		<Cost resourcetype="Wood">450.0000</Cost>
+		<Cost resourcetype="Stone">450.0000</Cost>
+		<MaxHitpoints>5500.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>20.000000</Damage>
@@ -2424,7 +2780,9 @@
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Bldg_TownCenter">
-		<MaxHitpoints>4500.0000</MaxHitpoints>
+		<Cost resourcetype="Wood">450.0000</Cost>
+		<Cost resourcetype="Stone">450.0000</Cost>
+		<MaxHitpoints>5500.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>20.000000</Damage>
@@ -2435,7 +2793,9 @@
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Bldg_TownCenter">
-		<MaxHitpoints>4500.0000</MaxHitpoints>
+		<Cost resourcetype="Wood">450.0000</Cost>
+		<Cost resourcetype="Stone">450.0000</Cost>
+		<MaxHitpoints>5500.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>20.000000</Damage>
@@ -2446,7 +2806,9 @@
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Bldg_TownCenter">
-		<MaxHitpoints>4500.0000</MaxHitpoints>
+		<Cost resourcetype="Wood">450.0000</Cost>
+		<Cost resourcetype="Stone">450.0000</Cost>
+		<MaxHitpoints>5500.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>20.000000</Damage>
@@ -2457,7 +2819,9 @@
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Bldg_TownCenter">
-		<MaxHitpoints>4500.0000</MaxHitpoints>
+		<Cost resourcetype="Wood">450.0000</Cost>
+		<Cost resourcetype="Stone">450.0000</Cost>
+		<MaxHitpoints>5500.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>20.000000</Damage>
@@ -2468,7 +2832,9 @@
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Bldg_TownCenter">
-		<MaxHitpoints>4500.0000</MaxHitpoints>
+		<Cost resourcetype="Wood">450.0000</Cost>
+		<Cost resourcetype="Stone">450.0000</Cost>
+		<MaxHitpoints>5500.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>20.000000</Damage>
@@ -2479,7 +2845,9 @@
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_TownCenter">
-		<MaxHitpoints>4500.0000</MaxHitpoints>
+		<Cost resourcetype="Wood">450.0000</Cost>
+		<Cost resourcetype="Stone">450.0000</Cost>
+		<MaxHitpoints>5500.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>20.000000</Damage>
@@ -2520,176 +2888,456 @@
 		<MaxHitpoints>600.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<!-- ================-->
+	<!-- Barracks -->
+	<ProtoUnitOverride name="Gr_Bldg_Barracks">
+		<BuildPoints>35.0000</BuildPoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Eg_Bldg_Barracks">
+		<BuildPoints>35.0000</BuildPoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ce_Bldg_Barracks">
+		<BuildPoints>35.0000</BuildPoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Pe_Bldg_Barracks">
+		<BuildPoints>35.0000</BuildPoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ro_Bldg_Barracks">
+		<BuildPoints>35.0000</BuildPoints>
+		<Tactics>pvp_castellum.tactics</Tactics>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<Damage>10.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MaxRange>12.000000</MaxRange>
+			<Active>0</Active>
+			<DamageType>Ranged</DamageType>
+			<DamageBonus type="AbstractPriest">2.000000</DamageBonus>
+			<Projectile>Proj_BoltCluster</Projectile>
+			<MaxHeight>2.000000</MaxHeight>
+		</ProtoAction>
+		<ProtoAction>
+			<!-- This is the Garrison Attack -->
+			<Name>MeleeAttack</Name>
+			<Damage>10.000000</Damage>
+			<ROF>0.000000</ROF>
+			<MaxRange>24.000000</MaxRange>
+			<Active>0</Active>
+			<DamageType>Ranged</DamageType>
+			<DamageBonus type="AbstractPriest">2.000000</DamageBonus>
+			<Projectile>Proj_BoltCluster</Projectile>
+			<MaxHeight>2.000000</MaxHeight>
+		</ProtoAction>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ba_Bldg_Barracks">
+		<BuildPoints>35.0000</BuildPoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="No_Bldg_Barracks">
+		<BuildPoints>35.0000</BuildPoints>
+	</ProtoUnitOverride>
+	<!-- ================-->
+	<!-- Archery Range -->
+	<ProtoUnitOverride name="Gr_Bldg_ArcheryRange">
+		<BuildPoints>35.0000</BuildPoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ce_Bldg_ArcheryRange">
+		<BuildPoints>35.0000</BuildPoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Pe_Bldg_ArcheryRange">
+		<BuildPoints>35.0000</BuildPoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ba_Bldg_ArcheryRange">
+		<BuildPoints>35.0000</BuildPoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="No_Bldg_ArcheryRange">
+		<BuildPoints>35.0000</BuildPoints>
+	</ProtoUnitOverride>
+	<!-- ================-->
+	<!-- Stables -->
+	<ProtoUnitOverride name="Gr_Bldg_Stables">
+		<BuildPoints>35.0000</BuildPoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Eg_Bldg_Stables">
+		<BuildPoints>35.0000</BuildPoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ce_Bldg_Stables">
+		<BuildPoints>35.0000</BuildPoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Pe_Bldg_Stables">
+		<BuildPoints>35.0000</BuildPoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ba_Bldg_Stables">
+		<BuildPoints>35.0000</BuildPoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="No_Bldg_Stables">
+		<BuildPoints>35.0000</BuildPoints>
+	</ProtoUnitOverride>
+	<!-- ================-->
 	<!-- Walls -->
 	<!-- == -->
 	<ProtoUnitOverride name="WallConnector">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 		<BuildPoints>5.0000</BuildPoints>
 		<Cost resourcetype="Stone">4.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="CWallGate">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="WallStraight1">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 		<BuildPoints>5.0000</BuildPoints>
 		<Cost resourcetype="Stone">4.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="WallStraight2">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 		<BuildPoints>8.0000</BuildPoints>
 		<Cost resourcetype="Stone">8.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="WallStraight5">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 		<BuildPoints>12.0000</BuildPoints>
 		<Cost resourcetype="Stone">18.0000</Cost>
 	</ProtoUnitOverride>
 	<!-- == -->
 	<ProtoUnitOverride name="Eg_WallConnector">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 		<BuildPoints>5.0000</BuildPoints>
 		<Cost resourcetype="Stone">4.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_WallGate">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_WallStraight1">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 		<BuildPoints>5.0000</BuildPoints>
 		<Cost resourcetype="Stone">4.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_WallStraight2">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 		<BuildPoints>8.0000</BuildPoints>
 		<Cost resourcetype="Stone">8.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_WallStraight5">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 		<BuildPoints>12.0000</BuildPoints>
 		<Cost resourcetype="Stone">18.0000</Cost>
 	</ProtoUnitOverride>
 	<!-- == -->
 	<ProtoUnitOverride name="Ce_WallConnector">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 		<BuildPoints>5.0000</BuildPoints>
 		<Cost resourcetype="Stone">4.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_WallGate">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_WallStraight1">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 		<BuildPoints>5.0000</BuildPoints>
 		<Cost resourcetype="Stone">4.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_WallStraight2">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 		<BuildPoints>8.0000</BuildPoints>
 		<Cost resourcetype="Stone">8.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_WallStraight5">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 		<BuildPoints>12.0000</BuildPoints>
 		<Cost resourcetype="Stone">18.0000</Cost>
 	</ProtoUnitOverride>
 	<!-- == -->
 	<ProtoUnitOverride name="Pe_WallConnector">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 		<BuildPoints>5.0000</BuildPoints>
 		<Cost resourcetype="Stone">4.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_WallGate">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_WallStraight1">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 		<BuildPoints>5.0000</BuildPoints>
 		<Cost resourcetype="Stone">4.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_WallStraight2">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 		<BuildPoints>8.0000</BuildPoints>
 		<Cost resourcetype="Stone">8.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_WallStraight5">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 		<BuildPoints>12.0000</BuildPoints>
 		<Cost resourcetype="Stone">18.0000</Cost>
 	</ProtoUnitOverride>
 	<!-- == -->
 	<ProtoUnitOverride name="Ro_WallConnector">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 		<BuildPoints>5.0000</BuildPoints>
 		<Cost resourcetype="Stone">4.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_WallGate">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_WallStraight1">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 		<BuildPoints>5.0000</BuildPoints>
 		<Cost resourcetype="Stone">4.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_WallStraight2">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 		<BuildPoints>8.0000</BuildPoints>
 		<Cost resourcetype="Stone">8.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_WallStraight5">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 		<BuildPoints>12.0000</BuildPoints>
 		<Cost resourcetype="Stone">18.0000</Cost>
 	</ProtoUnitOverride>
 	<!-- == -->
 	<ProtoUnitOverride name="Ba_WallConnector">
-		<MaxHitpoints>1250.0000</MaxHitpoints>
+		<MaxHitpoints>1000.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 		<BuildPoints>5.0000</BuildPoints>
 		<Cost resourcetype="Wood">4.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_WallGate">
-		<MaxHitpoints>1250.0000</MaxHitpoints>
+		<MaxHitpoints>1000.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_WallStraight1">
-		<MaxHitpoints>1250.0000</MaxHitpoints>
+		<MaxHitpoints>1000.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 		<BuildPoints>5.0000</BuildPoints>
 		<Cost resourcetype="Wood">4.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_WallStraight2">
-		<MaxHitpoints>1250.0000</MaxHitpoints>
+		<MaxHitpoints>1000.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 		<BuildPoints>8.0000</BuildPoints>
 		<Cost resourcetype="Wood">8.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_WallStraight5">
-		<MaxHitpoints>1250.0000</MaxHitpoints>
+		<MaxHitpoints>1000.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 		<BuildPoints>12.0000</BuildPoints>
 		<Cost resourcetype="Wood">18.0000</Cost>
 	</ProtoUnitOverride>
 	<!-- == -->
 	<ProtoUnitOverride name="No_WallConnector">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 		<BuildPoints>5.0000</BuildPoints>
 		<Cost resourcetype="Stone">4.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_WallGate">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_WallStraight1">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 		<BuildPoints>5.0000</BuildPoints>
 		<Cost resourcetype="Stone">4.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_WallStraight2">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 		<BuildPoints>8.0000</BuildPoints>
 		<Cost resourcetype="Stone">8.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_WallStraight5">
-		<MaxHitpoints>2000.0000</MaxHitpoints>
+		<MaxHitpoints>1600.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.2000"/>
+		<Armor type="Ranged" value="0.8500"/>
 		<BuildPoints>12.0000</BuildPoints>
 		<Cost resourcetype="Stone">18.0000</Cost>
 	</ProtoUnitOverride>
 	<!-- == -->
+	<!-- ================-->
+	<!-- Farms -->
+	<ProtoUnitOverride name="Gr_Bldg_Farm">
+		<BuildPoints>15.0000</BuildPoints>
+		<MaxHitpoints>225.0000</MaxHitpoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Eg_Bldg_Farm">
+		<BuildPoints>15.0000</BuildPoints>
+		<MaxHitpoints>225.0000</MaxHitpoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ce_Bldg_Farm">
+		<BuildPoints>15.0000</BuildPoints>
+		<MaxHitpoints>225.0000</MaxHitpoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Pe_Bldg_Farm">
+		<BuildPoints>15.0000</BuildPoints>
+		<MaxHitpoints>225.0000</MaxHitpoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ro_Bldg_Farm">
+		<BuildPoints>15.0000</BuildPoints>
+		<MaxHitpoints>225.0000</MaxHitpoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ba_Bldg_Farm">
+		<BuildPoints>15.0000</BuildPoints>
+		<MaxHitpoints>225.0000</MaxHitpoints>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="No_Bldg_Farm">
+		<BuildPoints>15.0000</BuildPoints>
+		<MaxHitpoints>225.0000</MaxHitpoints>
+	</ProtoUnitOverride>
+	<!-- ================-->
+	<!-- Armories -->
+	<ProtoUnitOverride name="Gr_Bldg_Armory">
+		<BuildPoints>60.0000</BuildPoints>
+		<Cost resourcetype="Wood">250.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Eg_Bldg_Armory">
+		<BuildPoints>60.0000</BuildPoints>
+		<Cost resourcetype="Wood">250.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ce_Bldg_Armory">
+		<BuildPoints>60.0000</BuildPoints>
+		<Cost resourcetype="Wood">250.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Pe_Bldg_Armory">
+		<BuildPoints>60.0000</BuildPoints>
+		<Cost resourcetype="Wood">250.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ro_Bldg_Armory">
+		<BuildPoints>60.0000</BuildPoints>
+		<Cost resourcetype="Wood">250.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ba_Bldg_Armory">
+		<BuildPoints>60.0000</BuildPoints>
+		<Cost resourcetype="Wood">250.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="No_Bldg_Armory">
+		<BuildPoints>60.0000</BuildPoints>
+		<Cost resourcetype="Wood">250.0000</Cost>
+	</ProtoUnitOverride>
+	<!-- ================-->
+	<!-- Wonders -->
+	<ProtoUnitOverride name="Gr_Bldg_Wonder">
+		<RolloverTextID>110237</RolloverTextID>
+		<ShortRolloverTextID>110245</ShortRolloverTextID>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Eg_Bldg_Wonder">
+		<RolloverTextID>110238</RolloverTextID>
+		<ShortRolloverTextID>110246</ShortRolloverTextID>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ce_Bldg_Wonder">
+		<RolloverTextID>110239</RolloverTextID>
+		<ShortRolloverTextID>110247</ShortRolloverTextID>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Pe_Bldg_Wonder">
+		<RolloverTextID>110240</RolloverTextID>
+		<ShortRolloverTextID>110248</ShortRolloverTextID>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ro_Bldg_Wonder">
+		<RolloverTextID>110241</RolloverTextID>
+		<ShortRolloverTextID>110249</ShortRolloverTextID>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ba_Bldg_Wonder">
+		<RolloverTextID>110242</RolloverTextID>
+		<ShortRolloverTextID>110250</ShortRolloverTextID>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="No_Bldg_Wonder">
+		<RolloverTextID>110243</RolloverTextID>
+		<ShortRolloverTextID>110251</ShortRolloverTextID>
+	</ProtoUnitOverride>
+	<!-- ================-->
 	<!-- ===============================-->
 	<!-- Gaia and Nonplayable Stuff -->
 	<!-- ===============================-->

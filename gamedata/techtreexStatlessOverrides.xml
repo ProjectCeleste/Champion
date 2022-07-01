@@ -95,6 +95,7 @@
 	<Tech name="EgyptTechChariotArcher_Upgrade1">PVP_EgyptTechChariotArcher_Upgrade1</Tech>
 	<Tech name="EgyptTechPriesSpeed1">PVP_EgyptTechPriesSpeed1</Tech>
 	<Tech name="EgyptTechPriestHeal1">PVP_EgyptTechPriestHeal1</Tech>
+	<Tech name="Eg_Ct_UnitChariotArcher1">PVP_Eg_Ct_UnitChariotArcher1</Tech>
 	<!-- PE -->
 	<Tech name="PersiaTechArcRange1">PVP_PersiaTechArcRange1</Tech>
 	<Tech name="PersiaTechBatteringRam_Upgrade1">PVP_PersiaTechBatteringRam_Upgrade1</Tech>
@@ -225,6 +226,7 @@
 	<Tech name="BabylonTechOxCart1">PVP_BabylonTechOxCart1</Tech>
 	<Tech name="BabylonTechOxCart2">PVP_BabylonTechOxCart2</Tech>
 	<Tech name="Ba_Ct_UnitMountedArcher1">PVP_Ba_Ct_UnitMountedArcher1</Tech>
+	<Tech name="Ba_Ct_UnitChariotArcher1">PVP_Ba_Ct_UnitChariotArcher1</Tech>
 	<!-- NO -->
 	<Tech name="NorseTechBurningPitch1">PVP_NorseTechBurningPitch1</Tech>
 	<Tech name="NorseTechRaider_Upgrade1">PVP_NorseTechRaider_Upgrade1</Tech>
