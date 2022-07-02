@@ -116,7 +116,7 @@
             [],
             [
                 {
-                    "tech": "Eg_Ct_UnitChariotArcher1",
+                    "tech": "PVP_Eg_Ct_UnitChariotArcher1",
                     "stats": {
                         "SnareResist": "0.50"
                     }
@@ -621,7 +621,7 @@
                     }
                 },
                 {
-                    "tech": "Ba_Ct_UnitChariotArcher1",
+                    "tech": "PVP_Ba_Ct_UnitChariotArcher1",
                     "stats": {
                         "SnareResist": "0.50"
                     }
