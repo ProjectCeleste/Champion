@@ -110,6 +110,7 @@ module.exports = {
     parseDescription(string) {
         return string.replace(/&lt;color=1\.0 0\.0 0\.0&gt;(.*?)&lt;\/color&gt;/g, '<span class="text-negative">$1</span>')
                      .replace(/&lt;color=0\.0 1\.0 0\.0&gt;(.*?)&lt;\/color&gt;/g, '<span class="text-positive">$1</span>')
+                     .replace(/&lt;color=1\.0 1\.0 0\.0&gt;(.*?)&lt;\/color&gt;/g, '<span class="text-neutral">$1</span>')
                      .replace(/&lt;color=0\.94 0\.51 0\.23&gt;(.*?)&lt;\/color&gt;/g, '<span class="text-bronze">$1</span>')
                      .replace(/&lt;color=0\.58 0\.74 0\.81&gt;(.*?)&lt;\/color&gt;/g, '<span class="text-silver">$1</span>')
                      .replace(/&lt;color=0\.92 0\.64 0\.19&gt;(.*?)&lt;\/color&gt;/g, '<span class="text-golden">$1</span>')
@@ -255,14 +256,14 @@ module.exports = {
                 for (let keyGather in action.Rate) {
                     const gather = action.Rate[keyGather]
                     if (ignoredEffects.indexOf(name + gather.attr.type) == -1) {
-                        stats[name + gather.attr.type] = gather['#text'].toFixed(1)
+                        stats[name + gather.attr.type] = gather['#text'].toFixed(2)
                     }
                 }
             } else if (ignoredEffects.indexOf(name + action.Rate.attr.type) == -1) {
-                stats[name + action.Rate.attr.type] = action.Rate['#text'].toFixed(1)
+                stats[name + action.Rate.attr.type] = action.Rate['#text'].toFixed(2)
             }
         } else if (name == 'FishGather') {
-            stats[name] = action.Rate['#text'].toFixed(1)
+            stats[name] = action.Rate['#text'].toFixed(2)
         }
     },
     // Find the first damage stat and return its name
