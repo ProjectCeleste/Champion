@@ -551,11 +551,11 @@
 		<TrainPoints>18.0000</TrainPoints>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<DamageBonus type="Building">2.500000</DamageBonus>
+			<DamageBonus type="Building">3.000000</DamageBonus>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>BuildingAttack</Name>
-			<DamageBonus type="Building">2.500000</DamageBonus>
+			<DamageBonus type="Building">3.000000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Cav_Lancer">
@@ -734,7 +734,7 @@
 			<DamageType>Hand</DamageType>
 			<MaxHeight>2.000000</MaxHeight>
 			<ImpactEffect>effects\impacts\meleelite</ImpactEffect>
-			<DamageBonus type ='AbstractArcher'>2.250000</DamageBonus>
+			<DamageBonus type ='AbstractArcher'>1.750000</DamageBonus>
 			<DamageBonus type ='AbstractInfantry'>3.500000</DamageBonus>
 		</ProtoAction>
 		<TargetSpeedBoostResist>1.4200</TargetSpeedBoostResist>
@@ -3312,30 +3312,58 @@
 	<ProtoUnitOverride name="Gr_Bldg_Wonder">
 		<RolloverTextID>110237</RolloverTextID>
 		<ShortRolloverTextID>110245</ShortRolloverTextID>
+		<BuildPoints>750.0000</BuildPoints>
+		<Cost resourcetype="Wood">1500.0000</Cost>
+		<Cost resourcetype="Gold">1500.0000</Cost>
+		<Cost resourcetype="Stone">1500.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Bldg_Wonder">
 		<RolloverTextID>110238</RolloverTextID>
 		<ShortRolloverTextID>110246</ShortRolloverTextID>
+		<BuildPoints>750.0000</BuildPoints>
+		<Cost resourcetype="Wood">1500.0000</Cost>
+		<Cost resourcetype="Gold">1500.0000</Cost>
+		<Cost resourcetype="Stone">1500.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Bldg_Wonder">
 		<RolloverTextID>110239</RolloverTextID>
 		<ShortRolloverTextID>110247</ShortRolloverTextID>
+		<BuildPoints>750.0000</BuildPoints>
+		<Cost resourcetype="Wood">1500.0000</Cost>
+		<Cost resourcetype="Gold">1500.0000</Cost>
+		<Cost resourcetype="Stone">1500.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Bldg_Wonder">
 		<RolloverTextID>110240</RolloverTextID>
 		<ShortRolloverTextID>110248</ShortRolloverTextID>
+		<BuildPoints>750.0000</BuildPoints>
+		<Cost resourcetype="Wood">1500.0000</Cost>
+		<Cost resourcetype="Gold">1500.0000</Cost>
+		<Cost resourcetype="Stone">1500.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_Wonder">
 		<RolloverTextID>110241</RolloverTextID>
 		<ShortRolloverTextID>110249</ShortRolloverTextID>
+		<BuildPoints>750.0000</BuildPoints>
+		<Cost resourcetype="Wood">1500.0000</Cost>
+		<Cost resourcetype="Gold">1500.0000</Cost>
+		<Cost resourcetype="Stone">1500.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Bldg_Wonder">
 		<RolloverTextID>110242</RolloverTextID>
 		<ShortRolloverTextID>110250</ShortRolloverTextID>
+		<BuildPoints>750.0000</BuildPoints>
+		<Cost resourcetype="Wood">1500.0000</Cost>
+		<Cost resourcetype="Gold">1500.0000</Cost>
+		<Cost resourcetype="Stone">1500.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Bldg_Wonder">
 		<RolloverTextID>110243</RolloverTextID>
 		<ShortRolloverTextID>110251</ShortRolloverTextID>
+		<BuildPoints>750.0000</BuildPoints>
+		<Cost resourcetype="Wood">1500.0000</Cost>
+		<Cost resourcetype="Gold">1500.0000</Cost>
+		<Cost resourcetype="Stone">1500.0000</Cost>
 	</ProtoUnitOverride>
 	<!-- ================-->
 	<!-- ===============================-->

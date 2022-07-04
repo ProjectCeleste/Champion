@@ -32496,7 +32496,7 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechSpearman_Upgrade1" type="Normal">
-		<!-- this is going to be here for now but currently it'll be the same as the original tech until we decide to change it later for a future patch-->
+		<!-- this is going to be here for now but currently it will be the same as the original tech until we decide to change it later for a future patch-->
 		<DBID>5731</DBID>
 		<DisplayNameID>66202</DisplayNameID>
 		<Cost resourcetype="Gold">200.0000</Cost>
@@ -34646,6 +34646,10 @@
 			<Effect type="TechStatus" status="obtainable">PVP_EgyptTechTemple2_Shadow</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_EgyptTechTemple3_Shadow</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_EgyptTechWonder01</Effect>
+			<!-- This is here so the Egyptian Wonder can provide 20 extra pop cap as long as it is alive and must be removed if the wonder tech is no longer used - pf2k 2022/07/02 -->
+			<Effect type="Data" amount="20.0000" scaling="0.0000" subtype="PopulationCapAddition" relativity="Assign">
+				<Target type="ProtoUnit">Eg_Bldg_Wonder</Target>
+			</Effect>
 			<Effect type="Data" action="SpawnPriestess" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
 				<Target type="ProtoUnit">Eg_Bldg_Temple1</Target>
 			</Effect>
@@ -42271,10 +42275,10 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" action="RangedAttack" amount="3.00" subtype="HitPercentDamageMultiplier" relativity ='Assign'>
+			<Effect type="Data" action="RangedAttack" amount="3.00" subtype="HitPercentDamageMultiplier" relativity ="Assign">
 				<Target type="ProtoUnit">Ce_Arc_Slinger</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="3.00" subtype="HitPercentDamageMultiplier" relativity ='Assign'>
+			<Effect type="Data" action="RangedAttack" amount="3.00" subtype="HitPercentDamageMultiplier" relativity ="Assign">
 				<Target type="ProtoUnit">Ce_Arc_Bowman</Target>
 			</Effect>
 		</Effects>
@@ -42285,10 +42289,10 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" action="RangedAttack" amount="2.80" subtype="HitPercentDamageMultiplier" relativity ='Assign'>
+			<Effect type="Data" action="RangedAttack" amount="2.80" subtype="HitPercentDamageMultiplier" relativity ="Assign">
 				<Target type="ProtoUnit">Ce_Arc_Slinger</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="2.80" subtype="HitPercentDamageMultiplier" relativity ='Assign'>
+			<Effect type="Data" action="RangedAttack" amount="2.80" subtype="HitPercentDamageMultiplier" relativity ="Assign">
 				<Target type="ProtoUnit">Ce_Arc_Bowman</Target>
 			</Effect>
 		</Effects>
@@ -42299,10 +42303,10 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" action="RangedAttack" amount="2.60" subtype="HitPercentDamageMultiplier" relativity ='Assign'>
+			<Effect type="Data" action="RangedAttack" amount="2.60" subtype="HitPercentDamageMultiplier" relativity ="Assign">
 				<Target type="ProtoUnit">Ce_Arc_Slinger</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="2.60" subtype="HitPercentDamageMultiplier" relativity ='Assign'>
+			<Effect type="Data" action="RangedAttack" amount="2.60" subtype="HitPercentDamageMultiplier" relativity ="Assign">
 				<Target type="ProtoUnit">Ce_Arc_Bowman</Target>
 			</Effect>
 		</Effects>
@@ -42313,10 +42317,10 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" action="RangedAttack" amount="2.40" subtype="HitPercentDamageMultiplier" relativity ='Assign'>
+			<Effect type="Data" action="RangedAttack" amount="2.40" subtype="HitPercentDamageMultiplier" relativity ="Assign">
 				<Target type="ProtoUnit">Ce_Arc_Slinger</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="2.40" subtype="HitPercentDamageMultiplier" relativity ='Assign'>
+			<Effect type="Data" action="RangedAttack" amount="2.40" subtype="HitPercentDamageMultiplier" relativity ="Assign">
 				<Target type="ProtoUnit">Ce_Arc_Bowman</Target>
 			</Effect>
 		</Effects>
@@ -47268,17 +47272,20 @@
 			<TypeCount unit="Gr_Bldg_Wonder" count="1.0000" state="aliveState" operator="gte"/>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
-				<Target type="ProtoUnit">Military</Target>
-			</Effect>
-			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
 			</Effect>
-			<Effect type="Data" amount="0.6667" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">AbstractArcher</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
 				<Target type="ProtoUnit">AbstractArtillery</Target>
 			</Effect>
-			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
-				<Target type="ProtoUnit">Building</Target>
+			<Effect type="Data" amount="1.2999" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeBldgFortress</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -47293,17 +47300,35 @@
 			<TypeCount unit="Eg_Bldg_Wonder" count="1.0000" state="aliveState" operator="gte"/>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
-				<Target type="ProtoUnit">Military</Target>
+			<Effect type="Data" amount="20.00" subtype="PopulationCapExtra" relativity="Absolute">
+				<Target type="Player"/>
 			</Effect>
-			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
-				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			<Effect type="Data" action="SelfHeal" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
+				<Target type="ProtoUnit">Eg_Inf_Spearman</Target>
 			</Effect>
-			<Effect type="Data" amount="0.6667" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
-				<Target type="ProtoUnit">AbstractArtillery</Target>
+			<Effect type="Data" action="SelfHeal" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
+				<Target type="ProtoUnit">Eg_Inf_Axeman</Target>
 			</Effect>
-			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
-				<Target type="ProtoUnit">Building</Target>
+			<Effect type="Data" action="SelfHeal" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
+				<Target type="ProtoUnit">Eg_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" action="SelfHeal" amount="2.5000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
+				<Target type="ProtoUnit">Eg_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" action="SelfHeal" amount="2.5000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
+				<Target type="ProtoUnit">Eg_Inf_Axeman</Target>
+			</Effect>
+			<Effect type="Data" action="SelfHeal" amount="2.5000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
+				<Target type="ProtoUnit">Eg_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Inf_Axeman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Arc_Slinger</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -47318,17 +47343,29 @@
 			<TypeCount unit="Ce_Bldg_Wonder" count="1.0000" state="aliveState" operator="gte"/>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
-				<Target type="ProtoUnit">Military</Target>
-			</Effect>
-			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
 			</Effect>
-			<Effect type="Data" amount="0.6667" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
-				<Target type="ProtoUnit">AbstractArtillery</Target>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
 			</Effect>
-			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
-				<Target type="ProtoUnit">Building</Target>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -47343,17 +47380,23 @@
 			<TypeCount unit="Pe_Bldg_Wonder" count="1.0000" state="aliveState" operator="gte"/>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
-				<Target type="ProtoUnit">Military</Target>
-			</Effect>
-			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
 			</Effect>
-			<Effect type="Data" amount="0.6667" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
-				<Target type="ProtoUnit">AbstractArtillery</Target>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
 			</Effect>
-			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
-				<Target type="ProtoUnit">Building</Target>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeCaravan1</Target>
+			</Effect>
+			<Effect type="Data" amount="25.0000" scaling="0.0000" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+				<Target type="Player"/>
+			</Effect>
+			<Effect type="Data" amount="25.0000" scaling="0.0000" subtype="MaximumResourceTrickleRate" resource="Gold" relativity="Absolute">
+				<Target type="Player"/>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -47368,8 +47411,18 @@
 			<TypeCount unit="Ro_Bldg_Wonder" count="1.0000" state="aliveState" operator="gte"/>
 		</Prereqs>
 		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">AbstractArtillery</Target>
+			</Effect>
 			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<!-- Special Handling for Centurion Ranged Attack since it isn't used vs Buildings -->
+			<Effect type="Data" amount="0.6667" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">AbstractArtillery</Target>
+			</Effect>
+			<Effect type="Data" action="MeleeAttack" amount="1.1500" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">AbstractInfantry</Target>
 			</Effect>
 			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
@@ -47377,8 +47430,17 @@
 			<Effect type="Data" amount="0.6667" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">AbstractArtillery</Target>
 			</Effect>
-			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
-				<Target type="ProtoUnit">Building</Target>
+			<Effect type="Data" amount="-1.0000" scaling="0.0000" subtype="PopulationCount" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
+			</Effect>
+			<Effect type="Data" amount="-1.0000" scaling="0.0000" subtype="PopulationCount" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Inf_Centurion</Target>
+			</Effect>
+			<Effect type="Data" amount="-1.0000" scaling="0.0000" subtype="PopulationCount" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Inf_Aquilifer</Target>
+			</Effect>
+			<Effect type="Data" amount="-1.0000" scaling="0.0000" subtype="PopulationCount" relativity="Absolute">
+				<Target type="ProtoUnit">Ro_Cav_PrimusPilus</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -47393,17 +47455,32 @@
 			<TypeCount unit="Ba_Bldg_Wonder" count="1.0000" state="aliveState" operator="gte"/>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
-				<Target type="ProtoUnit">Military</Target>
+			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="ResourceTrickleRate" resource="Food" relativity="Absolute">
+				<Target type="Player"/>
 			</Effect>
-			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
-				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="MaximumResourceTrickleRate" resource="Food" relativity="Absolute">
+				<Target type="Player"/>
 			</Effect>
-			<Effect type="Data" amount="0.6667" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
-				<Target type="ProtoUnit">AbstractArtillery</Target>
+			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="ResourceTrickleRate" resource="Wood" relativity="Absolute">
+				<Target type="Player"/>
 			</Effect>
-			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
+			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="MaximumResourceTrickleRate" resource="Wood" relativity="Absolute">
+				<Target type="Player"/>
+			</Effect>
+			<Effect type="Data" amount="1.1764" scaling="0.0000" subtype="BuildingWorkRate" relativity="Percent">
 				<Target type="ProtoUnit">Building</Target>
+			</Effect>
+			<Effect type="Data" action="Build" amount="1.5000" scaling="0.0000" subtype="WorkRate" unittype="Building" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="Repair" amount="1.5000" scaling="0.0000" subtype="WorkRate" unittype="Building" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="Repair" amount="1.5000" scaling="0.0000" subtype="WorkRate" unittype="ConvertableSiege" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="Repair" amount="1.5000" scaling="0.0000" subtype="WorkRate" unittype="Ship" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -47418,18 +47495,27 @@
 			<TypeCount unit="No_Bldg_Wonder" count="1.0000" state="aliveState" operator="gte"/>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonusReduction" relativity="Percent">
 				<Target type="ProtoUnit">Military</Target>
 			</Effect>
-			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonusReduction" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
 			</Effect>
-			<Effect type="Data" amount="0.6667" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
-				<Target type="ProtoUnit">AbstractArtillery</Target>
+			<Effect type="Data" action="MeleeAttack" amount="1.1500" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">AbstractInfantry</Target>
 			</Effect>
-			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.1500" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
+			</Effect>
+			<Effect type="Data" action="Build" amount="1.5000" scaling="0.0000" subtype="WorkRate" unittype="Building" relativity="Percent">
+				<Target type="ProtoUnit">AbstractInfantry</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">No_Inf_Chief</Target>
+			</Effect>
+			<!-- <Effect type="Data" amount="0.7500" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
 				<Target type="ProtoUnit">Building</Target>
-			</Effect>
+			</Effect> -->
 		</Effects>
 	</Tech>
 	<Tech name="PVP_IndiaTechWonder01" type="Normal"/>

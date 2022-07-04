@@ -17226,22 +17226,22 @@
 		<string _locid="110234">Improves &lt;color=0.32 0.65 1.0&gt;Harjar&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Melee-Infantry Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Splash Damage Armor&lt;/color&gt;</string>
 		<string _locid="110235">Boosts movement speed of nearby friendly military units by 30%</string>
 		<string _locid="110236">Reduces training and research time at all Buildings, provides a small trickle of Food \n ● Cost increases by &lt;color=0.0 1.0 0.0&gt;+15&lt;/color&gt; &lt;icon=&quot;(32)(UserInterface/InGame/ResourceWood_ua)&quot;&gt; and &lt;color=0.0 1.0 0.0&gt;+15&lt;/color&gt; &lt;icon=&quot;(32)(UserInterface/InGame/ResourceGold_ua)&quot;&gt; per constructed &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt;.</string>
-		<string _locid="110237">Statue of Zeus: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units Except&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Siege&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;-25% Build Time For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;</string>
-		<string _locid="110238">Great Pyramid: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units Except&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Siege&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;-25% Build Time For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;</string>
-		<string _locid="110239">Tree of Life: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units Except&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Siege&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;-25% Build Time For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;</string>
-		<string _locid="110240">Gate of All Nations: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units Except&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Siege&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;-25% Build Time For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;</string>
-		<string _locid="110241">Colosseum: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units Except&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Siege&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;-25% Build Time For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;</string>
-		<string _locid="110242">Hanging Gardens: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units Except&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Siege&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;-25% Build Time For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;</string>
-		<string _locid="110243">Dragonship: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units Except&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Siege&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;-25% Build Time For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;</string>
-		<string _locid="110244">Great Stupa: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units Except&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Siege&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;-25% Build Time For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;</string>
-		<string _locid="110245">Statue of Zeus \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units Except&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Siege&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;-25% Build Time For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;</string>
-		<string _locid="110246">Great Pyramid \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units Except&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Siege&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;-25% Build Time For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;</string>
-		<string _locid="110247">Tree of Life \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units Except&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Siege&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;-25% Build Time For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;</string>
-		<string _locid="110248">Gate of All Nations \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units Except&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Siege&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;-25% Build Time For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;</string>
-		<string _locid="110249">Colosseum \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units Except&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Siege&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;-25% Build Time For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;</string>
-		<string _locid="110250">Hanging Gardens \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units Except&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Siege&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;-25% Build Time For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;</string>
-		<string _locid="110251">Dragonship \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units Except&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Siege&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;-25% Build Time For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;</string>
-		<string _locid="110252">Great Stupa \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units Except&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Siege&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Units&lt;/color&gt; \n   ● &lt;color=0.0 1.0 0.0&gt;-25% Build Time For All&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;</string>
+		<string _locid="110237">Statue of Zeus: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +20% Damage for all Military units \n   ● +20% Maximum Range for all Ranged and Siege units \n   ● +30% Fortress Health</string>
+		<string _locid="110238">Great Pyramid: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +20 Maximum Population Cap (provided by the Wonder itself) \n   ● +30% Movement Speed for all Barracks units \n   ● +2.5 Health Regen. for all Barracks units</string>
+		<string _locid="110239">Tree of Life: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● -15% Training Time all Military units  \n   ● +10% Movement Speed for all Military units \n   ● +10% Damage for all Military units \n   ● +25% Bonus Damage vs Buildings for all Military units</string>
+		<string _locid="110240">Gate of All Nations: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +25% Movement Speed for all Military units \n   ● +25% Movement Speed for Villagers and Caravans \n   ● +25.0 Gold per second</string>
+		<string _locid="110241">Colosseum: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +25% Damage for all Siege units \n   ● +50% Bonus Damage vs Buildings for all Military units except Siege \n   ● -1 Population Count for all Praetorium units</string>
+		<string _locid="110242">Hanging Gardens: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +10.0 Food per second \n   ● +10.0 Wood per second \n   ● +15% Train/Research Rate \n   ● +50% Villager Build/Repair Rate</string>
+		<string _locid="110243">Dragonship: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +15% Bonus Damage Protection for all Military units \n   ● +30% Attack Rate for all Infantry units \n   ● +50% Building Construction Speed for all Infantry units \n   ● +1 Chief Build Limit</string>
+		<string _locid="110244">Great Stupa: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● Placeholder Text</string>
+		<string _locid="110245">Statue of Zeus  \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +20% Damage for all Military units \n   ● +20% Maximum Range for all Ranged and Siege units \n   ● +30% Fortress Health</string>
+		<string _locid="110246">Great Pyramid \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +20 Maximum Population Cap (provided by the Wonder itself) \n   ● +30% Movement Speed for all Barracks units \n   ● +2.5 Health Regen. for all Barracks units</string>
+		<string _locid="110247">Tree of Life  \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● -15% Training Time all Military units  \n   ● +10% Movement Speed for all Military units \n   ● +10% Damage for all Military units \n   ● +25% Bonus Damage vs Buildings for all Military units</string>
+		<string _locid="110248">Gate of All Nations \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +25% Movement Speed for all Military units \n   ● +25% Movement Speed for Villagers and Caravans \n   ● +25.0 Gold per second</string>
+		<string _locid="110249">Colosseum \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +25% Damage for all Siege units \n   ● +50% Bonus Damage vs Buildings for all Military units except Siege \n   ● -1 Population Count for all Praetorium units</string>
+		<string _locid="110250">Hanging Gardens \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +10.0 Food per second \n   ● +10.0 Wood per second \n   ● +15% Train/Research Rate \n   ● +50% Villager Build/Repair Rate</string>
+		<string _locid="110251">Dragonship \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +15% Bonus Damage Protection for all Military units \n   ● +30% Attack Rate for all Infantry units \n   ● +50% Building Construction Speed for all Infantry units \n   ● +1 Chief Build Limit</string>
+		<string _locid="110252">Great Stupa \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● Placeholder Text</string>
 		<!-- ====================================================-->
 		<!-- Celeste New PvP Maps -->
 		<string _locid="130001" symbol="cStringMarshlands">Marshlands</string>
@@ -18153,10 +18153,15 @@
 		<string _locid="186002">Sparta Points:</string>
 		<string _locid="186101">Spartan Heroic Hour</string>
 		<string _locid="186102">Time to play some PvP, Sparta Reward x2</string>
-		<string _locid="186200">%1 begins now for %2 %3</string>
+		<string _locid="186200">%1 begins now.</string>
 		<string _locid="186201">%1 begins now for %4 %5, %6 %7</string>
+		<!-- <string _locid="186200">%1 begins now for %2 %3</string>
+		<string _locid="186201">%1 begins now for %4 %5, %6 %7</string> -->
 		<string _locid="186202">%1 is currently active</string>
 		<string _locid="186299">%1 has now ended</string>
+		<!-- Ashoka's Challenge Minigame Event -->
+		<string _locid="186300">&lt;color=1.0 0.66 0.25&gt;Great Emperor Ashoka&apos;s Challenge&lt;/color&gt;</string>
+		<string _locid="186301">The great emperor Ashoka of India challenges warriors all over the world to prove their worth in the Sparta battlegrounds for riches and glory! \n--- \nWhile playing &lt;color=1.0 1.0 0.0&gt;Ranked Sparta PvP matches&lt;/color&gt; you will receive: \n\n ● &lt;color=0.0 1.0 0.0&gt;Coin Reward +200%&lt;/color&gt; \n ● &lt;color=0.0 1.0 0.0&gt;Experience +200%&lt;/color&gt; \n--- \n● Restarts at  &lt;color=1.0 1.0 0.0&gt;00:01 UTC&lt;/color&gt;.</string>
 		<!-- ==================================================== -->
 		<!-- CyprusTheGreat -->
 		<string _locid="190001">Guard Tower</string>
@@ -19638,6 +19643,43 @@
 		<string _locid="307014">Travel to the &lt;color=1.0 1.0 0.0&gt;Zabol&lt;/color&gt; region.</string>
 		<string _locid="307015">Travel to the &lt;color=1.0 1.0 0.0&gt;Pataliputra&lt;/color&gt; region.</string>
 		<!-- ==================================================== -->
+		<!--- Level 40 Starting Gear (308000-308099) -->
+		<string _locid="308000">Warrior&apos;s Arrows</string>
+		<string _locid="308001">Warrior&apos;s Axe</string>
+		<string _locid="308002">Warrior&apos;s Axle Design</string>
+		<string _locid="308003">Warrior&apos;s Banner</string>
+		<string _locid="308004">Warrior&apos;s Battle Horn</string>
+		<string _locid="308005">Warrior&apos;s Belly Bow</string>
+		<string _locid="308006">Warrior&apos;s Bow</string>
+		<string _locid="308007">Warrior&apos;s Breastplate</string>
+		<string _locid="308008">Warrior&apos;s Club</string>
+		<string _locid="308009">Warrior&apos;s Fire Pot</string>
+		<string _locid="308010">Warrior&apos;s Gorget</string>
+		<string _locid="308011">Warrior&apos;s Horse Shoes</string>
+		<string _locid="308012">Warrior&apos;s Hammer</string>
+		<string _locid="308013">Warrior&apos;s Heavy Spear</string>
+		<string _locid="308014">Warrior&apos;s Helm</string>
+		<string _locid="308015">Warrior&apos;s Javelin</string>
+		<string _locid="308016">Warrior&apos;s Light Spear</string>
+		<string _locid="308017">Warrior&apos;s Merchant Barding</string>
+		<string _locid="308018">Warrior&apos;s Nets</string>
+		<string _locid="308019">Warrior&apos;s Plating</string>
+		<string _locid="308020">Warrior&apos;s Ram Head</string>
+		<string _locid="308021">Warrior&apos;s Reinforced Walls</string>
+		<string _locid="308022">Warrior&apos;s Sails</string>
+		<string _locid="308023">Warrior&apos;s Salted Food</string>
+		<string _locid="308024">Warrior&apos;s Sandals</string>
+		<string _locid="308025">Warrior&apos;s Scepter</string>
+		<string _locid="308026">Warrior&apos;s Shield</string>
+		<string _locid="308027">Warrior&apos;s Sling</string>
+		<string _locid="308028">Warrior&apos;s Staff</string>
+		<string _locid="308029">Warrior&apos;s Sword</string>
+		<string _locid="308030">Warrior&apos;s Throwing Arm</string>
+		<string _locid="308031">Warrior&apos;s Torc</string>
+		<string _locid="308032">Warrior&apos;s Training Manual</string>
+		<string _locid="308033">Warrior&apos;s Tunic</string>
+		<string _locid="308034">Warrior&apos;s Warpaint</string>
+		<!-- ==================================================== -->
 		<!-- ==================================================== -->
 		<!--- Roman Strings (400001-500000) -->
 		<!-- ==================================================== -->
@@ -20397,7 +20439,7 @@
 		<string _locid="600004">Visit Discord</string>
 		<string _locid="600005">Visit our Forums and Discord for the latest updates and information!</string>
 		<!-- This is the patch notes string -->
-		<string _locid="600006">Balance Changes:\n----------\n-\n----------\n\nSparta PvP Updates:\n----------\n-\n----------\n\nMap Updates:\n----------\n-\n----------\n\nQuest Updates:\n----------\n-\n----------\n\nBugfixes:\n----------\n-\n----------\n\nChampion Mode:\n----------\n- Greeks:\n	-\n- Egyptians\n	-\n- Celts:\n	- Long Swordsman: Hitpoints increased to 215, from 210.\n	- Long Swordsman Champion: Now grants +35% Melee-Infantry Armor, Pierce Armor and Splash Damage Armor, from +30%. Upgrade cost increased to 450g, from 400g.\n	- New upgrade available at the Sacred Grove: Gift of Morrigan: Improves Druid. Grants Larger Area Heal (to 4 heal area, from 3) and +30% Damage Boost (for a total of +13% damage boost while healing). Requires Gift of Balor to be researched. Age III, 150f/200g, 60s.\n- Persians:\n	-\n- Romans:\n	- Scorpio: DPS increased to 14, from 13. Bonus vs Ranged increased to 2.25x, from 2.0x. Bonus vs Infantry increased to 2.75x, from 2.5x. Cost reduced to 125w/65g, from 125w/70g.\n- Babylonians:\n	-\n- Norse:\n	- Raider: Bonus vs Ranged reduced to 2.0x, from 2.25x.\n	- Throwing Axeman: Bonus vs Infantry increased to 3.25x, from 3.0x. Bonus vs Ranged increased to 2.25x, from 2.0x.\n	- Throwing Axeman Champion: Attack Rate buff increased to +20%, from +15%.\n	- War Dog: Melee-Cavalry Armor reduced to 0.20, from 0.30.\n	- Rhapsode: Healing Rate increased to 18, from 15.\n- Global Changes:\n	-\n----------\n\nArt Updates:\n----------\n-\n----------\n\nUI Updates:\n----------\n-\n----------\n\nOther Updates:\n----------\n-\n----------\n\nXLive Changes:\n----------\n-\n----------\n\nBackend Changes:\n----------\n-\n----------</string>
+		<string _locid="600006">The patch notes for this patch are too large to fit here! Please check our Website or Discord for more details - PF2K \n \n \nHint: Use the buttons on the left side of the window.</string>
 		<!-- == -->
 	</language>
 </stringtable>
