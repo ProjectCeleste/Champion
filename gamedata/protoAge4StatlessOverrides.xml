@@ -2639,39 +2639,39 @@
 	<!-- ================-->
 	<!-- Fortresses -->
 	<ProtoUnitOverride name="Gr_Bldg_Fortress">
-		<Cost resourcetype="Wood">550.0000</Cost>
-		<Cost resourcetype="Stone">450.0000</Cost>
+		<Cost resourcetype="Wood">450.0000</Cost>
+		<Cost resourcetype="Stone">550.0000</Cost>
 		<MaxHitpoints>7250.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Bldg_Fortress">
-		<Cost resourcetype="Wood">450.0000</Cost>
-		<Cost resourcetype="Stone">550.0000</Cost>
+		<Cost resourcetype="Wood">550.0000</Cost>
+		<Cost resourcetype="Stone">450.0000</Cost>
 		<MaxHitpoints>6750.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Bldg_Fortress">
-		<Cost resourcetype="Wood">550.0000</Cost>
-		<Cost resourcetype="Stone">450.0000</Cost>
+		<Cost resourcetype="Wood">450.0000</Cost>
+		<Cost resourcetype="Stone">550.0000</Cost>
 		<MaxHitpoints>7250.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Bldg_Fortress">
-		<Cost resourcetype="Wood">550.0000</Cost>
-		<Cost resourcetype="Stone">450.0000</Cost>
+		<Cost resourcetype="Wood">450.0000</Cost>
+		<Cost resourcetype="Stone">550.0000</Cost>
 		<MaxHitpoints>7250.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Bldg_Fortress">
-		<Cost resourcetype="Wood">550.0000</Cost>
-		<Cost resourcetype="Stone">450.0000</Cost>
+		<Cost resourcetype="Wood">450.0000</Cost>
+		<Cost resourcetype="Stone">550.0000</Cost>
 		<MaxHitpoints>7250.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Bldg_Fortress">
-		<Cost resourcetype="Wood">450.0000</Cost>
-		<Cost resourcetype="Stone">550.0000</Cost>
+		<Cost resourcetype="Wood">550.0000</Cost>
+		<Cost resourcetype="Stone">450.0000</Cost>
 		<MaxHitpoints>7250.0000</MaxHitpoints>
 		<BuildPoints>180.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_Fortress">
-		<Cost resourcetype="Wood">550.0000</Cost>
-		<Cost resourcetype="Stone">450.0000</Cost>
+		<Cost resourcetype="Wood">450.0000</Cost>
+		<Cost resourcetype="Stone">550.0000</Cost>
 		<MaxHitpoints>7250.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<!-- ================-->
