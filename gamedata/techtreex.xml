@@ -40997,17 +40997,17 @@
 			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
 			</Effect>
-			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
-				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
-			</Effect>
 			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
 			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Arc_Slinger</Target>
+			</Effect>
 			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Arc_Bowman</Target>
-			</Effect>
-			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
-				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
 			</Effect>
 			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
@@ -44102,7 +44102,7 @@
 			<SpecificAge>Age2</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="1.3500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">Building</Target>
 			</Effect>
 			<Effect type="Data" amount="0.7407" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
@@ -47312,13 +47312,13 @@
 			<Effect type="Data" action="SelfHeal" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
 				<Target type="ProtoUnit">Eg_Arc_Slinger</Target>
 			</Effect>
-			<Effect type="Data" action="SelfHeal" amount="2.5000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
+			<Effect type="Data" action="SelfHeal" amount="3.0000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
 				<Target type="ProtoUnit">Eg_Inf_Spearman</Target>
 			</Effect>
-			<Effect type="Data" action="SelfHeal" amount="2.5000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
+			<Effect type="Data" action="SelfHeal" amount="3.0000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
 				<Target type="ProtoUnit">Eg_Inf_Axeman</Target>
 			</Effect>
-			<Effect type="Data" action="SelfHeal" amount="2.5000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
+			<Effect type="Data" action="SelfHeal" amount="3.0000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
 				<Target type="ProtoUnit">Eg_Arc_Slinger</Target>
 			</Effect>
 			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
@@ -47328,6 +47328,15 @@
 				<Target type="ProtoUnit">Eg_Inf_Axeman</Target>
 			</Effect>
 			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Inf_Axeman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Arc_Slinger</Target>
 			</Effect>
 		</Effects>
@@ -47411,24 +47420,21 @@
 			<TypeCount unit="Ro_Bldg_Wonder" count="1.0000" state="aliveState" operator="gte"/>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">AbstractArtillery</Target>
 			</Effect>
 			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Military</Target>
-			</Effect>
-			<!-- Special Handling for Centurion Ranged Attack since it isn't used vs Buildings -->
-			<Effect type="Data" amount="0.6667" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
-				<Target type="ProtoUnit">AbstractArtillery</Target>
-			</Effect>
-			<Effect type="Data" action="MeleeAttack" amount="1.1500" scaling="0.0000" subtype="Haste" relativity="Percent">
-				<Target type="ProtoUnit">AbstractInfantry</Target>
 			</Effect>
 			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
 			</Effect>
 			<Effect type="Data" amount="0.6667" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">AbstractArtillery</Target>
+			</Effect>
+			<!-- Special Handling for Centurion Ranged Attack since it isn't used vs Buildings -->
+			<Effect type="Data" action="RangedAttack" amount="0.6667" scaling="0.0000" subtype="DamageBonus" unittype="Building" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Centurion</Target>
 			</Effect>
 			<Effect type="Data" amount="-1.0000" scaling="0.0000" subtype="PopulationCount" relativity="Absolute">
 				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
@@ -47501,10 +47507,10 @@
 			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonusReduction" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
 			</Effect>
-			<Effect type="Data" action="MeleeAttack" amount="1.1500" scaling="0.0000" subtype="Haste" relativity="Percent">
+			<Effect type="Data" action="MeleeAttack" amount="1.3000" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">AbstractInfantry</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="1.1500" scaling="0.0000" subtype="Haste" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.3000" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
 			</Effect>
 			<Effect type="Data" action="Build" amount="1.5000" scaling="0.0000" subtype="WorkRate" unittype="Building" relativity="Percent">

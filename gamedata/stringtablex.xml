@@ -3645,7 +3645,8 @@
 		<string _locid="53411">Medium Armor</string>
 		<string _locid="53412">Ajax&apos;s Heavy Cuirass</string>
 		<string _locid="53413">Medium Armor</string>
-		<string _locid="53414">Ra&apos;s Blessed Breastplate</string>
+		<string _locid="53414">Ra&apos;s Breastplate of the Eclipse</string>
+		<!-- <string _locid="53414">Ra&apos;s Blessed Breastplate</string> -->
 		<string _locid="53415">Medium Armor</string>
 		<string _locid="53416">Breastplate of Ares</string>
 		<string _locid="53417">Medium Armor</string>
@@ -17227,7 +17228,7 @@
 		<string _locid="110235">Boosts movement speed of nearby friendly military units by 30%</string>
 		<string _locid="110236">Reduces training and research time at all Buildings, provides a small trickle of Food \n ● Cost increases by &lt;color=0.0 1.0 0.0&gt;+15&lt;/color&gt; &lt;icon=&quot;(32)(UserInterface/InGame/ResourceWood_ua)&quot;&gt; and &lt;color=0.0 1.0 0.0&gt;+15&lt;/color&gt; &lt;icon=&quot;(32)(UserInterface/InGame/ResourceGold_ua)&quot;&gt; per constructed &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt;.</string>
 		<string _locid="110237">Statue of Zeus: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +20% Damage for all Military units \n   ● +20% Maximum Range for all Ranged and Siege units \n   ● +30% Fortress Health</string>
-		<string _locid="110238">Great Pyramid: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +20 Maximum Population Cap (provided by the Wonder itself) \n   ● +30% Movement Speed for all Barracks units \n   ● +2.5 Health Regen. for all Barracks units</string>
+		<string _locid="110238">Great Pyramid: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +20 Maximum Population Cap (provided by the Wonder itself) \n   ● +30% Health for all Barracks units  \n   ● +30% Movement Speed for all Barracks units \n   ● +3.0 Health Regen. for all Barracks units</string>
 		<string _locid="110239">Tree of Life: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● -15% Training Time all Military units  \n   ● +10% Movement Speed for all Military units \n   ● +10% Damage for all Military units \n   ● +25% Bonus Damage vs Buildings for all Military units</string>
 		<string _locid="110240">Gate of All Nations: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +25% Movement Speed for all Military units \n   ● +25% Movement Speed for Villagers and Caravans \n   ● +25.0 Gold per second</string>
 		<string _locid="110241">Colosseum: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +25% Damage for all Siege units \n   ● +50% Bonus Damage vs Buildings for all Military units except Siege \n   ● -1 Population Count for all Praetorium units</string>
@@ -17235,7 +17236,7 @@
 		<string _locid="110243">Dragonship: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +15% Bonus Damage Protection for all Military units \n   ● +30% Attack Rate for all Infantry units \n   ● +50% Building Construction Speed for all Infantry units \n   ● +1 Chief Build Limit</string>
 		<string _locid="110244">Great Stupa: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● Placeholder Text</string>
 		<string _locid="110245">Statue of Zeus  \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +20% Damage for all Military units \n   ● +20% Maximum Range for all Ranged and Siege units \n   ● +30% Fortress Health</string>
-		<string _locid="110246">Great Pyramid \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +20 Maximum Population Cap (provided by the Wonder itself) \n   ● +30% Movement Speed for all Barracks units \n   ● +2.5 Health Regen. for all Barracks units</string>
+		<string _locid="110246">Great Pyramid \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +20 Maximum Population Cap (provided by the Wonder itself) \n   ● +30% Health for all Barracks units  \n   ● +30% Movement Speed for all Barracks units  \n   ● +3.0 Health Regen. for all Barracks units</string>
 		<string _locid="110247">Tree of Life  \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● -15% Training Time all Military units  \n   ● +10% Movement Speed for all Military units \n   ● +10% Damage for all Military units \n   ● +25% Bonus Damage vs Buildings for all Military units</string>
 		<string _locid="110248">Gate of All Nations \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +25% Movement Speed for all Military units \n   ● +25% Movement Speed for Villagers and Caravans \n   ● +25.0 Gold per second</string>
 		<string _locid="110249">Colosseum \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +25% Damage for all Siege units \n   ● +50% Bonus Damage vs Buildings for all Military units except Siege \n   ● -1 Population Count for all Praetorium units</string>
@@ -17487,9 +17488,9 @@
 		<string _locid="150001">Alexander the Great</string>
 		<string _locid="150002">Toxotai and Peltasts attack 30% faster and can attack and see 20% farther</string>
 		<string _locid="150003">Khepri&apos;s Coin Curator</string>
-		<string _locid="150004">Changes War Elephants&apos; cost to all gold, but increases their hitpoints by 10% and reduces their train time and movement speed by 10%</string>
+		<string _locid="150004">Changes War Elephants&apos; cost to all gold, but increases their health by 10% and reduces their train time and movement speed by 10%</string>
 		<string _locid="150005">Brann the Bloodletter</string>
-		<string _locid="150006">Woad Raiders have 15% more hitpoints and gain a 25% chance to deal a critical strike</string>
+		<string _locid="150006">Woad Raiders have 15% more health and gain a 25% chance to deal a critical strike</string>
 		<string _locid="150007">Xerxes the Great</string>
 		<string _locid="150008">War Wagons move 25% faster, deal 20% more damage and attack and see 25% farther</string>
 		<string _locid="150009">King Nebuchadnezzar</string>
@@ -19023,6 +19024,7 @@
 		<string _locid="208337">Complete the quest &lt;color=1.0 1.0 0.0&gt;The Good Old Days&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   General Zu&apos;s Glory Days&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;40&lt;/color&gt;</string>
 		<string _locid="208338">Complete the quest &lt;color=1.0 1.0 0.0&gt;Stolen Roman Gauntlets&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   The Celtic Invasion of Rome&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;40&lt;/color&gt;</string>
 		<string _locid="208339">Complete the quest &lt;color=1.0 1.0 0.0&gt;Blessing of the Simurgh&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   Rostam in Zabol&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;40&lt;/color&gt;</string>
+		<string _locid="208340">Complete the quest &lt;color=1.0 1.0 0.0&gt;Lost Blueprints of Socrates&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   Aiding Socrates&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;40&lt;/color&gt;</string>
 		<!-- ====================================================-->
 		<!-- PvP Ranked Guide (209000-209500) -->
 		<string _locid="209000">PvP Guide</string>
@@ -20427,6 +20429,16 @@
 		<string _locid="440326">This building must be placed close to the &lt;color=1.0 1.0 0.0&gt;Rock of Saturnalia&lt;/color&gt;.</string>
 		<string _locid="440327">Saturnalia Princeps</string>
 		<string _locid="440328">Father Cronus</string>
+		<!-- Aiding Socrates (440329-440399) -->
+		<string _locid="440329">King Kapros</string>
+		<string _locid="440330">Great Walls of Socrates</string>
+		<string _locid="440331">Aiding Socrates</string>
+		<string _locid="440332">\n \nHelp Socrates recover his lost blueprints!</string>
+		<string _locid="440333">Fight epic battles on all-new battlegrounds!</string>
+		<string _locid="440334">New exclusive Gear!</string>
+		<string _locid="440335">Available in the Athens region for level 40 players. Glory Awaits!</string>
+		<string _locid="440336">Visit Athens</string>
+		<string _locid="440337">Are you sure you want to travel to Athens?</string>
 		<!-- Indian Civilization -->
 		<string _locid="500214" symbol="cStringCivNameIndian">Indian</string>
 		<string _locid="500215">Favorably located along the Silk Road between impassable mountains and lush jungles, the Indians connect the wonders of the Greeks and Egyptians with the advancements of the Chinese.\n \nThe Indians endure through the Ages positioned at the forefront of technology.\n \nAmass Food with abundant Plantations or train various elephants including the massive Juggernaut at the Mahout Camp.\n \nDevote offerings at the Shrine to spawn helpful monkeys.\n \nReact to any situation by researching specialized Choose One Technologies.\n \nAdvance through the Ages and control the world with the Indians!\n \n \n</string>
@@ -20439,7 +20451,7 @@
 		<string _locid="600004">Visit Discord</string>
 		<string _locid="600005">Visit our Forums and Discord for the latest updates and information!</string>
 		<!-- This is the patch notes string -->
-		<string _locid="600006">The patch notes for this patch are too large to fit here! Please check our Website or Discord for more details - PF2K \n \n \nHint: Use the buttons on the left side of the window.</string>
+		<string _locid="600006">Balance Changes:\n----------\n-\n----------\n\nSparta PvP Updates:\n----------\n-\n----------\n\nMap Updates:\n----------\n-\n----------\n\nQuest Updates:\n----------\n- Aiding Socrates Legendary Quest Pack now available.\n- The Elite Meet in Crete: Elite unit spawn chance reduced to 0%, from 10%.\n- Elite: Recapturing Tamassos: Optional objective timer time increased to 15 minutes, from 7.\n----------\n\nBugfixes:\n----------\n- Fixed an issue where the Roman Wonder granted +10% Damage to Siege units, instead of the intended +25% (Champion Mode Only)\n- Fixed an issue where the Roman Citizenship upgrade granted Gallic Horsemen +5% Damage, instead of the intended +15% (Champion Mode Only)\n- Fixed an issue where the Roman Citizenship upgrade granted Balearic Slingers +15% Movement Speed, instead of the intended +5% (Champion Mode Only)\n- Fixed an issue where the Roman Wonder incorrectly reduced Siege units' damage against Buildings by 33% and granted 15% Attack Rate to all Infantry units (Champion Mode Only)\n- Fixed an issue where the Norse Wonder granted +15% Attack Rate to Infantry units, instead of the intended +30% (Champion Mode Only)\n- Fixed an issue where the Greek Ashlar Masonry upgrade granted +35% Health to Buildings, instead of the intended +25% (Champion Mode Only)\n- Fixed the text display for passive Wonder bonuses in Champion Mode in non-English versions of the game. They will be translated once they are finetuned and finalized.\n----------\n\nChampion Mode:\n----------\n- Greeks:\n	-\n- Egyptians\n	- Wonder: Now also grants +30% Health to all Barracks units. Health Regen. increased to 3.0 Health per Second, from 2.5.\n- Celts:\n	-\n- Persians:\n	-\n- Romans:\n	-\n- Babylonians:\n	-\n- Norse:\n	-\n- Global Changes:\n	-\n----------\n\nArt Updates:\n----------\n-\n----------\n\nUI Updates:\n----------\n- Renamed the epic version of "Ra's Blessed Breastplate" to "Ra's Breastplate of the Eclipse" because it shared its name with another Medium Armor (rare).\n- Renamed the "Train Only Town Center and Economy Units" optional objective to "Train No Infantry, Ranged, Cavalry, Priest, Siege or Military Ships" so it is more technically correct.\n- Changed the descriptions for "Brann the Bloodletter" and "Khepri's Coin Curator" advisors to say "health" instead of "hitpoints" so they are consistent with other Advisor descriptions.\n----------\n\nOther Updates:\n----------\n-\n----------\n\nXLive Changes:\n----------\n-\n----------\n\nBackend Changes:\n----------\n-\n----------</string>
 		<!-- == -->
 	</language>
 </stringtable>
