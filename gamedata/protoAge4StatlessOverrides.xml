@@ -499,11 +499,11 @@
 	<ProtoUnitOverride name="Ce_Arc_Bowman">
 		<RolloverTextID>65970</RolloverTextID>
 		<ShortRolloverTextID>65970</ShortRolloverTextID>
-		<MaxHitpoints>110.0000</MaxHitpoints>
+		<MaxHitpoints>115.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>8.000000</Damage>
-			<DamageBonus type="AbstractInfantry">1.500000</DamageBonus>
+			<Damage>9.000000</Damage>
+			<DamageBonus type="AbstractInfantry">1.750000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Inf_LongSwordsman">
