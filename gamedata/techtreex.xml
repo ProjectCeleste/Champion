@@ -27625,11 +27625,11 @@
 	<Tech name="PVP_GreekCapAge3" type="Normal">
 		<DBID>5465</DBID>
 		<DisplayNameID>66635</DisplayNameID>
-		<Cost resourcetype="Food">400.0000</Cost>
-		<Cost resourcetype="Wood">400.0000</Cost>
-		<Cost resourcetype="Gold">400.0000</Cost>
+		<Cost resourcetype="Food">350.0000</Cost>
+		<Cost resourcetype="Wood">350.0000</Cost>
+		<Cost resourcetype="Gold">350.0000</Cost>
 		<!-- EDIT 300/300/300 -->
-		<ResearchPoints>80.0000</ResearchPoints>
+		<ResearchPoints>75.0000</ResearchPoints>
 		<!-- EDIT 60 -->
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL3_ua</Icon>
@@ -27656,9 +27656,9 @@
 	<Tech name="PVP_CeltCapAge3" type="Normal">
 		<DBID>5466</DBID>
 		<DisplayNameID>66637</DisplayNameID>
-		<Cost resourcetype="Food">500.0000</Cost>
-		<Cost resourcetype="Gold">500.0000</Cost>
-		<ResearchPoints>80.0000</ResearchPoints>
+		<Cost resourcetype="Food">450.0000</Cost>
+		<Cost resourcetype="Gold">450.0000</Cost>
+		<ResearchPoints>70.0000</ResearchPoints>
 		<!-- EDIT ORG 50-->
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL3_ua</Icon>
@@ -27688,11 +27688,11 @@
 	<Tech name="PVP_PersiaCapAge3" type="Normal">
 		<DBID>5467</DBID>
 		<DisplayNameID>66639</DisplayNameID>
-		<Cost resourcetype="Food">400.0000</Cost>
-		<Cost resourcetype="Wood">400.0000</Cost>
-		<Cost resourcetype="Gold">400.0000</Cost>
+		<Cost resourcetype="Food">350.0000</Cost>
+		<Cost resourcetype="Wood">350.0000</Cost>
+		<Cost resourcetype="Gold">350.0000</Cost>
 		<!-- EDIT 300/300/300 -->
-		<ResearchPoints>80.0000</ResearchPoints>
+		<ResearchPoints>75.0000</ResearchPoints>
 		<!-- EDIT 60 -->
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL3_ua</Icon>
@@ -27719,11 +27719,11 @@
 	<Tech name="PVP_BabylonCapAge3" type="Normal">
 		<DBID>5468</DBID>
 		<DisplayNameID>66641</DisplayNameID>
-		<Cost resourcetype="Food">400.0000</Cost>
-		<Cost resourcetype="Wood">400.0000</Cost>
-		<Cost resourcetype="Gold">400.0000</Cost>
+		<Cost resourcetype="Food">350.0000</Cost>
+		<Cost resourcetype="Wood">350.0000</Cost>
+		<Cost resourcetype="Gold">350.0000</Cost>
 		<!-- EDIT 300/300/300 -->
-		<ResearchPoints>80.0000</ResearchPoints>
+		<ResearchPoints>75.0000</ResearchPoints>
 		<!-- EDIT 60 -->
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL3_ua</Icon>
@@ -30817,11 +30817,11 @@
 	<Tech name="PVP_NorseCapAge3" type="Normal">
 		<DBID>5642</DBID>
 		<DisplayNameID>67650</DisplayNameID>
-		<Cost resourcetype="Food">400.0000</Cost>
-		<Cost resourcetype="Wood">400.0000</Cost>
-		<Cost resourcetype="Gold">400.0000</Cost>
+		<Cost resourcetype="Food">350.0000</Cost>
+		<Cost resourcetype="Wood">350.0000</Cost>
+		<Cost resourcetype="Gold">350.0000</Cost>
 		<!-- EDIT 300/300/300 -->
-		<ResearchPoints>80.0000</ResearchPoints>
+		<ResearchPoints>75.0000</ResearchPoints>
 		<!-- EDIT 60 -->
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL3_ua</Icon>
@@ -38527,11 +38527,11 @@
 	<Tech name="PVP_RomanCapAge3" type="Normal">
 		<DBID>7076</DBID>
 		<DisplayNameID>67650</DisplayNameID>
-		<Cost resourcetype="Food">400.0000</Cost>
-		<Cost resourcetype="Wood">400.0000</Cost>
-		<Cost resourcetype="Gold">400.0000</Cost>
+		<Cost resourcetype="Food">350.0000</Cost>
+		<Cost resourcetype="Wood">350.0000</Cost>
+		<Cost resourcetype="Gold">350.0000</Cost>
 		<!-- EDIT 300/300/300 -->
-		<ResearchPoints>80.0000</ResearchPoints>
+		<ResearchPoints>75.0000</ResearchPoints>
 		<!-- EDIT 60 -->
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL3_ua</Icon>
@@ -38889,13 +38889,13 @@
 			<!-- <Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
 			</Effect> -->
-			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
 			</Effect>
-			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
 			</Effect>
-			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+			<Effect type="Data" amount="0.2500" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
 				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
 			</Effect>
 		</Effects>
@@ -38906,13 +38906,13 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>11</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="DamageBonusReduction" relativity="Percent">
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonusReduction" relativity="Percent">
 				<Target type="ProtoUnit">Military</Target>
 			</Effect>
 			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Military</Target>
 			</Effect>
-			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="DamageBonusReduction" relativity="Percent">
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonusReduction" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
 			</Effect>
 			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
@@ -38929,7 +38929,7 @@
 			<Effect type="Data" action="AutoGather" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
 				<Target type="ProtoUnit">Ro_Bldg_House</Target>
 			</Effect>
-			<Effect type="Data" action="AutoGather" amount="1.5000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Assign">
+			<Effect type="Data" action="AutoGather" amount="1.2500" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Assign">
 				<Target type="ProtoUnit">Ro_Bldg_House</Target>
 			</Effect>
 			<Effect type="Data" amount="4.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">

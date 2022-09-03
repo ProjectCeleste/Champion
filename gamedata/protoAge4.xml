@@ -13626,7 +13626,8 @@
 		<MovementType>water</MovementType>
 		<TurnRate>3.0000</TurnRate>
 		<TurnRadius>0.0000</TurnRadius>
-		<AnimFile>CivGreek\Units\Ships\Fireship\Fireship.xml</AnimFile>
+		<AnimFile>Celeste\CivGreek\Units\Ships\Fireship\Fireship.xml</AnimFile>
+		<!-- <AnimFile>CivGreek\Units\Ships\Fireship\Fireship.xml</AnimFile> -->
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
 		<Icon>UserInterface\Icons\Units\Ships\fireship64_ua</Icon>
@@ -20655,7 +20656,8 @@
 		<MovementType>water</MovementType>
 		<TurnRate>3.0000</TurnRate>
 		<TurnRadius>0.0000</TurnRadius>
-		<AnimFile>CivEgyptian\Units\Ships\Fireship\Fireship.xml</AnimFile>
+		<AnimFile>Celeste\CivEgyptian\Units\Ships\Fireship\Fireship.xml</AnimFile>
+		<!-- <AnimFile>CivEgyptian\Units\Ships\Fireship\Fireship.xml</AnimFile> -->
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
 		<Icon>UserInterface\Icons\Units\Ships\EFireship64_ua</Icon>
@@ -45792,8 +45794,8 @@
 		<PlacementFile>buildinglarge.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Stable64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarStables_ua</PortraitIcon>
-		<RolloverTextID>66023</RolloverTextID>
-		<ShortRolloverTextID>66022</ShortRolloverTextID>
+		<RolloverTextID>430155</RolloverTextID>
+		<ShortRolloverTextID>430156</ShortRolloverTextID>
 		<!-- EDIT ORG <RolloverTextID>58536</RolloverTextID>
 		<ShortRolloverTextID>58535</ShortRolloverTextID> -->
 		<InitialHitpoints>2250.0000</InitialHitpoints>

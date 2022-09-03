@@ -18662,6 +18662,7 @@
 		<string _locid="201270">Find Templum</string>
 		<string _locid="201271">Research Fortified Market (Champion Mode)</string>
 		<string _locid="201272">Research Gift of Morrigan (Champion Mode)</string>
+		<string _locid="201273">Select All Roman Engineers</string>
 		<!-- ====================================================-->
 		<!-- New Server Tooltips (202001-205000) -->
 		<!-- ==================================================== -->
@@ -18889,6 +18890,11 @@
 		<string _locid="202225">Ra&apos;s Hammer of the Solstice</string>
 		<string _locid="202226">Ishtar&apos;s Sword of the Solstice</string>
 		<string _locid="202227">Ishtar&apos;s Carved Plating of the Solstice</string>
+		<!-- Summer Event 2022 -->
+		<string _locid="202228">Ishtar&apos;s Gem-Studded Gauntlets of the Solstice</string>
+		<string _locid="202229">Ashur&apos;s Rudder of the Solstice</string>
+		<string _locid="202230">Ashur&apos;s Arrows of the Solstice</string>
+		<string _locid="202231">Ishtar&apos;s Divine Wine of the Solstice</string>
 		<!-- ====================================================-->
 		<!-- New Gaia (205001-207000) -->
 		<!-- ==================================================== -->
@@ -20079,11 +20085,11 @@
 		<string _locid="420099">Siegecraft</string>
 		<string _locid="420100">Increases Siege damage by 5%.</string>
 		<!-- Advisors -->
-		<string _locid="420101">Legionaries move 20% faster, train in 30% less time and ignore 50% of the enemy&apos;s armor</string>
+		<string _locid="420101">Legionaries move 15% faster, train in 25% less time and ignore 25% of the enemy&apos;s armor</string>
 		<string _locid="420102">Julius Caesar</string>
-		<string _locid="420103">All Military units are 30% more resistant to bonus damage and deal 10% more damage</string>
+		<string _locid="420103">All Military units are 25% more resistant to bonus damage and deal 10% more damage</string>
 		<string _locid="420104">Pompey The Great</string>
-		<string _locid="420105">Houses generate 1.5 gold per second and 4 additional can be built, Officer units cost one less population</string>
+		<string _locid="420105">Houses generate 1.25 gold per second and 4 additional can be built, Officer units cost one less population</string>
 		<string _locid="420106">Crassus The Rich</string>
 		<string _locid="420107">Gallic Horsemen deal 20% more damage</string>
 		<string _locid="420108">Gallic Horsemen deal 16% more damage</string>
@@ -20262,6 +20268,8 @@
 		<string _locid="430152">Gn_VanityShowCase_LunchKnight__</string>
 		<string _locid="430153">Wizard Showcase</string>
 		<string _locid="430154">Gn_VanityShowCase_Wizard__</string>
+		<string _locid="430155">Trains Horsemen and Carpentoms</string>
+		<string _locid="430156">Trains Horsemen and Carpentoms</string>
 		<!-- ==================================================== -->
 		<!-- Campaign Strings (440001-450000) -->
 		<!-- ==================================================== -->
@@ -20451,7 +20459,7 @@
 		<string _locid="600004">Visit Discord</string>
 		<string _locid="600005">Visit our Forums and Discord for the latest updates and information!</string>
 		<!-- This is the patch notes string -->
-		<string _locid="600006">Balance Changes:\n----------\n-\n----------\n\nSparta PvP Updates:\n----------\n-\n----------\n\nMap Updates:\n----------\n-\n----------\n\nQuest Updates:\n----------\n- Aiding Socrates Legendary Quest Pack now available.\n- The Elite Meet in Crete: Elite unit spawn chance reduced to 0%, from 10%.\n- Elite: Recapturing Tamassos: Optional objective timer time increased to 15 minutes, from 7.\n----------\n\nBugfixes:\n----------\n- Fixed an issue where the Roman Wonder granted +10% Damage to Siege units, instead of the intended +25% (Champion Mode Only)\n- Fixed an issue where the Roman Citizenship upgrade granted Gallic Horsemen +5% Damage, instead of the intended +15% (Champion Mode Only)\n- Fixed an issue where the Roman Citizenship upgrade granted Balearic Slingers +15% Movement Speed, instead of the intended +5% (Champion Mode Only)\n- Fixed an issue where the Roman Wonder incorrectly reduced Siege units' damage against Buildings by 33% and granted 15% Attack Rate to all Infantry units (Champion Mode Only)\n- Fixed an issue where the Norse Wonder granted +15% Attack Rate to Infantry units, instead of the intended +30% (Champion Mode Only)\n- Fixed an issue where the Greek Ashlar Masonry upgrade granted +35% Health to Buildings, instead of the intended +25% (Champion Mode Only)\n- Fixed the text display for passive Wonder bonuses in Champion Mode in non-English versions of the game. They will be translated once they are finetuned and finalized.\n----------\n\nChampion Mode:\n----------\n- Greeks:\n	-\n- Egyptians\n	- Wonder: Now also grants +30% Health to all Barracks units. Health Regen. increased to 3.0 Health per Second, from 2.5.\n- Celts:\n	-\n- Persians:\n	-\n- Romans:\n	-\n- Babylonians:\n	-\n- Norse:\n	-\n- Global Changes:\n	-\n----------\n\nArt Updates:\n----------\n-\n----------\n\nUI Updates:\n----------\n- Renamed the epic version of "Ra's Blessed Breastplate" to "Ra's Breastplate of the Eclipse" because it shared its name with another Medium Armor (rare).\n- Renamed the "Train Only Town Center and Economy Units" optional objective to "Train No Infantry, Ranged, Cavalry, Priest, Siege or Military Ships" so it is more technically correct.\n- Changed the descriptions for "Brann the Bloodletter" and "Khepri's Coin Curator" advisors to say "health" instead of "hitpoints" so they are consistent with other Advisor descriptions.\n----------\n\nOther Updates:\n----------\n-\n----------\n\nXLive Changes:\n----------\n-\n----------\n\nBackend Changes:\n----------\n-\n----------</string>
+		<string _locid="600006">Summer Event data pre-loaded. The Event will launch on July 26th.\n\nBalance Changes:\n----------\n-\n----------\n\nSparta PvP Updates:\n----------\n-\n----------\n\nMap Updates:\n----------\n-\n----------\n\nQuest Updates:\n----------\n-\n----------\n\nBugfixes:\n----------\n-\n----------\n\nChampion Mode:\n----------\n- Greeks:\n	-\n- Egyptians\n	-\n- Celts:\n	-\n- Persians:\n	-\n- Romans:\n	-\n- Babylonians:\n	-\n- Norse:\n	-\n- Global Changes:\n	-\n----------\n\nArt Updates:\n----------\n-\n----------\n\nUI Updates:\n----------\n-\n----------\n\nOther Updates:\n----------\n-\n----------\n\nXLive Changes:\n----------\n-\n----------\n\nBackend Changes:\n----------\n-\n----------</string>
 		<!-- == -->
 	</language>
 </stringtable>

@@ -146,10 +146,10 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Bldg_Temple2">
 		<RolloverTextID>110158</RolloverTextID>
-		<BuildPoints>120.0000</BuildPoints>
-		<Cost resourcetype="Wood">400.0000</Cost>
-		<Cost resourcetype="Gold">400.0000</Cost>
-		<Cost resourcetype="Food">400.0000</Cost>
+		<BuildPoints>110.0000</BuildPoints>
+		<Cost resourcetype="Wood">350.0000</Cost>
+		<Cost resourcetype="Gold">350.0000</Cost>
+		<Cost resourcetype="Food">350.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Bldg_Temple3">
 		<RolloverTextID>110159</RolloverTextID>
@@ -645,9 +645,6 @@
 		<MaxHitpoints>225.0000</MaxHitpoints>
 		<Armor type="Hand" value="0.2000"/>
 	</ProtoUnitOverride>
-	<ProtoUnitOverride name="Ba_Bldg_Dock">
-		<Cost resourcetype="Wood">175.0000</Cost>
-	</ProtoUnitOverride>
 	<!-- ===============================-->
 	<!-- Non-shared Norse - NO -->
 	<!-- ===============================-->
@@ -1001,9 +998,6 @@
 			<ImpactEffect>effects\impacts\sword</ImpactEffect>
 			<DamageBonus type ='AbstractInfantry'>1.750000</DamageBonus>
 		</ProtoAction>
-	</ProtoUnitOverride>
-	<ProtoUnitOverride name="Ro_Bldg_Dock">
-		<Cost resourcetype="Wood">175.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Arc_Slinger">
 		<MaxHitpoints>95.0000</MaxHitpoints>
@@ -2971,6 +2965,30 @@
 	<ProtoUnitOverride name="No_Bldg_Stables">
 		<BuildPoints>35.0000</BuildPoints>
 	</ProtoUnitOverride>
+	<!-- ================-->
+	<!-- Docks -->
+	<ProtoUnitOverride name="Gr_Bldg_Dock">
+		<Cost resourcetype="Wood">125.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Eg_Bldg_Dock">
+		<Cost resourcetype="Wood">125.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ce_Bldg_Dock">
+		<Cost resourcetype="Wood">125.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Pe_Bldg_Dock">
+		<Cost resourcetype="Wood">125.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ro_Bldg_Dock">
+		<Cost resourcetype="Wood">150.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Ba_Bldg_Dock">
+		<Cost resourcetype="Wood">150.0000</Cost>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="No_Bldg_Dock">
+		<Cost resourcetype="Wood">125.0000</Cost>
+	</ProtoUnitOverride>
+	<!-- == -->
 	<!-- ================-->
 	<!-- Walls -->
 	<!-- == -->
