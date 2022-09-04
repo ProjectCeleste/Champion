@@ -2761,8 +2761,8 @@
 	<!-- ================-->
 	<!-- Town Centers -->
 	<ProtoUnitOverride name="Gr_Bldg_TownCenter">
-		<Cost resourcetype="Wood">450.0000</Cost>
-		<Cost resourcetype="Stone">450.0000</Cost>
+		<Cost resourcetype="Wood">400.0000</Cost>
+		<Cost resourcetype="Stone">400.0000</Cost>
 		<MaxHitpoints>5500.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -2774,8 +2774,8 @@
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Bldg_TownCenter">
-		<Cost resourcetype="Wood">450.0000</Cost>
-		<Cost resourcetype="Stone">450.0000</Cost>
+		<Cost resourcetype="Wood">400.0000</Cost>
+		<Cost resourcetype="Stone">400.0000</Cost>
 		<MaxHitpoints>5500.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -2787,8 +2787,8 @@
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Bldg_TownCenter">
-		<Cost resourcetype="Wood">450.0000</Cost>
-		<Cost resourcetype="Stone">450.0000</Cost>
+		<Cost resourcetype="Wood">400.0000</Cost>
+		<Cost resourcetype="Stone">400.0000</Cost>
 		<MaxHitpoints>5500.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -2800,8 +2800,8 @@
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Bldg_TownCenter">
-		<Cost resourcetype="Wood">450.0000</Cost>
-		<Cost resourcetype="Stone">450.0000</Cost>
+		<Cost resourcetype="Wood">400.0000</Cost>
+		<Cost resourcetype="Stone">400.0000</Cost>
 		<MaxHitpoints>5500.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -2813,8 +2813,8 @@
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Bldg_TownCenter">
-		<Cost resourcetype="Wood">450.0000</Cost>
-		<Cost resourcetype="Stone">450.0000</Cost>
+		<Cost resourcetype="Wood">400.0000</Cost>
+		<Cost resourcetype="Stone">400.0000</Cost>
 		<MaxHitpoints>5500.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -2826,8 +2826,8 @@
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Bldg_TownCenter">
-		<Cost resourcetype="Wood">450.0000</Cost>
-		<Cost resourcetype="Stone">450.0000</Cost>
+		<Cost resourcetype="Wood">400.0000</Cost>
+		<Cost resourcetype="Stone">400.0000</Cost>
 		<MaxHitpoints>5500.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -2839,8 +2839,8 @@
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_TownCenter">
-		<Cost resourcetype="Wood">450.0000</Cost>
-		<Cost resourcetype="Stone">450.0000</Cost>
+		<Cost resourcetype="Wood">400.0000</Cost>
+		<Cost resourcetype="Stone">400.0000</Cost>
 		<MaxHitpoints>5500.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
