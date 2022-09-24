@@ -44226,10 +44226,10 @@
 			<TechStatus status="Active">PVP_NorseTechWarDog_Upgrade1</TechStatus>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="12.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+			<Effect type="Data" amount="6.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
 				<Target type="ProtoUnit">No_Cav_WarDog</Target>
 			</Effect>
-			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
 				<Target type="ProtoUnit">No_Cav_WarDog</Target>
 			</Effect>
 			<Effect type="SetName" proto="No_Cav_WarDog" culture="none" newName="110213"/>

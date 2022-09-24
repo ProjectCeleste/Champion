@@ -6,11 +6,11 @@
 	<!-- Map 2 -->
 	<map displayNameID="62843">Core\Skirmish\EqualFooting</map>
 	<!-- Map 3 -->
-	<map displayNameID="57844">Core\Skirmish\Oasis</map>
+	<map displayNameID="62846">Core\Skirmish\MountainCrossing</map>
 	<!-- Map 4 -->
-	<map displayNameID="130019">Core\Skirmish\FourLakes</map>
+	<map displayNameID="62853">Core\Skirmish\BanditCanyon</map>
 	<!-- Map 5 -->
-	<map displayNameID="130024">Core\Skirmish\Grasslands</map>
+	<map displayNameID="57842">Core\Skirmish\Coastal</map>
 	<!-- Map 6 -->
 	<map displayNameID="62847">Core\Skirmish\SwampPass</map>
 	<!-- Map 7 -->
