@@ -289,10 +289,10 @@
 		<MaxVelocity>9.0000</MaxVelocity>
 		<MaxRunVelocity>13.50000</MaxRunVelocity>
 		<TrainPoints>17.0000</TrainPoints>
-		<MaxHitpoints>460.0000</MaxHitpoints>
+		<MaxHitpoints>470.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<Damage>19.000000</Damage>
+			<Damage>20.000000</Damage>
 			<DamageBonus type ='AbstractArcher'>1.750000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
@@ -1938,6 +1938,7 @@
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<DamageBonus type="UnitTypeBldgStorehouse">0.500000</DamageBonus>
+			<DamageBonus type="UnitTypeShipFishing1">0.500000</DamageBonus>
 			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
 			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
 			<DamageBonus type ='Huntable'>5.000000</DamageBonus>
@@ -1947,6 +1948,7 @@
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<DamageBonus type="UnitTypeBldgStorehouse">0.500000</DamageBonus>
+			<DamageBonus type="UnitTypeShipFishing1">0.500000</DamageBonus>
 			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
 			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
 			<DamageBonus type ='Huntable'>5.000000</DamageBonus>
@@ -1956,6 +1958,7 @@
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<DamageBonus type="UnitTypeBldgStorehouse">0.500000</DamageBonus>
+			<DamageBonus type="UnitTypeShipFishing1">0.500000</DamageBonus>
 			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
 			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
 			<DamageBonus type ='Huntable'>5.000000</DamageBonus>
@@ -1965,6 +1968,7 @@
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<DamageBonus type="UnitTypeBldgStorehouse">0.500000</DamageBonus>
+			<DamageBonus type="UnitTypeShipFishing1">0.500000</DamageBonus>
 			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
 			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
 			<DamageBonus type ='Huntable'>5.000000</DamageBonus>
@@ -1974,6 +1978,7 @@
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<DamageBonus type="UnitTypeBldgStorehouse">0.500000</DamageBonus>
+			<DamageBonus type="UnitTypeShipFishing1">0.500000</DamageBonus>
 			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
 			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
 			<DamageBonus type ='Huntable'>5.000000</DamageBonus>
@@ -1983,6 +1988,7 @@
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<DamageBonus type="UnitTypeBldgStorehouse">0.500000</DamageBonus>
+			<DamageBonus type="UnitTypeShipFishing1">0.500000</DamageBonus>
 			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
 			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
 			<DamageBonus type ='Huntable'>5.000000</DamageBonus>
@@ -1996,6 +2002,7 @@
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<DamageBonus type="UnitTypeBldgStorehouse">0.500000</DamageBonus>
+			<DamageBonus type="UnitTypeShipFishing1">0.500000</DamageBonus>
 			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
 			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
 			<DamageBonus type ='Huntable'>5.000000</DamageBonus>
@@ -2005,6 +2012,7 @@
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<DamageBonus type="UnitTypeBldgStorehouse">0.500000</DamageBonus>
+			<DamageBonus type="UnitTypeShipFishing1">0.500000</DamageBonus>
 			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
 			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
 			<DamageBonus type ='Huntable'>5.000000</DamageBonus>
@@ -2314,7 +2322,6 @@
 	<!-- Fire Ships -->
 	<ProtoUnitOverride name="Gr_Shp_FireShip">
 		<MaxHitpoints>340.0000</MaxHitpoints>
-		<Armor type ='Ranged' value ='0.6000'/>
 		<Tactics>pvp_fireShip.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -2330,14 +2337,13 @@
 		</ProtoAction>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<DamageBonus type ='Ship'>2.500000</DamageBonus>
+			<DamageBonus type ='Ship'>2.250000</DamageBonus>
 			<DamageBonus type ='Building'>2.000000</DamageBonus>
 			<ImpactEffect>effects\impacts\fireship</ImpactEffect>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Shp_FireShip">
 		<MaxHitpoints>340.0000</MaxHitpoints>
-		<Armor type ='Ranged' value ='0.6000'/>
 		<Tactics>pvp_fireShip.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -2353,14 +2359,13 @@
 		</ProtoAction>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<DamageBonus type ='Ship'>2.500000</DamageBonus>
+			<DamageBonus type ='Ship'>2.250000</DamageBonus>
 			<DamageBonus type ='Building'>2.000000</DamageBonus>
 			<ImpactEffect>effects\impacts\fireship</ImpactEffect>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Shp_FireShip">
 		<MaxHitpoints>340.0000</MaxHitpoints>
-		<Armor type ='Ranged' value ='0.6000'/>
 		<Tactics>pvp_fireShip.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -2376,7 +2381,7 @@
 		</ProtoAction>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<DamageBonus type ='Ship'>2.500000</DamageBonus>
+			<DamageBonus type ='Ship'>2.250000</DamageBonus>
 			<DamageBonus type ='Building'>2.000000</DamageBonus>
 			<ImpactEffect>effects\impacts\fireship</ImpactEffect>
 		</ProtoAction>

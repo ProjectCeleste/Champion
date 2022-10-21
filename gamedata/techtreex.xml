@@ -36232,7 +36232,7 @@
 	<Tech name="PVP_PersiaTechSparabara_Upgrade1" type="Normal">
 		<DBID>6649</DBID>
 		<DisplayNameID>64631</DisplayNameID>
-		<Cost resourcetype="Gold">250.0000</Cost>
+		<Cost resourcetype="Gold">200.0000</Cost>
 		<ResearchPoints>20.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C04TechSparabaraS_ua</Icon>
@@ -36278,7 +36278,7 @@
 	<Tech name="PVP_NorseTechSpearman_Upgrade1" type="Normal">
 		<DBID>6651</DBID>
 		<DisplayNameID>67558</DisplayNameID>
-		<Cost resourcetype="Gold">250.0000</Cost>
+		<Cost resourcetype="Gold">200.0000</Cost>
 		<ResearchPoints>20.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C07TechSpearmanChampion_ua</Icon>

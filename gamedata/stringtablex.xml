@@ -10281,7 +10281,8 @@
 		<string _locid="60804">Breastplate of Enkidu</string>
 		<string _locid="60805">Medium Armor</string>
 		<string _locid="60806">Cuirass of Rostam</string>
-		<string _locid="60807">Empire Handbook</string>
+		<string _locid="60807">Item Search</string>
+		<!-- <string _locid="60807">Empire Handbook</string> -->
 		<string _locid="60808">Javelin</string>
 		<string _locid="60809">Javelin of Sinuhe</string>
 		<string _locid="60810">Laborer Gear</string>
@@ -17483,6 +17484,17 @@
 		<string _locid="140521">These Treasure Chests contain a random guaranteed &lt;color=0.80 0.32 1.0&gt;Epic&lt;/color&gt; or &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; item from the &lt;color=1.0 1.0 0.0&gt;Celeste&lt;/color&gt; and &lt;color=1.0 1.0 0.0&gt;Classic&lt;/color&gt; sets. (&lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items only exist in level 40 Chests.)</string>
 		<string _locid="140522">Guaranteed Epic Chest (Level %d)</string>
 		<string _locid="140523">These Treasure Chests contain a random guaranteed &lt;color=0.80 0.32 1.0&gt;Epic&lt;/color&gt; item from the &lt;color=1.0 1.0 0.0&gt;Celeste&lt;/color&gt; and &lt;color=1.0 1.0 0.0&gt;Classic&lt;/color&gt; sets. (&lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items only exist in level 40 Chests.)</string>
+		<!-- Star Rating Celeste Legendary Chests -->
+		<string _locid="140524">One-Star Celeste Legendary Chest (Level %d)</string>
+		<string _locid="140525">These Treasure Chests contain random items, including &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items from the &lt;color=1.0 1.0 0.0&gt;Celeste&lt;/color&gt; and &lt;color=1.0 1.0 0.0&gt;Classic&lt;/color&gt; sets. (&lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items only exist in level 40 Chests.)</string>
+		<string _locid="140526">Two-Star Celeste Legendary Chest (Level %d)</string>
+		<string _locid="140527">These Treasure Chests contain random items, including &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items from the &lt;color=1.0 1.0 0.0&gt;Celeste&lt;/color&gt; and &lt;color=1.0 1.0 0.0&gt;Classic&lt;/color&gt; sets, but have a higher chance of dropping &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items compared to one-star Legendary  Chests. (&lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items only exist in level 40 Chests.)</string>
+		<string _locid="140528">Three-Star Celeste Legendary Chest (Level %d)</string>
+		<string _locid="140529">These Treasure Chests contain random items, including &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items from the &lt;color=1.0 1.0 0.0&gt;Celeste&lt;/color&gt; and &lt;color=1.0 1.0 0.0&gt;Classic&lt;/color&gt; sets, but have a higher chance of dropping &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items compared to one-star and two-star Legendary Chests. (&lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items only exist in level 40 Chests.)</string>
+		<string _locid="140530">Four-Star Celeste Legendary Chest (Level %d)</string>
+		<string _locid="140531">These Treasure Chests contain random items, including &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items from the &lt;color=1.0 1.0 0.0&gt;Celeste&lt;/color&gt; and &lt;color=1.0 1.0 0.0&gt;Classic&lt;/color&gt; sets, but have a much higher chance of dropping &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items compared to one-star, two-star and three-star Legendary Chests. (&lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items only exist in level 40 Chests.)</string>
+		<string _locid="140532">Five-Star Celeste Legendary Chest (Level %d)</string>
+		<string _locid="140533">These Treasure Chests contain random items, including &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items from the &lt;color=1.0 1.0 0.0&gt;Celeste&lt;/color&gt; and &lt;color=1.0 1.0 0.0&gt;Classic&lt;/color&gt; sets, but have a significantly higher chance of dropping &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items compared to one-star, two-star, three-star and four-star Legendary Chests. (&lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items only exist in level 40 Chests.)</string>
 		<!-- ====================================================-->
 		<!-- Celeste New Advisors -->
 		<string _locid="150001">Alexander the Great</string>
@@ -17812,15 +17824,15 @@
 		<string _locid="151013">Ice King&apos;s Heart</string>
 		<string _locid="151014">So cold it burns \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;250&lt;/color&gt;</string>
 		<string _locid="151015">Ice King&apos;s Heart Shard</string>
-		<string _locid="151016">Dye from the finest weaveries of Egypt \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;100&lt;/color&gt;</string>
+		<string _locid="151016">Dye from the finest weaveries of Egypt \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;250&lt;/color&gt;</string>
 		<string _locid="151017">Egyptian Dye</string>
-		<string _locid="151018">Burning hot Iron \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;100&lt;/color&gt;</string>
+		<string _locid="151018">Burning hot Iron \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;250&lt;/color&gt;</string>
 		<string _locid="151019">Melting Iron</string>
-		<string _locid="151020">Don&apos;t stare directly \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;100&lt;/color&gt;</string>
+		<string _locid="151020">Don&apos;t stare directly \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;250&lt;/color&gt;</string>
 		<string _locid="151021">Sun Shard</string>
-		<string _locid="151022">One drop from this poison can send anyone to their demise \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;100&lt;/color&gt;</string>
+		<string _locid="151022">One drop from this poison can send anyone to their demise \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;250&lt;/color&gt;</string>
 		<string _locid="151023">King Cobra Venom</string>
-		<string _locid="151024">A stone blessed by the Sun God himself \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;100&lt;/color&gt;</string>
+		<string _locid="151024">A stone blessed by the Sun God himself \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;250&lt;/color&gt;</string>
 		<string _locid="151025">Essence of Ra</string>
 		<string _locid="151026">Purchase these tickets for a chance to win the weekly Lottery</string>
 		<string _locid="151027">Bahram&apos;s Ticket</string>
@@ -18119,6 +18131,9 @@
 		<string _locid="171550">A spooky pine tree. Source of Wood</string>
 		<string _locid="171551">Env_SmallBones__</string>
 		<string _locid="171552">Env_HalloweenSmallRocks__</string>
+		<string _locid="171553">Marduk&apos;s Siege Arm of the Unyielding</string>
+		<string _locid="171554">Marduk&apos;s Fire Flask of the Unyielding</string>
+		<string _locid="171555">Jack and Lucifer</string>
 		<!-- ====================================================-->
 		<!-- Celeste System Message -->
 		<string _locid="185011">January</string>
