@@ -2467,6 +2467,8 @@
 	<!-- Arrow Ships -->
 	<ProtoUnitOverride name="Gr_Shp_Trireme">
 		<MaxHitpoints>375.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.4000"/>
 		<Tactics>pvp_combatShip.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -2484,6 +2486,8 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Shp_Trireme">
 		<MaxHitpoints>375.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.4000"/>
 		<Tactics>pvp_combatShip.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -2503,6 +2507,8 @@
 		<MaxVelocity>10.0000</MaxVelocity>
 		<MaxRunVelocity>15.00000</MaxRunVelocity>
 		<MaxHitpoints>400.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.4000"/>
 		<Tactics>pvp_combatShip.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -2521,6 +2527,8 @@
 	<ProtoUnitOverride name="Pe_Shp_Galley">
 		<PopulationCount>2</PopulationCount>
 		<MaxHitpoints>300.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.4000"/>
 		<Tactics>pvp_combatShip.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -2538,6 +2546,8 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Shp_Liburnian">
 		<MaxHitpoints>300.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.4000"/>
 		<Tactics>pvp_combatShip.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -2557,6 +2567,8 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Shp_Bireme">
 		<MaxHitpoints>300.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.4000"/>
 		<Tactics>pvp_combatShip.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -2576,6 +2588,8 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Shp_Longship">
 		<MaxHitpoints>375.0000</MaxHitpoints>
+		<Armor type="Cavalry" value="0.2000"/>
+		<Armor type="Hand" value="0.4000"/>
 		<Tactics>pvp_combatShip.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
