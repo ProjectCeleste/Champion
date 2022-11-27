@@ -1941,7 +1941,7 @@
 			<DamageBonus type="UnitTypeShipFishing1">0.500000</DamageBonus>
 			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
 			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
-			<DamageBonus type ='Huntable'>5.000000</DamageBonus>
+			<DamageBonus type="Huntable">5.000000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Cav_Scout">
@@ -1951,7 +1951,7 @@
 			<DamageBonus type="UnitTypeShipFishing1">0.500000</DamageBonus>
 			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
 			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
-			<DamageBonus type ='Huntable'>5.000000</DamageBonus>
+			<DamageBonus type="Huntable">5.000000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Cav_Scout">
@@ -1961,7 +1961,7 @@
 			<DamageBonus type="UnitTypeShipFishing1">0.500000</DamageBonus>
 			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
 			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
-			<DamageBonus type ='Huntable'>5.000000</DamageBonus>
+			<DamageBonus type="Huntable">5.000000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Cav_Scout">
@@ -1971,7 +1971,7 @@
 			<DamageBonus type="UnitTypeShipFishing1">0.500000</DamageBonus>
 			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
 			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
-			<DamageBonus type ='Huntable'>5.000000</DamageBonus>
+			<DamageBonus type="Huntable">5.000000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Cav_Scout">
@@ -1981,7 +1981,7 @@
 			<DamageBonus type="UnitTypeShipFishing1">0.500000</DamageBonus>
 			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
 			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
-			<DamageBonus type ='Huntable'>5.000000</DamageBonus>
+			<DamageBonus type="Huntable">5.000000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Inf_Scout1">
@@ -1991,7 +1991,7 @@
 			<DamageBonus type="UnitTypeShipFishing1">0.500000</DamageBonus>
 			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
 			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
-			<DamageBonus type ='Huntable'>5.000000</DamageBonus>
+			<DamageBonus type="Huntable">5.000000</DamageBonus>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>Build</Name>
@@ -2005,7 +2005,7 @@
 			<DamageBonus type="UnitTypeShipFishing1">0.500000</DamageBonus>
 			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
 			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
-			<DamageBonus type ='Huntable'>5.000000</DamageBonus>
+			<DamageBonus type="Huntable">5.000000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Cav_Scout">
@@ -2015,7 +2015,7 @@
 			<DamageBonus type="UnitTypeShipFishing1">0.500000</DamageBonus>
 			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
 			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
-			<DamageBonus type ='Huntable'>5.000000</DamageBonus>
+			<DamageBonus type="Huntable">5.000000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<!-- ================-->
