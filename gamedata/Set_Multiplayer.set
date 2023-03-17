@@ -10,13 +10,13 @@
 	<!-- Map 4 -->
 	<map displayNameID="130003">Core\Skirmish\Wildwoods</map>
 	<!-- Map 5 -->
-	<map displayNameID="130018">Core\Skirmish\CampLagoon</map>
+	<map displayNameID="57844">Core\Skirmish\Oasis</map>
 	<!-- Map 6 -->
 	<map displayNameID="130024">Core\Skirmish\Grasslands</map>
 	<!-- Map 7 -->
-	<map displayNameID="130004">Core\Skirmish\BabylonianBasin</map>
+	<map displayNameID="57845">Core\Skirmish\ShelteredPass</map>
 	<!-- Map 8 -->
-	<map displayNameID="130011">Core\Skirmish\Tundra</map>
+	<map displayNameID="130006">Core\Skirmish\NewInland</map>
 	<!-- Map 9 -->
 	<map displayNameID="130008">Core\Skirmish\LowlandGroves</map>
 	<!-- Map 10 -->

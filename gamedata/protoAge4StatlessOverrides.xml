@@ -160,7 +160,7 @@
 		<Cost resourcetype="Stone">800.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Inf_Axeman">
-		<MaxHitpoints>195.0000</MaxHitpoints>
+		<MaxHitpoints>210.0000</MaxHitpoints>
 		<MaxVelocity>7.0000</MaxVelocity>
 		<MaxRunVelocity>10.5000</MaxRunVelocity>
 		<TrainPoints>13.0000</TrainPoints>
@@ -168,21 +168,26 @@
 		<Tactics>pvp_axeman.tactics</Tactics>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<Damage>9.000000</Damage>
+			<Damage>10.000000</Damage>
 			<ROF>0.000000</ROF>
 			<DamageFlags>Gaia Enemy</DamageFlags>
 			<DamageType>Hand</DamageType>
 			<ImpactEffect>effects\impacts\sword</ImpactEffect>
-			<DamageBonus type ='AbstractInfantry'>3.000000</DamageBonus>
+			<DamageBonus type ='AbstractInfantry'>2.750000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Cav_CamelRider">
-		<MaxHitpoints>400.0000</MaxHitpoints>
+		<MaxHitpoints>410.0000</MaxHitpoints>
 		<Armor type="Ranged" value="0.2000"/>
 		<Armor type="Cavalry" value="0.2000"/>
 		<MaxVelocity>9.5000</MaxVelocity>
 		<MaxRunVelocity>14.25000</MaxRunVelocity>
 		<TrainPoints>15.5000</TrainPoints>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>16.000000</Damage>
+			<DamageBonus type ='AbstractCavalry'>2.250000</DamageBonus>
+		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Cav_WarElephant">
 		<Armor type="Ranged" value="0.3000"/>
@@ -460,6 +465,7 @@
 		<MaxRunVelocity>9.75000</MaxRunVelocity>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Cav_Horseman">
+		<MaxHitpoints>520.0000</MaxHitpoints>
 		<Cost resourcetype="Food">75.0000</Cost>
 		<Cost resourcetype="Gold">40.0000</Cost>
 		<ProtoAction>
@@ -502,8 +508,8 @@
 		<MaxHitpoints>115.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>10.000000</Damage>
-			<DamageBonus type="AbstractInfantry">1.500000</DamageBonus>
+			<Damage>12.000000</Damage>
+			<DamageBonus type="AbstractInfantry">1.250000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Inf_LongSwordsman">
@@ -532,10 +538,10 @@
 		<TrainPoints>8.0000</TrainPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Arc_Bowman">
-		<MaxHitpoints>115.0000</MaxHitpoints>
+		<MaxHitpoints>110.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<MaxRange>18.000000</MaxRange>
+			<MaxRange>16.000000</MaxRange>
 			<Damage>7.500000</Damage>
 			<DamageBonus type ='AbstractInfantry'>2.500000</DamageBonus>
 		</ProtoAction>
@@ -565,7 +571,7 @@
 		<Tactics>pvp_lancer.tactics</Tactics>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<Damage>15.500000</Damage>
+			<Damage>16.500000</Damage>
 			<ROF>0.000000</ROF>
 			<MaxRange>3.000000</MaxRange>
 			<DamageType>Cavalry</DamageType>
@@ -654,7 +660,7 @@
 		<Tactics>pvp_harjar.tactics</Tactics>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<Damage>11.000000</Damage>
+			<Damage>12.000000</Damage>
 			<ROF>0.000000</ROF>
 			<DamageType>Hand</DamageType>
 			<ImpactEffect>effects\impacts\sword</ImpactEffect>

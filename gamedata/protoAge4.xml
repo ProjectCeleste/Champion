@@ -13759,7 +13759,8 @@
 		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
-			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile>
+		    <!-- <CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile> -->
+		    <AnimFile>Celeste/WinterEvent/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile>
 		</Event>
 		<!-- EDIT ADDED -->
 		<Event name ='Halloween'>
@@ -13824,7 +13825,8 @@
 		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
-			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile>
+		    <!-- <CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile> -->
+		    <AnimFile>Celeste/WinterEvent/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile>
 		</Event>
 		<!-- EDIT ADDED -->
 		<Event name ='Halloween'>
@@ -21800,7 +21802,8 @@
 		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
-			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile>
+		    <!-- <CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile> -->
+		    <AnimFile>Celeste/WinterEvent/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile>
 		</Event>
 		<!-- EDIT ADDED -->
 		<Event name ='Halloween'>
@@ -35271,7 +35274,8 @@
 		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
-			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidence.xml</AnimFile>
+		    <!-- <CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidence.xml</AnimFile> -->
+		    <AnimFile>Celeste/WinterEvent/GingerbreadResidence/GingerbreadResidence.xml</AnimFile>
 		</Event>
 		<!-- EDIT ADDED -->
 		<Event name ='Halloween'>
@@ -35336,7 +35340,8 @@
 		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
-			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile>
+		    <!-- <CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile> -->
+		    <AnimFile>Celeste/WinterEvent/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile>
 		</Event>
 		<!-- EDIT ADDED -->
 		<Event name ='Halloween'>
@@ -35401,7 +35406,8 @@
 		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
-			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidence.xml</AnimFile>
+		    <!-- <CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile> -->
+		    <AnimFile>Celeste/WinterEvent/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile>
 		</Event>
 		<!-- EDIT ADDED -->
 		<Event name ='Halloween'>
@@ -40344,7 +40350,7 @@
 		<UnitType>LogicalTypeMinimapFilterMilitary</UnitType>
 		<UnitType>Unit</UnitType>
 		<UnitType>UnitClass</UnitType>
-		<UnitType>Military</UnitType>
+		<!-- <UnitType>Military</UnitType> -->
 		<UnitType>AbstractInfantry</UnitType>
 		<UnitType>CountsTowardMilitaryScore</UnitType>
 		<UnitType>ConvertsHerds</UnitType>
@@ -48933,7 +48939,8 @@
 		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
-			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile>
+		    <!-- <CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile> -->
+		    <AnimFile>Celeste/WinterEvent/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile>
 		</Event>
 		<!-- EDIT ADDED -->
 		<Event name ='Halloween'>
@@ -49000,7 +49007,8 @@
 		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
-			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile>
+		    <!-- <CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile> -->
+		    <AnimFile>Celeste/WinterEvent/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile>
 		</Event>
 		<!-- EDIT ADDED -->
 		<Event name ='Halloween'>
@@ -49067,7 +49075,8 @@
 		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
-			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidence.xml</AnimFile>
+		    <!-- <CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidence.xml</AnimFile> -->
+		    <AnimFile>Celeste/WinterEvent/GingerbreadResidence/GingerbreadResidence.xml</AnimFile>
 		</Event>
 		<!-- EDIT ADDED -->
 		<Event name ='Halloween'>
@@ -61814,7 +61823,8 @@
 		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
-			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile>
+		    <!-- <CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile> -->
+		    <AnimFile>Celeste/WinterEvent/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile>
 		</Event>
 		<!-- EDIT ADDED -->
 		<Event name ='Halloween'>
@@ -61879,7 +61889,8 @@
 		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
-			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile>
+		    <!-- <CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile> -->
+		    <AnimFile>Celeste/WinterEvent/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile>
 		</Event>
 		<!-- EDIT ADDED -->
 		<Event name ='Halloween'>
@@ -61944,7 +61955,8 @@
 		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
-			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidence.xml</AnimFile>
+		    <!-- <CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidence.xml</AnimFile> -->
+		    <AnimFile>Celeste/WinterEvent/GingerbreadResidence/GingerbreadResidence.xml</AnimFile>
 		</Event>
 		<!-- EDIT ADDED -->
 		<Event name ='Halloween'>
@@ -88754,7 +88766,8 @@
 		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
-			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile>
+		    <!-- <CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile> -->
+		    <AnimFile>Celeste/WinterEvent/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile>
 		</Event>
 		<!-- EDIT ADDED -->
 		<Event name ='Halloween'>
@@ -88819,7 +88832,8 @@
 		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
-			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile>
+		    <!-- <CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile> -->
+		    <AnimFile>Celeste/WinterEvent/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile>
 		</Event>
 		<!-- EDIT ADDED -->
 		<Event name ='Halloween'>
@@ -88884,7 +88898,8 @@
 		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
-			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidence.xml</AnimFile>
+		    <!-- <CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidence.xml</AnimFile> -->
+		    <AnimFile>Celeste/WinterEvent/GingerbreadResidence/GingerbreadResidence.xml</AnimFile>
 		</Event>
 		<!-- EDIT ADDED -->
 		<Event name ='Halloween'>
@@ -96897,7 +96912,8 @@
 		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
-			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile>
+		    <!-- <CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile> -->
+		    <AnimFile>Celeste/WinterEvent/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile>
 		</Event>
 		<!-- EDIT ADDED -->
 		<Event name ='Halloween'>
@@ -96962,7 +96978,8 @@
 		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
-			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile>
+		    <!-- <CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile> -->
+		    <AnimFile>Celeste/WinterEvent/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile>
 		</Event>
 		<!-- EDIT ADDED -->
 		<Event name ='Halloween'>
@@ -97027,7 +97044,8 @@
 		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
-			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidence.xml</AnimFile>
+		    <!-- <CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidence.xml</AnimFile> -->
+		    <AnimFile>Celeste/WinterEvent/GingerbreadResidence/GingerbreadResidence.xml</AnimFile>
 		</Event>
 		<!-- EDIT ADDED -->
 		<Event name ='Halloween'>
@@ -106128,9 +106146,12 @@
 		<Flag>DontRotateObstruction</Flag>
 		<Flag>SelfHeal</Flag>
 		<Flag>Tracked</Flag>
-		<Command row ='0' page ='10' column ='0'>Garrison</Command>
+		<!-- <Command row ='0' page ='10' column ='0'>Garrison</Command>
 		<Command row ='0' page ='10' column ='1'>Stop</Command>
-		<Command row ='0' page ='10' column ='2'>Delete</Command>
+		<Command row ='0' page ='10' column ='2'>Delete</Command> -->
+		<Command row ='0' page ='10' column ='0'>Stance1</Command>
+		<Command row ='0' page ='10' column ='2'>Stance3</Command>
+		<Command row ='0' page ='10' column ='1'>Delete</Command>
 		<Tactics>nugget_melee.tactics</Tactics>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
@@ -107010,7 +107031,8 @@
 		<ObstructionRadiusZ>5.0000</ObstructionRadiusZ>
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
-		<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile>
+		<!-- <CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile> -->
+		<AnimFile>Celeste/WinterEvent/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -107068,7 +107090,8 @@
 		<ObstructionRadiusZ>4.0000</ObstructionRadiusZ>
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
-		<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile>
+		<!-- <CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile> -->
+		<AnimFile>Celeste/WinterEvent/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -107126,7 +107149,8 @@
 		<ObstructionRadiusZ>3.0000</ObstructionRadiusZ>
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
-		<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidence.xml</AnimFile>
+		<!-- <CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidence.xml</AnimFile> -->
+		<AnimFile>Celeste/WinterEvent/GingerbreadResidence/GingerbreadResidence.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -113446,8 +113470,8 @@
 		<DisplayNameID>202211</DisplayNameID>
 		<EditorNameID>202212</EditorNameID>
 		<PopulationCapAddition>0</PopulationCapAddition>
-		<ObstructionRadiusX>12.0000</ObstructionRadiusX>
-		<ObstructionRadiusZ>12.0000</ObstructionRadiusZ>
+		<ObstructionRadiusX>10.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>10.0000</ObstructionRadiusZ>
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
 		<AnimFile>Celeste\WinterEvent\IceKingStronghold\IceKingStronghold.xml</AnimFile>
@@ -119174,7 +119198,8 @@
 		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
-			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile>
+		    <!-- <CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile> -->
+		    <AnimFile>Celeste/WinterEvent/GingerbreadResidence/GingerbreadResidenceV3.xml</AnimFile>
 		</Event>
 		<Event name ='Halloween'>
 			<AnimFile>Celeste\HalloweenEvent\PumpkinResidents\PumpkinResidentV3.xml</AnimFile>
@@ -119239,7 +119264,8 @@
 		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
-			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile>
+		    <!-- <CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile> -->
+		    <AnimFile>Celeste/WinterEvent/GingerbreadResidence/GingerbreadResidenceV2.xml</AnimFile>
 		</Event>
 		<Event name ='Halloween'>
 			<AnimFile>Celeste\HalloweenEvent\PumpkinResidents\PumpkinResidentV2.xml</AnimFile>
@@ -119304,7 +119330,8 @@
 		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
 		<Event name ='Winter'>
-			<AnimFile>CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidence.xml</AnimFile>
+		    <!-- <CivGeneric/Decorations/WinterVanity/GingerbreadResidence/GingerbreadResidence.xml</AnimFile> -->
+		    <AnimFile>Celeste/WinterEvent/GingerbreadResidence/GingerbreadResidence.xml</AnimFile>
 		</Event>
 		<Event name ='Halloween'>
 			<AnimFile>Celeste\HalloweenEvent\PumpkinResidents\PumpkinResidentV1.xml</AnimFile>
@@ -128418,5 +128445,156 @@
 		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
 		<Command>Delete</Command>
+	</Unit>
+	<!-- Winter Event 2022 -->
+	<Unit id ='2217' name ='Gn_Cap_WinterSnowElephant'>
+		<DBID>4071</DBID>
+		<DisplayNameID>440340</DisplayNameID>
+		<EditorNameID>440341</EditorNameID>
+		<PopulationCapAddition>5</PopulationCapAddition>
+		<ObstructionRadiusX>1.7500</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.7500</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\WinterEvent\IceCreamMammoth\IceCreamMammoth.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>QuestGiverBldg.xml</PlacementFile>
+		<Icon>UserInterface\Icons\Buildings\Residence_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Buildings\AvatarResidence_ua</PortraitIcon>
+		<RolloverTextID>440338</RolloverTextID>
+		<ShortRolloverTextID>440339</ShortRolloverTextID>
+		<InitialHitpoints>500.0000</InitialHitpoints>
+		<MaxHitpoints>500.0000</MaxHitpoints>
+		<LOS>20.0000</LOS>
+		<BuildPoints>5.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<VisualScale>1.5000</VisualScale>		
+		<SoundFile>Gr_Cap_Resident02</SoundFile>
+		<BuilderLimit>14</BuilderLimit>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>ColonyBuilding</UnitType>
+		<UnitType>CountsTowardEconomicScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<UnitType>QuestGiverBldg</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>StartsAtFullEfficiency</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>PaintTextureWhenPlacing</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>TileAlignPlacement</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>Tracked</Flag>
+		<Command row ='0' page ='10' column ='2'>Eject</Command>
+		<Command row ='0' page ='10' column ='3'>TownBell</Command>
+		<Command row ='0' page ='10' column ='3'>ReturnToWork</Command>
+		<Command row ='0' page ='10' column ='4'>Delete</Command>
+		<Command row ='0' page ='10' column ='0'>SetGatherPointEconomy</Command>
+		<Command row ='0' page ='10' column ='1'>SetGatherPointMilitary</Command>
+	</Unit>
+	<Unit id ='2218' name ='Gn_Winter_QG_Snowman'>
+		<DBID>4072</DBID>
+		<DisplayNameID>440344</DisplayNameID>
+		<EditorNameID>440345</EditorNameID>
+		<UnitLevel>1</UnitLevel>
+		<PopulationCount>1</PopulationCount>
+		<Trait1>ConEpicInf</Trait1>
+		<ObstructionRadiusX>0.6250</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.6250</ObstructionRadiusZ>
+		<FormationCategory>Body</FormationCategory>
+		<MaxVelocity>9.0000</MaxVelocity>
+		<MaxRunVelocity>13.5000</MaxRunVelocity>
+		<MovementType>land</MovementType>
+		<TurnRate>30.0000</TurnRate>
+		<AnimFile>Celeste\WinterEvent\AbominableSnowman\AbominableSnowman_FighterHero.xml</AnimFile>
+		<CorpseDecalTime>0.0000</CorpseDecalTime>
+		<ImpactType>Flesh</ImpactType>
+		<PhysicsInfo>dude</PhysicsInfo>
+		<Icon>Celeste\WinterEvent\AbominableSnowman\AbominableSnowmanHero64_ua</Icon>
+		<PortraitIcon>Celeste\WinterEvent\AbominableSnowman\AvatarAbominableSnowmanHero_ua</PortraitIcon>
+		<RolloverTextID>440346</RolloverTextID>
+		<ShortRolloverTextID>440347</ShortRolloverTextID>
+		<InitialHitpoints>3500.0000</InitialHitpoints>
+		<MaxHitpoints>3500.0000</MaxHitpoints>
+		<LOS>20.0000</LOS>
+		<UnitAIType>HandCombative</UnitAIType>
+		<TrainPoints>10.0000</TrainPoints>
+		<Bounty>1.0000</Bounty>
+		<CarryCapacity resourcetype ='Food'>100.0000</CarryCapacity>
+		<AllowedAge>2</AllowedAge>
+		<VisualScale>1.230</VisualScale>
+		<SoundFile>Pe_Inf_Kardaka</SoundFile>
+		<Decay delay ='0.2500' duration ='0.1500'/>
+		<UnitType>LogicalTypeAnimalsAttack</UnitType>
+		<UnitType>LogicalTypeFailQuest</UnitType>
+		<UnitType>LogicalTypeHealed</UnitType>
+		<UnitType>LogicalTypeValidSharpshoot</UnitType>
+		<UnitType>LogicalTypeNeededForVictory</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeLandMilitary</UnitType>
+		<UnitType>LogicalTypeScout</UnitType>
+		<UnitType>LogicalTypeValidSPCUnitsDeadCondition</UnitType>
+		<UnitType>LogicalTypeGarrisonInShips</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerChoice</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeExplorer</UnitType>
+		<UnitType>LogicalTypeMinimapFilterMilitary</UnitType>
+		<UnitType>Unit</UnitType>
+		<UnitType>UnitClass</UnitType>
+		<UnitType>Military</UnitType>
+		<UnitType>AbstractInfantry</UnitType>
+		<UnitType>CountsTowardMilitaryScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>AbstractTransportable</UnitType>
+		<UnitType>UnitTypeInfantryBasic1</UnitType>
+		<UnitType>ConvertableInfantry</UnitType>
+		<UnitType>EquipmentFilterMilitary</UnitType>
+		<Armor type ='Ranged' value ='0.3000'/>
+		<Armor type ='Siege' value ='0.5000'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>ObscuredByUnits</Flag>
+		<Flag>VisibleUnderFogIfGaia</Flag>
+		<Flag>ShowGarrisonButton</Flag>
+		<Flag>DontRotateObstruction</Flag>
+		<Flag>ApplyHandicapTraining</Flag>
+		<Flag>Tracked</Flag>
+		<Command row ='0' page ='10' column ='0'>Stance1</Command>
+		<Command row ='0' page ='10' column ='2'>Stance3</Command>
+		<Command row ='0' page ='10' column ='1'>Delete</Command>
+		<Tactics>meleeHero.tactics</Tactics>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>50.000000</Damage>
+			<DamageArea>3.000000</DamageArea>
+			<DamageFlags>Gaia Enemy</DamageFlags>
+			<ROF>0.000000</ROF>
+			<DamageType>Hand</DamageType>
+			<DamageBonus type ='AbstractCavalry'>1.500000</DamageBonus>
+		</ProtoAction>
 	</Unit>
 </Proto>

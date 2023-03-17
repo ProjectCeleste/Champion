@@ -32384,7 +32384,7 @@
 			<Effect type="Data" action="MeleeAttack" amount="1.0000" scaling="0.0000" subtype="DamageArea" relativity="Absolute">
 				<Target type="ProtoUnit">Eg_Inf_Axeman</Target>
 			</Effect>
-			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Inf_Axeman</Target>
 			</Effect>
 			<!--EDIT ORG 1.2500-->
@@ -38731,9 +38731,6 @@
 		</Prereqs>
 		<Effects>
 			<Effect type="SetName" proto="Ro_Inf_Centurion" culture="none" newName="420069"/>
-			<Effect type="Data" action="RangedAttack" amount="1.1500" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
-				<Target type="ProtoUnit">Ro_Inf_Centurion</Target>
-			</Effect>
 			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Inf_Centurion</Target>
 			</Effect>
@@ -44002,13 +43999,13 @@
 			<SpecificAge>Age2</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="1.3500" scaling="0.0000" subtype="Armor" damagetype="Hand" relativity="Percent">
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="Armor" damagetype="Hand" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Inf_LongSwordsman</Target>
 			</Effect>
-			<Effect type="Data" amount="1.3500" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Inf_LongSwordsman</Target>
 			</Effect>
-			<Effect type="Data" amount="1.3500" scaling="0.0000" subtype="AreaDamageReduction" relativity="Percent">
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="AreaDamageReduction" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Inf_LongSwordsman</Target>
 			</Effect>
 			<Effect type="SetName" proto="Ce_Inf_LongSwordsman" culture="none" newName="64673"/>
@@ -44884,10 +44881,10 @@
 		</Prereqs>
 		<Effects>
 			<Effect type="SetName" proto="No_Inf_Axeman" culture="none" newName="68405"/>
-			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="Armor" damagetype="Hand" relativity="Percent">
+			<Effect type="Data" amount="1.6000" scaling="0.0000" subtype="Armor" damagetype="Hand" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_Axeman</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="AreaDamageReduction" relativity="Percent">
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="AreaDamageReduction" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_Axeman</Target>
 			</Effect>
 		</Effects>
@@ -46247,7 +46244,7 @@
 			<TechStatus status="Active">PersiaCapStartCiv</TechStatus>
 		</Prereqs>
 		<Effects>
-			<Effect type="TechStatus" status="active">PersiaTechSpearman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_PersiaTechSpearman_Upgrade1</Effect>
 			<Effect type="TechStatus" status="active">PersiaTechBowman_Upgrade1</Effect>
 			<Effect type="TechStatus" status="active">PVP_PersiaTechAsabara_Upgrade1</Effect>
 			<Effect type="TechStatus" status="active">PVP_PersiaTechBarracksUpgrade2</Effect>
@@ -47389,22 +47386,22 @@
 			<TypeCount unit="Pe_Bldg_Wonder" count="1.0000" state="aliveState" operator="gte"/>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">Military</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeCaravan1</Target>
 			</Effect>
-			<Effect type="Data" amount="25.0000" scaling="0.0000" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+			<Effect type="Data" amount="40.0000" scaling="0.0000" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
 				<Target type="Player"/>
 			</Effect>
-			<Effect type="Data" amount="25.0000" scaling="0.0000" subtype="MaximumResourceTrickleRate" resource="Gold" relativity="Absolute">
+			<Effect type="Data" amount="40.0000" scaling="0.0000" subtype="MaximumResourceTrickleRate" resource="Gold" relativity="Absolute">
 				<Target type="Player"/>
 			</Effect>
 		</Effects>
@@ -47461,16 +47458,16 @@
 			<TypeCount unit="Ba_Bldg_Wonder" count="1.0000" state="aliveState" operator="gte"/>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="ResourceTrickleRate" resource="Food" relativity="Absolute">
+			<Effect type="Data" amount="15.0000" scaling="0.0000" subtype="ResourceTrickleRate" resource="Food" relativity="Absolute">
 				<Target type="Player"/>
 			</Effect>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="MaximumResourceTrickleRate" resource="Food" relativity="Absolute">
+			<Effect type="Data" amount="15.0000" scaling="0.0000" subtype="MaximumResourceTrickleRate" resource="Food" relativity="Absolute">
 				<Target type="Player"/>
 			</Effect>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="ResourceTrickleRate" resource="Wood" relativity="Absolute">
+			<Effect type="Data" amount="15.0000" scaling="0.0000" subtype="ResourceTrickleRate" resource="Wood" relativity="Absolute">
 				<Target type="Player"/>
 			</Effect>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="MaximumResourceTrickleRate" resource="Wood" relativity="Absolute">
+			<Effect type="Data" amount="15.0000" scaling="0.0000" subtype="MaximumResourceTrickleRate" resource="Wood" relativity="Absolute">
 				<Target type="Player"/>
 			</Effect>
 			<Effect type="Data" amount="1.1764" scaling="0.0000" subtype="BuildingWorkRate" relativity="Percent">
@@ -47572,6 +47569,29 @@
 			</Effect>
 			<Effect type="Data" action="RangedAttack" amount="1.3333" scaling="0.0000" subtype="Damage" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Arc_ChariotArcher</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_PersiaTechSpearman_Upgrade1" type="Normal">
+		<DBID>6806</DBID>
+		<DisplayNameID>64634</DisplayNameID>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\C04TechSpearmanS_ua</Icon>
+		<RolloverTextID>64633</RolloverTextID>
+		<ContentPack>6</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="SetName" proto="Pe_Inf_Spearman" culture="none" newName="64635"/>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Inf_Spearman</Target>
 			</Effect>
 		</Effects>
 	</Tech>
