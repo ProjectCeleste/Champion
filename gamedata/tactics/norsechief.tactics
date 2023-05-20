@@ -85,6 +85,62 @@
 		<modelattachmentbone>GRANNYROOTBONE</modelattachmentbone>
 	</action>
 	<action>
+		<name>Theode_E</name>
+		<type>AutoRangedModify</type>
+		<!-- Celeste Exclusive NoStack -->
+		<nostack>1</nostack>
+		<!-- <modifyexclusive>1</modifyexclusive> -->
+		<active>0</active>
+		<maxrange>24</maxrange>
+		<persistent>1</persistent>
+		<modifytype>MaxHP</modifytype>
+		<modifymultiplier>1.35</modifymultiplier>
+		<modelattachment>effects\gameplay\buffs\chief_unitbuff_01.xml</modelattachment>
+		<modelattachmentbone>GRANNYROOTBONE</modelattachmentbone>
+	</action>
+	<action>
+		<name>Theode_R</name>
+		<type>AutoRangedModify</type>
+		<!-- Celeste Exclusive NoStack -->
+		<nostack>1</nostack>
+		<!-- <modifyexclusive>1</modifyexclusive> -->
+		<active>0</active>
+		<maxrange>24</maxrange>
+		<persistent>1</persistent>
+		<modifytype>MaxHP</modifytype>
+		<modifymultiplier>1.32</modifymultiplier>
+		<modelattachment>effects\gameplay\buffs\chief_unitbuff_01.xml</modelattachment>
+		<modelattachmentbone>GRANNYROOTBONE</modelattachmentbone>
+	</action>
+	<action>
+		<name>Theode_U</name>
+		<type>AutoRangedModify</type>
+		<!-- Celeste Exclusive NoStack -->
+		<nostack>1</nostack>
+		<!-- <modifyexclusive>1</modifyexclusive> -->
+		<active>0</active>
+		<maxrange>24</maxrange>
+		<persistent>1</persistent>
+		<modifytype>MaxHP</modifytype>
+		<modifymultiplier>1.29</modifymultiplier>
+		<modelattachment>effects\gameplay\buffs\chief_unitbuff_01.xml</modelattachment>
+		<modelattachmentbone>GRANNYROOTBONE</modelattachmentbone>
+	</action>
+	<action>
+		<name>Theode_C</name>
+		<type>AutoRangedModify</type>
+		<!-- Celeste Exclusive NoStack -->
+		<nostack>1</nostack>
+		<!-- <modifyexclusive>1</modifyexclusive> -->
+		<active>0</active>
+		<maxrange>24</maxrange>
+		<persistent>1</persistent>
+		<modifytype>MaxHP</modifytype>
+		<modifymultiplier>1.26</modifymultiplier>
+		<modelattachment>effects\gameplay\buffs\chief_unitbuff_01.xml</modelattachment>
+		<modelattachmentbone>GRANNYROOTBONE</modelattachmentbone>
+	</action>
+	<action>
 		<name>Discover</name>
 		<type>Discover</type>
 		<anim>Idle</anim>
@@ -101,6 +157,10 @@
 		<action>Discover</action>
 		<action>SelfHeal</action>
 		<action>HealthAura</action>
+		<action>Theode_E</action>
+		<action>Theode_R</action>
+		<action>Theode_U</action>
+		<action>Theode_C</action>
 		<speedmodifier>1.0</speedmodifier>
 		<attacktype>LogicalTypeHandUnitsAttack</attacktype>
 		<autoattacktype>LogicalTypeHandUnitsAutoAttack</autoattacktype>

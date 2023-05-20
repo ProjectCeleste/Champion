@@ -8,6 +8,23 @@
 		<rate type="LogicalTypeHealed">5.0 </rate>
 		<anim>Heal</anim>
 	</action>
+	<!-- ADDED FOR SESOSTRIS ADVISOR -->
+	<action>
+		<name>Convert2</name>
+		<type>Convert</type>
+		<active>0</active>
+		<maxrange>12</maxrange>
+		<rate type="StandardConvertable">14.0 </rate>
+		<rate type="ConvertableInfantry">14.0 </rate>
+		<rate type="ConvertableCavalry">14.0 </rate>
+		<rate type="ConvertableSiege">14.0 </rate>
+		<attackaction>1</attackaction>
+		<rangedlogic>1</rangedlogic>
+		<anim>Chaos</anim>
+		<rof>1.000000</rof>
+		<chaos/>
+		<aoe/>
+	</action>
 	<action>
 		<name>Convert</name>
 		<type>Convert</type>
@@ -60,7 +77,8 @@
 	<!-- EDIT ADDED -->
 	<tactic>
 		Normal
-		<action priority="100">Convert</action>
+		<action priority="100">Convert2</action>
+		<action priority="90">Convert</action>
 		<action priority="50">Heal</action>
 		<action priority="25">MeleeAttack</action>
 		<action>Discover</action>

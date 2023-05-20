@@ -2,14 +2,14 @@
 
 <tactics>
 	<action>
-		<!-- This is the heal after the "Morrigan's Vengeance" upgrade -->
+		<!-- This is the heal after the "Gift of Morrigan" upgrade -->
 		<name>AreaHeal</name>
 		<type>Heal</type>
 		<maxrange>15</maxrange>
 		<rate type="LogicalTypeHealed">5.0 </rate>
 		<anim>Heal</anim>
 		<timer>5.0</timer>
-		<damagebonus type="Unit">1.13</damagebonus>
+		<damagebonus type="Unit">1.125</damagebonus>
 		<aoe/>
 		<aoehealradius>4.0</aoehealradius>
 		<affectstargetsincombat/>

@@ -146,17 +146,17 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Bldg_Temple2">
 		<RolloverTextID>110158</RolloverTextID>
-		<BuildPoints>110.0000</BuildPoints>
-		<Cost resourcetype="Wood">350.0000</Cost>
-		<Cost resourcetype="Gold">350.0000</Cost>
-		<Cost resourcetype="Food">350.0000</Cost>
+		<BuildPoints>100.0000</BuildPoints>
+		<Cost resourcetype="Wood">300.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<Cost resourcetype="Food">300.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Bldg_Temple3">
 		<RolloverTextID>110159</RolloverTextID>
 		<BuildPoints>250.0000</BuildPoints>
-		<Cost resourcetype="Wood">1200.0000</Cost>
-		<Cost resourcetype="Gold">1200.0000</Cost>
-		<Cost resourcetype="Food">1200.0000</Cost>
+		<Cost resourcetype="Wood">1000.0000</Cost>
+		<Cost resourcetype="Gold">1000.0000</Cost>
+		<Cost resourcetype="Food">1000.0000</Cost>
 		<Cost resourcetype="Stone">800.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Inf_Axeman">
@@ -236,7 +236,7 @@
 		<Cost resourcetype="Gold">75.0000</Cost>
 		<MaxVelocity>6.5000</MaxVelocity>
 		<MaxRunVelocity>9.7500</MaxRunVelocity>
-		<TrainPoints>22.0000</TrainPoints>
+		<TrainPoints>21.0000</TrainPoints>
 		<RolloverTextID>110204</RolloverTextID>
 		<ShortRolloverTextID>110204</ShortRolloverTextID>
 	</ProtoUnitOverride>
@@ -508,7 +508,7 @@
 		<MaxHitpoints>115.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>12.000000</Damage>
+			<Damage>11.000000</Damage>
 			<DamageBonus type="AbstractInfantry">1.250000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
@@ -2659,40 +2659,40 @@
 	<!-- ================-->
 	<!-- Fortresses -->
 	<ProtoUnitOverride name="Gr_Bldg_Fortress">
-		<Cost resourcetype="Wood">450.0000</Cost>
-		<Cost resourcetype="Stone">550.0000</Cost>
-		<MaxHitpoints>7250.0000</MaxHitpoints>
+		<Cost resourcetype="Wood">350.0000</Cost>
+		<Cost resourcetype="Stone">450.0000</Cost>
+		<MaxHitpoints>7000.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Bldg_Fortress">
-		<Cost resourcetype="Wood">550.0000</Cost>
-		<Cost resourcetype="Stone">450.0000</Cost>
-		<MaxHitpoints>6750.0000</MaxHitpoints>
+		<Cost resourcetype="Wood">450.0000</Cost>
+		<Cost resourcetype="Stone">300.0000</Cost>
+		<MaxHitpoints>5750.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Bldg_Fortress">
-		<Cost resourcetype="Wood">450.0000</Cost>
-		<Cost resourcetype="Stone">550.0000</Cost>
-		<MaxHitpoints>7250.0000</MaxHitpoints>
+		<Cost resourcetype="Wood">350.0000</Cost>
+		<Cost resourcetype="Stone">450.0000</Cost>
+		<MaxHitpoints>7000.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Bldg_Fortress">
-		<Cost resourcetype="Wood">450.0000</Cost>
-		<Cost resourcetype="Stone">550.0000</Cost>
-		<MaxHitpoints>7250.0000</MaxHitpoints>
+		<Cost resourcetype="Wood">350.0000</Cost>
+		<Cost resourcetype="Stone">450.0000</Cost>
+		<MaxHitpoints>7000.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Bldg_Fortress">
-		<Cost resourcetype="Wood">450.0000</Cost>
-		<Cost resourcetype="Stone">550.0000</Cost>
-		<MaxHitpoints>7250.0000</MaxHitpoints>
+		<Cost resourcetype="Wood">350.0000</Cost>
+		<Cost resourcetype="Stone">450.0000</Cost>
+		<MaxHitpoints>7000.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Bldg_Fortress">
-		<Cost resourcetype="Wood">550.0000</Cost>
-		<Cost resourcetype="Stone">450.0000</Cost>
-		<MaxHitpoints>7250.0000</MaxHitpoints>
+		<Cost resourcetype="Wood">450.0000</Cost>
+		<Cost resourcetype="Stone">300.0000</Cost>
+		<MaxHitpoints>5750.0000</MaxHitpoints>
 		<BuildPoints>180.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_Fortress">
-		<Cost resourcetype="Wood">450.0000</Cost>
-		<Cost resourcetype="Stone">550.0000</Cost>
-		<MaxHitpoints>7250.0000</MaxHitpoints>
+		<Cost resourcetype="Wood">350.0000</Cost>
+		<Cost resourcetype="Stone">450.0000</Cost>
+		<MaxHitpoints>7000.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<!-- ================-->
 	<!-- Guard Towers -->

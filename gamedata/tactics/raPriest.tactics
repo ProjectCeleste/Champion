@@ -21,7 +21,7 @@
 		<rate type="ActionTrain">1.112</rate>
 		<rate type="ActionBuild">1.112</rate>
 	</action>
-	<action>
+	<!-- <action>
 		<name stringid="58251">MeleeAttack</name>
 		<type>Attack</type>
 		<attackaction>1</attackaction>
@@ -30,7 +30,7 @@
 		<maxrange>2</maxrange>
 		<rate type="Huntable">1.0 </rate>
 		<impacteffect>effects\impacts\melee</impacteffect>
-	</action>
+	</action> -->
 	<action>
 		<name>Discover</name>
 		<type>Discover</type>
@@ -51,7 +51,7 @@
 		Normal
 		<action>Heal</action>
 		<action priority="100">Empower</action>
-		<action priority="25">MeleeAttack</action>
+		<!-- <action priority="25">MeleeAttack</action>-->
 		<action>Discover</action>
 		<action>SelfHeal</action>
 		<!-- EDIT ADDED -->

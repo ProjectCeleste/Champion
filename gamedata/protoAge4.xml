@@ -5231,8 +5231,10 @@
 		<TrainPoints>22.0000</TrainPoints>
 		<RepairPoints>10.0000</RepairPoints>
 		<Bounty>4.0000</Bounty>
-		<Cost resourcetype ='Wood'>250.0000</Cost>
-		<Cost resourcetype ='Gold'>80.0000</Cost>
+		<Cost resourcetype ="Wood">150.0000</Cost>
+		<Cost resourcetype ="Gold">60.0000</Cost>
+		<!-- <Cost resourcetype ='Wood'>250.0000</Cost>
+		<Cost resourcetype ='Gold'>80.0000</Cost> -->
 		<CarryCapacity resourcetype ='Food'>100.0000</CarryCapacity>
 		<AllowedAge>2</AllowedAge>
 		<VisualScale>1.0000</VisualScale>
@@ -12794,6 +12796,18 @@
 		</ProtoAction>
 		<ProtoAction>
 			<Name>Convert</Name>
+			<Rate type ='ConvertableCavalry'>10.000000</Rate>
+			<MaxRange>32.000000</MaxRange>
+			<Rate type ='ConvertableInfantry'>10.000000</Rate>
+			<MaxRange>32.000000</MaxRange>
+			<Rate type ='ConvertableSiege'>10.000000</Rate>
+			<MaxRange>32.000000</MaxRange>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>Convert2</Name>
+			<Active>0</Active>
+			<Rate type ='StandardConvertable'>10.000000</Rate>
+			<MaxRange>32.000000</MaxRange>
 			<Rate type ='ConvertableCavalry'>10.000000</Rate>
 			<MaxRange>32.000000</MaxRange>
 			<Rate type ='ConvertableInfantry'>10.000000</Rate>
@@ -20761,8 +20775,10 @@
 		<TrainPoints>31.0000</TrainPoints>
 		<RepairPoints>10.0000</RepairPoints>
 		<Bounty>4.0000</Bounty>
-		<Cost resourcetype ='Wood'>260.0000</Cost>
-		<Cost resourcetype ='Gold'>210.0000</Cost>
+		<Cost resourcetype ="Wood">200.0000</Cost>
+		<Cost resourcetype ="Gold">80.0000</Cost>
+		<!-- <Cost resourcetype ='Wood'>260.0000</Cost>
+		<Cost resourcetype ='Gold'>210.0000</Cost> -->
 		<AllowedAge>2</AllowedAge>
 		<VisualScale>1.0000</VisualScale>
 		<SoundFile>Eg_Sie_SiegeTower</SoundFile>
@@ -46375,8 +46391,10 @@
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
 		<Bounty>4.0000</Bounty>
-		<Cost resourcetype ='Wood'>150.0000</Cost>
-		<Cost resourcetype ='Gold'>20.0000</Cost>
+		<Cost resourcetype ="Food">50.0000</Cost>
+		<Cost resourcetype ="Wood">120.0000</Cost>
+		<!-- <Cost resourcetype ='Wood'>150.0000</Cost>
+		<Cost resourcetype ='Gold'>20.0000</Cost> -->
 		<CarryCapacity resourcetype ='Food'>100.0000</CarryCapacity>
 		<AllowedAge>2</AllowedAge>
 		<VisualScale>1.0000</VisualScale>
@@ -50507,7 +50525,7 @@
 		<UnitType>BuildingClass</UnitType>
 		<UnitType>ColonyBuilding</UnitType>
 		<UnitType>CountsTowardEconomicScore</UnitType>
-		<UnitType>CapitalBldgCeltic</UnitType>
+		<!-- <UnitType>CapitalBldgCeltic</UnitType> -->
 		<Armor type ='Ranged' value ='0.8000'/>
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
@@ -50568,7 +50586,7 @@
 		<UnitType>BuildingClass</UnitType>
 		<UnitType>ColonyBuilding</UnitType>
 		<UnitType>CountsTowardEconomicScore</UnitType>
-		<UnitType>CapitalBldgCeltic</UnitType>
+		<!-- <UnitType>CapitalBldgCeltic</UnitType> -->
 		<Armor type ='Ranged' value ='0.8000'/>
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
@@ -55920,8 +55938,10 @@
 		<TrainPoints>22.0000</TrainPoints>
 		<RepairPoints>10.0000</RepairPoints>
 		<Bounty>4.0000</Bounty>
-		<Cost resourcetype ='Wood'>250.0000</Cost>
-		<Cost resourcetype ='Gold'>80.0000</Cost>
+		<Cost resourcetype ="Wood">150.0000</Cost>
+		<Cost resourcetype ="Gold">60.0000</Cost>
+		<!-- <Cost resourcetype ='Wood'>250.0000</Cost>
+		<Cost resourcetype ='Gold'>80.0000</Cost> -->
 		<CarryCapacity resourcetype ='Food'>100.0000</CarryCapacity>
 		<AllowedAge>2</AllowedAge>
 		<VisualScale>1.0000</VisualScale>
@@ -64934,7 +64954,8 @@
 		<!-- EDIT ORG 25-->
 		<Bounty>0.0000</Bounty>
 		<Cost resourcetype ='Wood'>15.0000</Cost>
-		<InitialResource resourcetype ='Food'>250.0000</InitialResource>
+		<InitialResource resourcetype ='Food'>200.0000</InitialResource>
+		<!-- <InitialResource resourcetype ='Food'>150.0000</InitialResource> -->
 		<ResourceSubType>meat</ResourceSubType>
 		<VisualScale>1.1000</VisualScale>
 		<!-- EDIT ORG 1.0 -->
@@ -84456,7 +84477,7 @@
 		<MovementType>land</MovementType>
 		<TurnRate>30.0000</TurnRate>
 		<AnimFile>Celeste/CivBabylonian/Units/Infantry/Spearman/Spearman.xml</AnimFile>
-		<!-- <AnimFile>CivBabylonian/Units/Infantry/Spearman/Spearman.xml</AnimFile> -->		
+		<!-- <AnimFile>CivBabylonian/Units/Infantry/Spearman/Spearman.xml</AnimFile> -->
 		<CorpseDecalTime>0.0000</CorpseDecalTime>
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
@@ -86892,7 +86913,8 @@
 		<TrainPoints>35.0000</TrainPoints>
 		<RepairPoints>10.0000</RepairPoints>
 		<Bounty>4.0000</Bounty>
-		<Cost resourcetype ='Wood'>300.0000</Cost>
+		<Cost resourcetype ='Wood'>240.0000</Cost>
+		<!-- <Cost resourcetype ='Wood'>300.0000</Cost> -->
 		<Cost resourcetype ='Gold'>100.0000</Cost>
 		<MaxContained>12</MaxContained>
 		<AllowedAge>2</AllowedAge>
@@ -86998,9 +87020,12 @@
 		<PortraitIcon>UserInterface\Icons\Units\AvatarBWarChariot_ua</PortraitIcon>
 		<RolloverTextID>66083</RolloverTextID>
 		<ShortRolloverTextID>66082</ShortRolloverTextID>
-		<InitialHitpoints>800.0000</InitialHitpoints>
-		<MaxHitpoints>800.0000</MaxHitpoints>
-		<LOS>20.0000</LOS>
+		<InitialHitpoints>575.0000</InitialHitpoints>
+		<MaxHitpoints>575.0000</MaxHitpoints>
+		<!-- <InitialHitpoints>800.0000</InitialHitpoints>
+		<MaxHitpoints>800.0000</MaxHitpoints> -->
+		<LOS>22.0000</LOS>
+		<!-- <LOS>20.0000</LOS> -->
 		<ProjectileProtoUnit>Proj_SpearPeltast</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>28.0000</TrainPoints>
@@ -87040,6 +87065,8 @@
 		<UnitType>AbstractTransportable</UnitType>
 		<UnitType>UnitTypeCavalryAntiArc1</UnitType>
 		<UnitType>EquipmentFilterMilitary</UnitType>
+		<Armor type ='Ranged' value ='0.5000'/>
+		<!-- EDIT ADDED -->
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>ObscuredByUnits</Flag>
 		<Flag>VisibleUnderFogIfGaia</Flag>
@@ -87054,13 +87081,16 @@
 		<Tactics>ranged.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<DamageBonus type ='AbstractArcher'>4.000000</DamageBonus>
+			<DamageBonus type ='AbstractArcher'>5.000000</DamageBonus>
+			<!-- <DamageBonus type ='AbstractArcher'>4.000000</DamageBonus> -->
 		</ProtoAction>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>20.000000</Damage>
+			<Damage>32.000000</Damage>
+			<!-- <Damage>20.000000</Damage> -->
 			<ROF>0.000000</ROF>
-			<MaxRange>18.000000</MaxRange>
+			<MaxRange>20.000000</MaxRange>
+			<!-- <MaxRange>18.000000</MaxRange> -->
 			<DamageType>Ranged</DamageType>
 			<DamageFlags>Gaia Enemy</DamageFlags>
 			<!-- EDIT ADDED -->
@@ -87090,7 +87120,7 @@
 		<MovementType>land</MovementType>
 		<TurnRate>30.0000</TurnRate>
 		<AnimFile>Celeste\CivBabylonian\Units\Mounted\MountedArcher\MountedArcher.xml</AnimFile>
-		<!--<AnimFile>CivBabylonian/Units/Mounted/MountedArcher/MountedArcher.xml</AnimFile> -->		
+		<!--<AnimFile>CivBabylonian/Units/Mounted/MountedArcher/MountedArcher.xml</AnimFile> -->
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
 		<Icon>UserInterface\Icons\Units\BMountedArcher64_ua</Icon>
@@ -87181,7 +87211,7 @@
 		<MovementType>water</MovementType>
 		<TurnRate>3.0000</TurnRate>
 		<TurnRadius>0.0000</TurnRadius>
-		<AnimFile>Celeste\CivBabylonian\Units\Ships\Bireme\Bireme.xml</AnimFile>		
+		<AnimFile>Celeste\CivBabylonian\Units\Ships\Bireme\Bireme.xml</AnimFile>
 		<!--<AnimFile>CivBabylonian\Units\Ships\Bireme\Bireme.xml</AnimFile>-->
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
@@ -88044,7 +88074,7 @@
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
 		<AnimFile>Celeste/CivBabylonian/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
-    	<!--CivBabylonian/Buildings/Capital/GeneralStore/GeneralStore.xml-->		
+    	<!--CivBabylonian/Buildings/Capital/GeneralStore/GeneralStore.xml-->
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -88118,7 +88148,7 @@
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
 		<AnimFile>Celeste/CivBabylonian/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
-    	<!--CivBabylonian/Buildings/Capital/GeneralStore/GeneralStore.xml-->	
+    	<!--CivBabylonian/Buildings/Capital/GeneralStore/GeneralStore.xml-->
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -88191,7 +88221,7 @@
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
 		<AnimFile>Celeste/CivBabylonian/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
-    	<!--CivBabylonian/Buildings/Capital/GeneralStore/GeneralStore.xml-->	
+    	<!--CivBabylonian/Buildings/Capital/GeneralStore/GeneralStore.xml-->
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -88264,7 +88294,7 @@
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
 		<AnimFile>Celeste/CivBabylonian/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
-    	<!--CivBabylonian/Buildings/Capital/GeneralStore/GeneralStore.xml-->	
+    	<!--CivBabylonian/Buildings/Capital/GeneralStore/GeneralStore.xml-->
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -89068,7 +89098,7 @@
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
 		<AnimFile>Celeste/CivBabylonian/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
-    	<!--CivBabylonian/Buildings/Capital/GeneralStore/GeneralStore.xml-->	
+    	<!--CivBabylonian/Buildings/Capital/GeneralStore/GeneralStore.xml-->
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -91868,7 +91898,7 @@
 		<MovementType>water</MovementType>
 		<TurnRate>3.0000</TurnRate>
 		<AnimFile>Celeste/CivNorse/Units/Ships/FishingBoat/FishingBoat.xml</AnimFile>
-		<!-- <AnimFile>CivNorse/Units/Ships/FishingBoat/FishingBoat.xml</AnimFile> -->				
+		<!-- <AnimFile>CivNorse/Units/Ships/FishingBoat/FishingBoat.xml</AnimFile> -->
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
 		<Icon>UserInterface\Icons\Units\NFishingBoat64_ua</Icon>
@@ -96189,7 +96219,7 @@
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
 		<AnimFile>Celeste/CivNorse/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
-    	<!--CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml-->			
+    	<!--CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml-->
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -96263,7 +96293,7 @@
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
 		<AnimFile>Celeste/CivNorse/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
-    	<!--CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml-->	
+    	<!--CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml-->
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -96336,7 +96366,7 @@
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
 		<AnimFile>Celeste/CivNorse/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
-    	<!--CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml-->	
+    	<!--CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml-->
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -96409,7 +96439,7 @@
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
 		<AnimFile>Celeste/CivNorse/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
-    	<!--CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml-->	
+    	<!--CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml-->
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -96749,7 +96779,7 @@
 		<MovementType>water</MovementType>
 		<TurnRate>3.0000</TurnRate>
 		<AnimFile>Celeste/CivNorse/Units/Ships/FishingBoat/FishingBoat.xml</AnimFile>
-		<!-- <AnimFile>CivNorse/Units/Ships/FishingBoat/FishingBoat.xml</AnimFile> -->		
+		<!-- <AnimFile>CivNorse/Units/Ships/FishingBoat/FishingBoat.xml</AnimFile> -->
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
 		<Icon>UserInterface\Icons\Units\PFishingBoat64_ua</Icon>
@@ -97214,7 +97244,7 @@
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
 		<AnimFile>Celeste/CivNorse/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
-    	<!--CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml-->	
+    	<!--CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml-->
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -100577,7 +100607,7 @@
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
 		<AnimFile>Celeste/CivNorse/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
-    	<!--CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml-->		
+    	<!--CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml-->
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -100651,7 +100681,7 @@
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
 		<AnimFile>Celeste/CivNorse/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
-    	<!--CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml-->	
+    	<!--CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml-->
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -100725,7 +100755,7 @@
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
 		<AnimFile>Celeste/CivNorse/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
-    	<!--CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml-->	
+    	<!--CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml-->
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -108422,7 +108452,7 @@
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
 		<AnimFile>Celeste/CivNorse/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
-    	<!--CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml-->	
+    	<!--CivNorse/Buildings/Capital/GeneralStore/GeneralStore.xml-->
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -117804,8 +117834,10 @@
 		<TrainPoints>22.0000</TrainPoints>
 		<RepairPoints>10.0000</RepairPoints>
 		<Bounty>4.0000</Bounty>
-		<Cost resourcetype ='Wood'>250.0000</Cost>
-		<Cost resourcetype ='Gold'>80.0000</Cost>
+		<Cost resourcetype ="Wood">150.0000</Cost>
+		<Cost resourcetype ="Gold">60.0000</Cost>
+		<!-- <Cost resourcetype ='Wood'>250.0000</Cost>
+		<Cost resourcetype ='Gold'>80.0000</Cost> -->
 		<CarryCapacity resourcetype ='Food'>100.0000</CarryCapacity>
 		<AllowedAge>2</AllowedAge>
 		<VisualScale>1.0000</VisualScale>
@@ -121475,7 +121507,7 @@
 		<Flag>DontRotateObstruction</Flag>
 		<Flag>AdjustPositionOnTerrainCollision</Flag>
 		<Flag>Invulnerable</Flag>
-	</Unit>	
+	</Unit>
 	<Unit id ='1999' name ='Van_Cap_Flagpole4'>
 		<DBID>3834</DBID>
 		<DisplayNameID>400195</DisplayNameID>
@@ -128470,7 +128502,7 @@
 		<BuildPoints>5.0000</BuildPoints>
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>0</AllowedAge>
-		<VisualScale>1.5000</VisualScale>		
+		<VisualScale>1.5000</VisualScale>
 		<SoundFile>Gr_Cap_Resident02</SoundFile>
 		<BuilderLimit>14</BuilderLimit>
 		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>

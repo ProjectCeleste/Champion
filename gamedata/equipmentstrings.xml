@@ -513,7 +513,8 @@
 		<!-- <string _locid="701094">Enables a small trickle of Food at the &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+0.5 Food per Second&lt;/color&gt;</string> -->
 		<string _locid="701095">Improves &lt;color=0.32 0.65 1.0&gt;Priest&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Conversion Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Conversion Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Line-of-Sight&lt;/color&gt;</string>
 		<string _locid="701096">Improves &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; units.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;</string>
-		<string _locid="701097">Improves &lt;color=0.32 0.65 1.0&gt;Royal Guard&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Attack Rate&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;</string>
+		<string _locid="701097">Improves &lt;color=0.32 0.65 1.0&gt;Royal Guard&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Attack Rate&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;</string>
+		<!-- <string _locid="701097">Improves &lt;color=0.32 0.65 1.0&gt;Royal Guard&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Attack Rate&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;</string> -->
 		<string _locid="701098">Able to absorb large amounts of pierce damage, the Shield Bearer provides a near impenetrable line of defense. </string>
 		<string _locid="701099">A mobile Storehouse, used to shorten gathering distances.</string>
 		<string _locid="701100">Equipped with a variety of armaments, the Sapper specializes in undermining fortifications.</string>
@@ -643,7 +644,7 @@
 		<string _locid="703022">Auxilia Camp</string>
 		<string _locid="703023">Trains &lt;color=0.32 0.65 1.0&gt;Balearic Slinger&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Cretan Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gallic Horseman&lt;/color&gt; units.</string>
 		<string _locid="703024">Balearic Slinger</string>
-		<string _locid="703025">Lightly armored and quick on its feet, the Balearic Slinger excels at taking out other Ranged units.</string>
+		<string _locid="703025">Lightly armored, the Balearic Slinger excels at taking out other Ranged units, but cannot withstand high amounts of damage.</string>
 		<string _locid="703026">Balearic Slinger Champion</string>
 		<string _locid="703027">Improves &lt;color=0.32 0.65 1.0&gt;Balearic Slinger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Attack Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Line-of-Sight&lt;/color&gt;</string>
 		<string _locid="703028">Cretan Bowman</string>
@@ -703,7 +704,8 @@
 		<string _locid="703082">Abacus</string>
 		<string _locid="703083">Greatly reduces &lt;color=0.32 0.65 1.0&gt;Market&lt;/color&gt; exchange rates.*&lt;color=0.0 1.0 0.0&gt;-70% Buy/Sell Penalty&lt;/color&gt;</string>
 		<string _locid="703084">Engineer</string>
-		<string _locid="703085">A specialist worker unit, the Engineer quickly and efficiently builds and repairs &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Millarium&lt;/color&gt;.</string>
+		<string _locid="703085">A specialist worker unit, the Engineer quickly and efficiently builds and repairs &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Millarium&lt;/color&gt;, but cannot gather resources.</string>
+		<!-- <string _locid="703085">A specialist worker unit, the Engineer quickly and efficiently builds and repairs &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Millarium&lt;/color&gt;.</string> -->
 		<string _locid="703086">Millarium</string>
 		<string _locid="703087">Increases movement speed of nearby friendly &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; units. Built by &lt;color=0.32 0.65 1.0&gt;Engineer&lt;/color&gt;.</string>
 		<string _locid="703088">Clinicus</string>
@@ -738,5 +740,6 @@
 		<string _locid="703116">A basic defensive building. Provides garrison for &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Engineers&lt;/color&gt;.</string>
 		<string _locid="703117">A basic defensive building. Provides garrison for &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Priestesses of Ra&lt;/color&gt;.</string>
 		<string _locid="703118">A strong defensive building. Trains &lt;color=0.32 0.65 1.0&gt;Palintonons&lt;/color&gt;. Provides garrison for &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Engineers&lt;/color&gt;.</string>
+		<string _locid="703119">Trains &lt;color=0.32 0.65 1.0&gt;Horsemen&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Carpentoms&lt;/color&gt;.</string>
 	</language>
 </stringtable>

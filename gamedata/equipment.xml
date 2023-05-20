@@ -3818,7 +3818,8 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>7</grantinglevel>
 		<ranks>
-			<rank tech="Ce_Ct_BldgStable1" cost="0" descid="700097"/>
+			<rank tech="Ce_Ct_BldgStable1" cost="0" descid="703119"/>
+			<!-- <rank tech="Ce_Ct_BldgStable1" cost="0" descid="700097"/> -->
 		</ranks>
 	</equipment>
 	<equipment version="0" id="335">
