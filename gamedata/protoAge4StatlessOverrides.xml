@@ -86,12 +86,13 @@
 	<ProtoUnitOverride name="Gr_Arc_Peltast">
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>9.000000</Damage>
+			<Damage>8.500000</Damage>
 			<ROF>0.000000</ROF>
 			<MaxRange>20.000000</MaxRange>
 			<DamageType>Ranged</DamageType>
 			<MaxHeight>2.000000</MaxHeight>
 			<ImpactEffect>effects\impacts\meleelite</ImpactEffect>
+			<DamageBonus type ='AbstractArcher'>3.250000</DamageBonus>
 		</ProtoAction>
 		<LOS>22.0000</LOS>
 	</ProtoUnitOverride>
@@ -250,6 +251,8 @@
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<MaxRange>20.000000</MaxRange>
+			<Damage>6.000000</Damage>
+			<DamageBonus type ='AbstractArcher'>3.250000</DamageBonus>
 		</ProtoAction>
 		<LOS>22.0000</LOS>
 		<TrainPoints>14.0000</TrainPoints>
@@ -334,8 +337,8 @@
 		<Cost resourcetype="Wood">25.0000</Cost>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>9.000000</Damage>
-			<DamageBonus type="AbstractArcher">2.750000</DamageBonus>
+			<Damage>8.500000</Damage>
+			<DamageBonus type="AbstractArcher">3.000000</DamageBonus>
 			<MaxRange>20.000000</MaxRange>
 		</ProtoAction>
 		<LOS>22.0000</LOS>
@@ -498,9 +501,9 @@
 		<MaxHitpoints>100.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>7.000000</Damage>
+			<Damage>6.500000</Damage>
 			<MaxRange>18.000000</MaxRange>
-			<DamageBonus type ='AbstractArcher'>4.000000</DamageBonus>
+			<DamageBonus type ='AbstractArcher'>4.250000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Bldg_SacredGrove">
@@ -1015,6 +1018,11 @@
 		<LOS>22.0000</LOS>
 		<Cost resourcetype="Wood">35.0000</Cost>
 		<Cost resourcetype="Gold">15.0000</Cost>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<Damage>6.500000</Damage>
+			<DamageBonus type ='AbstractArcher'>3.250000</DamageBonus>
+		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Arc_Bowman">
 		<MaxHitpoints>140.0000</MaxHitpoints>
