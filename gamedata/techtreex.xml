@@ -103,7 +103,8 @@
 	<Tech name="TechHunting1" type="Normal">
 		<DBID>3610</DBID>
 		<DisplayNameID>49829</DisplayNameID>
-		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Wood">75.0000</Cost>
+		<!-- <Cost resourcetype="Wood">150.0000</Cost> -->
 		<Cost resourcetype="Gold">50.0000</Cost>
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
@@ -5595,8 +5596,10 @@
 		<Cost resourcetype="Gold">900.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
-		<Icon>UserInterface\Icons\Techs\TechTower4_ua</Icon>
-		<RolloverTextID>52770</RolloverTextID>
+		<Icon>Celeste\UserInterface\Icons\Techs\TechTower4V2_ua</Icon>
+		<!-- <Icon>UserInterface\Icons\Techs\TechTower4_ua</Icon> -->
+		<RolloverTextID>51392</RolloverTextID>
+		<!-- <RolloverTextID>52770</RolloverTextID> -->
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
 		<Prereqs>
@@ -5604,10 +5607,12 @@
 			<TechStatus status="Active">TechTower3</TechStatus>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+			<!-- EDIT ORG 1.25 -->
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+			<!-- EDIT ORG 1.25 -->
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
 			</Effect>
 		</Effects>
@@ -8635,6 +8640,10 @@
 			</Effect>
 			<!-- EDIT ADDED -->
 			<Effect type="Data" action="Convert" amount="1.2500" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">Eg_Spc_PriestPtah</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" action="Convert2" amount="1.2500" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Spc_PriestPtah</Target>
 			</Effect>
 			<Effect type="Data" action="Heal" amount="1.2500" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
@@ -11835,7 +11844,7 @@
 			</Effect>
 			<!-- EDIT ORG 0.96 -->
 			<Effect type="Data" amount="0.9200" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
-				<Target type="ProtoUnit">TechAll</Target>
+				<Target type="TechAll"/>
 			</Effect>
 			<!-- EDIT ADDED -->
 		</Effects>
@@ -12248,6 +12257,55 @@
 			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Sie_Palintonon</Target>
 			</Effect>
+			<!-- TODO AFTER ADVISOR UNIT REWORK -->
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_C</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeVillager1" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_C</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_U</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeVillager1" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_U</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_R</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeVillager1" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_R</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_E</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeVillager1" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_E</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Gaesatae_C</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Gaesatae_U</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Gaesatae_R</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Gaesatae_E</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="DamageBonus" unittype="Huntable" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Spc_Druid</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="DamageBonus" unittype="Huntable" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_Scout</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeVillager1" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_Scout</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeMobileStorehouse1" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_Scout</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Vercingetorix_E" type="Normal">
@@ -12289,6 +12347,55 @@
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Sie_Palintonon</Target>
 			</Effect>
+			<!-- TODO AFTER ADVISOR UNIT REWORK -->
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_C</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeVillager1" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_C</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_U</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeVillager1" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_U</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_R</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeVillager1" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_R</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_E</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeVillager1" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_E</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Gaesatae_C</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Gaesatae_U</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Gaesatae_R</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Gaesatae_E</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="Huntable" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Spc_Druid</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="Huntable" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_Scout</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeVillager1" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_Scout</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeMobileStorehouse1" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_Scout</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Vercingetorix_R" type="Normal">
@@ -12327,6 +12434,55 @@
 			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Sie_Palintonon</Target>
 			</Effect>
+			<!-- TODO AFTER ADVISOR UNIT REWORK -->
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_C</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeVillager1" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_C</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_U</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeVillager1" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_U</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_R</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeVillager1" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_R</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_E</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeVillager1" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_E</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Gaesatae_C</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Gaesatae_U</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Gaesatae_R</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Gaesatae_E</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="Huntable" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Spc_Druid</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="Huntable" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_Scout</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeVillager1" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_Scout</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeMobileStorehouse1" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_Scout</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Vercingetorix_U" type="Normal">
@@ -12364,6 +12520,55 @@
 			</Effect>
 			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Sie_Palintonon</Target>
+			</Effect>
+			<!-- TODO AFTER ADVISOR UNIT REWORK -->
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_C</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeVillager1" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_C</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_U</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeVillager1" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_U</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_R</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeVillager1" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_R</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_E</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeVillager1" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_HeadHunter_E</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Gaesatae_C</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Gaesatae_U</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Gaesatae_R</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Gaesatae_E</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonus" unittype="Huntable" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Spc_Druid</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonus" unittype="Huntable" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_Scout</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeVillager1" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_Scout</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeMobileStorehouse1" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Cav_Scout</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -13179,7 +13384,7 @@
 			</Effect>
 			<!-- EDIT ORG 0.90 -->
 			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
-				<Target type="ProtoUnit">TechAll</Target>
+				<Target type="TechAll"/>
 			</Effect>
 			<!-- EDIT ADDED -->
 		</Effects>
@@ -13195,7 +13400,7 @@
 			</Effect>
 			<!-- EDIT ORG 0.92 -->
 			<Effect type="Data" amount="0.8400" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
-				<Target type="ProtoUnit">TechAll</Target>
+				<Target type="TechAll"/>
 			</Effect>
 			<!-- EDIT ADDED -->
 		</Effects>
@@ -13211,7 +13416,7 @@
 			</Effect>
 			<!-- EDIT ORG 0.94 -->
 			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
-				<Target type="ProtoUnit">TechAll</Target>
+				<Target type="TechAll"/>
 			</Effect>
 			<!-- EDIT ADDED -->
 		</Effects>
@@ -20598,9 +20803,9 @@
 		<Cost resourcetype="Food">1000.0000</Cost>
 		<Cost resourcetype="Wood">1000.0000</Cost>
 		<Cost resourcetype="Gold">1000.0000</Cost>
-		<Cost resourcetype="Stone">800.0000</Cost>
+		<Cost resourcetype="Stone">600.0000</Cost>
 		<!-- EDIT ORG 1000/1000/1000/600 -->
-		<ResearchPoints>100.0000</ResearchPoints>
+		<ResearchPoints>75.0000</ResearchPoints>
 		<!-- EDIT ORG 75 -->
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
@@ -20630,9 +20835,9 @@
 		<Cost resourcetype="Food">1000.0000</Cost>
 		<Cost resourcetype="Wood">1000.0000</Cost>
 		<Cost resourcetype="Gold">1000.0000</Cost>
-		<Cost resourcetype="Stone">800.0000</Cost>
+		<Cost resourcetype="Stone">600.0000</Cost>
 		<!-- EDIT ORG 1000/1000/1000/600 -->
-		<ResearchPoints>100.0000</ResearchPoints>
+		<ResearchPoints>75.0000</ResearchPoints>
 		<!-- EDIT ORG 75 -->
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
@@ -20661,8 +20866,8 @@
 		<DisplayNameID>63886</DisplayNameID>
 		<Cost resourcetype="Food">1200.0000</Cost>
 		<Cost resourcetype="Gold">1200.0000</Cost>
-		<Cost resourcetype="Stone">800.0000</Cost>
-		<ResearchPoints>100.0000</ResearchPoints>
+		<Cost resourcetype="Stone">600.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
 		<!--EDIT ORG 65-->
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
@@ -28143,9 +28348,9 @@
 		<Cost resourcetype="Food">1000.0000</Cost>
 		<Cost resourcetype="Wood">1000.0000</Cost>
 		<Cost resourcetype="Gold">1000.0000</Cost>
-		<Cost resourcetype="Stone">800.0000</Cost>
+		<Cost resourcetype="Stone">600.0000</Cost>
 		<!-- EDIT ORG 1000/1000/1000/600 -->
-		<ResearchPoints>100.0000</ResearchPoints>
+		<ResearchPoints>75.0000</ResearchPoints>
 		<!-- EDIT ORG 75 -->
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
@@ -31169,9 +31374,9 @@
 		<Cost resourcetype="Food">1000.0000</Cost>
 		<Cost resourcetype="Wood">1000.0000</Cost>
 		<Cost resourcetype="Gold">1000.0000</Cost>
-		<Cost resourcetype="Stone">800.0000</Cost>
+		<Cost resourcetype="Stone">600.0000</Cost>
 		<!-- EDIT ORG 1000/1000/1000/600 -->
-		<ResearchPoints>100.0000</ResearchPoints>
+		<ResearchPoints>75.0000</ResearchPoints>
 		<!-- EDIT ORG 75 -->
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
@@ -35326,9 +35531,9 @@
 			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_Berserker</Target>
 			</Effect>
-			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+			<!-- <Effect type="Data" amount="2.0000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_Chief</Target>
-			</Effect>
+			</Effect> -->
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Brann_L" type="Normal">
@@ -36265,49 +36470,49 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>2</ContentPack>
 		<Effects>
-			<Effect type="Data" action="Convert" amount="1.7000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+			<Effect type="Data" action="Convert" amount="1.5000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Spc_PriestPtah</Target>
 			</Effect>
-			<Effect type="Data" action="Convert" amount="0.3000" scaling="0.0000" subtype="WorkRate" unittype="StandardConvertable" relativity="Percent">
+			<Effect type="Data" action="Convert" amount="0.5000" scaling="0.0000" subtype="WorkRate" unittype="StandardConvertable" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Spc_PriestPtah</Target>
 			</Effect>
-			<Effect type="Data" action="Convert" amount="0.3000" scaling="0.0000" subtype="WorkRate" unittype="ConvertableInfantry" relativity="Percent">
+			<Effect type="Data" action="Convert" amount="0.5000" scaling="0.0000" subtype="WorkRate" unittype="ConvertableInfantry" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Spc_PriestPtah</Target>
 			</Effect>
-			<Effect type="Data" action="Convert" amount="0.3000" scaling="0.0000" subtype="WorkRate" unittype="ConvertableCavalry" relativity="Percent">
+			<Effect type="Data" action="Convert" amount="0.5000" scaling="0.0000" subtype="WorkRate" unittype="ConvertableCavalry" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Spc_PriestPtah</Target>
 			</Effect>
-			<Effect type="Data" action="Convert" amount="0.3000" scaling="0.0000" subtype="WorkRate" unittype="ConvertableSiege" relativity="Percent">
+			<Effect type="Data" action="Convert" amount="0.5000" scaling="0.0000" subtype="WorkRate" unittype="ConvertableSiege" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Spc_PriestPtah</Target>
 			</Effect>
-			<Effect type="Data" action="Convert" amount="0.3000" scaling="0.0000" subtype="WorkRate" unittype="ConvertableBuilding" relativity="Percent">
+			<!-- <Effect type="Data" action="Convert" amount="0.5000" scaling="0.0000" subtype="WorkRate" unittype="ConvertableBuilding" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Spc_PriestPtah</Target>
-			</Effect>
+			</Effect> -->
 			<Effect type="Data" action="Convert" amount="0.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
 				<Target type="ProtoUnit">Eg_Spc_PriestSet</Target>
 			</Effect>
 			<Effect type="Data" action="Convert2" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
 				<Target type="ProtoUnit">Eg_Spc_PriestSet</Target>
 			</Effect>
-			<Effect type="Data" amount="0.3000" scaling="0.0000" subtype="Cost" resource="Food" relativity="Percent">
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="Cost" resource="Food" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Bldg_Temple2</Target>
 			</Effect>
-			<Effect type="Data" amount="0.3000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Bldg_Temple2</Target>
 			</Effect>
-			<Effect type="Data" amount="0.3000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Bldg_Temple2</Target>
 			</Effect>
-			<Effect type="Data" amount="0.3000" scaling="0.0000" subtype="Cost" resource="Food" relativity="Percent">
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="Cost" resource="Food" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Bldg_Temple3</Target>
 			</Effect>
-			<Effect type="Data" amount="0.3000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Bldg_Temple3</Target>
 			</Effect>
-			<Effect type="Data" amount="0.3000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="Cost" resource="Gold" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Bldg_Temple3</Target>
 			</Effect>
-			<Effect type="Data" amount="0.3000" scaling="0.0000" subtype="Cost" resource="Stone" relativity="Percent">
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="Cost" resource="Stone" relativity="Percent">
 				<Target type="ProtoUnit">Eg_Bldg_Temple3</Target>
 			</Effect>
 		</Effects>
@@ -38970,9 +39175,9 @@
 		<Cost resourcetype="Food">1000.0000</Cost>
 		<Cost resourcetype="Wood">1000.0000</Cost>
 		<Cost resourcetype="Gold">1000.0000</Cost>
-		<Cost resourcetype="Stone">800.0000</Cost>
+		<Cost resourcetype="Stone">600.0000</Cost>
 		<!-- EDIT ORG 1000/1000/1000/600 -->
-		<ResearchPoints>100.0000</ResearchPoints>
+		<ResearchPoints>75.0000</ResearchPoints>
 		<!-- EDIT ORG 75 -->
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
@@ -43263,7 +43468,7 @@
 			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
 			</Effect>
-			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
 			</Effect>
 			<Effect type="Data" amount="1.7500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
@@ -43280,7 +43485,7 @@
 			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
 			</Effect>
-			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
 			</Effect>
 			<Effect type="Data" amount="1.6500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
@@ -43297,7 +43502,7 @@
 			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
 			</Effect>
-			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
 			</Effect>
 			<Effect type="Data" amount="1.5500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
@@ -43314,7 +43519,7 @@
 			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Inf_ShieldBearer</Target>
 			</Effect>
 			<Effect type="Data" amount="1.4500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">

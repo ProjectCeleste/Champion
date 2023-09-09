@@ -4912,7 +4912,8 @@
 			<Name>RangedAttack</Name>
 			<Damage>9.000000</Damage>
 			<ROF>0.000000</ROF>
-			<MaxRange>12.000000</MaxRange>
+			<MaxRange>20.000000</MaxRange>
+			<!-- <MaxRange>12.000000</MaxRange> -->
 			<DamageType>Ranged</DamageType>
 			<MaxHeight>2.000000</MaxHeight>
 			<ImpactEffect>effects\impacts\meleelite</ImpactEffect>
@@ -18202,7 +18203,8 @@
 			<Name>RangedAttack</Name>
 			<Damage>6.500000</Damage>
 			<ROF>0.000000</ROF>
-			<MaxRange>18.000000</MaxRange>
+			<MaxRange>20.000000</MaxRange>
+			<!-- <MaxRange>18.000000</MaxRange> -->
 			<DamageType>Ranged</DamageType>
 			<Projectile>Proj_SlingRock</Projectile>
 			<MaxHeight>2.000000</MaxHeight>
@@ -19904,11 +19906,13 @@
 		</ProtoAction>
 		<ProtoAction>
 			<Name>Trade</Name>
-			<Rate type ='AbstractAllianceHall'>0.720000</Rate>
+			<Rate type ='AbstractAllianceHall'>0.800000</Rate>
+			<!-- <Rate type ='AbstractAllianceHall'>0.720000</Rate> -->
 		</ProtoAction>
 		<ProtoAction>
 			<Name>Trade</Name>
-			<Rate type ='AbstractTownCenter'>0.720000</Rate>
+			<Rate type ='AbstractTownCenter'>0.800000</Rate>
+			<!-- <Rate type ='AbstractTownCenter'>0.720000</Rate> -->
 		</ProtoAction>
 		<Event name ='Winter'>
 			<AnimFile>CivGeneric/Units/Vanity/WinterHoliday/AbominableSnowman/AbominableSnowman.xml</AnimFile>
@@ -19995,7 +19999,8 @@
 		</ProtoAction>
 		<ProtoAction>
 			<Name>Gather</Name>
-			<Rate type ='AbstractFish'>1.440000</Rate>
+			<!-- <Rate type ='AbstractFish'>1.440000</Rate> -->
+			<Rate type ='AbstractFish'>1.600000</Rate>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -43654,7 +43659,8 @@
 			<Name>RangedAttack</Name>
 			<Damage>8.000000</Damage>
 			<ROF>0.000000</ROF>
-			<MaxRange>15.000000</MaxRange>
+			<MaxRange>20.000000</MaxRange>
+			<!-- <MaxRange>15.000000</MaxRange> -->
 			<DamageType>Ranged</DamageType>
 			<MaxHeight>2.000000</MaxHeight>
 			<ImpactEffect>effects\impacts\meleelite</ImpactEffect>
@@ -44589,7 +44595,6 @@
 		<UnitType>ValidIdleVillager</UnitType>
 		<UnitType>CountsTowardEconomicScore</UnitType>
 		<UnitType>ConvertsHerds</UnitType>
-		<UnitType>StandardConvertable</UnitType>
 		<UnitType>UnitTypeShipFishing1</UnitType>
 		<UnitType>EquipmentFilterEconomy</UnitType>
 		<Armor type ='Ranged' value ='0.5000'/>
@@ -46425,7 +46430,8 @@
 		<UnitType>AbstractTransportable</UnitType>
 		<UnitType>UnitTypeSiegeRam1</UnitType>
 		<UnitType>EquipmentFilterMilitary</UnitType>
-		<Armor type ='Ranged' value ='0.7000'/>
+		<Armor type ='Ranged' value ='0.8500'/>
+		<!-- <Armor type ='Ranged' value ='0.7000'/> -->
 		<Armor type ='Hand' value ='0.3000'/>
 		<Armor type ='Cavalry' value ='0.3000'/>
 		<Flag>CollidesWithProjectiles</Flag>
@@ -50525,6 +50531,7 @@
 		<UnitType>BuildingClass</UnitType>
 		<UnitType>ColonyBuilding</UnitType>
 		<UnitType>CountsTowardEconomicScore</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
 		<!-- <UnitType>CapitalBldgCeltic</UnitType> -->
 		<Armor type ='Ranged' value ='0.8000'/>
 		<Flag>CollidesWithProjectiles</Flag>
@@ -50586,6 +50593,7 @@
 		<UnitType>BuildingClass</UnitType>
 		<UnitType>ColonyBuilding</UnitType>
 		<UnitType>CountsTowardEconomicScore</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
 		<!-- <UnitType>CapitalBldgCeltic</UnitType> -->
 		<Armor type ='Ranged' value ='0.8000'/>
 		<Flag>CollidesWithProjectiles</Flag>
@@ -52016,6 +52024,8 @@
 		<UnitLevel>1</UnitLevel>
 		<PopulationCount>3</PopulationCount>
 		<Trait1>Javalins</Trait1>
+		<!-- EDIT ADDED -->
+		<Trait2>Shields</Trait2>
 		<Trait3>ArmorCloth</Trait3>
 		<Trait4>Gear</Trait4>
 		<VanTrait1>VanityWeapon</VanTrait1>
@@ -55504,7 +55514,8 @@
 			<Name>RangedAttack</Name>
 			<Damage>10.000000</Damage>
 			<ROF>0.000000</ROF>
-			<MaxRange>15.000000</MaxRange>
+			<MaxRange>20.000000</MaxRange>
+			<!-- <MaxRange>15.000000</MaxRange> -->
 			<DamageType>Ranged</DamageType>
 			<MaxHeight>2.000000</MaxHeight>
 			<ImpactEffect>effects\impacts\meleelite</ImpactEffect>
@@ -55876,7 +55887,8 @@
 		<UnitType>EquipmentFilterMilitary</UnitType>
 		<UnitType>UnitTypeCavalryAntiInf1</UnitType>
 		<Armor type ='Siege' value ='0.5000'/>
-		<Armor type ='Hand' value ='0.3000'/>
+		<Armor type ='Hand' value ='0.4000'/>
+		<!-- <Armor type ='Hand' value ='0.3000'/> -->
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>ObscuredByUnits</Flag>
 		<Flag>VisibleUnderFogIfGaia</Flag>
@@ -55899,7 +55911,8 @@
 		</ProtoAction>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<DamageBonus type ='AbstractArtillery'>2.000000</DamageBonus>
+			<DamageBonus type ='AbstractArtillery'>2.500000</DamageBonus>
+			<!-- <DamageBonus type ='AbstractArtillery'>2.000000</DamageBonus> -->
 		</ProtoAction>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
@@ -56278,8 +56291,10 @@
 		<ObstructionRadiusX>1.9900</ObstructionRadiusX>
 		<ObstructionRadiusZ>1.9900</ObstructionRadiusZ>
 		<FormationCategory>Body</FormationCategory>
-		<MaxVelocity>8.0000</MaxVelocity>
-		<MaxRunVelocity>12.0000</MaxRunVelocity>
+		<MaxVelocity>8.5000</MaxVelocity>
+		<MaxRunVelocity>12.7500</MaxRunVelocity>
+		<!-- <MaxVelocity>8.0000</MaxVelocity>
+		<MaxRunVelocity>12.0000</MaxRunVelocity> -->
 		<MovementType>water</MovementType>
 		<TurnRate>3.0000</TurnRate>
 		<TurnRadius>0.0000</TurnRadius>
@@ -56325,7 +56340,8 @@
 		<UnitType>AbstractWarShip</UnitType>
 		<UnitType>UnitTypeShipAntiShip1</UnitType>
 		<UnitType>EquipmentFilterEconomy</UnitType>
-		<Armor type ='Ranged' value ='0.5000'/>
+		<Armor type ='Ranged' value ='0.7000'/>
+		<!-- <Armor type ='Ranged' value ='0.5000'/> -->
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>ObscuredByUnits</Flag>
 		<Flag>TieToWaterSurface</Flag>
@@ -78392,6 +78408,8 @@
 		<DisplayNameID>65422</DisplayNameID>
 		<EditorNameID>65423</EditorNameID>
 		<UnitLevel>1</UnitLevel>
+		<!-- EDIT ADDED -->
+		<Trait1>ConCommonCav</Trait1>
 		<ObstructionRadiusX>0.9900</ObstructionRadiusX>
 		<ObstructionRadiusZ>0.9900</ObstructionRadiusZ>
 		<FormationCategory>Body</FormationCategory>
@@ -78476,6 +78494,8 @@
 		<DisplayNameID>65426</DisplayNameID>
 		<EditorNameID>65427</EditorNameID>
 		<UnitLevel>1</UnitLevel>
+		<!-- EDIT ADDED -->
+		<Trait1>ConEpicCav</Trait1>
 		<ObstructionRadiusX>0.9900</ObstructionRadiusX>
 		<ObstructionRadiusZ>0.9900</ObstructionRadiusZ>
 		<FormationCategory>Body</FormationCategory>
@@ -78563,6 +78583,8 @@
 		<DisplayNameID>65430</DisplayNameID>
 		<EditorNameID>65431</EditorNameID>
 		<UnitLevel>1</UnitLevel>
+		<!-- EDIT ADDED -->
+		<Trait1>ConRareCav</Trait1>
 		<ObstructionRadiusX>0.9900</ObstructionRadiusX>
 		<ObstructionRadiusZ>0.9900</ObstructionRadiusZ>
 		<FormationCategory>Body</FormationCategory>
@@ -78647,6 +78669,8 @@
 		<DisplayNameID>65434</DisplayNameID>
 		<EditorNameID>65435</EditorNameID>
 		<UnitLevel>1</UnitLevel>
+		<!-- EDIT ADDED -->
+		<Trait1>ConUncommonCav</Trait1>
 		<ObstructionRadiusX>0.9900</ObstructionRadiusX>
 		<ObstructionRadiusZ>0.9900</ObstructionRadiusZ>
 		<FormationCategory>Body</FormationCategory>
@@ -86681,7 +86705,8 @@
 			<Name>RangedAttack</Name>
 			<Damage>6.000000</Damage>
 			<ROF>0.000000</ROF>
-			<MaxRange>18.000000</MaxRange>
+			<MaxRange>20.000000</MaxRange>
+			<!-- <MaxRange>18.000000</MaxRange> -->
 			<DamageType>Ranged</DamageType>
 			<Projectile>Proj_SlingRock</Projectile>
 			<MaxHeight>2.000000</MaxHeight>
@@ -86915,7 +86940,8 @@
 		<Bounty>4.0000</Bounty>
 		<Cost resourcetype ='Wood'>240.0000</Cost>
 		<!-- <Cost resourcetype ='Wood'>300.0000</Cost> -->
-		<Cost resourcetype ='Gold'>100.0000</Cost>
+		<Cost resourcetype ='Gold'>80.0000</Cost>
+		<!-- <Cost resourcetype ='Gold'>100.0000</Cost> -->
 		<MaxContained>12</MaxContained>
 		<AllowedAge>2</AllowedAge>
 		<VisualScale>1.0000</VisualScale>
@@ -87000,6 +87026,8 @@
 		<UnitLevel>2</UnitLevel>
 		<PopulationCount>4</PopulationCount>
 		<Trait1>Javalins</Trait1>
+		<!-- EDIT ADDED -->
+		<Trait2>Shields</Trait2>
 		<Trait3>ArmorLgt</Trait3>
 		<Trait4>Gear</Trait4>
 		<VanTrait1>VanityWeapon</VanTrait1>
@@ -87294,8 +87322,10 @@
 		<ObstructionRadiusX>1.9900</ObstructionRadiusX>
 		<ObstructionRadiusZ>1.9900</ObstructionRadiusZ>
 		<FormationCategory>Body</FormationCategory>
-		<MaxVelocity>8.0000</MaxVelocity>
-		<MaxRunVelocity>12.0000</MaxRunVelocity>
+		<MaxVelocity>8.5000</MaxVelocity>
+		<MaxRunVelocity>12.7500</MaxRunVelocity>
+		<!-- <MaxVelocity>8.0000</MaxVelocity>
+		<MaxRunVelocity>12.0000</MaxRunVelocity> -->
 		<MovementType>water</MovementType>
 		<TurnRate>3.0000</TurnRate>
 		<TurnRadius>0.0000</TurnRadius>
@@ -87341,7 +87371,8 @@
 		<UnitType>AbstractWarShip</UnitType>
 		<UnitType>UnitTypeShipAntiShip1</UnitType>
 		<UnitType>EquipmentFilterEconomy</UnitType>
-		<Armor type ='Ranged' value ='0.5000'/>
+		<Armor type ='Ranged' value ='0.7000'/>
+		<!-- <Armor type ='Ranged' value ='0.5000'/> -->
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>ObscuredByUnits</Flag>
 		<Flag>TieToWaterSurface</Flag>
@@ -87899,6 +87930,7 @@
 		<UnitType>AbstractArtillery</UnitType>
 		<UnitType>CountsTowardMilitaryScore</UnitType>
 		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>UnitTypeSiegeTrebuchet1</UnitType>
 		<UnitType>AbstractTransportable</UnitType>
 		<UnitType>ConvertableSiege</UnitType>
 		<Armor type ='Ranged' value ='0.8500'/>
@@ -92772,9 +92804,11 @@
 		<LOS>20.0000</LOS>
 		<ProjectileProtoUnit>Proj_SpearPeltast</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
-		<TrainPoints>11.0000</TrainPoints>
+		<TrainPoints>10.0000</TrainPoints>
+		<!-- <TrainPoints>11.0000</TrainPoints> -->
 		<Bounty>1.0000</Bounty>
-		<Cost resourcetype ='Wood'>45.0000</Cost>
+		<Cost resourcetype ='Wood'>40.0000</Cost>
+		<!-- <Cost resourcetype ='Wood'>45.0000</Cost> -->
 		<Cost resourcetype ='Gold'>5.0000</Cost>
 		<CarryCapacity resourcetype ='Food'>100.0000</CarryCapacity>
 		<AllowedAge>1</AllowedAge>
@@ -92825,11 +92859,13 @@
 			<Name>RangedAttack</Name>
 			<Damage>5.000000</Damage>
 			<ROF>0.000000</ROF>
-			<MaxRange>18.000000</MaxRange>
+			<MaxRange>20.000000</MaxRange>
+			<!-- <MaxRange>18.000000</MaxRange> -->
 			<DamageType>Ranged</DamageType>
 			<MaxHeight>2.000000</MaxHeight>
 			<ImpactEffect>effects\impacts\meleelite</ImpactEffect>
-			<DamageBonus type ='AbstractArcher'>3.500000</DamageBonus>
+			<DamageBonus type ='AbstractArcher'>4.500000</DamageBonus>
+			<!-- <DamageBonus type ='AbstractArcher'>3.500000</DamageBonus> -->
 		</ProtoAction>
 	</Unit>
 	<Unit id ='1300' name ='No_Inf_Axeman'>
@@ -93590,7 +93626,8 @@
 		<UnitType>AbstractTransportable</UnitType>
 		<UnitType>UnitTypeSiegeRam1</UnitType>
 		<UnitType>EquipmentFilterMilitary</UnitType>
-		<Armor type ='Ranged' value ='0.7000'/>
+		<Armor type ='Ranged' value ='0.8500'/>
+		<!-- <Armor type ='Ranged' value ='0.7000'/> -->
 		<Armor type ='Hand' value ='0.3000'/>
 		<Armor type ='Cavalry' value ='0.3000'/>
 		<Flag>CollidesWithProjectiles</Flag>
@@ -93608,16 +93645,20 @@
 		<Tactics>meleeram.tactics</Tactics>
 		<ProtoAction>
 			<Name>BuildingAttack</Name>
-			<DamageBonus type ='Building'>3.000000</DamageBonus>
-			<Damage>36.000000</Damage>
+			<DamageBonus type ='Building'>2.000000</DamageBonus>
+			<Damage>54.000000</Damage>
+			<!-- <DamageBonus type ='Building'>3.000000</DamageBonus>
+			<Damage>36.000000</Damage> -->
 			<ROF>0.000000</ROF>
 			<DamageType>Siege</DamageType>
 			<ImpactEffect>effects\impacts\siege1</ImpactEffect>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<Damage>36.000000</Damage>
-			<DamageBonus type ='Building'>3.000000</DamageBonus>
+			<Damage>54.000000</Damage>
+			<DamageBonus type ='Building'>2.000000</DamageBonus>
+			<!-- <Damage>36.000000</Damage>
+			<DamageBonus type ='Building'>3.000000</DamageBonus> -->
 			<DamageType>Siege</DamageType>
 		</ProtoAction>
 	</Unit>
@@ -94487,7 +94528,7 @@
 		<UnitType>UnitTypeBldgEmpowerable</UnitType>
 		<UnitType>EquipmentFilterEconomy</UnitType>
 		<Armor type ='Ranged' value ='0.8000'/>
-		<Train row ='0' page ='0' column ='4'>UnitTypeShipSiege1</Train>
+		<!-- <Train row ='0' page ='0' column ='4'>UnitTypeShipSiege1</Train> -->
 		<Train row ='0' page ='0' column ='2'>UnitTypeShipBasic1</Train>
 		<Train row ='0' page ='0' column ='1'>UnitTypeShipUtility1</Train>
 		<Train row ='0' page ='0' column ='0'>UnitTypeShipFishing1</Train>
@@ -106715,8 +106756,8 @@
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\VendorFactionBlue_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarVendorFactionBlue_ua</PortraitIcon>
-		<RolloverTextID>140202</RolloverTextID>
-		<ShortRolloverTextID>140203</ShortRolloverTextID>
+		<RolloverTextID>100210</RolloverTextID>
+		<ShortRolloverTextID>100210</ShortRolloverTextID>
 		<InitialHitpoints>10000.0000</InitialHitpoints>
 		<MaxHitpoints>10000.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
@@ -108883,8 +108924,8 @@
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\VendorFactionBlue_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarVendorFactionBlue_ua</PortraitIcon>
-		<RolloverTextID>100180</RolloverTextID>
-		<ShortRolloverTextID>100181</ShortRolloverTextID>
+		<RolloverTextID>100208</RolloverTextID>
+		<ShortRolloverTextID>100208</ShortRolloverTextID>
 		<InitialHitpoints>10000.0000</InitialHitpoints>
 		<MaxHitpoints>10000.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
@@ -111868,8 +111909,8 @@
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\VendorFactionBlue_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarVendorFactionBlue_ua</PortraitIcon>
-		<RolloverTextID>140102</RolloverTextID>
-		<ShortRolloverTextID>140103</ShortRolloverTextID>
+		<RolloverTextID>100209</RolloverTextID>
+		<ShortRolloverTextID>100209</ShortRolloverTextID>
 		<InitialHitpoints>10000.0000</InitialHitpoints>
 		<MaxHitpoints>10000.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
@@ -111938,8 +111979,8 @@
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\VendorFactionBlue_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarVendorFactionBlue_ua</PortraitIcon>
-		<RolloverTextID>140202</RolloverTextID>
-		<ShortRolloverTextID>140203</ShortRolloverTextID>
+		<RolloverTextID>100209</RolloverTextID>
+		<ShortRolloverTextID>100209</ShortRolloverTextID>
 		<InitialHitpoints>10000.0000</InitialHitpoints>
 		<MaxHitpoints>10000.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
@@ -115789,7 +115830,7 @@
 		<Train row ='0' page ='0' column ='2'>UnitTypeShipBasic1</Train>
 		<Train row ='0' page ='0' column ='1'>UnitTypeShipUtility1</Train>
 		<Train row ='0' page ='0' column ='0'>UnitTypeShipFishing1</Train>
-		<Train row ='0' page ='0' column ='4'>UnitTypeShipAntiShip1</Train>
+		<!-- <Train row ='0' page ='0' column ='4'>UnitTypeShipAntiShip1</Train> -->
 		<Tech row ='1' page ='0' column ='0'>TechFishingBoat1</Tech>
 		<Tech row ='1' page ='0' column ='0'>TechFishingBoat2</Tech>
 		<Tech row ='1' page ='0' column ='0'>TechFishingBoat3</Tech>
@@ -126124,11 +126165,11 @@
 		<DisplayNameID>400190</DisplayNameID>
 		<EditorNameID>400191</EditorNameID>
 		<PopulationCapAddition>0</PopulationCapAddition>
-		<ObstructionRadiusX>4.0000</ObstructionRadiusX>
-		<ObstructionRadiusZ>4.0000</ObstructionRadiusZ>
+		<ObstructionRadiusX>8.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>8.0000</ObstructionRadiusZ>
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
-		<AnimFile>Celeste/CivRoman/Buildings/Capital/BasicStore/BasicStoreV1.xml</AnimFile>
+		<AnimFile>Celeste/CivRoman/Buildings/Capital/RomanForge/RomanForge.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
@@ -126180,7 +126221,7 @@
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
 		<Flag>TieAnimTimeToBuildPercent</Flag>
-		<Flag>BringsUpVendorDialog</Flag>
+		<!-- <Flag>BringsUpVendorDialog</Flag> -->
 		<Flag>DisplayConstructionHammerVendorIcon</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -128628,5 +128669,116 @@
 			<DamageType>Hand</DamageType>
 			<DamageBonus type ='AbstractCavalry'>1.500000</DamageBonus>
 		</ProtoAction>
+	</Unit>
+	<!-- Bahram Statue -->
+	<Unit id ='2219' name ='Van_Cap_Statue_Bahram'>
+		<DBID>4073</DBID>
+		<DisplayNameID>440351</DisplayNameID>
+		<EditorNameID>440352</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>8.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>8.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\CivGeneric\Decorations\Statue\Bahram\BahramStatue.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>Celeste\UserInterface\Icons\Vanity\BahramStatue_ua</Icon>
+		<PortraitIcon>Celeste\UserInterface\Icons\Vanity\AvatarBahramStatue_ua</PortraitIcon>
+		<RolloverTextID>440349</RolloverTextID>
+		<ShortRolloverTextID>440350</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>5.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Van_Cap_Statue_Learicorn</SoundFile>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>PaintTextureWhenPlacing</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>RotateInPlace</Flag>
+		<Flag>Invulnerable</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>Tracked</Flag>
+		<Command>Delete</Command>
+	</Unit>
+	<Unit id ='2220' name ='Van_Cap_SummerCrocodile'>
+		<DBID>4074</DBID>
+		<DisplayNameID>202236</DisplayNameID>
+		<EditorNameID>202238</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>1.0500</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.0500</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\SummerEvent\Crocodile\SummerCrocodile_Cap.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>UserInterface\Icons\Units\Gaia\Crocodile64_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Units\Gaia\AvatarCrocodile_ua</PortraitIcon>
+		<RolloverTextID>202237</RolloverTextID>
+		<ShortRolloverTextID>202237</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<VisualScale>1.5000</VisualScale>
+		<LOS>12.0000</LOS>
+		<BuildPoints>5.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Con_Inf_CrocodileRampage</SoundFile>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>RotateInPlace</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>Tracked</Flag>
+		<Command>Delete</Command>
 	</Unit>
 </Proto>

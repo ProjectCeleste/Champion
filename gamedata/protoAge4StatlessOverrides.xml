@@ -45,6 +45,10 @@
 		<Cost resourcetype="Gold">50.0000</Cost>
 		<MaxHitpoints>420.0000</MaxHitpoints>
 		<Armor type ='Ranged' value ='0.4000'/>
+		<ProtoAction>
+			<Name>RangedAttack</Name>
+			<DamageBonus type ='UnitTypeVillager1'>1.250000</DamageBonus>
+		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Cav_Podromos">
 		<MaxHitpoints>400.0000</MaxHitpoints>
@@ -153,11 +157,11 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Bldg_Temple3">
 		<RolloverTextID>110159</RolloverTextID>
-		<BuildPoints>250.0000</BuildPoints>
+		<BuildPoints>200.0000</BuildPoints>
 		<Cost resourcetype="Wood">1000.0000</Cost>
 		<Cost resourcetype="Gold">1000.0000</Cost>
 		<Cost resourcetype="Food">1000.0000</Cost>
-		<Cost resourcetype="Stone">800.0000</Cost>
+		<Cost resourcetype="Stone">600.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Inf_Axeman">
 		<MaxHitpoints>210.0000</MaxHitpoints>
@@ -2787,8 +2791,8 @@
 	<!-- ================-->
 	<!-- Town Centers -->
 	<ProtoUnitOverride name="Gr_Bldg_TownCenter">
-		<Cost resourcetype="Wood">400.0000</Cost>
-		<Cost resourcetype="Stone">400.0000</Cost>
+		<!-- <Cost resourcetype="Wood">400.0000</Cost>
+		<Cost resourcetype="Stone">400.0000</Cost> -->
 		<MaxHitpoints>5500.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -2800,8 +2804,8 @@
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Bldg_TownCenter">
-		<Cost resourcetype="Wood">400.0000</Cost>
-		<Cost resourcetype="Stone">400.0000</Cost>
+		<!-- <Cost resourcetype="Wood">400.0000</Cost>
+		<Cost resourcetype="Stone">400.0000</Cost> -->
 		<MaxHitpoints>5500.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -2813,8 +2817,8 @@
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Bldg_TownCenter">
-		<Cost resourcetype="Wood">400.0000</Cost>
-		<Cost resourcetype="Stone">400.0000</Cost>
+		<!-- <Cost resourcetype="Wood">400.0000</Cost>
+		<Cost resourcetype="Stone">400.0000</Cost> -->
 		<MaxHitpoints>5500.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -2826,8 +2830,8 @@
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Bldg_TownCenter">
-		<Cost resourcetype="Wood">400.0000</Cost>
-		<Cost resourcetype="Stone">400.0000</Cost>
+		<!-- <Cost resourcetype="Wood">400.0000</Cost>
+		<Cost resourcetype="Stone">400.0000</Cost> -->
 		<MaxHitpoints>5500.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -2839,8 +2843,8 @@
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Bldg_TownCenter">
-		<Cost resourcetype="Wood">400.0000</Cost>
-		<Cost resourcetype="Stone">400.0000</Cost>
+		<!-- <Cost resourcetype="Wood">400.0000</Cost>
+		<Cost resourcetype="Stone">400.0000</Cost> -->
 		<MaxHitpoints>5500.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -2852,8 +2856,8 @@
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Bldg_TownCenter">
-		<Cost resourcetype="Wood">400.0000</Cost>
-		<Cost resourcetype="Stone">400.0000</Cost>
+		<!-- <Cost resourcetype="Wood">400.0000</Cost>
+		<Cost resourcetype="Stone">400.0000</Cost> -->
 		<MaxHitpoints>5500.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -2865,8 +2869,8 @@
 		<LOS>36.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_TownCenter">
-		<Cost resourcetype="Wood">400.0000</Cost>
-		<Cost resourcetype="Stone">400.0000</Cost>
+		<!-- <Cost resourcetype="Wood">400.0000</Cost>
+		<Cost resourcetype="Stone">400.0000</Cost> -->
 		<MaxHitpoints>5500.0000</MaxHitpoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -3325,31 +3329,31 @@
 	<!-- Armories -->
 	<ProtoUnitOverride name="Gr_Bldg_Armory">
 		<BuildPoints>60.0000</BuildPoints>
-		<Cost resourcetype="Wood">250.0000</Cost>
+		<!-- <Cost resourcetype="Wood">250.0000</Cost> -->
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Bldg_Armory">
 		<BuildPoints>60.0000</BuildPoints>
-		<Cost resourcetype="Wood">250.0000</Cost>
+		<!-- <Cost resourcetype="Wood">250.0000</Cost> -->
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Bldg_Armory">
 		<BuildPoints>60.0000</BuildPoints>
-		<Cost resourcetype="Wood">250.0000</Cost>
+		<!-- <Cost resourcetype="Wood">250.0000</Cost> -->
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Bldg_Armory">
 		<BuildPoints>60.0000</BuildPoints>
-		<Cost resourcetype="Wood">250.0000</Cost>
+		<!-- <Cost resourcetype="Wood">250.0000</Cost> -->
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_Armory">
 		<BuildPoints>60.0000</BuildPoints>
-		<Cost resourcetype="Wood">250.0000</Cost>
+		<!-- <Cost resourcetype="Wood">250.0000</Cost> -->
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Bldg_Armory">
 		<BuildPoints>60.0000</BuildPoints>
-		<Cost resourcetype="Wood">250.0000</Cost>
+		<!-- <Cost resourcetype="Wood">250.0000</Cost> -->
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Bldg_Armory">
 		<BuildPoints>60.0000</BuildPoints>
-		<Cost resourcetype="Wood">250.0000</Cost>
+		<!-- <Cost resourcetype="Wood">250.0000</Cost> -->
 	</ProtoUnitOverride>
 	<!-- ================-->
 	<!-- Wonders -->

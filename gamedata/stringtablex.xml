@@ -6922,9 +6922,9 @@
 		<!-- <string _locid="56988">Villagers gather 9% more Gold from Gold Deposits</string>
 		<string _locid="56989">Villagers gather 12% more Gold from Gold Deposits</string>
 		<string _locid="56990">Villagers gather 15% more Gold from Gold Deposits</string> -->
-		<string _locid="56991">Villagers gather Stone 15% faster from Stone Mines, carry 15% more and have 30% conservation</string>
-		<string _locid="56992">Villagers gather Stone 20% faster from Stone Mines, carry 20% more and have 40% conservation</string>
-		<string _locid="56993">Villagers gather Stone 25% faster from Stone Mines, carry 25% more and have 50% conservation</string>
+		<string _locid="56991">Villagers gather Stone 15% faster from Stone Mines, carry 30% more and have 70% conservation</string>
+		<string _locid="56992">Villagers gather Stone 20% faster from Stone Mines, carry 40% more and have 85% conservation</string>
+		<string _locid="56993">Villagers gather Stone 25% faster from Stone Mines, carry 50% more and have 100% conservation</string>
 		<!-- <string _locid="56991">Villagers gather 15% more Stone from Stone Mines</string>
 		<string _locid="56992">Villagers gather 20% more Stone from Stone Mines</string>
 		<string _locid="56993">Villagers gather 25% more Stone from Stone Mines</string> -->
@@ -10076,7 +10076,8 @@
 		<string _locid="60578">To train this unit yourself, acquire Blademaster Khaba for your Advisor Hall.</string>
 		<!-- <string _locid="60578">To train this unit yourself, acquire Blademaster Khaba for your Advisor Hall. Advisors require a premium civilization.</string> -->
 		<string _locid="60579" symbol="cStringInsufficientHDSpaceToLaunchQuest">You have insufficient hard drive space to launch a quest. Please free at least 100 MB of hard drive space.</string>
-		<string _locid="60580">Can only be sold to a store.</string>
+		<string _locid="60580">Can only be sold to a store. \n...or can it?</string>
+		<!-- <string _locid="60580">Can only be sold to a store.</string> -->
 		<string _locid="60581">Villagers gather Wood 12% faster from Trees, carry 12% more and have 25% conservation</string>
 		<!-- <string _locid="60581">Villagers gather 8% more Wood from Trees.</string> -->
 		<string _locid="60582" symbol="cStringTradeInitiate">%s would like to trade with you.</string>
@@ -14691,7 +14692,7 @@
 		<string _locid="66350">Priests of the Empire</string>
 		<string _locid="66351">Summons 7 Priests highly effective at conversion</string>
 		<string _locid="66352">Rampaging Crocodile</string>
-		<string _locid="66353">Powerful Attack Wolf</string>
+		<string _locid="66353">Powerful Attack Crocodile</string>
 		<string _locid="66354">Rampaging Crocodile</string>
 		<string _locid="66355">Con_Inf_CrocodileRampage__</string>
 		<string _locid="66356">Crocodile Rampage</string>
@@ -17023,6 +17024,10 @@
 		<string _locid="100205">General Tamaya</string>
 		<string _locid="100206">Medjay Tambal</string>
 		<string _locid="100207">Ashoka&apos;s Golden Gorget</string>
+		<!-- == -->
+		<string _locid="100208">Displays Available Vanity \n\n● Only available during the &lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt;.</string>
+		<string _locid="100209">Displays Available Vanity \n\n● Only available during the &lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt;.</string>
+		<string _locid="100210">Displays Available Vanity \n\n● Only available during the &lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt;.</string>
 		<!-- ====================================================-->
 		<!-- Celeste PVP Balance Changes -->
 		<string _locid="110028">Improves &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
@@ -17374,6 +17379,20 @@
 		<string _locid="140248">Visit our website for more information.</string>
 		<string _locid="140249">Ranked PvP matches are not allowed in LAN mode or with Hamachi.</string>
 		<!-- ==================================================== -->
+		<!-- Roman Forge -->
+		<string _locid="140260">Gear Dismantler</string>
+		<string _locid="140261">Dismantle</string>
+		<string _locid="140262" symbol="cStringGearDismantlerConfirm">Are you sure you want to dismantle your item? \nThis will destroy your item in the process and cannot be undone.</string>
+		<string _locid="140263" symbol="cStringNoDismantle">You cannot dismantle this item. Store-bought, Event and Questline completion reward equipment cannot be dismantled.</string>
+		<string _locid="140264">Drag and drop any equipment of your choice to convert it to different materials. The type and amount of materials varies based on your item's type, level and rarity. \n \nRemember, store-bought, Event and Questline completion reward Legendary equipment cannot be dismantled.</string>
+		<string _locid="140265">Rarity Levels</string>
+		<string _locid="140266">Dismantling Explained</string>
+		<string _locid="140267" symbol="cStringDismantleItemName">%s - Level %d</string>
+		<string _locid="140268" symbol="cStringDismantleButton">Dismantle</string>
+		<string _locid="140269" symbol="cStringDismantleRetrieveButton">Retrieve</string>
+		<string _locid="140270" symbol="cStringDismantleRetrieveButtonTooltip">Click to retrieve all materials at once and add them to your inventory.</string>
+		<string _locid="140271" symbol="cStringDismantleMaterialsFull">You need to retrieve all materials first before you can dismantle another item.</string>
+		<!-- ==================================================== -->
 		<!-- Bahram's Lottery -->
 		<string _locid="140280">Bahram&apos;s Lottery</string>
 		<string _locid="140281">Welcome to Bahram&apos;s Lottery! Every week, one lucky ticket will win the Jackpot! \n\n\n The more tickets I sell, the more money you win! Soon you may be as rich as me! \n\n\n\n As a good friend once told me, we are the architects of our own fortune. If you do not play with Bahram, then you cannot win from Bahram!</string>
@@ -17434,6 +17453,23 @@
 		<string _locid="140335">Win the coin jackpot!</string>
 		<string _locid="140336">Win exclusive gear!</string>
 		<string _locid="140337">Pay fealty to Bahram!</string>
+		<!-- ====================================================-->
+		<!-- Dismantler UI Guide -->
+		<string _locid="140370">Gear Dismantler</string>
+		<string _locid="140371">Dismantler Output Guide</string>
+		<string _locid="140372">Material Types Guide</string>
+		<string _locid="140373">Basic Materials</string>
+		<string _locid="140374">Advanced Materials</string>
+		<string _locid="140375">Item Type</string>
+		<string _locid="140376">Here you can find which materials you get from dismantling each type of gear. \nThe higher your item's stats, the more materials you get for dismantling it.</string>
+		<string _locid="140377" symbol="cStringDismantlerGuidePage">Page %d/%d</string>
+		<string _locid="140378">Page 2/7</string>
+		<string _locid="140379">Page 3/7</string>
+		<string _locid="140380">Page 4/7</string>
+		<string _locid="140381">Page 5/7</string>
+		<string _locid="140382">Page 6/7</string>
+		<string _locid="140383">Page 7/7</string>
+		<string _locid="140384">Item Rarity</string>
 		<!-- ====================================================-->
 		<!-- Bahram's Bulk Bundles Store -->
 		<string _locid="140390">Sells materials in bulk for coin</string>
@@ -17571,10 +17607,10 @@
 		<string _locid="150066">Harjars are 25% more resistant to pierce, crush and splash damage</string>
 		<string _locid="150067">Harjars are 20% more resistant to pierce, crush and splash damage</string>
 		<string _locid="150068">King Theode</string>
-		<string _locid="150069">Chief has 50% more health, regenerates 15.0 health every second and grants an additional 15%% health to nearby friendly units</string>
-		<string _locid="150070">Chief has 40% more health, regenerates 12.0 health every second and grants an additional 12%% health to nearby friendly units</string>
-		<string _locid="150071">Chief has 30% more health, regenerates 9.0 health every second and grants an additional 9%% health to nearby friendly units</string>
-		<string _locid="150072">Chief has 20% more health, regenerates 6.0 health every second and grants an additional 6%% health to nearby friendly units</string>
+		<string _locid="150069">Chief has 50% more health, regenerates 15.0 health every second and grants an additional 15% health to nearby friendly units</string>
+		<string _locid="150070">Chief has 40% more health, regenerates 12.0 health every second and grants an additional 12% health to nearby friendly units</string>
+		<string _locid="150071">Chief has 30% more health, regenerates 9.0 health every second and grants an additional 9% health to nearby friendly units</string>
+		<string _locid="150072">Chief has 20% more health, regenerates 6.0 health every second and grants an additional 6% health to nearby friendly units</string>
 		<string _locid="150073">Fisherman Finnbar</string>
 		<string _locid="150074">Fishing Boats cost 50% less, gather 20% faster and have 25% conservation</string>
 		<string _locid="150075">Fishing Boats cost 40% less, gather 16% faster and have 20% conservation</string>
@@ -17593,7 +17629,7 @@
 		<string _locid="150088">Aristocrat Apollonius</string>
 		<string _locid="150089">Cavalry units have 15% more health, attack 15% faster and are 20% more resistant to pierce damage, Sarissophoroi deal 100% more damage and can attack 100% farther</string>
 		<string _locid="150090">Prince Sesostris</string>
-		<string _locid="150091">Priests of Ptah convert 70% faster and farther, Priests of Set inflict Chaos in an area, Temples of Set and Ptah cost 70% less</string>
+		<string _locid="150091">Priests of Ptah convert units 50% faster and from 50% farther, Priests of Set inflict Chaos in an area, Temples of Set and Ptah cost 50% less</string>
 		<string _locid="150092">King Brennos</string>
 		<string _locid="150093">Champions are immune to snare and attack and move 15% faster</string>
 		<string _locid="150094">Rostam, Guardian of the Land</string>
@@ -17703,10 +17739,10 @@
 		<string _locid="150195">Shield Bearers have 30% more health and deal 30% bonus damage against buildings, Bowmen deal 55% more damage</string>
 		<string _locid="150196">Shield Bearers have 20% more health and deal 20% bonus damage against buildings, Bowmen deal 45% more damage</string>
 		<string _locid="150197">Engineer Farzana</string>
-		<string _locid="150198">Siege Towers attack 50% faster, deal 50% more damage and have +1 Area Damage when using their Ranged Attack</string>
-		<string _locid="150199">Siege Towers attack 40% faster, deal 40% more damage and have +1 Area Damage when using their Ranged Attack</string>
-		<string _locid="150200">Siege Towers attack 30% faster, deal 30% more damage and have +1 Area Damage when using their Ranged Attack</string>
-		<string _locid="150201">Siege Towers attack 20% faster, deal 20% more damage and have +1 Area Damage when using their Ranged Attack</string>
+		<string _locid="150198">Siege Towers attack 50% faster and farther and have +1 Area Damage when using their Ranged Attack</string>
+		<string _locid="150199">Siege Towers attack 40% faster and farther and have +1 Area Damage when using their Ranged Attack</string>
+		<string _locid="150200">Siege Towers attack 30% faster and farther and have +1 Area Damage when using their Ranged Attack</string>
+		<string _locid="150201">Siege Towers attack 20% faster and farther and have +1 Area Damage when using their Ranged Attack</string>
 		<string _locid="150202">Senior Architect Audun</string>
 		<string _locid="150203">Longhouses generate 1.0 wood per second and have 25% more health</string>
 		<string _locid="150204">Longhouses generate 0.75 wood per second and have 20% more health</string>
@@ -17842,6 +17878,46 @@
 		<string _locid="151025">Essence of Ra</string>
 		<string _locid="151026">Purchase these tickets for a chance to win the weekly Lottery</string>
 		<string _locid="151027">Bahram&apos;s Ticket</string>
+		<string _locid="151028">Animal Hides</string>
+		<string _locid="151029">Grain</string>
+		<string _locid="151030">Copper Ingots</string>
+		<string _locid="151031">Stone Blocks</string>
+		<string _locid="151032">Pine Planks</string>
+		<string _locid="151033">&lt;color=&quot;0.27 1.0 0.36&quot;&gt;Leather&lt;/color&gt;</string>
+		<string _locid="151034">&lt;color=&quot;0.27 1.0 0.36&quot;&gt;Olive Oil&lt;/color&gt;</string>
+		<string _locid="151035">&lt;color=&quot;0.27 1.0 0.36&quot;&gt;Bronze Ingots&lt;/color&gt;</string>
+		<string _locid="151036">&lt;color=&quot;0.27 1.0 0.36&quot;&gt;Granite Blocks&lt;/color&gt;</string>
+		<string _locid="151037">&lt;color=&quot;0.27 1.0 0.36&quot;&gt;Oak Planks&lt;/color&gt;</string>
+		<string _locid="151038">&lt;color=&quot;0.27 1.0 0.36&quot;&gt;Scrolls of Lore&lt;/color&gt;</string>
+		<string _locid="151039">&lt;color=&quot;0.27 1.0 0.36&quot;&gt;Work Tools&lt;/color&gt;</string>
+		<string _locid="151040">&lt;color=&quot;0.27 1.0 0.36&quot;&gt;Wool Cloth&lt;/color&gt;</string>
+		<string _locid="151041">&lt;color=&quot;0.27 1.0 0.36&quot;&gt;Resin Vials&lt;/color&gt;</string>
+		<string _locid="151042">&lt;color=&quot;0.27 1.0 0.36&quot;&gt;Garnets&lt;/color&gt;</string>
+		<string _locid="151043">&lt;color=&quot;0.24 0.60 1.0&quot;&gt;Fine Leather&lt;/color&gt;</string>
+		<string _locid="151044">&lt;color=&quot;0.24 0.60 1.0&quot;&gt;Spices&lt;/color&gt;</string>
+		<string _locid="151045">&lt;color=&quot;0.24 0.60 1.0&quot;&gt;Iron Ingots&lt;/color&gt;</string>
+		<string _locid="151046">&lt;color=&quot;0.24 0.60 1.0&quot;&gt;Concrete Blocks&lt;/color&gt;</string>
+		<string _locid="151047">&lt;color=&quot;0.24 0.60 1.0&quot;&gt;Ebony Planks&lt;/color&gt;</string>
+		<string _locid="151048">&lt;color=&quot;0.24 0.60 1.0&quot;&gt;Vellum Scripts&lt;/color&gt;</string>
+		<string _locid="151049">&lt;color=&quot;0.24 0.60 1.0&quot;&gt;Precision Tools&lt;/color&gt;</string>
+		<string _locid="151050">&lt;color=&quot;0.24 0.60 1.0&quot;&gt;Cotton Cloth&lt;/color&gt;</string>
+		<string _locid="151051">&lt;color=&quot;0.24 0.60 1.0&quot;&gt;Bitumen Glue&lt;/color&gt;</string>
+		<string _locid="151052">&lt;color=&quot;0.24 0.60 1.0&quot;&gt;Gemstones&lt;/color&gt;</string>
+		<string _locid="151053">&lt;color=0.80 0.32 1.0&gt;Arctic Fox Furs&lt;/color&gt;</string>
+		<string _locid="151054">&lt;color=0.80 0.32 1.0&gt;White Honey&lt;/color&gt;</string>
+		<string _locid="151055">&lt;color=0.80 0.32 1.0&gt;Pure Gold Ingots&lt;/color&gt;</string>
+		<string _locid="151056">&lt;color=0.80 0.32 1.0&gt;Obsidian Blocks&lt;/color&gt;</string>
+		<string _locid="151057">&lt;color=0.80 0.32 1.0&gt;Guayacan Planks&lt;/color&gt;</string>
+		<string _locid="151058">&lt;color=0.80 0.32 1.0&gt;Illuminated Codexes&lt;/color&gt;</string>
+		<string _locid="151059">&lt;color=0.80 0.32 1.0&gt;Archimedes&apos; Tools&lt;/color&gt;</string>
+		<string _locid="151060">&lt;color=0.80 0.32 1.0&gt;Silk Cloth&lt;/color&gt;</string>
+		<string _locid="151061">&lt;color=0.80 0.32 1.0&gt;Philosopher&apos;s Stones&lt;/color&gt;</string>
+		<string _locid="151062">&lt;color=0.80 0.32 1.0&gt;Flawless Diamonds&lt;/color&gt;</string>
+		<string _locid="151063">&lt;color=1.0 0.66 0.25&gt;Immaculate Pearls&lt;/color&gt;</string>
+		<string _locid="151064">&lt;color=1.0 0.66 0.25&gt;Vitruvius&apos; Tools&lt;/color&gt;</string>
+		<string _locid="151065">&lt;color=1.0 0.66 0.25&gt;Ostanes&apos; Stones&lt;/color&gt;</string>
+		<string _locid="151066">&lt;color=1.0 0.66 0.25&gt;Muslin Cloth&lt;/color&gt;</string>
+		<string _locid="151067">&lt;color=1.0 0.66 0.25&gt;Engraved Plates&lt;/color&gt;</string>
 		<!-- ==================================================== -->
 		<!-- Celeste Chat Channel -->
 		<string _locid="160121">PVP</string>
@@ -18200,6 +18276,8 @@
 		<string _locid="190008">Ce_Arc_CyprusTheGreat_GeneralArcher__</string>
 		<string _locid="190009">Holy Man Magus</string>
 		<string _locid="190010">SPC_CyrusPriest__</string>
+		<string _locid="190011">Extremely Tasty Carrot</string>
+		<string _locid="190012">Overflowing Fruit Wagon</string>
 		<!-- ==================================================== -->
 		<!-- Sparta/Crete Dialog -->
 		<string _locid="191000">Earn rewards by playing %s!</string>
@@ -18325,7 +18403,7 @@
 		<!-- ==================================================== -->
 		<!-- New Region Shortcuts -->
 		<string _locid="200100">Travel to the &lt;color=1.0 1.0 0.0&gt;Tarsos&lt;/color&gt; region, where you can access Bahram&apos;s Lottery, plus high-level and Legendary quests.</string>
-		<string _locid="200101">Travel to the &lt;color=1.0 1.0 0.0&gt;City of Rome&lt;/color&gt; region, where you can access high-level and Legendary quests. (and more coming soon!)</string>
+		<string _locid="200101">Travel to the &lt;color=1.0 1.0 0.0&gt;City of Rome&lt;/color&gt; region, where you can access the Gear Dismantler, plus high-level and Legendary quests.</string>
 		<string _locid="200102">Italy</string>
 		<string _locid="200103">India</string>
 		<string _locid="200104">Celtica</string>
@@ -18688,6 +18766,9 @@
 		<string _locid="201271">Research Fortified Market (Champion Mode)</string>
 		<string _locid="201272">Research Gift of Morrigan (Champion Mode)</string>
 		<string _locid="201273">Select All Roman Engineers</string>
+		<string _locid="201274">Select All Egyptian Priestesses of Ra</string>
+		<string _locid="201275">Select All Celtic Druids</string>
+		<string _locid="201276">Select All Roman Clinicuses</string>
 		<!-- ====================================================-->
 		<!-- New Server Tooltips (202001-205000) -->
 		<!-- ==================================================== -->
@@ -18920,6 +19001,14 @@
 		<string _locid="202229">Ashur&apos;s Rudder of the Solstice</string>
 		<string _locid="202230">Ashur&apos;s Arrows of the Solstice</string>
 		<string _locid="202231">Ishtar&apos;s Divine Wine of the Solstice</string>
+		<!-- Summer Event 2023 -->
+		<string _locid="202232">Bek</string>
+		<string _locid="202233">Bek's Wife</string>
+		<string _locid="202234">Bek's Goat</string>
+		<string _locid="202235">Bek's House</string>
+		<string _locid="202236">Snappie the Summer Crocodile</string>
+		<string _locid="202237">Likes to cook his food in a croc-pot</string>
+		<string _locid="202238">Van_Cap_SummerCrocodile_</string>
 		<!-- ====================================================-->
 		<!-- New Gaia (205001-207000) -->
 		<!-- ==================================================== -->
@@ -19008,6 +19097,15 @@
 		<string _locid="208127">5 &lt;color=1.0 1.0 0.0&gt;Abominable Snowman Champion&lt;/color&gt; (Consumable)</string>
 		<string _locid="208128">&lt;color=1.0 1.0 0.0&gt;Wooly Mammoth&lt;/color&gt; (Recipe)</string>
 		<string _locid="208129">&lt;color=1.0 1.0 0.0&gt;Walls of the Piercing Frost&lt;/color&gt; (Recipe)</string>
+		<!-- Summer -->
+		<string _locid="208130">500 &lt;color=1.0 1.0 0.0&gt;Summer Points&lt;/color&gt;</string>
+		<string _locid="208131">1,000 &lt;color=1.0 1.0 0.0&gt;Summer Points&lt;/color&gt;</string>
+		<string _locid="208132">15 &lt;color=1.0 1.0 0.0&gt;Egyptian Dye&lt;/color&gt;</string>
+		<string _locid="208133">15 &lt;color=1.0 1.0 0.0&gt;Essence of Ra&lt;/color&gt;</string>
+		<string _locid="208134">15 &lt;color=1.0 1.0 0.0&gt;King Cobra Venom&lt;/color&gt;</string>
+		<string _locid="208135">15 &lt;color=1.0 1.0 0.0&gt;Melting Iron&lt;/color&gt;</string>
+		<string _locid="208136">15 &lt;color=1.0 1.0 0.0&gt;Sun Shard&lt;/color&gt;</string>
+		<string _locid="208137">3 &lt;color=1.0 0.66 0.25&gt;Summer Legendary Treasure Chests&lt;/color&gt; and 5,000 &lt;color=1.0 1.0 0.0&gt;Coin&lt;/color&gt;</string>
 		<!-- Section 2 - Player Stats -->
 		<string _locid="208201">Quests Completed:</string>
 		<string _locid="208202">Legendary</string>
@@ -19025,7 +19123,7 @@
 		<string _locid="208308">The Greek Revolt</string>
 		<string _locid="208309">Brennos and Comontorios</string>
 		<string _locid="208310">Conquest of the Nine Realms</string>
-		<string _locid="208311">Helping Cyrus The Great</string>
+		<string _locid="208311">Return to Tarsos</string>
 		<string _locid="208312">The Persian Prince</string>
 		<string _locid="208313">Treasures of The Nile</string>
 		<string _locid="208314">General Zu&apos;s Glory Days</string>
@@ -19047,9 +19145,10 @@
 		<string _locid="208329">Complete the quest &lt;color=1.0 1.0 0.0&gt;Cataclysm&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   Emissary to Argos&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Starting Quest Requirements: \n \n Complete the following quests: \n  Defend Mycenae! (Greeks) \n  Defend Egypt! (Egyptians) \n  Defend Massalia! (Celts) \n  Defend Capua! (Romans) \n \n - Other civilizations have this quest unlocked by default.</string>
 		<string _locid="208330">Complete the quest &lt;color=1.0 1.0 0.0&gt;Kicking The Hornets&apos; Nest&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   The Fertile Crescent Booster Pack&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;20&lt;/color&gt;</string>
 		<string _locid="208331">Complete the quest &lt;color=1.0 1.0 0.0&gt;The Cauldron of War&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   Northern Invasion Booster Pack&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;20&lt;/color&gt;</string>
-		<string _locid="208332">Complete the quest &lt;color=1.0 1.0 0.0&gt;Mileto: Desperate Escape&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   The Greek Revolt&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;30&lt;/color&gt;</string>
+		<string _locid="208332">Complete the quest &lt;color=1.0 1.0 0.0&gt;Miletus: Desperate Escape&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   The Greek Revolt&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;30&lt;/color&gt;</string>
 		<string _locid="208333">Complete the quest &lt;color=1.0 1.0 0.0&gt;Conquest of the 9 Realms&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   Rumors in the North&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;29&lt;/color&gt;</string>
-		<string _locid="208334">Complete the quest &lt;color=1.0 1.0 0.0&gt;Assist Persia&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   Helping Cyrus The Great&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;20&lt;/color&gt;</string>
+		<string _locid="208334">Complete the quest &lt;color=1.0 1.0 0.0&gt;Tremendous Tarsosian Treasure Troves&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   Return to Tarsos&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;20&lt;/color&gt;</string>
+		<!-- <string _locid="208334">Complete the quest &lt;color=1.0 1.0 0.0&gt;Assist Persia&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   Helping Cyrus The Great&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;20&lt;/color&gt;</string> -->
 		<string _locid="208335">Complete the quest &lt;color=1.0 1.0 0.0&gt;Aiding King Brennos&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   The Adventures of Brennos and Comontorios&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;35&lt;/color&gt;</string>
 		<string _locid="208336">Complete the quest &lt;color=1.0 1.0 0.0&gt;Setredet&apos;s Sacrificial Arrows&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   Treasures of the Nile&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;40&lt;/color&gt;</string>
 		<string _locid="208337">Complete the quest &lt;color=1.0 1.0 0.0&gt;The Good Old Days&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   General Zu&apos;s Glory Days&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;40&lt;/color&gt;</string>
@@ -19260,6 +19359,7 @@
 		<string _locid="210004">Used to craft items and construct city buildings \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;1000&lt;/color&gt;</string>
 		<string _locid="210005">Used to craft items and construct city buildings \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;1500&lt;/color&gt;</string>
 		<string _locid="210006">Used to craft items and construct city buildings \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;2500&lt;/color&gt;</string>
+		<string _locid="210007">Used to craft items and construct city buildings \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;100&lt;/color&gt;</string>
 		<!-- == -->
 		<string _locid="210501">Effective against Ships and Buildings</string>
 		<string _locid="210502">Effective against Ships and Buildings</string>
@@ -19396,6 +19496,13 @@
 		<string _locid="290053">Achievements are tracked for each civilization separately.</string>
 		<string _locid="290054">Unlock an achievement for finishing each quest line!</string>
 		<string _locid="290055">Find The Quest Line Completion Rewards Menu Here</string>
+		<!-- Gear Dismantler -->
+		<string _locid="290056">Available Now in the City of Rome</string>
+		<string _locid="290057">The Gear Dismantler</string>
+		<string _locid="290058">Salvage your gear for materials!</string>
+		<string _locid="290059">Legendary materials!</string>
+		<string _locid="290060">Each item grants several materials</string>
+		<string _locid="290061">Find the Dismantler Here</string>
 		<!-- ====================================================-->
 		<!-- New cStrings (300001-400000) -->
 		<!-- ==================================================== -->
@@ -20124,10 +20231,10 @@
 		<string _locid="420104">Pompey The Great</string>
 		<string _locid="420105">Houses generate 1.25 Gold per second and 4 additional can be built, Officer units cost one less population</string>
 		<string _locid="420106">Crassus The Rich</string>
-		<string _locid="420107">Gallic Horsemen deal 20% more damage and train in 4% less time</string>
-		<string _locid="420108">Gallic Horsemen deal 16% more damage and train in 6% less time</string>
-		<string _locid="420109">Gallic Horsemen deal 12% more damage and train in 8% less time</string>
-		<string _locid="420110">Gallic Horsemen deal 8% more damage and train in 10% less time</string>
+		<string _locid="420107">Gallic Horsemen deal 20% more damage and train in 10% less time</string>
+		<string _locid="420108">Gallic Horsemen deal 16% more damage and train in 8% less time</string>
+		<string _locid="420109">Gallic Horsemen deal 12% more damage and train in 6% less time</string>
+		<string _locid="420110">Gallic Horsemen deal 8% more damage and train in 4% less time</string>
 		<string _locid="420111">Mark Antony</string>
 		<string _locid="420112">Auxilia Camp units cost 20% less and train in 20% less time</string>
 		<string _locid="420113">Auxilia Camp units cost 16% less and train in 16% less time</string>
@@ -20305,6 +20412,10 @@
 		<string _locid="430156">Trains Horsemen and Carpentoms</string>
 		<string _locid="430157">Walls of Severus</string>
 		<string _locid="430158">Royal Babylonian Fortifications</string>
+		<string _locid="430159">Zagrosian Heavy Gloves</string>
+		<string _locid="430160">Akkadian Heavy Gloves</string>
+		<string _locid="430161">Nordic Heavy Gloves</string>
+		<string _locid="430162">Mauryan Heavy Gloves</string>
 		<!-- ==================================================== -->
 		<!-- Campaign Strings (440001-450000) -->
 		<!-- ==================================================== -->
@@ -20337,7 +20448,7 @@
 		<string _locid="440023">Capuan Trader</string>
 		<!-- Capuan Store Items -->
 		<string _locid="440024">Capuan Forged Spear</string>
-		<string _locid="440025">Capuan Branded War Paint</string>
+		<string _locid="440025">Capuan Branded Warpaint</string>
 		<string _locid="440026">Capuan Belly Bow</string>
 		<string _locid="440027">Capuan Tailored Banner</string>
 		<string _locid="440028">Capuan Support Covers</string>
@@ -20494,6 +20605,21 @@
 		<string _locid="440346">Very, very abominable</string>
 		<string _locid="440347">Very, very abominable</string>
 		<string _locid="440348">Light Spear of the Piercing Frost</string>
+		<string _locid="440349">A statue of Bahram</string>
+		<string _locid="440350">A statue of Bahram</string>
+		<string _locid="440351">Bahram Statue</string>
+		<string _locid="440352">Van_Cap_Statue_Bahram__</string>
+		<string _locid="440353">Bahram&apos;s Mansion</string>
+		<string _locid="440354">Bahram&apos;s Caravan</string>
+		<string _locid="440355">A caravan carrying previous jewels</string>
+		<!-- Tooltip -->
+		<string _locid="440356">Return to Tarsos</string>
+		<string _locid="440357">\n \nBattle both the Babylonians and the Persians!</string>
+		<string _locid="440358">Fight on epic new battlegrounds!</string>
+		<string _locid="440359">New Exclusive Gear!</string>
+		<string _locid="440360">Available in the Tarsos region for level 20+ players. Ahura Mazda bless you!</string>
+		<string _locid="440361">Visit Tarsos</string>
+		<string _locid="440362">Are you sure you want to travel to Tarsos?</string>
 		<!-- Indian Civilization -->
 		<string _locid="500214" symbol="cStringCivNameIndian">Indian</string>
 		<string _locid="500215">Favorably located along the Silk Road between impassable mountains and lush jungles, the Indians connect the wonders of the Greeks and Egyptians with the advancements of the Chinese.\n \nThe Indians endure through the Ages positioned at the forefront of technology.\n \nAmass Food with abundant Plantations or train various elephants including the massive Juggernaut at the Mahout Camp.\n \nDevote offerings at the Shrine to spawn helpful monkeys.\n \nReact to any situation by researching specialized Choose One Technologies.\n \nAdvance through the Ages and control the world with the Indians!\n \n \n</string>
@@ -20506,7 +20632,7 @@
 		<string _locid="600004">Visit Discord</string>
 		<string _locid="600005">Visit our Forums and Discord for the latest updates and information!</string>
 		<!-- This is the patch notes string -->
-		<string _locid="600006">Changelog\n\n \n Quest Rotation System now available. \n\nBalance Changes:\n----------\n-\n----------\n\nSparta PvP Updates:\n----------\n-\n----------\n\nMap Updates:\n----------\n-\n----------\n\nQuest Updates:\n----------\n- Several Winter Archive Quest rewards adjusted:\n	- Legendary: Frozen Roman Snowmen (Archive):\n		Baseline: Empire Points increased to 100, from 80. Coin increased to 8000, from 4000.\n		Optional(s): Coin increased to 2000, from 1000.\n	- Legendary: Most Wonderful Time of the Year (Archive):\n		Baseline: Empire Points increased to 100, from 60. Coin increased to 8000, from 4000.\n		Optional(s): Coin increased to 2000, from 1000.\n	- Legendary: Io Saturnalia (Archive):\n		Baseline: Empire Points increased to 80, from 20. Coin increased to 4000, from 2500. One additional 2-star chest added.\n	- Legendary: You’ll Be Home for Yule (Archive):\n		Baseline: Empire Points increased to 80, from 20. Coin increased to 4000, from 2500. One additional 2-star chest added.\n	- Legendary: Impossibly Cold Cataclysm (Archive):\n		Baseline: Empire Points increased to 80, from 20. Coin increased to 4000, from 2500. One additional 2-star chest added.\n----------\n\nBugfixes:\n----------\n- Fixed an issue where the quest Legendary: Impossibly Cold Cataclysm (Archive) - or its optional objective - could not be completed.\n- Fixed an issue where the quest Legendary: Frozen Roman Snowmen (Archive) - could not be completed properly.\n- Fixed an issue with the quest Legendary: You'll Be Home For Yule (Archive) that prevent the quest from being completed properly.\n- Fixed an issue where the Norse Burning Pitch upgrade hotkey did not work as intended.\n----------\n\nChampion Mode:\n----------\n- Greeks:\n	-\n- Egyptians\n	-\n- Celts:\n	-\n- Persians:\n	-\n- Romans:\n	-\n- Babylonians:\n	-\n- Norse:\n	-\n- Global Changes:\n	-\n----------\n\nArt Updates:\n----------\n-\n----------\n\nUI Updates:\n----------\n-\n----------\n\nOther Updates:\n----------\n- Maple Sap can no longer be sold to vendors. (It can still be destroyed by moving it out of your inventory manually.)\n- Crafting Material Stack Sizes increased:\n	- Common: From 1500 to 2500\n	- Uncommon: From 750 to 1500\n	- Rare: From 500 to 1000\n	- Epic: From 250 to 500\n----------\n\nXLive Changes:\n----------\n-\n----------\n\nBackend Changes:\n----------\n-\n----------</string>
+		<string _locid="600006">Changelog\n\nBalance Changes:\n----------\n-\n----------\n\nSparta PvP Updates:\n----------\n-\n----------\n\nMap Updates:\n----------\n-\n----------\n\nQuest Updates:\n----------\n- Legendary: You Could be Mine: Made several difficulty adjustments.\n- Legendary: The Siege of Clusium: Made several difficulty adjustments.\n- Legendary: Turanian Trouble: Quest cooldown increased to 6 days, from 3. Rewards adjusted.\n- Legendary: Brennos Attacks: Made the quest Timer an optional objective, instead of mandatory. Quest cooldown increased to 6 days, from 3. Rewards adjusted.\n- The newest quests from the Summer Event are now available in the Library of Horus (Summer Event Archive Building). Rewards and cooldowns for all Summer Archive quests adjusted to their off-season amounts.\n\n- General Zu's Glory Days:\n	- Legendary: Susa in Strife: Made some adjustments to the quest map. Lowered the General's Hitpoints. Made the quest Timer an optional objective, instead of mandatory. Quest cooldown reduced to 3 days, from 6. Rewards adjusted.\n	- Legendary: Euphrates in Disorder: Made some adjustments to the quest map. Lowered the General's Hitpoints. Made the quest Timer an optional objective, instead of mandatory. Difficulty rating increased to 2-stars, from 1-star. Rewards adjusted.\n	- Legendary: More Mad Medians in Mesopotamia!: Lowered the General's Hitpoints. Made the quest Timer an optional objective, instead of mandatory. Difficulty rating increased to 2-stars, from 1-star. Rewards adjusted.\n	- Removed the bonus multipliers on all 3 Legendary quests.\n\n- Greek Revolt: Several quests' names have been adjusted. See the "Other Updates" section for more information.\n	- Legendary: A New Rebellion?: Made some adjustments to the quest map. Added 1 optional objective and 1 time challenge.\n	- Legendary: The End of the Traitors: Made some adjustments to the quest map. Added 1 optional objective and 1 time challenge.\n	- Legendary: Recapturing Efeso: Made some adjustments to the quest map. Made the quest Timer an optional objective, instead of mandatory. Replaced the "Train Only Spearmen" optional objective with "Train Only Spearmen and Cavalry".\n	- Legendary: Recapturing Myus: Made some adjustments to the quest map. Made the quest Timer an optional objective, instead of mandatory. Replaced the "Train No Infantry" optional objective with "Train No Ranged" Quest cooldown increased to 3 days, from 12 hours. Rewards adjusted.\n	- Legendary: Recapturing Sardes: Made some adjustments to the quest map. Made the quest Timer an optional objective, instead of mandatory.\n	- Legendary: Recapturing Mileto: Made some adjustments to the quest map. Made the quest Timer an optional objective, instead of mandatory. Quest cooldown increased to 6 days, from 3. Rewards adjusted.\n	- Removed the bonus multipliers on all Legendary quests.\n	- Assault in Eritrea: Enemy AI gear set changed to Rare from Epic. Made adjustments to the AI ally.\n	- Assault in Teos: Enemy AI gear set changed to Rare from Epic. Made some difficulty adjustments to better fit the 1-star rating.\n	- Assault in Priene: Enemy AI gear set changed to Rare from Epic. Replaced the "Build no Markets" optional objective with "Train no Palintonons, Log throwers or Stone throwers".\n	- Assault in Colofon: Enemy AI gear set changed to Rare from Epic.\n	- Assault in Focea: Enemy AI gear set changed to Rare from Epic.\n	- Assault in Quios: Made adjustments to the quest map. Enemy AI gear set changed to Rare from Epic.\n	- Assault in Clazomene: Made adjustments to the quest map. Enemy AI gear set changed to Rare from Epic.\n	- Assault in Lebedos: Made adjustments to the quest map. Enemy AI gear set changed to Rare from Epic. Replaced the "Don't Reach Age III" optional objective with a Time Challenge.\n	- Assault in Samos: Made adjustments to the quest map. Enemy AI gear set changed to Rare from Epic. Replaced the "Build No Towers" optional objective with "Build No Walls".\n\n- Conquest of the 9 Realms (Well of Urd questline):\n	- Legendary: Recapturing Alfheim: made some adjustments to the scenario and changed the difficulty and rewards from 4 stars to 3 stars.\n	- Legendary: Recapturing Asgard: made some adjustments to the scenario.\n	- Legendary: Recapturing Muspelheim: made some adjustments to the scenario.\n	- Legendary: Recapturing Nilfheim: made some adjustments to the scenario and changed the difficulty and rewards from 3 stars to 2 stars.\n	- Legendary: Recapturing Helheim: made some adjustments to the scenario.\n	- Legendary: Recapturing Svartelheim: made some adjustments to the scenario and changed the rewards and cooldown to 3 days from 12 hours.\n	- Removed the bonus multipliers and reduced the overal unit spam of all Legendary quests.\n----------\n\nBugfixes:\n----------\n- Fixed an issue where the quest Elite: Brennos Attacks was granting lower rewards than intended.\n----------\n\nChampion Mode:\n----------\n- Greeks:\n	-\n- Egyptians\n	-\n- Celts:\n	-\n- Persians:\n	-\n- Romans:\n	-\n- Babylonians:\n	-\n- Norse:\n	-\n- Global Changes:\n	-\n----------\n\nArt Updates:\n----------\n-\n----------\n\nUI Updates:\n----------\n- Added a notification flash animation for Global Marketplace sales and for Daily Login Rewards.\n----------\n\nOther Updates:\n----------\n- The Well of Urd region has been added back to the Quest Rotation System. Rewards for all three variations of the region increased (when it is on rotation).\n- Several quests names from the Greek Revolt quest pack have been changed to be consistent with how they are called in English:\n	- Mileto -&gt; Miletus\n	- Quios -&gt; Chios\n	- Clazomene -&gt; Clazomenae\n	- Eritrea -&gt; Eretria\n	- Colofon -&gt; Colophon\n	- Focea -&gt; Phocaea\n	- Efeso -&gt; Ephesus\n	- Sardes -&gt; Sardis\n----------\n\nXLive Changes:\n----------\n-\n----------\n\nBackend Changes:\n----------\n-\n----------</string>
 		<!-- == -->
 	</language>
 </stringtable>
