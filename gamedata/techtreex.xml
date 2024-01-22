@@ -23409,6 +23409,9 @@
 			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Pe_Cav_Cataphract</Target>
 			</Effect>
+			<!-- <Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Cav_Cataphract</Target>
+			</Effect> -->
 			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
 				<Target type="ProtoUnit">Pe_Cav_Cataphract</Target>
 			</Effect>
@@ -23762,7 +23765,8 @@
 	<Tech name="CeltTechRam_Upgrade1" type="Normal">
 		<DBID>5260</DBID>
 		<DisplayNameID>64663</DisplayNameID>
-		<Cost resourcetype="Gold">600.0000</Cost>
+		<Cost resourcetype="Gold">400.0000</Cost>
+		<!-- <Cost resourcetype="Gold">600.0000</Cost> -->
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C03TechRamChampion_ua</Icon>
@@ -32392,7 +32396,7 @@
 			<Effect type="Data" action="Gather" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="Huntable" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Huntable" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="2.0000" scaling="0.0000" subtype="DamageBonus" unittype="Huntable" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<Effect type="Data" action="Gather" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="Herdable" relativity="Percent">
@@ -44445,7 +44449,7 @@
 	<Tech name="PVP_NorseTechRam_Upgrade1" type="Normal">
 		<DBID>7315</DBID>
 		<DisplayNameID>67552</DisplayNameID>
-		<Cost resourcetype="Gold">600.0000</Cost>
+		<Cost resourcetype="Gold">400.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C07TechRamChampion_ua</Icon>
