@@ -57999,7 +57999,8 @@
 		<ObstructionRadiusZ>4.0000</ObstructionRadiusZ>
 		<MaxVelocity>0.0000</MaxVelocity>
 		<MovementType>land</MovementType>
-		<AnimFile>CivPersian\Buildings\SeigeWorkshop\SiegeWorkshop.xml</AnimFile>
+		<AnimFile>Celeste\CivPersian\Buildings\SeigeWorkshop\SiegeWorkshop.xml</AnimFile>
+    	<!--CivPersian\Buildings\SeigeWorkshop\SiegeWorkshop.xml-->
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>buildinglarge.xml</PlacementFile>
@@ -109904,7 +109905,7 @@
 		<Bounty>1.0000</Bounty>
 		<CarryCapacity resourcetype ='Food'>100.0000</CarryCapacity>
 		<AllowedAge>2</AllowedAge>
-		<VisualScale>1.6600</VisualScale>
+		<VisualScale>1.4600</VisualScale>
 		<SoundFile>Pe_Inf_Immortal</SoundFile>
 		<Decay delay ='0.2500' duration ='0.1500'/>
 		<UnitType>LogicalTypeAnimalsAttack</UnitType>
@@ -109993,7 +109994,7 @@
 		<Bounty>1.0000</Bounty>
 		<CarryCapacity resourcetype ='Food'>100.0000</CarryCapacity>
 		<AllowedAge>2</AllowedAge>
-		<VisualScale>1.6600</VisualScale>
+		<VisualScale>1.4600</VisualScale>
 		<SoundFile>Ce_Inf_Champion</SoundFile>
 		<Decay delay ='0.2500' duration ='0.1500'/>
 		<UnitType>LogicalTypeAnimalsAttack</UnitType>

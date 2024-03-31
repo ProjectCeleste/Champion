@@ -7445,7 +7445,7 @@
 		<string _locid="57480" symbol="cStringCantCloseTab">You cannot remove this tab.</string>
 		<string _locid="57481" symbol="cStringCantMakeTab">You cannot create another tab.</string>
 		<string _locid="57482" symbol="cStringMailErrorItemNotSendable">This item cannot be sent in the mail.</string>
-		<string _locid="57483">Good ol&apos; Peepaw needs fresh Maple Sap to make his yummy maple syrup. No one tells him he&apos;s the only one who likes it. \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10&lt;/color&gt;</string>
+		<string _locid="57483">Good ol&apos; Peepaw needs fresh Maple Sap to make his yummy maple syrup. No one tells him he&apos;s the only one who likes it.</string>
 		<!-- ORG <string _locid="57483">Good ol&apos; Peepaw needs fresh Maple Sap to make his yummy maple syrup. No one tells him he&apos;s the only one who likes it. Used to craft items and construct city buildings.</string> -->
 		<string _locid="57484">Only good ol&apos; Peepaw can gather Maple Sap from these trees for his syrup</string>
 		<string _locid="57485">Only good ol&apos; Peepaw can gather Maple Sap from these trees for his syrup</string>
@@ -9379,8 +9379,10 @@
 		<string _locid="59740">Empire Bazaar</string>
 		<string _locid="59741">Gn_Cap_PDLC_Store__</string>
 		<string _locid="59742" symbol="cStringPDLCPrereqFailed">You need to purchase the DLC to launch this quest.</string>
-		<string _locid="59743">The Temple of Delphi</string>
-		<string _locid="59744">The Temple of Delphi</string>
+		<!-- <string _locid="59743">The Temple of Delphi</string>
+		<string _locid="59744">The Temple of Delphi</string> -->
+		<string _locid="59743">A sacred Celtic temple</string>
+		<string _locid="59744">A sacred Celtic temple</string>
 		<string _locid="59745">Temple of Delphi</string>
 		<string _locid="59746">Ce_Cap_DelphiTemple__</string>
 		<string _locid="59747">A sculpture of the Alps</string>
@@ -11395,7 +11397,7 @@
 		<string _locid="62178">Configure Skirmish Hall settings</string>
 		<string _locid="62179">Skirmish Hall</string>
 		<string _locid="62180">Cy_Cap_SkirmishHall__</string>
-		<string _locid="62181" symbol="cStringSellCost">Sell Price: %s Coin\n</string>
+		<string _locid="62181" symbol="cStringSellCost">Sell Price: %sCoin\n</string>
 		<string _locid="62182" symbol="cStringCraftingRecipeTitle">Recipe</string>
 		<string _locid="62183" symbol="cStringBlueprintTitle">Blueprint: </string>
 		<string _locid="62188">FXMarker</string>
@@ -12559,7 +12561,7 @@
 		<string _locid="64153">Prehistoric Helm</string>
 		<string _locid="64154">Vanity Helm</string>
 		<string _locid="64155">Construction Helm</string>
-		<string _locid="64156">Travel to the &lt;color=1.0 1.0 0.0&gt;Sparta&lt;/color&gt; region, where you can battle against other players in &lt;color=1.0 1.0 0.0&gt;Champion PvP&lt;/color&gt;.</string>
+		<string _locid="64156">Travel to the &lt;color=1.0 1.0 0.0&gt;Sparta&lt;/color&gt; region, where you can battle against other players in &lt;color=1.0 1.0 0.0&gt;Champion PvP&lt;/color&gt;, and also access Spartan Forge.</string>
 		<!-- <string _locid="64156">Travel to the Sparta region, where you can battle against other players in Standard and Champion PvP.</string> -->
 		<string _locid="64157">Travel to the &lt;color=1.0 1.0 0.0&gt;Cyprus&lt;/color&gt; region, where you can access the &lt;color=1.0 1.0 0.0&gt;Skirmish Hall&lt;/color&gt; Game Mode, plus high-level and Legendary quests.</string>
 		<string _locid="64158">Travel to the &lt;color=1.0 1.0 0.0&gt;Crete&lt;/color&gt; region, where you can access the &lt;color=1.0 1.0 0.0&gt;Defense of Crete&lt;/color&gt; Game Mode.</string>
@@ -14667,7 +14669,7 @@
 		<string _locid="66325">Show Quest Tracker</string>
 		<string _locid="66326">Hide Quest Tracker</string>
 		<string _locid="66327">Verdant Aloe</string>
-		<string _locid="66328">This Ticket can be turned in for a random piece of Vanity gear, visit Vanity Island and speak to Monty \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10&lt;/color&gt;</string>
+		<string _locid="66328">This Ticket can be turned in for a random piece of Vanity gear, visit Vanity Island and speak to Monty</string>
 		<string _locid="66329">Improves &lt;color=0.32 0.65 1.0&gt;Ox Cart&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;</string>
 		<string _locid="66330">Reinforced Cart</string>
 		<string _locid="66331">Improves &lt;color=0.32 0.65 1.0&gt;Ox Cart&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Ability to Garrison 8 &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;</string>
@@ -15087,7 +15089,7 @@
 		<string _locid="66745" symbol="cStringEmpireVaultSlotPurchaseFailed">Slot purchase failed</string>
 		<string _locid="66746">Copper Age</string>
 		<string _locid="66747">Town Center upgrade 1</string>
-		<string _locid="66748">This Ticket can be turned in for a random selection of level-appropriate gear (up to 30), speak to Marcus Pollux in your Capital City \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10&lt;/color&gt;</string>
+		<string _locid="66748">This Ticket can be turned in for a random selection of level-appropriate gear (up to 30), speak to Marcus Pollux in your Capital City</string>
 		<string _locid="66749">Enraged minion of King Tusk</string>
 		<string _locid="66750">Enraged minion of King Tusk</string>
 		<string _locid="66751">Enraged Boar</string>
@@ -15144,12 +15146,12 @@
 		<string _locid="66802">Melee and ranged warrior, effective against Infantry</string>
 		<string _locid="66803">Assassin</string>
 		<string _locid="66804">NPC_SH_HeroicImmortal__</string>
-		<string _locid="66805">Green fungus and various mushrooms \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10&lt;/color&gt;</string>
-		<string _locid="66806">Golden urn overflowing with sesame seeds \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10&lt;/color&gt;</string>
-		<string _locid="66807">Cinnamon and other piles of spices \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10&lt;/color&gt;</string>
-		<string _locid="66808">A glass flagon of honey \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10&lt;/color&gt;</string>
-		<string _locid="66809">A small vial containing a glowing elixir \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10&lt;/color&gt;</string>
-		<string _locid="66810">Tiny little umbrellas you put in drinks \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10&lt;/color&gt;</string>
+		<string _locid="66805">Green fungus and various mushrooms</string>
+		<string _locid="66806">Golden urn overflowing with sesame seeds</string>
+		<string _locid="66807">Cinnamon and other piles of spices</string>
+		<string _locid="66808">A glass flagon of honey</string>
+		<string _locid="66809">A small vial containing a glowing elixir</string>
+		<string _locid="66810">Tiny little umbrellas you put in drinks</string>
 		<string _locid="66811" symbol="cStringHelpStringWorkRate">Work Rate</string>
 		<string _locid="66812">Angry, angry hippo</string>
 		<string _locid="66813">Angry, angry hippo</string>
@@ -16001,7 +16003,8 @@
 		<string _locid="67666">Wisdom of the Empire</string>
 		<string _locid="67667">Increases Experience gained from quests by 50%.</string>
 		<string _locid="67668">Riches of the Empire</string>
-		<string _locid="67669">Increases Coin gained from quests by 50%.</string>
+		<string _locid="67669">Increases Coin gained from quests by 50%. \n \n&lt;color=1.0 1.0 0.0&gt;Does not affect the Featured Quests reward bonus&lt;/color&gt; \n \n</string>
+		<!-- <string _locid="67669">Increases Coin gained from quests by 50%.</string> -->
 		<string _locid="67670">Wisdom of the Alliance</string>
 		<string _locid="67671">Increases Alliance Points earned from quests by 25%. Must be in an Alliance to use.</string>
 		<string _locid="67672">Production of the Empire</string>
@@ -16272,7 +16275,8 @@
 		<string _locid="67946" symbol="cStringRecommendedLevel">Recommended Level</string>
 		<string _locid="67947">City Consumables</string>
 		<string _locid="67948">Supercharge your Civilization!</string>
-		<string _locid="67950">Get more XP, AP, coin, better loot, and more!</string>
+		<string _locid="67950">Get more XP, coin, better loot, and more!</string>
+		<!-- <string _locid="67950">Get more XP, AP, coin, better loot, and more!</string> -->
 		<string _locid="67951">Have as many active as you like all at once!</string>
 		<string _locid="67952">Pro Norse</string>
 		<string _locid="67953">Pro Norse Civilization</string>
@@ -17028,6 +17032,25 @@
 		<string _locid="100208">Displays Available Vanity \n\n● Only available during the &lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt;.</string>
 		<string _locid="100209">Displays Available Vanity \n\n● Only available during the &lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt;.</string>
 		<string _locid="100210">Displays Available Vanity \n\n● Only available during the &lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt;.</string>
+		<!-- Legendary Craftables Set 3 -->
+		<string _locid="100211">Anubis&apos; Underworld Sling</string>
+		<string _locid="100212">Karthikeya&apos;s Divine Javelin</string>
+		<string _locid="100213">Agni&apos;s Fire Pot</string>
+		<string _locid="100214">Walls of Vishwakarma</string>
+		<string _locid="100215">Mercury&apos;s Merchant Barding</string>
+		<string _locid="100216">Wheels of Hephaestus</string>
+		<string _locid="100217">Ptah&apos;s Scepter of Construction</string>
+		<string _locid="100218">Prayer Beads of Mehrab</string>
+		<string _locid="100219">Cuirass of Sesostris</string>
+		<string _locid="100220">Minoan Axe of Swiftness</string>
+		<string _locid="100221">Torc of Cernunnos</string>
+		<string _locid="100222">Merchant Log of Cissonius</string>
+		<!-- == -->
+		<string _locid="100223">Swift Build Watch Post</string>
+		<string _locid="100224">Lens of Audun</string>
+		<string _locid="100225">Reinforced Noose Pole</string>
+		<string _locid="100226">Nai-Key Horse Shoes</string>
+		<string _locid="100227">Osiris&apos; Golden Bandages</string>
 		<!-- ====================================================-->
 		<!-- Celeste PVP Balance Changes -->
 		<string _locid="110028">Improves &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
@@ -17036,7 +17059,7 @@
 		<string _locid="110031">Improves &lt;color=0.32 0.65 1.0&gt;Champion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;</string>
 		<string _locid="110032">Freyja&apos;s Blessing</string>
 		<string _locid="110033">Improves &lt;color=0.32 0.65 1.0&gt;Guard Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;</string>
-		<string _locid="110034">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Snare&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+8.5% Health&lt;/color&gt;</string>
+		<string _locid="110034">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Splash Damage Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Snare&lt;/color&gt;</string>
 		<string _locid="110035">Advances civilization to Golden Age and improves &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Advance to Golden Age&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+3&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;</string>
 		<string _locid="110036">Advances civilization to Silver Age and improves &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Advance to Silver Age&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+3&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;</string>
 		<string _locid="110037">Improves &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+2 Build Limit&lt;/color&gt;</string>
@@ -17255,6 +17278,7 @@
 		<string _locid="110250">Hanging Gardens \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +10.0 Food per second \n   ● +10.0 Wood per second \n   ● +15% Train/Research Rate \n   ● +50% Villager Build/Repair Rate</string>
 		<string _locid="110251">Dragonship \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +15% Bonus Damage Protection for all Military units \n   ● +30% Attack Rate for all Infantry units \n   ● +50% Building Construction Speed for all Infantry units \n   ● +1 Chief Build Limit</string>
 		<string _locid="110252">Great Stupa \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● Placeholder Text</string>
+		<string _locid="110253">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Splash Damage Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;</string>
 		<!-- ====================================================-->
 		<!-- Celeste New PvP Maps -->
 		<string _locid="130001" symbol="cStringMarshlands">Marshlands</string>
@@ -17853,28 +17877,28 @@
 		<!-- Celeste Material Stuff -->
 		<string _locid="151001">This Token can be redeemed for various rewards. Speak to the War Commander in Sparta</string>
 		<string _locid="151002">Sack of Empire Points</string>
-		<string _locid="151003">Sell this to a vendor to add Empire Points to your account. \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;20000&lt;/color&gt;</string>
-		<string _locid="151004">A finely cut Emerald \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;1000&lt;/color&gt;</string>
+		<string _locid="151003">Sell this to a vendor to add Empire Points to your account.</string>
+		<string _locid="151004">A finely cut Emerald</string>
 		<string _locid="151005">Flawless Emerald</string>
-		<string _locid="151006">A Persian Immortal&apos;s soul lies inside this bottle \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;1000&lt;/color&gt;</string>
+		<string _locid="151006">A Persian Immortal&apos;s soul lies inside this bottle</string>
 		<string _locid="151007">Undying Soul</string>
-		<string _locid="151008">This wood reflects no light, even when directly under the Sun \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10000&lt;/color&gt;</string>
+		<string _locid="151008">This wood reflects no light, even when directly under the Sun</string>
 		<string _locid="151009">Blackwood</string>
-		<string _locid="151010">Oddly dark Iron \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10000&lt;/color&gt;</string>
+		<string _locid="151010">Oddly dark Iron</string>
 		<string _locid="151011">Meteoric Iron</string>
-		<string _locid="151012">Cold as Ice! \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;50&lt;/color&gt;</string>
+		<string _locid="151012">Cold as Ice!</string>
 		<string _locid="151013">Ice King&apos;s Heart</string>
-		<string _locid="151014">So cold it burns \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;250&lt;/color&gt;</string>
+		<string _locid="151014">So cold it burns</string>
 		<string _locid="151015">Ice King&apos;s Heart Shard</string>
-		<string _locid="151016">Dye from the finest weaveries of Egypt \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;250&lt;/color&gt;</string>
+		<string _locid="151016">Dye from the finest weaveries of Egypt</string>
 		<string _locid="151017">Egyptian Dye</string>
-		<string _locid="151018">Burning hot Iron \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;250&lt;/color&gt;</string>
+		<string _locid="151018">Burning hot Iron</string>
 		<string _locid="151019">Melting Iron</string>
-		<string _locid="151020">Don&apos;t stare directly \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;250&lt;/color&gt;</string>
+		<string _locid="151020">Don&apos;t stare directly</string>
 		<string _locid="151021">Sun Shard</string>
-		<string _locid="151022">One drop from this poison can send anyone to their demise \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;250&lt;/color&gt;</string>
+		<string _locid="151022">One drop from this poison can send anyone to their demise</string>
 		<string _locid="151023">King Cobra Venom</string>
-		<string _locid="151024">A stone blessed by the Sun God himself \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;250&lt;/color&gt;</string>
+		<string _locid="151024">A stone blessed by the Sun God himself</string>
 		<string _locid="151025">Essence of Ra</string>
 		<string _locid="151026">Purchase these tickets for a chance to win the weekly Lottery</string>
 		<string _locid="151027">Bahram&apos;s Ticket</string>
@@ -19009,6 +19033,10 @@
 		<string _locid="202236">Snappie the Summer Crocodile</string>
 		<string _locid="202237">Likes to cook his food in a croc-pot</string>
 		<string _locid="202238">Van_Cap_SummerCrocodile_</string>
+		<!-- Halloween Event 2023 -->
+		<string _locid="202239">Summons a Headless Horseman, a Soul Guardian and an Emerald Guardian</string>
+		<string _locid="202240">Undying Allies</string>
+		<string _locid="202241">Marduk&apos;s Shield of the Unyielding</string>
 		<!-- ====================================================-->
 		<!-- New Gaia (205001-207000) -->
 		<!-- ==================================================== -->
@@ -19070,7 +19098,7 @@
 		<string _locid="208053">Daily Login Rewards</string>
 		<string _locid="208054">Quest Completion Stats</string>
 		<string _locid="208055">Quest Line Progress</string>
-		<string _locid="208056">Featured Quests (Coming Soon)</string>
+		<string _locid="208056">Featured Quests</string>
 		<string _locid="208057">Achievements (Coming Soon)</string>
 		<!-- Section 1 - Daily Login Rewards -->
 		<string _locid="208101">Earn various rewards for each consecutive day of logging in!\n \nThe progress bar below shows your current reward track for this week. Your rewards will be determined by your highest level civilization, so it does not matter which civilization you&apos;re using to redeem the rewards. \n \nIf you miss a day of logging in, you will still get the next reward on the progress bar.\n \nSo for example, if you log in on days 2, 3 and 5, you will get the rewards for days 1, 2 and 3.\n \nThe reward sets reset every week so make sure to log in as soon as you can!</string>
@@ -19095,7 +19123,7 @@
 		<string _locid="208125">5 &lt;color=1.0 1.0 0.0&gt;Frost Fortress Champion&lt;/color&gt; (Consumable)</string>
 		<string _locid="208126">5 &lt;color=1.0 1.0 0.0&gt;Woolly Mammoth Champion&lt;/color&gt; (Consumable)</string>
 		<string _locid="208127">5 &lt;color=1.0 1.0 0.0&gt;Abominable Snowman Champion&lt;/color&gt; (Consumable)</string>
-		<string _locid="208128">&lt;color=1.0 1.0 0.0&gt;Wooly Mammoth&lt;/color&gt; (Recipe)</string>
+		<string _locid="208128">&lt;color=1.0 1.0 0.0&gt;Woolly Mammoth&lt;/color&gt; (Recipe)</string>
 		<string _locid="208129">&lt;color=1.0 1.0 0.0&gt;Walls of the Piercing Frost&lt;/color&gt; (Recipe)</string>
 		<!-- Summer -->
 		<string _locid="208130">500 &lt;color=1.0 1.0 0.0&gt;Summer Points&lt;/color&gt;</string>
@@ -19155,6 +19183,7 @@
 		<string _locid="208338">Complete the quest &lt;color=1.0 1.0 0.0&gt;Stolen Roman Gauntlets&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   The Celtic Invasion of Rome&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;40&lt;/color&gt;</string>
 		<string _locid="208339">Complete the quest &lt;color=1.0 1.0 0.0&gt;Blessing of the Simurgh&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   Rostam in Zabol&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;40&lt;/color&gt;</string>
 		<string _locid="208340">Complete the quest &lt;color=1.0 1.0 0.0&gt;Lost Blueprints of Socrates&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   Aiding Socrates&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;40&lt;/color&gt;</string>
+		<string _locid="208341">Complete the quest &lt;color=1.0 1.0 0.0&gt;Londinium&apos;s Savior&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   The Conquest of Britannia&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;40&lt;/color&gt;</string>
 		<!-- Quest Rotation System -->
 		<string _locid="208400">Featured Region for Legendary Quests:</string>
 		<string _locid="208401">Featured Region for Elite Quests:</string>
@@ -19354,12 +19383,12 @@
 		<string _locid="209863">Item Sets</string>
 		<!-- Stack Size Info Tooltips (210001-210500) -->
 		<string _locid="210001">Sack of Coin</string>
-		<string _locid="210002">Used to craft items and construct city buildings \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10&lt;/color&gt;</string>
-		<string _locid="210003">Used to craft items and construct city buildings \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;500&lt;/color&gt;</string>
-		<string _locid="210004">Used to craft items and construct city buildings \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;1000&lt;/color&gt;</string>
-		<string _locid="210005">Used to craft items and construct city buildings \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;1500&lt;/color&gt;</string>
-		<string _locid="210006">Used to craft items and construct city buildings \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;2500&lt;/color&gt;</string>
-		<string _locid="210007">Used to craft items and construct city buildings \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;100&lt;/color&gt;</string>
+		<string _locid="210002">Used to craft items and construct city buildings</string>
+		<string _locid="210003">Used to craft items and construct city buildings</string>
+		<string _locid="210004">Used to craft items and construct city buildings</string>
+		<string _locid="210005">Used to craft items and construct city buildings</string>
+		<string _locid="210006">Used to craft items and construct city buildings</string>
+		<string _locid="210007">Used to craft items and construct city buildings</string>
 		<!-- == -->
 		<string _locid="210501">Effective against Ships and Buildings</string>
 		<string _locid="210502">Effective against Ships and Buildings</string>
@@ -19549,6 +19578,9 @@
 		<string _locid="300041" symbol="cStringConsumableBarConsumableContext">Click to use from consumable bar</string>
 		<string _locid="300042" symbol="cStringTradeAdd">Right-click to add to trade</string>
 		<string _locid="300043" symbol="cStringGarrisonDisplay">Can garrison &lt;color=1.0 1.0 0.0&gt;%d&lt;/color&gt; units</string>
+		<string _locid="300044" symbol="cStringStackSize">&lt;color=1.0 1.0 0.0&gt;Can be stacked&lt;/color&gt; (Max: %d)</string>
+		<string _locid="300045" symbol="cStringConfirmStartOfflineMode">Are you sure you want to switch to offline mode? \n \nYou will have to restart the game to access online features.</string>
+		<string _locid="300046" symbol="cStringActionYield">Conservation: %s%.1f%%</string>
 		<!-- ====================================================-->
 		<!-- PDLC Store Fix (301000-301999) -->
 		<string _locid="301000">Exclusive Advisors</string>
@@ -19790,6 +19822,7 @@
 		<string _locid="307013">Travel to the &lt;color=1.0 1.0 0.0&gt;Lodi&lt;/color&gt; region.</string>
 		<string _locid="307014">Travel to the &lt;color=1.0 1.0 0.0&gt;Zabol&lt;/color&gt; region.</string>
 		<string _locid="307015">Travel to the &lt;color=1.0 1.0 0.0&gt;Pataliputra&lt;/color&gt; region.</string>
+		<string _locid="307016">Travel to the &lt;color=1.0 1.0 0.0&gt;Londinium&lt;/color&gt; region.</string>
 		<!-- ==================================================== -->
 		<!--- Level 40 Starting Gear (308000-308099) -->
 		<string _locid="308000">Warrior&apos;s Arrows</string>
@@ -19827,6 +19860,125 @@
 		<string _locid="308032">Warrior&apos;s Training Manual</string>
 		<string _locid="308033">Warrior&apos;s Tunic</string>
 		<string _locid="308034">Warrior&apos;s Warpaint</string>
+		<!-- ==================================================== -->
+		<!-- Exclusive Gear Tags(309000-309599) -->
+		<!-- Summer -->
+		<string _locid="309101">Reinforced Construction \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309102">Cloth Armor \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309103">Light Armor \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309104">Medium Armor \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309105">Armor Plating \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309106">Arrows \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309107">Throwing Arm \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309108">Belly Bow \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309109">Bow \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309110">Fire Pot \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309111">Fishing Nets \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309112">Soldiers&apos; Gear \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309113">Construction Addition \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309114">Ship Accessory \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309115">Laborer Gear \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309116">Religious Item \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309117">Engineering Accessory \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309118">Javelin \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309119">Merchant Gear \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309120">Ram Head \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309121">Light Spear \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309122">Heavy Spear \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309123">Holy Staff \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309124">Shield \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309125">Sword \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309126">Work Tools \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309127">Heavy Club \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309128">Scout Special \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309129">Great Axe \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309130">Scepter \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309131">Sling \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309132">Torc \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309133">War Horn \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309134">Warpaint \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309135">Banner \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309136">Vanity Weapon \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309137">Vanity Helm \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309138">Vanity Shield \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
+		<!-- Halloween -->
+		<string _locid="309201">Reinforced Construction \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309202">Cloth Armor \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309203">Light Armor \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309204">Medium Armor\n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309205">Armor Plating \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309206">Arrows \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309207">Throwing Arm \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309208">Belly Bow \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309209">Bow \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309210">Fire Pot \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309211">Fishing Nets \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309212">Soldiers&apos; Gear \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309213">Construction Addition \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309214">Ship Accessory \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309215">Laborer Gear \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309216">Religious Item \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309217">Engineering Accessory \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309218">Javelin \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309219">Merchant Gear \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309220">Ram Head \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309221">Light Spear \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309222">Heavy Spear \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309223">Holy Staff \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309224">Shield \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309225">Sword \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309226">Work Tools \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309227">Heavy Club \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309228">Scout Special \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309229">Great Axe \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309230">Scepter \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309231">Sling \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309232">Torc \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309233">War Horn \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309234">Warpaint \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309235">Banner \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309236">Vanity Weapon \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309237">Vanity Helm \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309238">Vanity Shield \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive</string>
+		<!-- Winter -->
+		<string _locid="309301">Reinforced Construction \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309302">Cloth Armor \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309303">Light Armor \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309304">Medium Armor \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309305">Armor Plating \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309306">Arrows \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309307">Throwing Arm \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309308">Belly Bow \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309309">Bow \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309310">Fire Pot \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309311">Fishing Nets \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309312">Soldiers&apos; Gear \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309313">Construction Addition \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309314">Ship Accessory \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309315">Laborer Gear \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309316">Religious Item \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309317">Engineering Accessory \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309318">Javelin \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309319">Merchant Gear \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309320">Ram Head \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309321">Light Spear \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309322">Heavy Spear \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309323">Holy Staff \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309324">Shield \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309325">Sword \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309326">Work Tools \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309327">Heavy Club \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309328">Scout Special \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309329">Great Axe \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309330">Scepter \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309331">Sling \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309332">Torc \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309333">War Horn \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309334">Warpaint \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309335">Banner \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309336">Vanity Weapon \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309337">Vanity Helm \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="309338">Vanity Shield \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
 		<!-- ==================================================== -->
 		<!-- ==================================================== -->
 		<!--- Roman Strings (400001-500000) -->
@@ -20487,7 +20639,7 @@
 		<string _locid="440057">Gauntlets of Caesar</string>
 		<string _locid="440058">Gauntlets of Pompey</string>
 		<string _locid="440059">Gauntlets of Crassus</string>
-		<string _locid="440060">The wool of a sacred Roman Sheep. Pretty fluffy and glowy \n \nMaximum stack size: &lt;color=1.0 1.0 0.0&gt;10&lt;/color&gt;</string>
+		<string _locid="440060">The wool of a sacred Roman Sheep. Pretty fluffy and glowy</string>
 		<string _locid="440061">Sacred Roman Sheep</string>
 		<string _locid="440062">Fleecius the Sacred Sheep</string>
 		<!-- Server Tip -->
@@ -20611,7 +20763,7 @@
 		<string _locid="440352">Van_Cap_Statue_Bahram__</string>
 		<string _locid="440353">Bahram&apos;s Mansion</string>
 		<string _locid="440354">Bahram&apos;s Caravan</string>
-		<string _locid="440355">A caravan carrying previous jewels</string>
+		<string _locid="440355">A caravan carrying precious jewels</string>
 		<!-- Tooltip -->
 		<string _locid="440356">Return to Tarsos</string>
 		<string _locid="440357">\n \nBattle both the Babylonians and the Persians!</string>
@@ -20620,6 +20772,34 @@
 		<string _locid="440360">Available in the Tarsos region for level 20+ players. Ahura Mazda bless you!</string>
 		<string _locid="440361">Visit Tarsos</string>
 		<string _locid="440362">Are you sure you want to travel to Tarsos?</string>
+		<string _locid="440363">Sword of the Piercing Frost</string>
+		<!-- Conquest of Britannia -->
+		<string _locid="440364">Londinium</string>
+		<string _locid="440365">Londinium was founded by the Romans under Emperor Claudius shortly after they invaded Britannia. It remains a strategic military fortification that also serves as a center of trade with its riverside port and location along many major roads.</string>
+		<string _locid="440366">Britannia</string>
+		<string _locid="440367">Suetonius</string>
+		<string _locid="440368">Gnaeus</string>
+		<string _locid="440369">Duro</string>
+		<string _locid="440370">Olondus</string>
+		<string _locid="440371">Sporus</string>
+		<string _locid="440372">Boudicca's Chosen</string>
+		<!-- Tooltip -->
+		<string _locid="440373">Conquest of Britannia</string>
+		<string _locid="440374">\n \nBattle both the Romans and the Celts!</string>
+		<string _locid="440375">Fight on epic new battlegrounds!</string>
+		<string _locid="440376">New Exclusive Gear!</string>
+		<string _locid="440377">Available in the Londinium region for level 40 players. Vae Victis!</string>
+		<string _locid="440378">Visit Londinium</string>
+		<string _locid="440379">Are you sure you want to travel to Londinium?</string>
+		<string _locid="440380">Exquisitely Salted Boar Loins</string>
+		<string _locid="440381">Pupienus</string>
+		<!-- Death or Taxes Custom Loading Screen -->
+		<string _locid="440382">Death or Taxes!</string>
+		<string _locid="440383">So this quest is a little different compared to most others you&apos;ve played. You actually start in the enemy base, but they don&apos;t want to attack you... yet.</string>
+		<string _locid="440384">You will have a bit of time to gather Gold, but you have to be quick.</string>
+		<string _locid="440385">Once you have enough Gold, use the Tribute screen to send it to the Romans.</string>
+		<string _locid="440386">Alternatively, you can flee your starting location using the Merchant Transport that&apos;s nearby.</string>
+		<string _locid="440387">You have a Celtic ally to the south east that can help you.</string>
 		<!-- Indian Civilization -->
 		<string _locid="500214" symbol="cStringCivNameIndian">Indian</string>
 		<string _locid="500215">Favorably located along the Silk Road between impassable mountains and lush jungles, the Indians connect the wonders of the Greeks and Egyptians with the advancements of the Chinese.\n \nThe Indians endure through the Ages positioned at the forefront of technology.\n \nAmass Food with abundant Plantations or train various elephants including the massive Juggernaut at the Mahout Camp.\n \nDevote offerings at the Shrine to spawn helpful monkeys.\n \nReact to any situation by researching specialized Choose One Technologies.\n \nAdvance through the Ages and control the world with the Indians!\n \n \n</string>
@@ -20632,7 +20812,7 @@
 		<string _locid="600004">Visit Discord</string>
 		<string _locid="600005">Visit our Forums and Discord for the latest updates and information!</string>
 		<!-- This is the patch notes string -->
-		<string _locid="600006">Changelog\n\nBalance Changes:\n----------\n-\n----------\n\nSparta PvP Updates:\n----------\n-\n----------\n\nMap Updates:\n----------\n-\n----------\n\nQuest Updates:\n----------\n- Legendary: You Could be Mine: Made several difficulty adjustments.\n- Legendary: The Siege of Clusium: Made several difficulty adjustments.\n- Legendary: Turanian Trouble: Quest cooldown increased to 6 days, from 3. Rewards adjusted.\n- Legendary: Brennos Attacks: Made the quest Timer an optional objective, instead of mandatory. Quest cooldown increased to 6 days, from 3. Rewards adjusted.\n- The newest quests from the Summer Event are now available in the Library of Horus (Summer Event Archive Building). Rewards and cooldowns for all Summer Archive quests adjusted to their off-season amounts.\n\n- General Zu's Glory Days:\n	- Legendary: Susa in Strife: Made some adjustments to the quest map. Lowered the General's Hitpoints. Made the quest Timer an optional objective, instead of mandatory. Quest cooldown reduced to 3 days, from 6. Rewards adjusted.\n	- Legendary: Euphrates in Disorder: Made some adjustments to the quest map. Lowered the General's Hitpoints. Made the quest Timer an optional objective, instead of mandatory. Difficulty rating increased to 2-stars, from 1-star. Rewards adjusted.\n	- Legendary: More Mad Medians in Mesopotamia!: Lowered the General's Hitpoints. Made the quest Timer an optional objective, instead of mandatory. Difficulty rating increased to 2-stars, from 1-star. Rewards adjusted.\n	- Removed the bonus multipliers on all 3 Legendary quests.\n\n- Greek Revolt: Several quests' names have been adjusted. See the "Other Updates" section for more information.\n	- Legendary: A New Rebellion?: Made some adjustments to the quest map. Added 1 optional objective and 1 time challenge.\n	- Legendary: The End of the Traitors: Made some adjustments to the quest map. Added 1 optional objective and 1 time challenge.\n	- Legendary: Recapturing Efeso: Made some adjustments to the quest map. Made the quest Timer an optional objective, instead of mandatory. Replaced the "Train Only Spearmen" optional objective with "Train Only Spearmen and Cavalry".\n	- Legendary: Recapturing Myus: Made some adjustments to the quest map. Made the quest Timer an optional objective, instead of mandatory. Replaced the "Train No Infantry" optional objective with "Train No Ranged" Quest cooldown increased to 3 days, from 12 hours. Rewards adjusted.\n	- Legendary: Recapturing Sardes: Made some adjustments to the quest map. Made the quest Timer an optional objective, instead of mandatory.\n	- Legendary: Recapturing Mileto: Made some adjustments to the quest map. Made the quest Timer an optional objective, instead of mandatory. Quest cooldown increased to 6 days, from 3. Rewards adjusted.\n	- Removed the bonus multipliers on all Legendary quests.\n	- Assault in Eritrea: Enemy AI gear set changed to Rare from Epic. Made adjustments to the AI ally.\n	- Assault in Teos: Enemy AI gear set changed to Rare from Epic. Made some difficulty adjustments to better fit the 1-star rating.\n	- Assault in Priene: Enemy AI gear set changed to Rare from Epic. Replaced the "Build no Markets" optional objective with "Train no Palintonons, Log throwers or Stone throwers".\n	- Assault in Colofon: Enemy AI gear set changed to Rare from Epic.\n	- Assault in Focea: Enemy AI gear set changed to Rare from Epic.\n	- Assault in Quios: Made adjustments to the quest map. Enemy AI gear set changed to Rare from Epic.\n	- Assault in Clazomene: Made adjustments to the quest map. Enemy AI gear set changed to Rare from Epic.\n	- Assault in Lebedos: Made adjustments to the quest map. Enemy AI gear set changed to Rare from Epic. Replaced the "Don't Reach Age III" optional objective with a Time Challenge.\n	- Assault in Samos: Made adjustments to the quest map. Enemy AI gear set changed to Rare from Epic. Replaced the "Build No Towers" optional objective with "Build No Walls".\n\n- Conquest of the 9 Realms (Well of Urd questline):\n	- Legendary: Recapturing Alfheim: made some adjustments to the scenario and changed the difficulty and rewards from 4 stars to 3 stars.\n	- Legendary: Recapturing Asgard: made some adjustments to the scenario.\n	- Legendary: Recapturing Muspelheim: made some adjustments to the scenario.\n	- Legendary: Recapturing Nilfheim: made some adjustments to the scenario and changed the difficulty and rewards from 3 stars to 2 stars.\n	- Legendary: Recapturing Helheim: made some adjustments to the scenario.\n	- Legendary: Recapturing Svartelheim: made some adjustments to the scenario and changed the rewards and cooldown to 3 days from 12 hours.\n	- Removed the bonus multipliers and reduced the overal unit spam of all Legendary quests.\n----------\n\nBugfixes:\n----------\n- Fixed an issue where the quest Elite: Brennos Attacks was granting lower rewards than intended.\n----------\n\nChampion Mode:\n----------\n- Greeks:\n	-\n- Egyptians\n	-\n- Celts:\n	-\n- Persians:\n	-\n- Romans:\n	-\n- Babylonians:\n	-\n- Norse:\n	-\n- Global Changes:\n	-\n----------\n\nArt Updates:\n----------\n-\n----------\n\nUI Updates:\n----------\n- Added a notification flash animation for Global Marketplace sales and for Daily Login Rewards.\n----------\n\nOther Updates:\n----------\n- The Well of Urd region has been added back to the Quest Rotation System. Rewards for all three variations of the region increased (when it is on rotation).\n- Several quests names from the Greek Revolt quest pack have been changed to be consistent with how they are called in English:\n	- Mileto -&gt; Miletus\n	- Quios -&gt; Chios\n	- Clazomene -&gt; Clazomenae\n	- Eritrea -&gt; Eretria\n	- Colofon -&gt; Colophon\n	- Focea -&gt; Phocaea\n	- Efeso -&gt; Ephesus\n	- Sardes -&gt; Sardis\n----------\n\nXLive Changes:\n----------\n-\n----------\n\nBackend Changes:\n----------\n-\n----------</string>
+		<string _locid="600006">Balance Changes:\n----------\n-\n----------\n\nSparta PvP Updates:\n----------\n-\n----------\n\nMap Updates:\n----------\n-\n----------\n\nQuest Updates:\n----------\n-\n----------\n\nBugfixes:\n----------\n- Fixed an issue where items could stack with unopened treasure chests.\n- Fixed an issue where the "Train Only Infantry and Villagers" did not work as intended.\n- Fixed an issue where the Repeatable and Elite variants of several quests from the Conquest of Britannia quest pack did not spawn the correct Treasure Guardians. \n- Fixed an issue in the "Londinium Falling" quest (all variants) where one of the enemy bases did not properly count as part of the "Enemies Defeated" objective.\n- Fixed an issue in the Repeatable version of the "Set Upon Mazandaran" quest where one of the optional objectives did not complete as intended.\n----------\n\nChampion Mode:\n----------\n- Greeks:\n	-\n- Egyptians\n	-\n- Celts:\n	-\n- Persians:\n	-\n- Romans:\n	-\n- Babylonians:\n	-\n- Norse:\n	-\n- Global Changes:\n	-\n----------\n\nArt Updates:\n----------\n-\n----------\n\nUI Updates:\n----------\n- Updated the Regional Travel Shortcut tooltip for Sparta to display information about the Spartan Forge.\n----------\n\nOther Updates:\n----------\n- Items can now be directly put in the Gear Dismantler by right-clicking them from the Inventory.\n- Material autostacking now works for all possible situations (trading/vault/etc).\n- Added French translations for the Conquest of Britannia quest pack, and several other improvements across all languages.\n----------\n\nXLive Changes:\n----------\n-\n----------\n\nBackend Changes:\n----------\n-\n----------</string>
 		<!-- == -->
 	</language>
 </stringtable>

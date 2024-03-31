@@ -32999,15 +32999,13 @@
 		</Effects>
 	</Tech>
 	<Tech name="PVP_BabylonTechSpearman_Upgrade1" type="Normal">
-		<!-- this is going to be here for now but currently it will be the same as the original tech until we decide to change it later for a future patch-->
 		<DBID>5731</DBID>
 		<DisplayNameID>66202</DisplayNameID>
-		<Cost resourcetype="Gold">200.0000</Cost>
+		<Cost resourcetype="Gold">250.0000</Cost>
 		<ResearchPoints>20.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C06TechSpearmanChampion_ua</Icon>
-		<RolloverTextID>66201</RolloverTextID>
-		<!--EDIT NEW 110034 ORG 66201-->
+		<RolloverTextID>110034</RolloverTextID>
 		<ContentPack>22</ContentPack>
 		<Flag>IsAward</Flag>
 		<Prereqs>
@@ -33021,8 +33019,7 @@
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Inf_Spearman</Target>
 			</Effect>
-			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
-				<!--EDIT ORG 1.0868-->
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="AreaDamageReduction" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Inf_Spearman</Target>
 			</Effect>
 		</Effects>
@@ -48257,11 +48254,11 @@
 	<Tech name="PVP_PersiaTechSpearman_Upgrade1" type="Normal">
 		<DBID>6806</DBID>
 		<DisplayNameID>64634</DisplayNameID>
-		<Cost resourcetype="Gold">300.0000</Cost>
+		<Cost resourcetype="Gold">400.0000</Cost>
 		<ResearchPoints>40.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C04TechSpearmanS_ua</Icon>
-		<RolloverTextID>64633</RolloverTextID>
+		<RolloverTextID>110253</RolloverTextID>
 		<ContentPack>6</ContentPack>
 		<Flag>IsAward</Flag>
 		<Prereqs>
@@ -48272,7 +48269,10 @@
 				<Target type="ProtoUnit">Pe_Inf_Spearman</Target>
 			</Effect>
 			<Effect type="SetName" proto="Pe_Inf_Spearman" culture="none" newName="64635"/>
-			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="AreaDamageReduction" relativity="Percent">
 				<Target type="ProtoUnit">Pe_Inf_Spearman</Target>
 			</Effect>
 		</Effects>

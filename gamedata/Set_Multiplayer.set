@@ -8,19 +8,19 @@
 	<!-- Map 3 -->
 	<map displayNameID="62845">Core\Skirmish\TreasureIsland</map>
 	<!-- Map 4 -->
-	<map displayNameID="130019">Core\Skirmish\FourLakes</map>
+	<map displayNameID="62853">Core\Skirmish\BanditCanyon</map>
 	<!-- Map 5 -->
 	<map displayNameID="57844">Core\Skirmish\Oasis</map>
 	<!-- Map 6 -->
 	<map displayNameID="62846">Core\Skirmish\MountainCrossing</map>
 	<!-- Map 7 -->
-	<map displayNameID="130016">Core\Skirmish\Acropolis</map>
+	<map displayNameID="130024">Core\Skirmish\Grasslands</map>
 	<!-- Map 8 -->
 	<map displayNameID="57845">Core\Skirmish\ShelteredPass</map>
 	<!-- Map 9 -->
 	<map displayNameID="130005">Core\Skirmish\Savannah</map>
 	<!-- Map 10 -->
-	<map displayNameID="130003">Core\Skirmish\Wildwoods</map>
+	<map displayNameID="130004">Core\Skirmish\BabylonianBasin</map>
 	<!-- ====== -->
 <!-- ======================================================== -->
 <!-- Classic Maps -->

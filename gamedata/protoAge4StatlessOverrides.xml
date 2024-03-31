@@ -80,7 +80,7 @@
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Bldg_Temple">
-		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Wood">125.0000</Cost>
 		<BuildPoints>25.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Arc_Peltast">
@@ -832,6 +832,7 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Bldg_House">
 		<MaxHitpoints>1250.0000</MaxHitpoints>
+		<Cost resourcetype="Wood">90.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Cav_Raider">
 		<Cost resourcetype="Food">35.0000</Cost>
@@ -873,7 +874,7 @@
 		<TrainPoints>25.0000</TrainPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_Templum">
-		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Wood">125.0000</Cost>
 		<BuildPoints>25.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_Forum">
@@ -1602,6 +1603,7 @@
 	<!-- Priests -->
 	<ProtoUnitOverride name="Gr_Spc_Priest">
 		<MaxHitpoints>150.0000</MaxHitpoints>
+		<Cost resourcetype="Gold">85.0000</Cost>
 		<Armor type="Cavalry" value="0.2000"/>
 		<ProtoAction>
 			<Name>Convert</Name>
@@ -1788,7 +1790,7 @@
 		<MaxHitpoints>150.0000</MaxHitpoints>
 		<Armor type="Cavalry" value="0.2000"/>
 		<LOS>34.0000</LOS>
-		<Cost resourcetype="Gold">50.0000</Cost>
+		<Cost resourcetype="Gold">60.0000</Cost>
 		<ProtoAction>
 			<Name>Convert</Name>
 			<MaxRange>30.000000</MaxRange>
