@@ -157,7 +157,8 @@
 		<string _locid="700408">Elephant Archer</string>
 		<string _locid="700410">A powerful mounted unit, the Elephant Archer rains deadly arrows on its enemies.</string>
 		<string _locid="700411">Elephant Archer Champion</string>
-		<string _locid="700413">Improves &lt;color=0.32 0.65 1.0&gt;Elephant Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-1 Population Count&lt;/color&gt;</string>
+		<string _locid="700413">Improves &lt;color=0.32 0.65 1.0&gt;Elephant Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<!-- <string _locid="700413">Improves &lt;color=0.32 0.65 1.0&gt;Elephant Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-1 Population Count&lt;/color&gt;</string> -->
 		<string _locid="700414">Trains &lt;color=0.32 0.65 1.0&gt;Siege&lt;/color&gt; units.</string>
 		<string _locid="700415">Siege Tower</string>
 		<string _locid="700417">Siege Tower Champion</string>
@@ -319,7 +320,8 @@
 		<string _locid="700690">Improves &lt;color=0.32 0.65 1.0&gt;Cataphract&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Pierce Armor&lt;/color&gt;</string>
 		<string _locid="700691">War Wagon</string>
 		<string _locid="700692">War Wagon Champion</string>
-		<string _locid="700693">Improves &lt;color=0.32 0.65 1.0&gt;War Wagon&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Larger Area Damage&lt;/color&gt;</string>
+		<string _locid="700693">Improves &lt;color=0.32 0.65 1.0&gt;War Wagon&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1 Damage Area&lt;/color&gt;</string>
+		<!-- <string _locid="700693">Improves &lt;color=0.32 0.65 1.0&gt;War Wagon&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Larger Area Damage&lt;/color&gt;</string> -->
 		<string _locid="700694">Aid Tent</string>
 		<string _locid="700695">Galley</string>
 		<string _locid="700698">Galley Champion</string>
@@ -502,7 +504,8 @@
 		<string _locid="701085">Improves &lt;color=0.32 0.65 1.0&gt;Chariot Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+30% Line-of-Sight&lt;/color&gt;</string>
 		<!-- <string _locid="701085">Improves &lt;color=0.32 0.65 1.0&gt;Chariot Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-50% Cost&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-20% Health&lt;/color&gt;</string> -->
 		<string _locid="701086">Improves &lt;color=0.32 0.65 1.0&gt;War Chariot&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+500% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Siege&lt;/color&gt;</string>
-		<string _locid="701087">Improves &lt;color=0.32 0.65 1.0&gt;Siege Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Larger Area Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Snare Immunity&lt;/color&gt;</string>
+		<string _locid="701087">Improves &lt;color=0.32 0.65 1.0&gt;Siege Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1 Damage Area&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Snare Immunity&lt;/color&gt;</string>
+		<!-- <string _locid="701087">Improves &lt;color=0.32 0.65 1.0&gt;Siege Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Larger Area Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Snare Immunity&lt;/color&gt;</string> -->
 		<string _locid="701088">Improves &lt;color=0.32 0.65 1.0&gt;Ox Cart&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;</string>
 		<string _locid="701089">Improves &lt;color=0.32 0.65 1.0&gt;Ox Cart&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Ability to Garrison 8 &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;</string>
 		<string _locid="701090">Improves &lt;color=0.32 0.65 1.0&gt;Guard Tower&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Fortress&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-25% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-25% Build Time&lt;/color&gt;</string>

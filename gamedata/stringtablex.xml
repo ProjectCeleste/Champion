@@ -409,7 +409,7 @@
 		<string _locid="19940">Return to the Main Menu.</string>
 		<string _locid="19947" symbol="cStringDifficulty1">Select how difficult you would like the game to be.</string>
 		<string _locid="19954" symbol="cStringRecordThisGame">Record this game.</string>
-		<string _locid="19955" symbol="cStringGamePausedByPlayer" comment="1 - player name, 2 - number of pauses">Game paused by %1s (%2d).</string>
+		<string _locid="19955" symbol="cStringGamePausedByPlayer" comment="1 - player name, 2 - number of pauses">Game paused by %s (%d).</string>
 		<string _locid="19958" symbol="cStringPlayerID">Player %d</string>
 		<string _locid="19960" symbol="cStringRecordPause">Record Game Paused</string>
 		<string _locid="19968" symbol="cStringInitFailString">Game initialization failed. \n%s</string>
@@ -7643,7 +7643,8 @@
 		<!--EDIT ORG <string _locid="57686" symbol="cStringQuestRewardFactionPoints2Desc">Earn Argos Points to buy powerful items in Argos.</string> -->
 		<string _locid="57687" symbol="cStringQuestRewardFactionPoints3Desc">You earn Summer Points during the Summer Event.</string>
 		<!-- EDIT ORG <string _locid="57687" symbol="cStringQuestRewardFactionPoints3Desc">Earn Nubia Points to buy powerful items in Nubia.</string> -->
-		<string _locid="57688" symbol="cStringQuestRewardEmpirePointsDesc">Earn Empire Points to buy powerful items.</string>
+		<string _locid="57688" symbol="cStringQuestRewardEmpirePointsDesc">You earn Empire Points by playing Age of Empires Online. They can be spent on powerful items at Empire Point Stores.</string>
+		<!-- <string _locid="57688" symbol="cStringQuestRewardEmpirePointsDesc">Earn Empire Points to buy powerful items.</string> -->
 		<string _locid="57689" symbol="cStringLearnCraftSchoolButton">Learn</string>
 		<string _locid="57690" symbol="cStringUnlearnCraftSchoolButton">Unlearn</string>
 		<string _locid="57691" symbol="cStringCraftSchoolLimitReached">You have reached the limit of two Crafting Schools. Please unlearn one before you attempt to learn another.</string>
@@ -10355,13 +10356,14 @@
 		<string _locid="60874">Temporarily unable to retrieve your empire.\n \nChoose a different realm, or try logging in again later.</string>
 		<string _locid="60875">Click to view Gamer Card.</string>
 		<string _locid="60877" symbol="cStringEarnEmpirePoints">You earn Empire Points by playing Age of Empires Online. They can be spent on powerful items at Empire Point Stores.</string>
-		<string _locid="60878" symbol="cStringEarnMycenaePoints">You earn Halloween Points during Halloween Event.</string>
+		<string _locid="60878" symbol="cStringEarnMycenaePoints">You earn Halloween Points during the &lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt;.</string>
 		<!-- EDIT -->
-		<string _locid="60879" symbol="cStringEarnNubiaPoints">You earn Summer Points during Summer Event.</string>
+		<string _locid="60879" symbol="cStringEarnNubiaPoints">You earn Summer Points during the &lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt;.</string>
 		<!-- EDIT -->
-		<string _locid="60880" symbol="cStringEarnArgosPoints">You earn Winter Points during Winter Event.</string>
+		<string _locid="60880" symbol="cStringEarnArgosPoints">You earn Winter Points during the &lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt;.</string>
 		<!-- EDIT -->
-		<string _locid="60881" symbol="cStringEarnSpartaPoints">You earn Sparta Points by competing in PvP matches in the Sparta PvP region. They can be spent on unique items at special stores in Sparta.</string>
+		<string _locid="60881" symbol="cStringEarnSpartaPoints">You earn Sparta Points by competing in &lt;color=1.0 1.0 0.0&gt;PvP matches&lt;/color&gt; in the &lt;color=1.0 1.0 0.0&gt;Sparta PvP&lt;/color&gt; region, or by playing &lt;color=1.0 1.0 0.0&gt;Champion Mode&lt;/color&gt; quests. They can be spent on unique items at special stores in Sparta.</string>
+		<!-- <string _locid="60881" symbol="cStringEarnSpartaPoints">You earn Sparta Points by competing in PvP matches in the Sparta PvP region. They can be spent on unique items at special stores in Sparta.</string> -->
 		<string _locid="60882">Select a recipe to craft. Click the button on the right side of the Crafting Recipes window to expand the materials panel.</string>
 		<string _locid="60883">Visit Player</string>
 		<string _locid="60884">To visit the Capital City of a friend, open your Friends List, click your friend&apos;s Globe icon, and then click View Empire. Select the city you want to visit from the list that appears and click Visit.</string>
@@ -11174,7 +11176,8 @@
 		<string _locid="61936">Pe_Cap_Warehouse03CivReward__</string>
 		<string _locid="61937" symbol="cStringChatUIAllowedCharacters">abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_</string>
 		<string _locid="61938" symbol="cStringBuildLimit">Build Limit</string>
-		<string _locid="61939" symbol="cStringQuestRewardFactionPoints5Desc">Earn Crete Points to buy powerful items in Crete.</string>
+		<string _locid="61939" symbol="cStringQuestRewardFactionPoints5Desc">You earn Crete Points by playing the &lt;color=1.0 1.0 0.0&gt;Defense of Crete&lt;/color&gt; game mode in &lt;color=1.0 1.0 0.0&gt;Crete&lt;/color&gt;. They can be spent on unique items at special stores in Crete.</string>
+		<!-- <string _locid="61939" symbol="cStringQuestRewardFactionPoints5Desc">Earn Crete Points to buy powerful items in Crete.</string> -->
 		<string _locid="61940" symbol="cStringTransferWarningDelete">&lt;color=1.0,0.0,0.0&gt;WARNING!&lt;/color&gt;\n \nThis transfer will permanently delete all in-game mail for this empire and all cities currently on the destination realm.\n \nDo you want to start the transfer?</string>
 		<string _locid="61941" symbol="cStringInactive">Inactive</string>
 		<string _locid="61942">Sea of Crete</string>
@@ -12956,7 +12959,8 @@
 		<string _locid="64556">Improves &lt;color=0.32 0.65 1.0&gt;Chariot Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;</string>
 		<string _locid="64557">Chariot Archer Champion</string>
 		<string _locid="64558">Chariot Archer Champion</string>
-		<string _locid="64559">Improves &lt;color=0.32 0.65 1.0&gt;Elephant Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-1 Population Count&lt;/color&gt;</string>
+		<string _locid="64559">Improves &lt;color=0.32 0.65 1.0&gt;Elephant Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<!-- <string _locid="64559">Improves &lt;color=0.32 0.65 1.0&gt;Elephant Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-1 Population Count&lt;/color&gt;</string> -->
 		<string _locid="64560">Elephant Archer Champion</string>
 		<string _locid="64561">Elephant Archer Champion</string>
 		<string _locid="64562">Improves &lt;color=0.32 0.65 1.0&gt;Fire Ship&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage Protection&lt;/color&gt;</string>
@@ -13030,7 +13034,8 @@
 		<string _locid="64636">Improves &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;</string>
 		<string _locid="64637">Takabara Champion</string>
 		<string _locid="64638">Takabara Champion</string>
-		<string _locid="64639">Improves &lt;color=0.32 0.65 1.0&gt;War Wagon&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Larger Area Damage&lt;/color&gt;</string>
+		<string _locid="64639">Improves &lt;color=0.32 0.65 1.0&gt;War Wagon&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1 Damage Area&lt;/color&gt;</string>
+		<!-- <string _locid="64639">Improves &lt;color=0.32 0.65 1.0&gt;War Wagon&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Larger Area Damage&lt;/color&gt;</string> -->
 		<string _locid="64640">War Wagon Champion</string>
 		<string _locid="64641">War Wagon Champion</string>
 		<string _locid="64642" symbol="cStringTransferStatusCurrencyLoaded">Game data is being synchronized. Please try again later.</string>
@@ -14515,7 +14520,8 @@
 		<string _locid="66172">Combined Arms</string>
 		<string _locid="66173">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Shield Bearer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Royal Guard&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;</string>
 		<string _locid="66174">Close Combat Expertise</string>
-		<string _locid="66175">Improves &lt;color=0.32 0.65 1.0&gt;Siege Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Larger Area Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Snare Immunity&lt;/color&gt;</string>
+		<string _locid="66175">Improves &lt;color=0.32 0.65 1.0&gt;Siege Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1 Damage Area&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Snare Immunity&lt;/color&gt;</string>
+		<!-- <string _locid="66175">Improves &lt;color=0.32 0.65 1.0&gt;Siege Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Larger Area Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Snare Immunity&lt;/color&gt;</string> -->
 		<string _locid="66176">Siege Tower Champion</string>
 		<string _locid="66177">Battering Ram Champion</string>
 		<string _locid="66178">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-100% Gold Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;</string>
@@ -16881,13 +16887,13 @@
 		<string _locid="100007">Walls of the Architect</string>
 		<string _locid="100008">Walls of the Master Defender</string>
 		<string _locid="100009">Belly Bow of the Master Hunter</string>
-		<string _locid="100010">Divine High Vizier&apos;s Robes</string>
+		<string _locid="100010">Vishkanya&apos;s Silk-Lined Robes</string>
 		<string _locid="100011">Arrows of Darkness</string>
 		<string _locid="100012">Tunic of the Collector</string>
 		<string _locid="100013">Blessed Food of Athens</string>
-		<string _locid="100014">Divine Heavy Cedar Beams</string>
+		<string _locid="100014">Beams of Vitruvius</string>
 		<string _locid="100015">Heavy Destroyer Weave</string>
-		<string _locid="100016">Blessed Dionysus&apos; Throwing Arm</string>
+		<string _locid="100016">Siege Arm of Amytis</string>
 		<!-- ==================================================== -->
 		<!-- CELESTE ISLAND -->
 		<string _locid="100017">Celeste Island</string>
@@ -20812,7 +20818,7 @@
 		<string _locid="600004">Visit Discord</string>
 		<string _locid="600005">Visit our Forums and Discord for the latest updates and information!</string>
 		<!-- This is the patch notes string -->
-		<string _locid="600006">Balance Changes:\n----------\n-\n----------\n\nSparta PvP Updates:\n----------\n-\n----------\n\nMap Updates:\n----------\n-\n----------\n\nQuest Updates:\n----------\n-\n----------\n\nBugfixes:\n----------\n- Fixed an issue where items could stack with unopened treasure chests.\n- Fixed an issue where the "Train Only Infantry and Villagers" did not work as intended.\n- Fixed an issue where the Repeatable and Elite variants of several quests from the Conquest of Britannia quest pack did not spawn the correct Treasure Guardians. \n- Fixed an issue in the "Londinium Falling" quest (all variants) where one of the enemy bases did not properly count as part of the "Enemies Defeated" objective.\n- Fixed an issue in the Repeatable version of the "Set Upon Mazandaran" quest where one of the optional objectives did not complete as intended.\n----------\n\nChampion Mode:\n----------\n- Greeks:\n	-\n- Egyptians\n	-\n- Celts:\n	-\n- Persians:\n	-\n- Romans:\n	-\n- Babylonians:\n	-\n- Norse:\n	-\n- Global Changes:\n	-\n----------\n\nArt Updates:\n----------\n-\n----------\n\nUI Updates:\n----------\n- Updated the Regional Travel Shortcut tooltip for Sparta to display information about the Spartan Forge.\n----------\n\nOther Updates:\n----------\n- Items can now be directly put in the Gear Dismantler by right-clicking them from the Inventory.\n- Material autostacking now works for all possible situations (trading/vault/etc).\n- Added French translations for the Conquest of Britannia quest pack, and several other improvements across all languages.\n----------\n\nXLive Changes:\n----------\n-\n----------\n\nBackend Changes:\n----------\n-\n----------</string>
+		<string _locid="600006">\n\nBalance Changes:\n----------\n-\n----------\n\nSparta PvP Updates:\n----------\n- Four Lakes, Acropolis and Wildwoods leave the map pool. Bandit Canyon, Grasslands and Babylonian Basin take their place. Current Sparta Ranked map pool:\n	- Equal Footing\n	- Ghost Lake\n	- Treasure Island\n	- Bandit Canyon\n	- Oasis\n	- Mountain Crossing\n	- Grasslands\n	- Sheltered Pass\n	- Savannah\n	- Babylonian Basin\n----------\n\nMap Updates:\n----------\n-\n----------\n\nQuest Updates:\n----------\n-\n----------\n\nBugfixes:\n----------\n-\n----------\n\nChampion Mode:\n----------\n- Greeks:\n	- Priest: Cost reduced to 85g, from 100g.\n	- Temple: Cost reduced to 125w, from 150w.\n- Egyptians\n	-\n- Celts:\n	-\n- Persians:\n	- Spearman Champion: Now also grants +20% Splash Damage Armor. Movement Speed bonus increased to +20%, from +15%. Cost increased to 400g, from 300g.\n- Romans:\n	- Pontifex: Cost increased to 60g, from 50g.\n	- Templum: Cost reduced to 125w, from 150w.\n- Babylonians:\n	- Spearman Champion: Now also grants +20% Splash Damage Armor. Cost increased to 250g, from 200g.\n- Norse:\n	- Longhouse: Cost reduced to 90w, from 100w.\n- Global Changes:\n	-\n----------\n\nArt Updates:\n----------\n-\n----------\n\nUI Updates:\n----------\n- Fixed several inconsistencies between the displayed amount of the Quest Rotation System's regional bonuses and the actual reward handed out by the server.\n----------\n\nOther Updates:\n----------\n- The third set of Legendary Gear craftables are now available.\n- Added Epic versions of several Scout Special items that cover the level ranges of 28 to 40.\n----------\n\nXLive Changes:\n----------\n-\n----------\n\nBackend Changes:\n----------\n-\n----------</string>
 		<!-- == -->
 	</language>
 </stringtable>
