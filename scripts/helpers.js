@@ -86,23 +86,24 @@ module.exports = {
     },
     parseUpgrade(string) {
         string = string.replace(/&lt;color=0\.32 0\.65 1\.0&gt;(.*?)&lt;\/color&gt;/g, "$1").replace(/\\n/g, '<br>')
-        const positive = string.match(/&lt;color=0\.0 1\.0 0\.0&gt;(.*?)&lt;\/color&gt;/)
+        const positive = string.match(/&lt;color=0\.0 1\.0 0\.0&gt;((.+|(?!&lt;color=))?)&lt;\/color&gt;/)
         if (positive) {
             string = string.replace(positive[0], '')
-                .replace(/&lt;color=0\.0 1\.0 0\.0&gt;(.*?)&lt;\/color&gt;/g, '$1')
+                .replace(/&lt;color=0\.0 1\.0 0\.0&gt;((.+|(?!&lt;color=))?)&lt;\/color&gt;/g, '$1')
                 .replace(/&lt;\/color&gt;/g, "") // Fix for persian spearman champion
             return { text: positive[1] + string, positive: true }
         }
 
-        const negative = string.match(/&lt;color=1\.0 0\.0 0\.0&gt;(.*?)&lt;\/color&gt;/)
+        const negative = string.match(/&lt;color=1\.0 0\.0 0\.0&gt;((.+|(?!&lt;color=))?)&lt;\/color&gt;/)
         if (negative) {
             string = string.replace(negative[0], '')
             return { text: negative[1] + string, positive: false }
         }
 
-        const neutral = string.match(/&lt;color=1\.0 1\.0 0\.0&gt;(.*?)&lt;\/color&gt;/)
+        const neutral = string.match(/&lt;color=1\.0 1\.0 0\.0&gt;((.+|(?!&lt;color=))?)&lt;\/color&gt;/)
         if (neutral) {
-            return { text: neutral[1], positive: null }
+            const text = neutral[1].replace(/&lt;color=1\.0 1\.0 0\.0&gt;((.+|(?!&lt;color=))?)&lt;\/color&gt;/, '$1') // Fix for indian Vani's Grip
+            return { text: text, positive: null }
         }
 
         return string
