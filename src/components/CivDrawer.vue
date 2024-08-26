@@ -36,9 +36,9 @@ export default {
   background-position: center;
   background-size: cover;
   width: 316px;
-  height: 550px;
+  height: 630px;
   min-width: 300px;
-  min-height: 550px;
+  min-height: 630px;
   margin-left: 90px;
   z-index: 0;
 
