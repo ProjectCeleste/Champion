@@ -15094,4 +15094,2428 @@
 		</ranks>
 		<prereq>1231</prereq>
 	</equipment>
+	<!--================= Indians =================-->
+	<!-- Baseline Stuff -->
+	<equipment version="0" id="1401">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>userinterface\capitaltech\ageupicon1active_ua</icon>
+		<largeicon>false</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>false</suppresseffects>
+		<displaynameid>700485</displaynameid>
+		<uipanel>0</uipanel>
+		<uirow>0</uirow>
+		<uicol>0</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>1</grantinglevel>
+		<ranks>
+			<rank cost="0" descid="700486"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1402">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>userinterface\capitaltech\ageupicon2active_ua</icon>
+		<largeicon>false</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700487</displaynameid>
+		<uipanel>0</uipanel>
+		<uirow>0</uirow>
+		<uicol>0</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank cost="0" descid="700488"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1403">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>userinterface\capitaltech\ageupicon3active_ua</icon>
+		<largeicon>false</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700489</displaynameid>
+		<uipanel>0</uipanel>
+		<uirow>0</uirow>
+		<uicol>0</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank cost="0" descid="700490"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1404">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>userinterface\capitaltech\ageupicon4active_ua</icon>
+		<largeicon>false</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700491</displaynameid>
+		<uipanel>0</uipanel>
+		<uirow>0</uirow>
+		<uicol>0</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>15</grantinglevel>
+		<ranks>
+			<rank cost="0" descid="700492"/>
+		</ranks>
+	</equipment>
+	<!-- ===============-->
+	<!-- Military Tab -->
+	<!-- ===============-->
+	<!-- Barracks -->
+	<equipment version="0" id="1405">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\buildings\barracks_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>true</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700183</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>2</uirow>
+		<uicol>4</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_BldgBarracks1" cost="0" descid="700184"/>
+		</ranks>
+	</equipment>
+	<!-- Spearman -->
+	<equipment version="0" id="1406">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_unitspearman</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>true</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700185</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>7</uirow>
+		<uicol>0</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_UnitSpearman1" cost="0" descid="700186"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1407">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_unittechspearmanchampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706058</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4</uirow>
+		<uicol>0</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechSpearman_Upgrade1" cost="1" descid="706059"/>
+		</ranks>
+	</equipment>
+	<!-- Gada Warrior -->
+	<equipment version="0" id="1408">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_unitgadawarrior</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706001</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4</uirow>
+		<uicol>4</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_UnitGadaWarrior1" cost="0" descid="706002"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1409">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_unitstartechgadawarriorchampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706060</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4</uirow>
+		<uicol>4</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechGadaWarrior_Upgrade1" cost="1" descid="706061"/>
+		</ranks>
+		<prereq>1408</prereq>
+	</equipment>
+	<!-- Rax Factory Techs -->
+	<equipment version="0" id="1410">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechconditioning</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700958</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4</uirow>
+		<uicol>8</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechBarracksUpgrade1" cost="0" descid="706047"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1411">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechcombinedarms</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700960</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4</uirow>
+		<uicol>8</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechBarracksUpgrade2" cost="0" descid="706048"/>
+		</ranks>
+		<prereq>1410</prereq>
+	</equipment>
+	<equipment version="0" id="1412">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechclosecombatexpertise</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700961</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4</uirow>
+		<uicol>8</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>15</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechBarracksUpgrade3" cost="0" descid="706049"/>
+		</ranks>
+		<prereq>1411</prereq>
+	</equipment>
+	<!-- Archery Range -->
+	<equipment version="0" id="1413">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\buildings\indiaarchery_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700078</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>2</uirow>
+		<uicol>17</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_BldgArcheryRange1" cost="0" descid="700079"/>
+		</ranks>
+	</equipment>
+	<!-- Bowman -->
+	<equipment version="0" id="1414">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_unitbowman</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700529</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>7</uirow>
+		<uicol>13</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_UnitBowman1" cost="0" descid="701012"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1415">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_unittechbowmanchampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706062</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4</uirow>
+		<uicol>13</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechBowman_Upgrade1" cost="1" descid="706063"/>
+		</ranks>
+		<prereq>1414</prereq>
+	</equipment>
+	<!-- Ranger -->
+	<equipment version="0" id="1416">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_unitranger</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706003</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4</uirow>
+		<uicol>17</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_UnitRanger1" cost="0" descid="706004"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1417">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_unittechrangerchampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706064</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4</uirow>
+		<uicol>17</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechRanger_Upgrade1" cost="1" descid="706065"/>
+		</ranks>
+		<prereq>1416</prereq>
+	</equipment>
+	<!-- Range Factory Techs -->
+	<equipment version="0" id="1418">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_buildingtechmarksmanship</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700962</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>7</uirow>
+		<uicol>21</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechArcheryUpgrade1" cost="0" descid="706050"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1419">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_buildingtechimprovedfletching</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700964</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4</uirow>
+		<uicol>21</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechArcheryUpgrade2" cost="0" descid="706051"/>
+		</ranks>
+		<prereq>1418</prereq>
+	</equipment>
+	<equipment version="0" id="1420">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_buildingtechcompositebow</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700978</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4</uirow>
+		<uicol>21</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>15</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechArcheryUpgrade3" cost="0" descid="706052"/>
+		</ranks>
+		<prereq>1419</prereq>
+	</equipment>
+	<!-- Stables -->
+	<equipment version="0" id="1421">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\buildings\indiastable_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700096</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>2</uirow>
+		<uicol>29</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_BldgStables1" cost="0" descid="706005"/>
+		</ranks>
+	</equipment>
+	<!-- Turanga -->
+	<equipment version="0" id="1422">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_unitturanga</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706006</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>7</uirow>
+		<uicol>25</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_UnitTuranga1" cost="0" descid="706007"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1423">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_unittechturangachampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706066</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4</uirow>
+		<uicol>25</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechTuranga_Upgrade1" cost="1" descid="706067"/>
+		</ranks>
+	</equipment>
+	<!-- Blade Chariot -->
+	<equipment version="0" id="1424">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_unitbladechariot</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706008</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4</uirow>
+		<uicol>29</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_UnitBladeChariot1" cost="0" descid="706009"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1425">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_unitstartechbladechariotchampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706068</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4</uirow>
+		<uicol>29</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechBladeChariot_Upgrade1" cost="1" descid="706069"/>
+		</ranks>
+	</equipment>
+	<!-- Stable Factory Techs -->
+	<equipment version="0" id="1426">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_buildingtechhorsemanship</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700965</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>7</uirow>
+		<uicol>33</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechStablesUpgrade1" cost="0" descid="706053"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1427">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_buildingtechpurebred</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700966</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4</uirow>
+		<uicol>33</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechStablesUpgrade2" cost="0" descid="706054"/>
+		</ranks>
+		<prereq>1426</prereq>
+	</equipment>
+	<equipment version="0" id="1428">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_buildingtechhorseshoes</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700979</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4</uirow>
+		<uicol>33</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>15</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechStablesUpgrade3" cost="0" descid="706055"/>
+		</ranks>
+		<prereq>1427</prereq>
+	</equipment>
+	<!-- Mahout Camp -->
+	<equipment version="0" id="1429">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\buildings\mahoutcamp_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706037</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>1</uirow>
+		<uicol>42</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_BldgMahoutCamp1" cost="0" descid="706036"/>
+		</ranks>
+	</equipment>
+	<!-- War Elephant -->
+	<equipment version="0" id="1430">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_unitwarelephant</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700405</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>7</uirow>
+		<uicol>37</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_UnitWarElephant1" cost="0" descid="706038"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1431">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_unitstartechwarelephantchampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706070</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4</uirow>
+		<uicol>37</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechWarElephant_Upgrade1" cost="1" descid="706071"/>
+		</ranks>
+		<prereq>1430</prereq>
+	</equipment>
+	<!-- Elephant Archer -->
+	<equipment version="0" id="1432">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_unitelephantarcher</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700408</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>7</uirow>
+		<uicol>41</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_UnitElephantArcher1" cost="0" descid="700410"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1433">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_unittechelephantarcherchampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706072</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4</uirow>
+		<uicol>41</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechElephantArcher_Upgrade1" cost="1" descid="706073"/>
+		</ranks>
+		<prereq>1432</prereq>
+	</equipment>
+	<!-- Juggernaut -->
+	<equipment version="0" id="1434">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_unitjuggernaut</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706010</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>2</uirow>
+		<uicol>45</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>15</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_UnitJuggernaut1" cost="0" descid="706011"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1435">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_unittechjuggernautchampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706074</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>6</uirow>
+		<uicol>45</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechJuggernaut_Upgrade1" cost="1" descid="706075"/>
+		</ranks>
+		<prereq>1434</prereq>
+	</equipment>
+	<!-- Mahout Camp Factory Techs -->
+	<equipment version="0" id="1436">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_buildingtechmahouttraining</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706056</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>7</uirow>
+		<uicol>48</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechMahoutCampUpgrade1" cost="0" descid="706057"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1437">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_buildingtechmahoutmastery</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706110</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4</uirow>
+		<uicol>48</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>15</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechMahoutCampUpgrade2" cost="0" descid="706111"/>
+		</ranks>
+		<prereq>1436</prereq>
+	</equipment>
+	<!-- Fortress -->
+	<equipment version="0" id="1438">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\buildings\fortress_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700146</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>1</uirow>
+		<uicol>54</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_BldgFortress1" cost="0" descid="706012"/>
+		</ranks>
+	</equipment>
+	<!-- Ram -->
+	<equipment version="0" id="1439">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_unitram</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700530</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>7</uirow>
+		<uicol>52</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_UnitRam1" cost="0" descid="706013"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1440">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_unittechramchampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706076</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>4</uirow>
+		<uicol>52</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechRam_Upgrade1" cost="1" descid="706077"/>
+		</ranks>
+	</equipment>
+	<!-- Palintonon -->
+	<equipment version="0" id="1441">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_military_techtree\c08_unitpalintonon</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700148</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>2</uirow>
+		<uicol>56</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>15</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_UnitPalintonon1" cost="0" descid="700149"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1442">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\c04\c04_utility_techtree\c04_unittechpalintononchampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700293</displaynameid>
+		<uipanel>1</uipanel>
+		<uirow>6</uirow>
+		<uicol>56</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechPalintonon_Upgrade1" cost="1" descid="700294"/>
+		</ranks>
+	</equipment>
+	<!-- ===============-->
+	<!-- Economy Tab -->
+	<!-- ===============-->
+	<!-- Storehouse -->
+	<!-- Age I -->
+	<equipment version="0" id="1443">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechpickersgloves</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700957</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>7</uirow>
+		<uicol>9</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechGatherBerry1" cost="1" descid="706039"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1444">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechhuntingdogs</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700003</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>7</uirow>
+		<uicol>5</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechHunting1" cost="1" descid="706044"/>
+		</ranks>
+	</equipment>
+	<!-- Wood -->
+	<equipment version="0" id="1445">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechhandsaw</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700927</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>1</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechGatherWood1" cost="1" descid="706040"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1446">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\c02\c02_economy_techtree\c02_buildingstartechpullsaw</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700794</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>1</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechGatherWood2" cost="1" descid="706040"/>
+		</ranks>
+		<prereq>1445</prereq>
+	</equipment>
+	<equipment version="0" id="1447">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\c01\c01_economy_techtree\c01_unitstartechtwomansaw</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700929</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>1</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechGatherWood3" cost="1" descid="706040"/>
+		</ranks>
+		<prereq>1446</prereq>
+	</equipment>
+	<!-- Gold -->
+	<equipment version="0" id="1448">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechpickaxe</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700930</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>5</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechGatherGold1" cost="1" descid="706042"/>
+		</ranks>
+	</equipment>
+	<!-- <equipment version="0" id="1449">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechplacermining</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700931</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>5</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechGatherGold2" cost="1" descid="706042"/>
+		</ranks>
+		<prereq>1448</prereq>
+	</equipment> -->
+	<!-- Stone -->
+	<equipment version="0" id="1450">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechchisel</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700932</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>9</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechGatherStone1" cost="1" descid="706043"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1451">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechstonesaw</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700963</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>9</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechGatherStone2" cost="1" descid="706043"/>
+		</ranks>
+		<prereq>1450</prereq>
+	</equipment>
+	<!-- Farm -->
+	<equipment version="0" id="1452">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechplow</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700935</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>7</uirow>
+		<uicol>13</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechGatherFarm1" cost="1" descid="706041"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1453">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechirrigation</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700937</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>13</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechGatherFarm2" cost="1" descid="706041"/>
+		</ranks>
+		<prereq>1452</prereq>
+	</equipment>
+	<equipment version="0" id="1454">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\c04\c04_economy_techtree\c04_buildingstartechcroprotation</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>701002</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>13</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechGatherFarm3" cost="1" descid="706041"/>
+		</ranks>
+		<prereq>1453</prereq>
+	</equipment>
+	<!-- Dock -->
+	<equipment version="0" id="1455">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\buildings\docks_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>true</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700028</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>2</uirow>
+		<uicol>24</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_BldgDock1" cost="0" descid="700029"/>
+		</ranks>
+	</equipment>
+	<!-- Fishing Boat -->
+	<equipment version="0" id="1456">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_economy_techtree\c08_unitfishingboat</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>true</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700253</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>7</uirow>
+		<uicol>20</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_UnitFishingBoat1" cost="0" descid="700254"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1457">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechnetlures</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700946</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>20</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechFishingBoat1" cost="1" descid="700031"/>
+		</ranks>
+	</equipment>
+	<!-- Merchant Transport -->
+	<equipment version="0" id="1458">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_economy_techtree\c08_unitmerchanttransport</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700044</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>28</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_UnitMerchantTransport1" cost="0" descid="700045"/>
+		</ranks>
+	</equipment>
+	<!-- Vimana -->
+	<equipment version="0" id="1459">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_economy_techtree\c08_unitvimana</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706014</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>24</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_UnitVimana1" cost="0" descid="706015"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1460">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_economy_techtree\c08_unittechvimanachampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706078</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>24</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechVimana_Upgrade1" cost="1" descid="706079"/>
+		</ranks>
+		<prereq>1459</prereq>
+	</equipment>
+	<!-- Fire Ship -->
+	<equipment version="0" id="1461">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_economy_techtree\c08_unitfireship</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700036</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>28</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_UnitFireship1" cost="0" descid="700037"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1462">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\c07\c07_economy_techtree\c07_unittechfireshipchampion</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700262</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>28</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechFireShip_Upgrade1" cost="1" descid="700301"/>
+		</ranks>
+		<prereq>1461</prereq>
+	</equipment>
+	<!-- Market -->
+	<equipment version="0" id="1463">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\buildings\market_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700136</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>2</uirow>
+		<uicol>39</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_BldgMarket1" cost="0" descid="700137"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1464">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_economy_techtree\c08_unitcaravan</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700138</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>7</uirow>
+		<uicol>35</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_UnitCaravan1" cost="0" descid="700139"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1465">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechcoinage</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700140</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>7</uirow>
+		<uicol>39</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="TechMarketExchance1" cost="0" descid="700141"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1466">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechsaddlebags</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700144</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>35</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechCaravan1" cost="1" descid="700145"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1467">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechtraderoutes</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700142</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>7</uirow>
+		<uicol>43</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="TechMarketTribute1" cost="0" descid="700143"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1468">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechpriceadjusting</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700263</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>39</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="TechMarketExchance2" cost="0" descid="700141"/>
+		</ranks>
+		<prereq>1465</prereq>
+	</equipment>
+	<equipment version="0" id="1469">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechshippinglanes</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700264</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>43</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>15</grantinglevel>
+		<ranks>
+			<rank tech="TechMarketTribute2" cost="0" descid="700143"/>
+		</ranks>
+		<prereq>1467</prereq>
+	</equipment>
+	<!-- House -->
+	<equipment version="0" id="1470">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\buildings\house_tech</icon>
+		<largeicon>false</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>true</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700496</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>39</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_BldgHouse1" cost="0" descid="700497"/>
+		</ranks>
+	</equipment>
+	<!-- Town Center -->
+	<equipment version="0" id="1471">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\buildings\towncenter_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>true</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700377</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>2</uirow>
+		<uicol>52</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_BldgTownCenter1" cost="0" descid="706016"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1472">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechtownwatch</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700976</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>2</uirow>
+		<uicol>50</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechTownWatch1" cost="1" descid="700987"/>
+		</ranks>
+	</equipment>
+	<!-- Villager -->
+	<equipment version="0" id="1473">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_economy_techtree\c08_unitvillager</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>true</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700379</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>7</uirow>
+		<uicol>50</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_UnitVillager1" cost="0" descid="706017"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1474">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechloom</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700000</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>7</uirow>
+		<uicol>54</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechLoom1" cost="1" descid="700001"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1475">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechwheelbarrow</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700004</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>7</uirow>
+		<uicol>50</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechWheelbarrow1" cost="1" descid="700005"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1476">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechhandcart</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700006</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>50</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechWheelbarrow2" cost="1" descid="700655"/>
+		</ranks>
+		<prereq>1475</prereq>
+	</equipment>
+	<!-- Gatherer Elephant -->
+	<equipment version="0" id="1477">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_economy_techtree\c08_unitgathererelephant</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>true</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706018</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>2</uirow>
+		<uicol>54</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_UnitGathererElephant1" cost="0" descid="706019"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1478">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_economy_techtree\c08_buildingtechcarryingbaskets</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706080</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>54</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechGathererElephant1" cost="1" descid="706081"/>
+		</ranks>
+	</equipment>
+	<!-- Wonder -->
+	<equipment version="0" id="1479">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\buildings\wonderindian_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700498</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>4</uirow>
+		<uicol>52</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>15</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_BldgWonder1" cost="0" descid="700499"/>
+		</ranks>
+	</equipment>
+	<!-- Storehouse and Plantation -->
+	<equipment version="0" id="1480">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\buildings\storehouse_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700008</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>2</uirow>
+		<uicol>7</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>1</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_BldgStorehouse1" cost="0" descid="700376"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1481">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\buildings\plantation_tech</icon>
+		<largeicon>false</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>true</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706020</displaynameid>
+		<uipanel>2</uipanel>
+		<uirow>2</uirow>
+		<uicol>13</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_BldgFarm1" cost="0" descid="706021"/>
+		</ranks>
+	</equipment>
+	<!-- ===============-->
+	<!-- Utility Tab -->
+	<!-- ===============-->
+	<!-- Pierce Attack -->
+	<equipment version="0" id="1482">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechbarbedarrows</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700938</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>7</uirow>
+		<uicol>1</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechPierceAttack1" cost="1" descid="700283"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1483">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechbroadheadarrows</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700939</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>1</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechPierceAttack2" cost="1" descid="700283"/>
+		</ranks>
+		<prereq>1482</prereq>
+	</equipment>
+	<equipment version="0" id="1484">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechbodkinarrows</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700943</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>1</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechPierceAttack3" cost="1" descid="700283"/>
+		</ranks>
+		<prereq>1483</prereq>
+	</equipment>
+	<!-- Melee Attack -->
+	<equipment version="0" id="1485">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechtemper</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700950</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>7</uirow>
+		<uicol>5</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="TechMeleeAttack1" cost="0" descid="700279"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1486">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechironsmelting</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700940</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>5</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechMeleeAttack2" cost="1" descid="700279"/>
+		</ranks>
+		<prereq>1485</prereq>
+	</equipment>
+	<equipment version="0" id="1487">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechdamascussteel</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700941</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>5</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechMeleeAttack3" cost="1" descid="700279"/>
+		</ranks>
+		<prereq>1486</prereq>
+	</equipment>
+	<!-- Melee Armor -->
+	<equipment version="0" id="1488">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechscalemail</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700949</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>7</uirow>
+		<uicol>9</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="TechMeleeArmor1" cost="0" descid="700975"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1489">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechchainmail</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700944</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>9</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechMeleeArmor2" cost="1" descid="700975"/>
+		</ranks>
+		<prereq>1488</prereq>
+	</equipment>
+	<equipment version="0" id="1490">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\c01\c01_utility_techtree\c01_unitstartechlaminararmor</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700954</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>9</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechMeleeArmor3" cost="1" descid="700975"/>
+		</ranks>
+		<prereq>1489</prereq>
+	</equipment>
+	<!-- Pierce Armor -->
+	<equipment version="0" id="1491">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechshieldrim</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700951</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>7</uirow>
+		<uicol>13</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechPierceArmor1" cost="1" descid="700977"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1492">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechshieldtruss</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700952</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>13</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechPierceArmor2" cost="1" descid="700977"/>
+		</ranks>
+		<prereq>1491</prereq>
+	</equipment>
+	<equipment version="0" id="1493">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechshieldboss</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700956</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>13</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechPierceArmor3" cost="1" descid="700977"/>
+		</ranks>
+		<prereq>1492</prereq>
+	</equipment>
+	<!-- Monastery -->
+	<equipment version="0" id="1494">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\buildings\monastery_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706022</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>2</uirow>
+		<uicol>23</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>2</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_BldgMonastery1" cost="0" descid="706023"/>
+		</ranks>
+	</equipment>
+	<!-- Choose One II -->
+	<equipment version="0" id="1495">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_utility_techtree\c08_buildingtechindrasgift</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706082</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>7</uirow>
+		<uicol>26</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechRMMonastery_1A" cost="0" descid="706083"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1496">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_utility_techtree\c08_buildingtechindrasprosperity</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706084</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>7</uirow>
+		<uicol>20</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechRMMonastery_1B" cost="0" descid="706085"/>
+		</ranks>
+	</equipment>
+	<!-- Choose One III -->
+	<equipment version="0" id="1497">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_utility_techtree\c08_buildingtechvanishaste</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706086</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>1</uirow>
+		<uicol>23</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechRMMonastery_2A" cost="1" descid="706087"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1498">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_utility_techtree\c08_buildingtechvaniswisdom</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706088</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>1</uirow>
+		<uicol>18</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechRMMonastery_2B" cost="0" descid="706089"/>
+		</ranks>
+		<prereq>1497</prereq>
+	</equipment>
+	<equipment version="0" id="1499">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_utility_techtree\c08_buildingtechvanisgrip</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706090</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>1</uirow>
+		<uicol>28</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechRMMonastery_2C" cost="0" descid="706091"/>
+		</ranks>
+		<prereq>1497</prereq>
+	</equipment>
+	<!-- Other Age III Techs + Guru  -->
+	<equipment version="0" id="1500">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_utility_techtree\c08_unitguru</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706024</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>7</uirow>
+		<uicol>23</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_UnitGuru1" cost="0" descid="706025"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1501">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_utility_techtree\c08_buildingtechsilkweaving</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706100</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>7</uirow>
+		<uicol>18</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechSilkWeaving1" cost="1" descid="706101"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1502">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_utility_techtree\c08_buildingtechelephantmastery</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706098</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>7</uirow>
+		<uicol>28</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechElephantDamageCost1" cost="1" descid="706099"/>
+		</ranks>
+	</equipment>
+	<!-- Choose One IV -->
+	<equipment version="0" id="1503">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_utility_techtree\c08_buildingtechashokaswrath</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706092</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>2</uirow>
+		<uicol>18</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechRMMonastery_3A" cost="0" descid="706093"/>
+		</ranks>
+		<prereq>1504</prereq>
+	</equipment>
+	<equipment version="0" id="1504">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_utility_techtree\c08_buildingtechashokasvirtue</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706094</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>2</uirow>
+		<uicol>23</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechRMMonastery_3B" cost="1" descid="706095"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1505">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_utility_techtree\c08_buildingtechashokaswill</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706096</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>2</uirow>
+		<uicol>28</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechRMMonastery_3C" cost="0" descid="706097"/>
+		</ranks>
+		<prereq>1504</prereq>
+	</equipment>
+	<!-- Other Age IV Techs -->
+	<equipment version="0" id="1506">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_utility_techtree\c08_unittechdharma</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706102</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>6</uirow>
+		<uicol>23</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechPriest1" cost="1" descid="706103"/>
+		</ranks>
+		<prereq>1500</prereq>
+	</equipment>
+	<!-- Shrine -->
+	<equipment version="0" id="1507">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\buildings\shrine_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706026</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>0</uirow>
+		<uicol>38</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_BldgShrine1" cost="0" descid="706027"/>
+		</ranks>
+	</equipment>
+	<!-- Sacred Cow -->
+	<equipment version="0" id="1508">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_utility_techtree\c08_unitsacredcow</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706028</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>38</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_UnitSacredCow1" cost="0" descid="706029"/>
+		</ranks>
+	</equipment>
+	<!-- Monkeys -->
+	<equipment version="0" id="1509">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_utility_techtree\c08_unitclubmonkey</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706030</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>8</uirow>
+		<uicol>36</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>1</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_UnitMonkey1" cost="0" descid="706031"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1510">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_utility_techtree\c08_unitfiremonkey</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706032</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>8</uirow>
+		<uicol>40</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>1</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_UnitMonkey2" cost="0" descid="706033"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1511">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_utility_techtree\c08_buildingtechkarma</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706106</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>5</uirow>
+		<uicol>40</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechSacredCow1" cost="1" descid="706107"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1512">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_utility_techtree\c08_buildingtechdivineofferings</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706104</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>5</uirow>
+		<uicol>36</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>7</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechMonkey1" cost="0" descid="706105"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1513">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_utility_techtree\c08_buildingstartechbountifulharvest</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>706108</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>38</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="IndiaTechPlantation1" cost="1" descid="706109"/>
+		</ranks>
+	</equipment>
+	<!-- Watch Post + Scout -->
+	<equipment version="0" id="1514">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\buildings\watchpost_tech</icon>
+		<largeicon>false</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700048</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>2</uirow>
+		<uicol>47</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_BldgWatchPost1" cost="0" descid="700049"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1515">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>Celeste\UserInterface\Icons\techs\c08\c08_utility_techtree\c08_unitscout</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>true</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700500</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>7</uirow>
+		<uicol>47</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_UnitScout1" cost="0" descid="706034"/>
+		</ranks>
+	</equipment>
+	<!-- Guard Tower -->
+	<equipment version="0" id="1516">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\buildings\guardtower_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700050</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>47</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_BldgGuardTower1" cost="0" descid="706035"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1517">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechfortifiedtower</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700248</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>47</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechTower2" cost="1" descid="700251"/>
+		</ranks>
+	</equipment>
+	<!-- Wall -->
+	<equipment version="0" id="1518">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\buildings\wall_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700046</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>54</uicol>
+		<agerequirement>1</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_BldgWall1" cost="0" descid="700047"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1519">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechstonewall</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700244</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>54</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechArmorWall1" cost="1" descid="700053"/>
+		</ranks>
+	</equipment>
+	<equipment version="0" id="1520">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechreinforcedwall</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700245</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>54</uicol>
+		<agerequirement>3</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechArmorWall2" cost="1" descid="700053"/>
+		</ranks>
+		<prereq>1519</prereq>
+	</equipment>
+	<!-- Armory -->
+	<equipment version="0" id="1521">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\buildings\armory_tech</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>true</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700114</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>2</uirow>
+		<uicol>7</uicol>
+		<agerequirement>2</agerequirement>
+		<grantedatlevel>true</grantedatlevel>
+		<grantinglevel>3</grantinglevel>
+		<ranks>
+			<rank tech="In_Ct_BldgArmory1" cost="0" descid="700115"/>
+		</ranks>
+	</equipment>
+	<!-- Age IV Tower Upgrade -->
+	<equipment version="0" id="1522">
+		<civ>Indian</civ>
+		<maxrank>1</maxrank>
+		<icon>UserInterface\Icons\techs\civshared\c00_buildingtechstrongholdtower</icon>
+		<largeicon>true</largeicon>
+		<bldorunit>false</bldorunit>
+		<questreward>false</questreward>
+		<suppresseffects>true</suppresseffects>
+		<displaynameid>700250</displaynameid>
+		<uipanel>3</uipanel>
+		<uirow>4</uirow>
+		<uicol>47</uicol>
+		<agerequirement>4</agerequirement>
+		<grantedatlevel>false</grantedatlevel>
+		<grantinglevel>0</grantinglevel>
+		<ranks>
+			<rank tech="TechTower3" cost="1" descid="700251"/>
+		</ranks>
+		<prereq>1517</prereq>
+	</equipment>
 </equipmentdata>

@@ -2755,7 +2755,7 @@
 		<string _locid="52089">Apprentice Mason Philon</string>
 		<string _locid="52090">Buildings build in 8% less time</string>
 		<string _locid="52091">Seed-Master Agape</string>
-		<string _locid="52092">Villagers gather Food 8% faster from Farms and carry 20% more</string>
+		<string _locid="52092">Villagers gather Food 8% faster from Farms and Plantations and carry 20% more</string>
 		<string _locid="52093">Archer Sergeant Timon</string>
 		<string _locid="52094">Ranged units train in 6% less time</string>
 		<string _locid="52095">Infantry Sergeant Herakleides</string>
@@ -2795,7 +2795,7 @@
 		<string _locid="52125">Senior Mason Stephanos</string>
 		<string _locid="52126">Town Centers, Guard Towers, and Fortresses cost 15% less</string>
 		<string _locid="52127">Irrigation Specialist Sophia</string>
-		<string _locid="52128">Farms cost 30% less and build in 30% less time</string>
+		<string _locid="52128">Farms and Plantations cost 30% less and build in 30% less time</string>
 		<!-- <string _locid="52128">Farms cost 20% less</string> -->
 		<string _locid="52129">Castle Builder Sostrate</string>
 		<string _locid="52130">Fortresses build in 20% less time</string>
@@ -3439,7 +3439,8 @@
 		<string _locid="53178">Strong defensive Building</string>
 		<string _locid="53179">Bandit Fortress</string>
 		<string _locid="53180">Npc_Bandit_Fortress__</string>
-		<string _locid="53181">Build Farm</string>
+		<string _locid="53181">Build Farm/Plantation</string>
+		<!-- <string _locid="53181">Build Farm</string> -->
 		<string _locid="53182" symbol="cStringQuestAcceptFailNoInventoryRoom">You cannot accept this quest without more room in your inventory.</string>
 		<string _locid="53183" symbol="cStringQuestCompleteFailNoInventoryRoom">You cannot turn in this quest without more room in your inventory.</string>
 		<string _locid="53184" symbol="cStringCraftingFailNoInventoryRoom">This item cannot be created until there is room in your inventory.</string>
@@ -3743,7 +3744,7 @@
 		<string _locid="53508">Spartan Flight Arrows</string>
 		<string _locid="53509">Arrows</string>
 		<string _locid="53510">Gold-Tipped Arrows</string>
-		<string _locid="53511">Your current population: {totalPop}\n{pop} population in play\n{futurePop} population in production\n&lt;color=1.0 1.0 0.0&gt;Economy unit&lt;/color&gt; population: {numPop(AbstractVillager)}\n&lt;color=1.0 1.0 0.0&gt;Villager&lt;/color&gt; population: {numPop(UnitTypeVillager1)}\n&lt;color=1.0 1.0 0.0&gt;Caravan&lt;/color&gt; population: {numPop(UnitTypeCaravan1)} ({numUnits(UnitTypeCaravan1)})\n&lt;color=1.0 1.0 0.0&gt;Fishing Boat&lt;/color&gt; population: {numPop(UnitTypeShipFishing1)}\n&lt;color=1.0 1.0 0.0&gt;Merchant Transport&lt;/color&gt; population: {numPop(UnitTypeShipUtility1)} ({numUnits(UnitTypeShipUtility1)})\n&lt;color=1.0 1.0 0.0&gt;Ox Cart&lt;/color&gt; population: {numPop(UnitTypeMobileStorehouse1)}\n&lt;color=1.0 1.0 0.0&gt;Engineer&lt;/color&gt; population: {numPop(Ro_Civ_Engineer)}</string>
+		<string _locid="53511">Your current population: {totalPop}\n{pop} population in play\n{futurePop} population in production\n--- \nPop. count (unit count):\n&lt;color=1.0 1.0 0.0&gt;Economy unit&lt;/color&gt;: {numPop(AbstractVillager)}\n&lt;color=1.0 1.0 0.0&gt;Villager&lt;/color&gt;: {numPop(UnitTypeVillager1)}\n&lt;color=1.0 1.0 0.0&gt;Caravan&lt;/color&gt;: {numPop(UnitTypeCaravan1)} ({numUnits(UnitTypeCaravan1)})\n&lt;color=1.0 1.0 0.0&gt;Fishing Boat&lt;/color&gt;: {numPop(UnitTypeShipFishing1)}\n&lt;color=1.0 1.0 0.0&gt;Merchant Transport&lt;/color&gt;: {numPop(UnitTypeShipUtility1)} ({numUnits(UnitTypeShipUtility1)})\n&lt;color=1.0 1.0 0.0&gt;Ox Cart&lt;/color&gt;: {numPop(UnitTypeMobileStorehouse1)}\n&lt;color=1.0 1.0 0.0&gt;Engineer&lt;/color&gt;: {numPop(Ro_Civ_Engineer)}\n&lt;color=1.0 1.0 0.0&gt;Gatherer Elephant&lt;/color&gt;: {numPop(In_Civ_GathererElephant)} ({numUnits(In_Civ_GathererElephant)})</string>
 		<!-- <string _locid="53511">Your current population: {totalPop}\n{pop} population in play\n{futurePop} population in production\nTotal Villagers: {numUnits(AbstractVillager)}</string> -->
 		<string _locid="53512">Arrows</string>
 		<string _locid="53513">Ra&apos;s Golden Arrows</string>
@@ -6940,9 +6941,9 @@
 		<string _locid="57000">Buildings build in 12% less time</string>
 		<string _locid="57001">Buildings build in 16% less time</string>
 		<string _locid="57002">Buildings build in 20% less time</string>
-		<string _locid="57003">Villagers gather Food 12% faster from Farms and carry 30% more</string>
-		<string _locid="57004">Villagers gather Food 16% faster from Farms and carry 40% more</string>
-		<string _locid="57005">Villagers gather Food 20% faster from Farms and carry 50% more</string>
+		<string _locid="57003">Villagers gather Food 12% faster from Farms and Plantations and carry 30% more</string>
+		<string _locid="57004">Villagers gather Food 16% faster from Farms and Plantations and carry 40% more</string>
+		<string _locid="57005">Villagers gather Food 20% faster from Farms and Plantations and carry 50% more</string>
 		<!-- <string _locid="57003">Villagers gather Food 8% faster from Farms</string>
 		<string _locid="57004">Villagers gather Food 10% faster from Farms</string>
 		<string _locid="57005">Villagers gather Food 12% faster from Farms</string> -->
@@ -7097,9 +7098,9 @@
 		<string _locid="57134">Town Centers, Guard Towers and Fortresses cost 20% less</string>
 		<string _locid="57135">Town Centers, Guard Towers and Fortresses cost 25% less</string>
 		<string _locid="57136">Town Centers, Guard Towers and Fortresses cost 30% less</string>
-		<string _locid="57137">Farms cost 45% less and build in 45% less time</string>
-		<string _locid="57138">Farms cost 60% less and build in 60% less time</string>
-		<string _locid="57139">Farms cost 75% less and build in 75% less time</string>
+		<string _locid="57137">Farms and Plantations cost 45% less and build in 45% less time</string>
+		<string _locid="57138">Farms and Plantations cost 60% less and build in 60% less time</string>
+		<string _locid="57139">Farms and Plantations cost 75% less and build in 75% less time</string>
 		<!-- <string _locid="57137">Farms cost 30% less</string>
 		<string _locid="57138">Farms cost 40% less</string>
 		<string _locid="57139">Farms cost 50% less</string> -->
@@ -10106,7 +10107,8 @@
 		<string _locid="60602">Pack Building</string>
 		<string _locid="60603">Move Building</string>
 		<string _locid="60604">Find Armory</string>
-		<string _locid="60605">Find Farm</string>
+		<string _locid="60605">Find Farm/Plantation</string>
+		<!-- <string _locid="60605">Find Farm</string> -->
 		<string _locid="60606">Find Fortress</string>
 		<string _locid="60607">Find Guard Tower</string>
 		<string _locid="60608">Find Wonder</string>
@@ -16262,7 +16264,7 @@
 		<string _locid="67927">Stirrups</string>
 		<string _locid="67928">Increases Cavalry bonus damage vs. Villagers by 50%.</string>
 		<string _locid="67929">Raiding Party</string>
-		<string _locid="67930">Increased Priest healing rate by 15%.</string>
+		<string _locid="67930">Increases Priest healing rate by 15%.</string>
 		<string _locid="67931">Herbal Remedies</string>
 		<string _locid="67932">Increases Ship movement speed by 10%.</string>
 		<string _locid="67933">Favorable Winds</string>
@@ -17283,7 +17285,7 @@
 		<string _locid="110241">Colosseum: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +25% Damage for all Siege units \n   ● +50% Bonus Damage vs Buildings for all Military units except Siege \n   ● -1 Population Count for all Praetorium units</string>
 		<string _locid="110242">Hanging Gardens: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +15.0 Food per second \n   ● +15.0 Wood per second \n   ● +15% Train/Research Rate \n   ● +50% Villager Build/Repair Rate</string>
 		<string _locid="110243">Dragonship: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +15% Bonus Damage Protection for all Military units \n   ● +30% Attack Rate for all Infantry units \n   ● +50% Building Construction Speed for all Infantry units \n   ● +1 Chief Build Limit</string>
-		<string _locid="110244">Great Stupa: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● Placeholder Text</string>
+		<string _locid="110244">Great Stupa: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● -1 Population Count for War Elephants and Elephant Archers \n   ● -2 Population Count for Juggernauts \n   ● +25% Movement Speed for all Mahout Camp units \n   ● +75% Conversion Resistance for all Mahout Camp units</string>
 		<string _locid="110245">Statue of Zeus  \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +20% Damage for all Military units \n   ● +20% Maximum Range for all Ranged and Siege units \n   ● +30% Fortress Health</string>
 		<string _locid="110246">Great Pyramid \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +20 Maximum Population Cap (provided by the Wonder itself) \n   ● +30% Health for all Barracks units  \n   ● +30% Movement Speed for all Barracks units  \n   ● +3.0 Health Regen. for all Barracks units</string>
 		<string _locid="110247">Tree of Life  \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● -15% Training Time all Military units  \n   ● +10% Movement Speed for all Military units \n   ● +10% Damage for all Military units \n   ● +25% Bonus Damage vs Buildings for all Military units</string>
@@ -17291,8 +17293,18 @@
 		<string _locid="110249">Colosseum \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +25% Damage for all Siege units \n   ● +50% Bonus Damage vs Buildings for all Military units except Siege \n   ● -1 Population Count for all Praetorium units</string>
 		<string _locid="110250">Hanging Gardens \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +10.0 Food per second \n   ● +10.0 Wood per second \n   ● +15% Train/Research Rate \n   ● +50% Villager Build/Repair Rate</string>
 		<string _locid="110251">Dragonship \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +15% Bonus Damage Protection for all Military units \n   ● +30% Attack Rate for all Infantry units \n   ● +50% Building Construction Speed for all Infantry units \n   ● +1 Chief Build Limit</string>
-		<string _locid="110252">Great Stupa \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● Placeholder Text</string>
+		<string _locid="110252">Great Stupa \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● -1 Population Count for War Elephants and Elephant Archers \n   ● -2 Population Count for Juggernauts \n   ● +25% Movement Speed for all Mahout Camp units \n   ● +75% Conversion Resistance for all Mahout Camp units</string>
 		<string _locid="110253">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Splash Damage Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Movement Speed&lt;/color&gt;</string>
+		<!-- Indian Factory Techs -->
+		<string _locid="110254">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gada Warrior&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110255">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gada Warrior&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110256">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Ranger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110257">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Ranger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Line-of-Sight&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110258">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Ranger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110259">Improves &lt;color=0.32 0.65 1.0&gt;Turanga&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Blade Chariot&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Snare Resistance&lt;/color&gt;</string>
+		<string _locid="110260">Improves &lt;color=0.32 0.65 1.0&gt;Turanga&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Blade Chariot&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Snare Resistance&lt;/color&gt;</string>
+		<string _locid="110261">Improves &lt;color=0.32 0.65 1.0&gt;Turanga&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Blade Chariot&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110263">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gada Warrior&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<!-- ====================================================-->
 		<!-- Celeste New PvP Maps -->
 		<string _locid="130001" symbol="cStringMarshlands">Marshlands</string>
@@ -18819,6 +18831,44 @@
 		<string _locid="201274">Select All Egyptian Priestesses of Ra</string>
 		<string _locid="201275">Select All Celtic Druids</string>
 		<string _locid="201276">Select All Roman Clinicuses</string>
+		<!-- Indians -->
+		<string _locid="201277">Build Mahout Camp</string>
+		<string _locid="201278">Build Shrine</string>
+		<string _locid="201279">Build Monastery</string>
+		<string _locid="201280">Build Plantation</string>
+		<string _locid="201281">Indian Barracks Hotkeys</string>
+		<string _locid="201282">Indian Archery Range Hotkeys</string>
+		<string _locid="201283">Indian Stables Hotkeys</string>
+		<string _locid="201284">Indian Mahout Camp Hotkeys</string>
+		<string _locid="201285">Indian Fortress Hotkeys</string>
+		<string _locid="201286">Indian Dock Hotkeys</string>
+		<string _locid="201287">Indian Shrine Hotkeys</string>
+		<string _locid="201288">Indian Monastery Hotkeys</string>
+		<string _locid="201289">Research Vimana Champion</string>
+		<string _locid="201290">Research Gada Warrior Champion</string>
+		<string _locid="201291">Research Ranger Champion</string>
+		<string _locid="201292">Research Turanga Champion</string>
+		<string _locid="201293">Research Blade Chariot Champion</string>
+		<string _locid="201294">Research Juggernaut Champion</string>
+		<string _locid="201295">Research Mahout Camp Factory Techs</string>
+		<string _locid="201296">Research Dharma</string>
+		<string _locid="201297">Research Elephant Training</string>
+		<string _locid="201298">Research Silk Weaving</string>
+		<string _locid="201299">Research Karma</string>
+		<string _locid="201300">Research Divine Offerings</string>
+		<string _locid="201301">Research Bountiful Harvest</string>
+		<string _locid="201302">Research Ashoka&apos;s Wrath</string>
+		<string _locid="201303">Research Ashoka&apos;s Virtue</string>
+		<string _locid="201304">Research Ashoka&apos;s Will</string>
+		<string _locid="201305">Research Vani&apos;s Haste</string>
+		<string _locid="201306">Research Vani&apos;s Wisdom</string>
+		<string _locid="201307">Research Vani&apos;s Grip</string>
+		<string _locid="201308">Research Indra&apos;s Gift</string>
+		<string _locid="201309">Research Indra&apos;s Prosperity</string>
+		<string _locid="201310">Find Mahout Camp</string>
+		<string _locid="201311">Find Shrine</string>
+		<string _locid="201312">Find Monastery</string>
+		<string _locid="201313">Research Carrying Baskets (India)</string>
 		<!-- ====================================================-->
 		<!-- New Server Tooltips (202001-205000) -->
 		<!-- ==================================================== -->
@@ -19825,6 +19875,19 @@
 		<string _locid="305722">● Sustained Fights</string>
 		<string _locid="305723">● Expensive Berserkers that are costly to replace</string>
 		<string _locid="305724">● No access to early healing</string>
+		<!-- == -->
+		<string _locid="305800">The Indians</string>
+		<string _locid="305801">Technology and Adaptability</string>
+		<string _locid="305802">The Indians bring Choose-One Techs onto the battlefield, which is a unique mechanic that allows them to choose one of multiple powerful upgrades that can greatly improve their army and economy. They also have access to Gatherer Elephants - a specialist worker unit that gathers resources much faster than Villagers, but cannot repair any buildings and can only construct Plantations, which is a unique Indian Farm that can be utilized by more than one gatherer. \n \nIn the lategame, you have access to Juggernauts which are extremely powerful but also extremely expensive armored Elephant units that can dominate any fight, but are very costly to replace if lost, and also vulnerable to enemy Priest units.</string>
+		<string _locid="305811">● Choose-One Techs</string>
+		<string _locid="305812">● Powerful Elephant Units</string>
+		<string _locid="305813">● Diverse set of Military Units</string>
+		<string _locid="305814">● Gatherer Elephants and Plantations</string>
+		<string _locid="305815">● Powerful Military and Technology in the midgame</string>
+		<string _locid="305821">● Lots of different Production Buildings</string>
+		<string _locid="305822">● Expensive Plantations that are costly to replace</string>
+		<string _locid="305823">● Susceptible to raids</string>
+		<string _locid="305824">● No access to early healing</string>
 		<!-- == -->
 		<!-- ==================================================== -->
 		<!--- Ashokas Rewards Global Quest UI (306000-306999) -->
@@ -20840,10 +20903,475 @@
 		<string _locid="440385">Once you have enough Gold, use the Tribute screen to send it to the Romans.</string>
 		<string _locid="440386">Alternatively, you can flee your starting location using the Merchant Transport that&apos;s nearby.</string>
 		<string _locid="440387">You have a Celtic ally to the south east that can help you.</string>
+		<!-- ==================================================== -->
+		<!--- Indian Strings (500001-600000) -->
+		<!-- ==================================================== -->
+		<string _locid="500001">In_Bldg_House__</string>
+		<string _locid="500002">In_Bldg_Fortress__</string>
+		<string _locid="500003">Trains Villagers and Gatherer Elephants, resource drop site</string>
+		<string _locid="500004">Trains Villagers and Gatherer Elephants, resource drop site, increases population limit by 20</string>
+		<string _locid="500005">In_Bldg_TownCenter__</string>
+		<string _locid="500006">In_Bldg_Barracks__</string>
+		<string _locid="500007">In_Bldg_ArcheryRange__</string>
+		<string _locid="500008">In_Bldg_Stables__</string>
+		<string _locid="500009">Trains War Elephants, Elephant Archers and Juggernauts</string>
+		<string _locid="500010">Trains War Elephants, Elephant Archers and Juggernauts</string>
+		<string _locid="500011">Mahout Camp</string>
+		<string _locid="500012">In_Bldg_MahoutCamp__</string>
+		<string _locid="500013">In_Bldg_Armory__</string>
+		<string _locid="500014">Unlimited source of Food \n\n● Can be gathered from by 2 &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt; (or &lt;color=0.32 0.65 1.0&gt;Gatherer Elephants&lt;/color&gt;)</string>
+		<string _locid="500015">Unlimited source of Food</string>
+		<string _locid="500016">Plantation</string>
+		<string _locid="500017">In_Bldg_Farm__</string>
+		<string _locid="500018">In_Bldg_StoreHouse__</string>
+		<string _locid="500019">Trains Gurus, researches advanced upgrades</string>
+		<string _locid="500020">Trains Gurus, researches advanced upgrades</string>
+		<string _locid="500021">Monastery</string>
+		<string _locid="500022">In_Bldg_Monastery__</string>
+		<string _locid="500023">In_Bldg_Market__</string>
+		<string _locid="500024">Trains Sacred Cows and Monkeys, provides a small trickle of Gold, and an additional Gold trickle when &lt;color=0.32 0.65 1.0&gt;Herdables&lt;/color&gt; are tasked to it</string>
+		<string _locid="500025">Trains Sacred Cows and Monkeys, provides a small trickle of Gold</string>
+		<string _locid="500026">Shrine</string>
+		<string _locid="500027">In_Bldg_Shrine__</string>
+		<string _locid="500028">In_Bldg_GuardTower__</string>
+		<string _locid="500029">In_WallConnector__</string>
+		<string _locid="500030">In_WallStraight1__</string>
+		<string _locid="500031">In_WallStraight2__</string>
+		<string _locid="500032">In_WallStraight5__</string>
+		<string _locid="500033">In_WallGate__</string>
+		<string _locid="500034">In_Bldg_Dock__</string>
+		<string _locid="500035">In_Bldg_LookoutTower__</string>
+		<string _locid="500036">Great Stupa</string>
+		<string _locid="500037">Great Stupa: Possessing one can lead to victory</string>
+		<string _locid="500038">In_Bldg_Wonder__</string>
+		<string _locid="500039">Gathers resources, cannot gather from Herdables, constructs and repairs Buildings</string>
+		<string _locid="500040">Gathers resources, cannot gather from Herdables, constructs and repairs Buildings</string>
+		<string _locid="500041">In_Civ_Villager__</string>
+		<string _locid="500042">Gathers resources at a much faster rate than &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;, cannot gather from Herdables, can only contruct Plantations, cannot repair Buildings</string>
+		<string _locid="500043">Gathers resources at a much faster rate than &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;, cannot gather from Herdables, can only contruct Plantations, cannot repair Buildings</string>
+		<string _locid="500044">Gatherer Elephant</string>
+		<string _locid="500045">In_Civ_GathererElephant__</string>
+		<string _locid="500046">Converts enemy units, heals friendly units out of combat</string>
+		<string _locid="500047">Converts enemy units, heals friendly units out of combat</string>
+		<string _locid="500048">Guru</string>
+		<string _locid="500049">In_Spc_Guru__</string>
+		<string _locid="500050">In_Civ_Caravan__</string>
+		<string _locid="500051">In_Civ_FishingBoat__</string>
+		<string _locid="500052">No_Civ_UtilityBoat__</string>
+		<string _locid="500053">Vimana</string>
+		<string _locid="500054">In_Shp_Vimana__</string>
+		<string _locid="500055">In_Shp_FireShip__</string>
+		<string _locid="500056">In_Inf_Spearman__</string>
+		<string _locid="500057">Gada Warrior</string>
+		<string _locid="500058">In_Inf_GadaWarrior__</string>
+		<string _locid="500059">Good all-around warrior</string>
+		<string _locid="500060">Good all-around warrior</string>
+		<string _locid="500061">In_Arc_Bowman__</string>
+		<string _locid="500062">Ranger</string>
+		<string _locid="500063">In_Arc_Ranger__</string>
+		<string _locid="500064">Turanga</string>
+		<string _locid="500065">In_Cav_Turanga__</string>
+		<string _locid="500066">Fast short-range mounted Archer with high Attack Rate</string>
+		<string _locid="500067">Fast short-range mounted Archer with high Attack Rate</string>
+		<string _locid="500068">Blade Chariot</string>
+		<string _locid="500069">In_Arc_BladeChariot__</string>
+		<string _locid="500070">Powerful mounted warrior with area damage, effective against Ranged and Siege</string>
+		<string _locid="500071">Powerful mounted warrior with area damage, effective against Ranged and Siege</string>
+		<string _locid="500072">War Elephant</string>
+		<string _locid="500073">In_Cav_WarElephant__</string>
+		<string _locid="500074">Powerful mounted Archer with small area damage</string>
+		<string _locid="500075">Powerful mounted Archer with small area damage</string>
+		<string _locid="500076">Elephant Archer</string>
+		<string _locid="500077">In_Arc_ElephantArcher__</string>
+		<string _locid="500078">Expensive, heavily armored, extremely powerful, large area damage</string>
+		<string _locid="500079">Expensive, heavily armored, extremely powerful, large area damage</string>
+		<string _locid="500080">Juggernaut</string>
+		<string _locid="500081">In_Cav_Juggernaut__</string>
+		<string _locid="500082">Ram</string>
+		<string _locid="500083">In_Sie_Ram__</string>
+		<string _locid="500084">In_Sie_Palintonon__</string>
+		<string _locid="500085">Good for exploring the map \n\n● Respawns at the &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt; after a short while the first time it dies</string>
+		<string _locid="500086">Good for exploring the map</string>
+		<string _locid="500087">Scout</string>
+		<string _locid="500088">In_Inf_Scout__</string>
+		<string _locid="500089">{E^Provides a small trickle of Gold, can be tasked to &lt;color=0.32 0.65 1.0&gt;Shrines&lt;/color&gt; to generate additional Gold \n\n● Source of Food for non-Indian civilizations^}{C08^Provides a small trickle of Gold, can be tasked to &lt;color=0.32 0.65 1.0&gt;Shrines&lt;/color&gt; to generate additional Gold \n\n● Has a higher Gold trickle rate than other &lt;color=0.32 0.65 1.0&gt;Herdables&lt;/color&gt;^}</string>
+		<string _locid="500090">{E^Provides a small trickle of Gold, can be tasked to &lt;color=0.32 0.65 1.0&gt;Shrines&lt;/color&gt; to generate additional Gold \n\n● Source of Food for non-Indian civilizations^}{C08^Provides a small trickle of Gold, can be tasked to &lt;color=0.32 0.65 1.0&gt;Shrines&lt;/color&gt; to generate additional Gold \n\n● Has a higher Gold trickle rate than other &lt;color=0.32 0.65 1.0&gt;Herdables&lt;/color&gt;^}</string>
+		<string _locid="500091">Sacred Cow</string>
+		<string _locid="500092">In_SacredCow__</string>
+		<string _locid="500093">Fast, Effective against Villagers \n\n● Can heal other &lt;color=0.32 0.65 1.0&gt;Club Monkeys&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Fire Monkeys&lt;/color&gt;</string>
+		<string _locid="500094">Fast, Effective against Villagers \n\n● Can heal other &lt;color=0.32 0.65 1.0&gt;Club Monkeys&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Fire Monkeys&lt;/color&gt;</string>
+		<string _locid="500095">Club Monkey</string>
+		<string _locid="500096">In_Inf_Monkey1__</string>
+		<string _locid="500097">Fast, Effective against Buildings \n\n● Can heal other &lt;color=0.32 0.65 1.0&gt;Fire Monkeys&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Club Monkeys&lt;/color&gt;</string>
+		<string _locid="500098">Fast, Effective against Buildings \n\n● Can heal other &lt;color=0.32 0.65 1.0&gt;Fire Monkeys&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Club Monkeys&lt;/color&gt;</string>
+		<string _locid="500099">Fire Monkey</string>
+		<string _locid="500100">In_Arc_Monkey2__</string>
+		<string _locid="500101">In_Cap_AdvisorHall__</string>
+		<string _locid="500102">In_Cap_Arena__</string>
+		<string _locid="500103">In_Cap_BasicStore01__General</string>
+		<string _locid="500104">In_Cap_BasicStoreIndian01__Recipe</string>
+		<string _locid="500105">In_Cap_BasicStoreIndian02__General</string>
+		<string _locid="500106">In_Cap_BasicStoreIndian05__Crafting</string>
+		<string _locid="500107">In_Cap_Caravan__</string>
+		<string _locid="500108">In_Cap_Citizen__</string>
+		<string _locid="500109">In_Cap_Courier__</string>
+		<string _locid="500110">In_Cap_Embassy__</string>
+		<string _locid="500111">In_Cap_FishingBoat__</string>
+		<string _locid="500112">In_Cap_Port__</string>
+		<string _locid="500113">Large Indian Residence</string>
+		<string _locid="500114">In_Cap_Resident01_Large_</string>
+		<string _locid="500115">Medium Indian Residence</string>
+		<string _locid="500116">In_Cap_Resident02_Medium_</string>
+		<string _locid="500117">Small Indian Residence</string>
+		<string _locid="500118">In_Cap_Resident03_Small_</string>
+		<string _locid="500119">In_Cap_SkillBuilding__</string>
+		<string _locid="500120">Indian Palace</string>
+		<string _locid="500121">In_Cap_Start_Bldg_</string>
+		<string _locid="500122">In_Cap_StoreStore01__</string>
+		<string _locid="500123">In_Cap_TradeDock__</string>
+		<string _locid="500124">In_Cap_TravelCart__</string>
+		<string _locid="500125">In_Cap_Treasury__</string>
+		<string _locid="500126">Storaja</string>
+		<string _locid="500127">In_Cap_Warehouse01_</string>
+		<string _locid="500128">Dharmaterials</string>
+		<string _locid="500129">In_Cap_Warehouse02_</string>
+		<string _locid="500130">Juggernattic</string>
+		<string _locid="500131">In_Cap_Warehouse03_</string>
+		<string _locid="500132">In_Cap_Warehouse03CivReward_</string>
+		<string _locid="500133">In_Cap_Warehouse03Starting_</string>
+		<string _locid="500134">Stashoka</string>
+		<string _locid="500135">In_Cap_Warehouse04_</string>
+		<string _locid="500136">In_Cap_Warehouse04Starting_</string>
+		<string _locid="500137">Indian Grand Warehouse</string>
+		<string _locid="500138">In_Cap_Warehouse05_</string>
+		<string _locid="500139">In_Craft_Chooser__</string>
+		<string _locid="500140">Indian Wonder</string>
+		<string _locid="500141">In_Cap_Wonder_</string>
+		<string _locid="500142">A bamboo tree. Source of Wood</string>
+		<string _locid="500143">TreeIndianBamboo__</string>
+		<string _locid="500144">TreeIndianBamboo2x2__</string>
+		<string _locid="500145">A palm tree. Source of Wood</string>
+		<string _locid="500146">TreeIndianPalm__</string>
+		<string _locid="500147">TreeIndianPalm2x2__</string>
+		<string _locid="500148">Large Indian Bush</string>
+		<string _locid="500149">Van_Cap_EP_IN_Bush1__</string>
+		<string _locid="500150">Small Indian Bush</string>
+		<string _locid="500151">Van_Cap_EP_IN_Bush2__</string>
+		<string _locid="500152">Indian Fountain</string>
+		<string _locid="500153">Van_Cap_EP_IN_Fountain__</string>
+		<string _locid="500154">Indian Pillar</string>
+		<string _locid="500155">Van_Cap_EP_IN_Pillar__</string>
+		<string _locid="500156">A statue of a Gada Warrior</string>
+		<string _locid="500157">Gada Warrior Statue</string>
+		<string _locid="500158">Van_Cap_EP_IN_Statue1__</string>
+		<string _locid="500159">Gada Warrior</string>
+		<string _locid="500160">A Gada Warrior</string>
+		<string _locid="500161">Van_Cap_EP_IN_MobileUnit1_</string>
+		<string _locid="500162">Juggernaut</string>
+		<string _locid="500163">A Juggernaut</string>
+		<string _locid="500164">Van_Cap_EP_IN_MobileUnit2_</string>
+		<string _locid="500165">Blade Chariot</string>
+		<string _locid="500166">A Blade Chariot</string>
+		<string _locid="500167">Van_Cap_EP_IN_MobileUnit3_</string>
+		<string _locid="500168">Elephant Archer</string>
+		<string _locid="500169">An Elephant Archer</string>
+		<string _locid="500170">Van_Cap_EP_IN_MobileUnit4_</string>
+		<string _locid="500171">A Vimana</string>
+		<string _locid="500172">Vimana</string>
+		<string _locid="500173">Van_Cap_EP_IN_MobileUnit5_</string>
+		<string _locid="500174">Heroic Indian Showcase</string>
+		<string _locid="500175">Gn_VanityShowCase_UltimateIndian__</string>
+		<string _locid="500176">A baby elephant from India</string>
+		<string _locid="500177">A baby elephant from India</string>
+		<string _locid="500178">Baby Elephant from India</string>
+		<string _locid="500179">Van_Cap_IndiaElephant__</string>
+		<string _locid="500180">Fast source of Food</string>
+		<string _locid="500181">Fast source of Food</string>
+		<string _locid="500182">Elephant</string>
+		<string _locid="500183">ElephantAsian__</string>
+		<string _locid="500184">Real king of the jungle</string>
+		<string _locid="500185">Real king of the jungle</string>
+		<string _locid="500186">Tiger</string>
+		<string _locid="500187">Tiger__</string>
+		<string _locid="500188">Ravenous crocodile</string>
+		<string _locid="500189">Ravenous crocodile</string>
+		<string _locid="500190">Saltwater Crocodile</string>
+		<string _locid="500191">CrocodileMarsh__</string>
+		<string _locid="500192">Env_IndianLotus__</string>
+		<string _locid="500193">FXObject_Env_Waterfall_Top3</string>
+		<string _locid="500194">FXObject_Env_Waterfall_Top3__</string>
+		<string _locid="500195">FXObject_Env_Waterfall_Middle3</string>
+		<string _locid="500196">FXObject_Env_Waterfall_Middle3__</string>
+		<string _locid="500197">FXObject_Env_Waterfall_Bottom3</string>
+		<string _locid="500198">FXObject_Env_Waterfall_Bottom3__</string>
+		<string _locid="500199">Env_IndianBushV1__</string>
+		<string _locid="500200">Indian Fence</string>
+		<string _locid="500201">Env_IndianFence_</string>
+		<string _locid="500202">A teak tree. Source of Wood</string>
+		<string _locid="500203">TreeIndianTeak__</string>
+		<string _locid="500204">TreeIndianTeak2x2__</string>
+		<string _locid="500205">A banana tree. Source of Wood</string>
+		<string _locid="500206">TreeIndianBanana__</string>
+		<string _locid="500207">TreeIndianBanana2x2__</string>
+		<string _locid="500208">A relaxing water gazebo</string>
+		<string _locid="500209">Indian Water Gazebo</string>
+		<string _locid="500210">In_Cap_WaterGazebo__</string>
+		<string _locid="500211">Pataliputra Temple</string>
+		<string _locid="500212">In_Cap_PataliputraTemple__</string>
+		<string _locid="500213">Temple of Pataliputra</string>
 		<!-- Indian Civilization -->
 		<string _locid="500214" symbol="cStringCivNameIndian">Indian</string>
 		<string _locid="500215">Favorably located along the Silk Road between impassable mountains and lush jungles, the Indians connect the wonders of the Greeks and Egyptians with the advancements of the Chinese.\n \nThe Indians endure through the Ages positioned at the forefront of technology.\n \nAmass Food with abundant Plantations or train various elephants including the massive Juggernaut at the Mahout Camp.\n \nDevote offerings at the Shrine to spawn helpful monkeys.\n \nReact to any situation by researching specialized Choose One Technologies.\n \nAdvance through the Ages and control the world with the Indians!\n \n \n</string>
 		<string _locid="500216">Knowledge is Power!</string>
+		<!-- Indian Milestones -->
+		<string _locid="500217">Espionage</string>
+		<string _locid="500218">Decreases upgrade research time by 5%.</string>
+		<string _locid="500219">Precise Measurements</string>
+		<string _locid="500220">Increases Villager and Gatherer Elephant Wood conservation by 25%.</string>
+		<string _locid="500221">Strongholds</string>
+		<string _locid="500222">Decreases Guard Tower cost by 8%.</string>
+		<string _locid="500223">Stonework</string>
+		<string _locid="500224">Increases Building bonus damage protection by 15%.</string>
+		<string _locid="500225">Horticulture</string>
+		<string _locid="500226">Decreases Farm and Plantation build time by 25%.</string>
+		<string _locid="500227">Rope Geometry</string>
+		<string _locid="500228">Decreases Market cost by 4%.</string>
+		<string _locid="500229">Timber Hauling</string>
+		<string _locid="500230">Grants a small trickle of 1.0 Wood per second.</string>
+		<string _locid="500231">Agronomy</string>
+		<string _locid="500232">Increases Villager and Gatherer Elephant gathering rate from Farms and Plantations by 6%.</string>
+		<string _locid="500233">Trade Guilds</string>
+		<string _locid="500234">Decreases Caravan cost by 8%.</string>
+		<string _locid="500235">Cart Paths</string>
+		<string _locid="500236">Increases Caravan movement speed by 3%.</string>
+		<!-- == -->
+		<string _locid="500237">Indian Cow</string>
+		<string _locid="500238">CowIndian__</string>
+		<string _locid="500239">Env_IndianBushV2__</string>
+		<string _locid="500240">Env_IndianBushV3__</string>
+		<string _locid="500241">Env_IndianSmallPlants__</string>
+		<string _locid="500242">Env_IndianGrass__</string>
+		<string _locid="500243">Env_IndianMushroom__</string>
+		<string _locid="500244">Env_IndianRocks__</string>
+		<string _locid="500245">Env_IndianFlowers__</string>
+		<string _locid="500246">Torch</string>
+		<string _locid="500247">{E^Source of Food^}{C03^Source of Food, can be sacrificed by &lt;color=0.32 0.65 1.0&gt;Augurs&lt;/color&gt; for powerful boosts^}{C08^Provides a small trickle of Gold, Can be tasked to &lt;color=0.32 0.65 1.0&gt;Shrines&lt;/color&gt; to generate additional Gold^}</string>
+		<string _locid="500248">{E^Source of Food^}{C03^Source of Food, can be sacrificed by &lt;color=0.32 0.65 1.0&gt;Augurs&lt;/color&gt; for powerful boosts^}{C08^Provides a small trickle of Gold, Can be tasked to &lt;color=0.32 0.65 1.0&gt;Shrines&lt;/color&gt; to generate additional Gold^}</string>
+		<string _locid="500249">{E^Fast source of Food^}{C03^Fast source of Food, can be sacrificed by &lt;color=0.32 0.65 1.0&gt;Augurs&lt;/color&gt; for powerful boosts^}</string>
+		<string _locid="500250">{E^Fast source of Food^}{C03^Fast source of Food, can be sacrificed by &lt;color=0.32 0.65 1.0&gt;Augurs&lt;/color&gt; for powerful boosts^}</string>
+		<string _locid="500251">Ashoka</string>
+		<string _locid="500252">Ashoka the Great</string>
+		<!-- Region -->
+		<string _locid="500253">Pataliputra</string>
+		<string _locid="500254">Pataliputra is a city located favorably near the Ganges river founded by the Magadha ruler, Ajatshatru. Revered by the famous Greek historian, Megasthenes, Pataliputra stands as the pinnacle of prosperity in the region, especially after Ashoka's rise to the throne, further improving the city using the help of Persian craftsmen.</string>
+		<string _locid="500255">Trains Turangas and Blade Chariots</string>
+		<string _locid="500256">Trains Turangas and Blade Chariots</string>
+		<string _locid="500257">Defensive Building, provides garrison for Villagers and Gatherer Elephants</string>
+		<string _locid="500258">Defensive Building, provides garrison for Villagers and Gatherer Elephants</string>
+		<string _locid="500259">Strong defensive Building, trains advanced units, provides garrison for Villagers and Gatherer Elephants</string>
+		<string _locid="500260">Strong defensive Building, trains advanced units, provides garrison for Villagers and Gatherer Elephants</string>
+		<string _locid="500261">{E^Source of Food^}{C03^Source of Food, can be sacrificed by &lt;color=0.32 0.65 1.0&gt;Augurs&lt;/color&gt; for powerful boosts^}{C08^Can be tasked to &lt;color=0.32 0.65 1.0&gt;Shrines&lt;/color&gt; to generate Gold^}</string>
+		<string _locid="500262">{E^Source of Food^}{C03^Source of Food, can be sacrificed by &lt;color=0.32 0.65 1.0&gt;Augurs&lt;/color&gt; for powerful boosts^}{C08^Can be tasked to &lt;color=0.32 0.65 1.0&gt;Shrines&lt;/color&gt; to generate Gold^}</string>
+		<!-- ==================================================== -->
+		<!-- Techs (501000-502000) -->
+		<!-- ==================================================== -->
+		<string _locid="501000">Advances civilization to Bronze Age and improves &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Advance to Bronze Age&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;</string>
+		<string _locid="501001">Advances civilization to Silver Age and improves &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Advance to Silver Age&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;</string>
+		<string _locid="501002">Advances civilization to Golden Age and improves &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Advance to Golden Age&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;</string>
+		<string _locid="501003">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gada Warrior&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;</string>
+		<string _locid="501004">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gada Warrior&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;</string>
+		<string _locid="501005">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gada Warrior&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;</string>
+		<string _locid="501006">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Ranger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;</string>
+		<string _locid="501007">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Ranger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Line-of-Sight&lt;/color&gt;</string>
+		<string _locid="501008">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Ranger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;</string>
+		<string _locid="501009">Improves &lt;color=0.32 0.65 1.0&gt;Turanga&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Blade Chariot&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="501010">Improves &lt;color=0.32 0.65 1.0&gt;Turanga&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Blade Chariot&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="501011">Improves &lt;color=0.32 0.65 1.0&gt;Turanga&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Blade Chariot&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="501012">Mahout Training</string>
+		<string _locid="501013">Improves &lt;color=0.32 0.65 1.0&gt;War Elephant&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Elephant Archer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Juggernaut&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+5% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="501014">Spearman Champion</string>
+		<string _locid="501015">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Pierce Armor&lt;/color&gt;</string>
+		<string _locid="501016">Gada Warrior Champion</string>
+		<string _locid="501017">Improves &lt;color=0.32 0.65 1.0&gt;Gada Warrior&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+2 Melee Attack Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Ignore Armor&lt;/color&gt;</string>
+		<string _locid="501018">Bowman Champion</string>
+		<string _locid="501019">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
+		<string _locid="501020">Ranger Champion</string>
+		<string _locid="501021">Improves &lt;color=0.32 0.65 1.0&gt;Ranger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+300% Splash Damage Armor&lt;/color&gt;</string>
+		<string _locid="501022">Turanga Champion</string>
+		<string _locid="501023">Improves &lt;color=0.32 0.65 1.0&gt;Turanga&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Melee-Cavalry Armor&lt;/color&gt;</string>
+		<string _locid="501024">Blade Chariot Champion</string>
+		<string _locid="501025">Improves &lt;color=0.32 0.65 1.0&gt;Blade Chariot&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Line-of-Sight&lt;/color&gt;</string>
+		<string _locid="501026">War Elephant Champion</string>
+		<string _locid="501027">Improves &lt;color=0.32 0.65 1.0&gt;War Elephant&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Ignore Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
+		<string _locid="501028">Elephant Archer Champion</string>
+		<string _locid="501029">Improves &lt;color=0.32 0.65 1.0&gt;Elephant Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1 Damage Area&lt;/color&gt;</string>
+		<string _locid="501030">Juggernaut Champion</string>
+		<string _locid="501031">Improves &lt;color=0.32 0.65 1.0&gt;Juggernaut&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Melee-Infantry Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Snare Immunity&lt;/color&gt;</string>
+		<string _locid="501032">Ram Champion</string>
+		<string _locid="501033">Improves &lt;color=0.32 0.65 1.0&gt;Ram&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Snare Immunity&lt;/color&gt;</string>
+		<string _locid="501034">Vimana Champion</string>
+		<string _locid="501035">Improves &lt;color=0.32 0.65 1.0&gt;Vimana&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;</string>
+		<string _locid="501036">Carrying Baskets</string>
+		<string _locid="501037">Improves &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Carry Capacity&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<!-- == -->
+		<string _locid="501038">Indra&apos;s Gift</string>
+		<string _locid="501039">Improves &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Build Time&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Indra&apos;s Prosperity&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;</string>
+		<string _locid="501040">Indra&apos;s Prosperity</string>
+		<string _locid="501041">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Caravan&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-15% Training Time&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Indra&apos;s Gift&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;</string>
+		<!-- == -->
+		<string _locid="501042">Vani&apos;s Haste</string>
+		<string _locid="501043">Increases &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; unit movement speed.*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Vani&apos;s Wisdom&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;and&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Vani&apos;s Grip&lt;/color&gt; &lt;/color&gt;</string>
+		<string _locid="501044">Vani&apos;s Wisdom</string>
+		<string _locid="501045">Reduces cost of all upgrades.*&lt;color=0.0 1.0 0.0&gt;-15% Cost&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Vani&apos;s Haste&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;and&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Vani&apos;s Grip&lt;/color&gt; &lt;/color&gt;</string>
+		<string _locid="501046">Vani&apos;s Grip</string>
+		<string _locid="501047">Improves &lt;color=0.32 0.65 1.0&gt;Guard Tower&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Fortress&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+30% Snare&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Vani&apos;s Wisdom&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;and&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Vani&apos;s Haste&lt;/color&gt; &lt;/color&gt;</string>
+		<!-- == -->
+		<string _locid="501048">Ashoka&apos;s Wrath</string>
+		<string _locid="501049">Improves &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; units.*&lt;color=0.0 1.0 0.0&gt;+15% Ignore Armor&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Ashoka&apos;s Virtue&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;and&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Ashoka&apos;s Will&lt;/color&gt; &lt;/color&gt;</string>
+		<string _locid="501050">Ashoka&apos;s Virtue</string>
+		<string _locid="501051">Improves &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; units.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage Protection&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Ashoka&apos;s Wrath&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;and&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Ashoka&apos;s Will&lt;/color&gt; &lt;/color&gt;</string>
+		<string _locid="501052">Ashoka&apos;s Will</string>
+		<string _locid="501053">Improves &lt;color=0.32 0.65 1.0&gt;Barracks&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Archery Range&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Stables&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Mahout Camp&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-25% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Train/Research Rate&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Ashoka&apos;s Wrath&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;and&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Ashoka&apos;s Virtue&lt;/color&gt; &lt;/color&gt;</string>
+		<!-- == -->
+		<string _locid="501054">Elephant Training</string>
+		<string _locid="501055">Improves &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;War Elephant&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Elephant Archer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Juggernaut&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-10% Food Cost&lt;/color&gt;&lt;color=0.0 1.0 0.0&gt;\n(-10% Wood Cost &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Elephant Archer&lt;/color&gt;&lt;color=0.0 1.0 0.0&gt;)&lt;/color&gt;</string>
+		<string _locid="501056">Silk Weaving</string>
+		<string _locid="501057">Improves &lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Splash Damage Armor&lt;/color&gt;</string>
+		<string _locid="501058">Dharma</string>
+		<string _locid="501059">Improves &lt;color=0.32 0.65 1.0&gt;Guru&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+75% Healing Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Conversion Rate&lt;/color&gt;</string>
+		<string _locid="501060">Elder Guru</string>
+		<string _locid="501061">Divine Offerings</string>
+		<string _locid="501062">Improves &lt;color=0.32 0.65 1.0&gt;Club Monkey&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Fire Monkey&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Movement Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+6 Build Limit&lt;/color&gt;</string>
+		<string _locid="501063">Karma</string>
+		<string _locid="501064">Improves &lt;color=0.32 0.65 1.0&gt;Sacred Cow&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Shrine&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+0.05 Gold Per Second&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Sacred Cow&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Shrine&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;</string>
+		<string _locid="501065">Bountiful Harvest</string>
+		<string _locid="501066">Improves &lt;color=0.32 0.65 1.0&gt;Plantation&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-25% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1 Gatherer Limit&lt;/color&gt;</string>
+		<string _locid="501067">Mahout Mastery</string>
+		<string _locid="501068">Improves &lt;color=0.32 0.65 1.0&gt;War Elephant&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Elephant Archer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Juggernaut&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<!-- Economy Upgrade Civ-Specific Texts -->
+		<string _locid="501069">{E^Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; Food gathering from &lt;color=0.32 0.65 1.0&gt;Berry Bushes&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Gathering Rate&lt;/color&gt;^}{C08^Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt; Food gathering from &lt;color=0.32 0.65 1.0&gt;Berry Bushes&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Gathering Rate&lt;/color&gt;^}</string>
+		<!-- == -->
+		<string _locid="501070">{E^Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; Food gathering from &lt;color=0.32 0.65 1.0&gt;Huntable&lt;/color&gt; animals.*&lt;color=0.0 1.0 0.0&gt;+10% Gathering Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Huntables&lt;/color&gt;^}{C08^Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt; Food gathering from &lt;color=0.32 0.65 1.0&gt;Huntable&lt;/color&gt; animals.*&lt;color=0.0 1.0 0.0&gt;+10% Gathering Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Huntables&lt;/color&gt;^}</string>
+		<string _locid="501071">{E^Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; Food gathering from &lt;color=0.32 0.65 1.0&gt;Huntable&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Herdable&lt;/color&gt; animals.*&lt;color=0.0 1.0 0.0&gt;+10% Gathering Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Huntables&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Conservation&lt;/color&gt;^}{C08^Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt; Food gathering from &lt;color=0.32 0.65 1.0&gt;Huntable&lt;/color&gt; animals.*&lt;color=0.0 1.0 0.0&gt;+10% Gathering Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Huntables&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Conservation&lt;/color&gt;^}</string>
+		<!-- == -->
+		<string _locid="501072">{E^Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; Wood gathering from &lt;color=0.32 0.65 1.0&gt;Trees&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Gathering Rate&lt;/color&gt;^}{C08^Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt; Wood gathering from &lt;color=0.32 0.65 1.0&gt;Trees&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Gathering Rate&lt;/color&gt;^}</string>
+		<!-- == -->
+		<string _locid="501073">{E^Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; Gold gathering from &lt;color=0.32 0.65 1.0&gt;Gold Deposits&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+12% Gathering Rate&lt;/color&gt;^}{C08^Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt; Gold gathering from &lt;color=0.32 0.65 1.0&gt;Gold Deposits&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+12% Gathering Rate&lt;/color&gt;^}</string>
+		<string _locid="501074">{E^Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; Gold gathering from &lt;color=0.32 0.65 1.0&gt;Gold Deposits&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+12% Gathering Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Conservation&lt;/color&gt;^}{C08^Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt; Gold gathering from &lt;color=0.32 0.65 1.0&gt;Gold Deposits&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+12% Gathering Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Conservation&lt;/color&gt;^}</string>
+		<!-- == -->
+		<string _locid="501075">{E^Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; Stone gathering from &lt;color=0.32 0.65 1.0&gt;Stone Mines&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+12% Gathering Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Conservation&lt;/color&gt;^}{C08^Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt; Stone gathering from &lt;color=0.32 0.65 1.0&gt;Stone Mines&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+12% Gathering Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Conservation&lt;/color&gt;^}</string>
+		<string _locid="501076">{E^Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; Stone gathering from &lt;color=0.32 0.65 1.0&gt;Stone Mines&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+12% Gathering Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+30% Conservation&lt;/color&gt;^}{C08^Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt; Stone gathering from &lt;color=0.32 0.65 1.0&gt;Stone Mines&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+12% Gathering Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+30% Conservation&lt;/color&gt;^}</string>
+		<!-- == -->
+		<string _locid="501077">{E^Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; Food gathering from &lt;color=0.32 0.65 1.0&gt;Farms&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Gathering Rate&lt;/color&gt;^}{C08^Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt; Food gathering from &lt;color=0.32 0.65 1.0&gt;Farms&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Gathering Rate&lt;/color&gt;^}</string>
+		<!-- == -->
+		<!-- Clubs -->
+		<string _locid="501800">Aged Bone Club</string>
+		<string _locid="501801">Primitive Club</string>
+		<string _locid="501802">Ornate Weighted Mace</string>
+		<string _locid="501803">Bronze Heavy Club</string>
+		<string _locid="501804">Superior Balanced Mace</string>
+		<string _locid="501805">Remarkable Battle Club</string>
+		<string _locid="501806">Oak Mudgar</string>
+		<string _locid="501807">Balanced Heavy Club</string>
+		<string _locid="501808">Exceptional War Club</string>
+		<string _locid="501809">Heavy Silver Mallet</string>
+		<string _locid="501810">Obisidian-Edged Mace</string>
+		<string _locid="501811">Spiked Mace</string>
+		<string _locid="501812">Yuvaraja's Mighty Club</string>
+		<string _locid="501813">Fight Club</string>
+		<string _locid="501814">Thug-Proof Heavy Club</string>
+		<string _locid="501815">Ancient Magadhan Mudgar</string>
+		<string _locid="501816">Night Club</string>
+		<string _locid="501817">Hand-Carved Kalingan Gada</string>
+		<string _locid="501818">Mugger's Mallet</string>
+		<string _locid="501819">Master-Crafted Mace</string>
+		<string _locid="501820">Sculpted Bone Bludgeon</string>
+		<string _locid="501821">Mauryan Guard Gada</string>
+		<string _locid="501822">Mogul's Master Mace</string>
+		<string _locid="501823">Skull Cracker</string>
+		<string _locid="501824">Vishnu's Golden Gada</string>
+		<string _locid="501825">Unbelievably Heavy Club</string>
+		<string _locid="501826">Stick of the Gods</string>
+		<string _locid="501827">Divine Conk Buster</string>
+		<string _locid="501828">Balarama's Thrice-Blessed Gada</string>
+		<string _locid="501829">Club of Polyphemus</string>
+		<string _locid="501830">Ace of Clubs</string>
+		<string _locid="501831">Hanuman's Golden Gada</string>
+		<string _locid="501832">Chanakya's Club of Courage</string>
+		<string _locid="501833">Gorz of Rostam</string>
+		<string _locid="501834">Club of Hercules</string>
+		<string _locid="501835">Ashoka's Godly Gada</string>
+		<string _locid="501836">Hero's Club</string>
+		<string _locid="501837">Heroic Indian Helm</string>
+		<string _locid="501838">Heroic Indian Shield</string>
+		<string _locid="501839">Heroic Indian Weapon</string>
+		<string _locid="501840">Heroic Indian</string>
+		<!-- Indian Advisors -->
+		<string _locid="502000">Rajguru Param</string>
+		<string _locid="502001">Sacred Cows and Shrines cost 50% less and generate an additional 0.15 gold per second</string>
+		<string _locid="502002">Sacred Cows and Shrines cost 40% less and generate an additional 0.12 gold per second</string>
+		<string _locid="502003">Sacred Cows and Shrines cost 30% less and generate an additional 0.09 gold per second</string>
+		<string _locid="502004">Sacred Cows and Shrines cost 20% less and generate an additional 0.06 gold per second</string>
+		<string _locid="502005">Sanjay, Collector of the Scrolls</string>
+		<string _locid="502006">All upgrades and Military units cost 15% less</string>
+		<string _locid="502007">All upgrades and Military units cost 12% less</string>
+		<string _locid="502008">All upgrades and Military units cost 9% less</string>
+		<string _locid="502009">All upgrades and Military units cost 6% less</string>
+		<string _locid="502010">Gada Master Bhima</string>
+		<string _locid="502011">Gada Warriors deal 20% more damage and ignore 20% of the enemy's armor</string>
+		<string _locid="502012">Gada Warriors deal 16% more damage and ignore 16% of the enemy's armor</string>
+		<string _locid="502013">Gada Warriors deal 12% more damage and ignore 12% of the enemy's armor</string>
+		<string _locid="502014">Gada Warriors deal 8% more damage and ignore 8% of the enemy's armor</string>
+		<string _locid="502015">Devi Maitreyi</string>
+		<string _locid="502016">Turangas deal 50% more damage to Cavalry and Ranged units</string>
+		<string _locid="502017">Turangas deal 40% more damage to Cavalry and Ranged units</string>
+		<string _locid="502018">Turangas deal 30% more damage to Cavalry and Ranged units</string>
+		<string _locid="502019">Turangas deal 20% more damage to Cavalry and Ranged units</string>
+		<string _locid="502020">Silk Trader Dhanesh</string>
+		<string _locid="502021">All Military units have 15% more Health and are 40% more resistant to splash damage</string>
+		<string _locid="502022">All Military units have 12% more Health and are 34% more resistant to splash damage</string>
+		<string _locid="502023">All Military units have 9% more Health and are 27% more resistant to splash damage</string>
+		<string _locid="502024">All Military units have 6% more Health and are 20% more resistant to splash damage</string>
+		<string _locid="502025">Pradhana Patwari Boom Shyam Avtar Singh</string>
+		<string _locid="502026">Monkeys have 200% more health and 20 additional of each can be trained, Shrines no longer generate Gold, but 20 additional can be built</string>
+		<string _locid="502027">Monkeys have 170% more health and 16 additional of each can be trained, Shrines no longer generate Gold, but 16 additional can be built</string>
+		<string _locid="502028">Monkeys have 140% more health and 12 additional of each can be trained, Shrines no longer generate Gold, but 12 additional can be built</string>
+		<string _locid="502029">Monkeys have 110% more health and 8 additional of each can be trained, Shrines no longer generate Gold, but 8 additional can be built</string>
+		<string _locid="502030">Master Archer Vishkanya</string>
+		<string _locid="502031">Blade Chariots attack and move 25% faster</string>
+		<string _locid="502032">Blade Chariots attack and move 20% faster</string>
+		<string _locid="502033">Blade Chariots attack and move 15% faster</string>
+		<string _locid="502034">Blade Chariots attack and move 10% faster</string>
+		<string _locid="502035">Ashoka the Great</string>
+		<string _locid="502036">Juggernauts cost one less population</string>
+		<string _locid="502037">Chanakya</string>
+		<string _locid="502038">Gurus can no longer convert, but gain the ability to heal in a large area in combat</string>
+		<string _locid="502039">Chandragupta Maurya</string>
+		<string _locid="502040">War Elephants deal 10% more damage and an additional 50% bonus damage against buildings, Elephant Archers attack and move 10% faster</string>
+		<!-- == -->
+		<string _locid="502100">Pataliputra Trader</string>
+		<string _locid="502101">GoodGuyIndian</string>
+		<string _locid="502102">NPC_IndianHero01__</string>
+		<string _locid="502103">Brave cavalry hero of India</string>
+		<string _locid="502104">BuddyIndian</string>
+		<string _locid="502105">Loyal friend to GoodGuyIndian</string>
+		<string _locid="502106">GoodGuyIndian&apos;s Brother</string>
+		<string _locid="502107">GoodGuyIndian&apos;s Cousin</string>
+		<string _locid="502108">GoodGuyIndian&apos;s Other Cousin</string>
+		<string _locid="502109">GoodGuyIndian&apos;s House</string>
+		<string _locid="502110">GoodGuyIndian&apos;s Friend&apos;s House</string>
+		<string _locid="502111">GoodGuyIndian&apos;s Storage</string>
+		<string _locid="502112">Power 1</string>
+		<string _locid="502113">Unlocks &lt;color=0.32 0.65 1.0&gt;Heroic Command&lt;/color&gt; activated ability.*&lt;color=0.0 1.0 0.0&gt;Power 1 Tech Effect 1&lt;/color&gt;</string>
+		<string _locid="502114">&lt;color=1.0 0.85 0.0&gt;Power 1&lt;/color=1.0 0.85 0.0&gt; - Click to activate. Duration: [xx] Seconds. &lt;color=0.0 1.0 0.0&gt;Effect 1 Speed While Active&lt;/color&gt;</string>
+		<string _locid="502115">Power 2</string>
+		<string _locid="502116">Unlocks &lt;color=0.32 0.65 1.0&gt;Heroic Command&lt;/color&gt; activated ability.*&lt;color=0.0 1.0 0.0&gt;Power 2 Tech Effect 1&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Power 2 Tech Effect 2&lt;/color&gt;</string>
+		<string _locid="502117">&lt;color=1.0 0.85 0.0&gt;Power 2&lt;/color=1.0 0.85 0.0&gt; - Click to activate. Duration: [xx] Seconds. &lt;color=0.0 1.0 0.0&gt;Effect 1 and Effect 2 While Active&lt;/color&gt;</string>
+		<string _locid="502118">Passive 1</string>
+		<string _locid="502119">Improves &lt;color=0.32 0.65 1.0&gt;GoodGuyIndian&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Effect 1&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Effect 2&lt;/color&gt;</string>
+		<string _locid="502120">Passive 2</string>
+		<string _locid="502121">Improves &lt;color=0.32 0.65 1.0&gt;GoodGuyIndian&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Effect 1&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Effect 2&lt;/color&gt;</string>
+		<!-- == -->
 		<!-- Game News UI (600000-699999) -->
 		<string _locid="600000">What&apos;s New?</string>
 		<string _locid="600001">Change Log</string>
@@ -20852,7 +21380,7 @@
 		<string _locid="600004">Visit Discord</string>
 		<string _locid="600005">Visit our Forums and Discord for the latest updates and information!</string>
 		<!-- This is the patch notes string -->
-		<string _locid="600006">Changelog\n\nBalance Changes:\n----------\n- Persians' unit lineup changed for City Defense and City Conquest quests:\n	- Old Lineup: Sparabara, Bowman, Asabara, Mercenary Healer, Mercenary Defender\n	- New Lineup: Spearman, Bowmant, Asabara, Mercenary Healer, Mercenary Defender\n----------\n\nSparta PvP Updates:\n----------\n- Bandit Canyon, Mountain Crossing, Savannah and Babylonian Basin leave the map pool. Coastal, Swamp Pass, Inland and Watering Hole take their places. Current Sparta Ranked map pool:\n	- Equal Footing\n	- Ghost Lake\n	- Treasure Island\n	- Coastal\n	- Oasis\n	- Swamp Pass\n	- Grasslands\n	- Sheltered Pass\n	- Inland\n	- Watering Hole\n----------\n\nMap Updates:\n----------\n-\n----------\n\nQuest Updates:\n----------\n- Changed the rewards of the Summer Archive quests back to their off-season amounts\n- Added a missing Winter Event quest (Winter Breeze) to the Winter Archive building\n- Removed the bonus multipliers from Rhakotis Legendary quests\n- City Conquest Argos: Added 1 more legendary chest to both the main and the optional rewards\n- Legendary: Beckoners of Chaos: Changed the Movement Speed of the Priest Boss to 6 from 0.1 in the quest\n----------\n\nBugfixes:\n----------\n- Fixed an issue where units would get stuck in certain conditions in the quest Etruscan Raiders\n- Fixed an issue where training a Palintonon did not fail the optional objective in the quest Legendary: False Promises\n- Fixed an issue where enemy units would get stuck in treelines in the quest Legendary: Fabii you're a Rich Man (and other variants)\n- Fixed an issue where player 2 would spawn with the villagers of the player 1's civilization in the quest Legendary: Death Or Taxes (and other variants)\n----------\n\nChampion Mode:\n----------\n- Greeks:\n	-\n- Egyptians\n	-\n- Celts:\n	-\n- Persians:\n	-\n- Romans:\n	-\n- Babylonians:\n	-\n- Norse:\n	-\n- Global Changes:\n	-\n----------\n\nArt Updates:\n----------\n- Fixed the "missing flag" flag on several gaia-owned buildings.\n- Added two missing Celtic Bushes in the scenario editor.\n----------\n\nUI Updates:\n----------\n- Added indicators for the Display Trade Preview hotkey in the Villager building construction menu (Docks and Markets).\n----------\n\nOther Updates:\n----------\n-\n----------\n\nXLive Changes:\n----------\n-\n----------\n\nBackend Changes:\n----------\n-\n----------</string>
+		<string _locid="600006">Summer Event 2024 content pre-loaded. The Event will go live on 2024/07/22 12:01 UTC.\n\nBalance Changes:\n----------\n-\n----------\n\nSparta PvP Updates:\n----------\n-\n----------\n\nMap Updates:\n----------\n-\n----------\n\nQuest Updates:\n----------\n-\n----------\n\nBugfixes:\n----------\n- Fixed an issue where the Roman civilization started incorrectly in Age III instead of Age II in some Champion Mode quests.\n- Fixed an issue where Babylonian Sappers did not correctly have their train time reduced via the Conditioning upgrade in Champion Mode.\n- Fixed an issue where some of the items from the Heroic Spartan vanity set did not correctly display their 3D models.\n- Fixed an issue where the Greek civilization did not spawn with the correct gear set in City Defense and City Conquest quests.\n----------\n\nChampion Mode:\n----------\n- Greeks:\n	-\n- Egyptians\n	-\n- Celts:\n	-\n- Persians:\n	-\n- Romans:\n	-\n- Babylonians:\n	-\n- Norse:\n	-\n- Global Changes:\n	-\n----------\n\nArt Updates:\n----------\n-\n----------\n\nUI Updates:\n----------\n- Made several description text inconsistency fixes for advisors.\n----------\n\nOther Updates:\n----------\n-\n----------\n\nXLive Changes:\n----------\n-\n----------\n\nBackend Changes:\n----------\n-\n----------</string>
 		<!-- == -->
 	</language>
 </stringtable>

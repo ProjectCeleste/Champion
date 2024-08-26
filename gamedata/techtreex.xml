@@ -1,4 +1,4 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <TechTree version="1">
 	<Tech name="GreekCapAge2" type="Normal">
 		<DBID>3606</DBID>
@@ -91,9 +91,12 @@
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechGatherBerry1_ua</Icon>
-		<RolloverTextID>51365</RolloverTextID>
+		<!-- <RolloverTextID>51365</RolloverTextID> -->
+		<RolloverTextID>501069</RolloverTextID>
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
+		<!-- EDIT ADDED -->
+		<Flag>CivSpecificText</Flag>
 		<Effects>
 			<Effect type="Data" action="Gather" amount="1.2000" scaling="0.0000" subtype="WorkRate" unittype="AbstractFruit" relativity="Percent">
 				<Target type="ProtoUnit">AbstractVillager</Target>
@@ -109,9 +112,12 @@
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechHunting1_ua</Icon>
-		<RolloverTextID>51377</RolloverTextID>
+		<!-- <RolloverTextID>51377</RolloverTextID> -->
+		<RolloverTextID>501070</RolloverTextID>
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
+		<!-- EDIT ADDED -->
+		<Flag>CivSpecificText</Flag>
 		<Effects>
 			<Effect type="Data" action="Gather" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="Huntable" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
@@ -781,9 +787,12 @@
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechGatherWood1_ua</Icon>
-		<RolloverTextID>51374</RolloverTextID>
+		<!-- <RolloverTextID>51374</RolloverTextID> -->
+		<RolloverTextID>501072</RolloverTextID>
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
+		<!-- EDIT ADDED -->
+		<Flag>CivSpecificText</Flag>
 		<Prereqs>
 			<SpecificAge>Age1</SpecificAge>
 		</Prereqs>
@@ -801,9 +810,12 @@
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechGatherGold1_ua</Icon>
-		<RolloverTextID>51368</RolloverTextID>
+		<!-- <RolloverTextID>51368</RolloverTextID> -->
+		<RolloverTextID>501073</RolloverTextID>
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
+		<!-- EDIT ADDED -->
+		<Flag>CivSpecificText</Flag>
 		<Prereqs>
 			<SpecificAge>Age1</SpecificAge>
 		</Prereqs>
@@ -813,6 +825,10 @@
 			</Effect>
 			<Effect type="Data" action="Gather" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Bldg_GoldMine</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" action="Gather" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -824,9 +840,12 @@
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechGatherStone1_ua</Icon>
-		<RolloverTextID>51371</RolloverTextID>
+		<!-- <RolloverTextID>51371</RolloverTextID> -->
+		<RolloverTextID>501075</RolloverTextID>
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
+		<!-- EDIT ADDED -->
+		<Flag>CivSpecificText</Flag>
 		<Prereqs>
 			<SpecificAge>Age1</SpecificAge>
 		</Prereqs>
@@ -847,9 +866,12 @@
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechGatherGold2_ua</Icon>
-		<RolloverTextID>51369</RolloverTextID>
+		<!-- <RolloverTextID>51369</RolloverTextID> -->
+		<RolloverTextID>501073</RolloverTextID>
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
+		<!-- EDIT ADDED -->
+		<Flag>CivSpecificText</Flag>
 		<Prereqs>
 			<SpecificAge>Age2</SpecificAge>
 			<TechStatus status="Active">TechGatherGold1</TechStatus>
@@ -857,6 +879,10 @@
 		<Effects>
 			<Effect type="Data" action="Gather" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" action="Gather" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -868,9 +894,12 @@
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechGatherGold3_ua</Icon>
-		<RolloverTextID>51370</RolloverTextID>
+		<!-- <RolloverTextID>51370</RolloverTextID> -->
+		<RolloverTextID>501073</RolloverTextID>
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
+		<!-- EDIT ADDED -->
+		<Flag>CivSpecificText</Flag>
 		<Prereqs>
 			<SpecificAge>Age3</SpecificAge>
 			<TechStatus status="Active">TechGatherGold2</TechStatus>
@@ -878,6 +907,10 @@
 		<Effects>
 			<Effect type="Data" action="Gather" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" action="Gather" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -889,9 +922,12 @@
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechGatherStone2_ua</Icon>
-		<RolloverTextID>51372</RolloverTextID>
+		<!-- <RolloverTextID>51372</RolloverTextID> -->
+		<RolloverTextID>501075</RolloverTextID>
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
+		<!-- EDIT ADDED -->
+		<Flag>CivSpecificText</Flag>
 		<Prereqs>
 			<SpecificAge>Age2</SpecificAge>
 			<TechStatus status="Active">TechGatherStone1</TechStatus>
@@ -913,9 +949,12 @@
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechGatherStone3_ua</Icon>
-		<RolloverTextID>51373</RolloverTextID>
+		<!-- <RolloverTextID>51373</RolloverTextID> -->
+		<RolloverTextID>501075</RolloverTextID>
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
+		<!-- EDIT ADDED -->
+		<Flag>CivSpecificText</Flag>
 		<Prereqs>
 			<SpecificAge>Age3</SpecificAge>
 			<TechStatus status="Active">TechGatherStone2</TechStatus>
@@ -937,9 +976,12 @@
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechGatherWood2_ua</Icon>
-		<RolloverTextID>51375</RolloverTextID>
+		<!-- <RolloverTextID>51375</RolloverTextID> -->
+		<RolloverTextID>501072</RolloverTextID>
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
+		<!-- EDIT ADDED -->
+		<Flag>CivSpecificText</Flag>
 		<Prereqs>
 			<SpecificAge>Age2</SpecificAge>
 			<TechStatus status="Active">TechGatherWood1</TechStatus>
@@ -958,9 +1000,12 @@
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechGatherWood3_ua</Icon>
-		<RolloverTextID>51376</RolloverTextID>
+		<!-- <RolloverTextID>51376</RolloverTextID> -->
+		<RolloverTextID>501072</RolloverTextID>
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
+		<!-- EDIT ADDED -->
+		<Flag>CivSpecificText</Flag>
 		<Prereqs>
 			<SpecificAge>Age3</SpecificAge>
 			<TechStatus status="Active">TechGatherWood2</TechStatus>
@@ -1343,9 +1388,12 @@
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechGatherFarm1_ua</Icon>
-		<RolloverTextID>51366</RolloverTextID>
+		<!-- <RolloverTextID>51366</RolloverTextID> -->
+		<RolloverTextID>501077</RolloverTextID>
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
+		<!-- EDIT ADDED -->
+		<Flag>CivSpecificText</Flag>
 		<Prereqs>
 			<SpecificAge>Age1</SpecificAge>
 		</Prereqs>
@@ -1363,9 +1411,12 @@
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechGatherFarm2_ua</Icon>
-		<RolloverTextID>51367</RolloverTextID>
+		<!-- <RolloverTextID>51367</RolloverTextID> -->
+		<RolloverTextID>501077</RolloverTextID>
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
+		<!-- EDIT ADDED -->
+		<Flag>CivSpecificText</Flag>
 		<Prereqs>
 			<SpecificAge>Age2</SpecificAge>
 			<TechStatus status="Active">TechGatherFarm1</TechStatus>
@@ -5576,9 +5627,12 @@
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechGatherFarm3_ua</Icon>
-		<RolloverTextID>52768</RolloverTextID>
+		<!-- <RolloverTextID>52768</RolloverTextID> -->
+		<RolloverTextID>501077</RolloverTextID>
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
+		<!-- EDIT ADDED -->
+		<Flag>CivSpecificText</Flag>
 		<Prereqs>
 			<SpecificAge>Age3</SpecificAge>
 			<TechStatus status="Active">TechGatherFarm2</TechStatus>
@@ -32397,10 +32451,13 @@
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechHunting1_ua</Icon>
-		<RolloverTextID>110071</RolloverTextID>
+		<!-- <RolloverTextID>110071</RolloverTextID> -->
+		<RolloverTextID>501071</RolloverTextID>
 		<!--EDIT ORG 68157-->
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
+		<!-- EDIT ADDED -->
+		<Flag>CivSpecificText</Flag>
 		<Effects>
 			<Effect type="Data" action="Gather" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="Huntable" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
@@ -32419,6 +32476,15 @@
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!--EDIT ADDED-->
+			<Effect type="Data" action="Gather" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="Huntable" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="MeleeAttack" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Huntable" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.2500" scaling="0.0000" subtype="Yield" unittype="Huntable" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="BabylonTechGardenCost01" type="Normal">
@@ -45126,9 +45192,12 @@
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechGatherWood2_ua</Icon>
-		<RolloverTextID>51375</RolloverTextID>
+		<!-- <RolloverTextID>51375</RolloverTextID> -->
+		<RolloverTextID>501072</RolloverTextID>
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
+		<!-- EDIT ADDED -->
+		<Flag>CivSpecificText</Flag>
 		<Prereqs>
 			<SpecificAge>Age2</SpecificAge>
 			<TechStatus status="Active">TechGatherWood1</TechStatus>
@@ -45147,9 +45216,12 @@
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechGatherWood3_ua</Icon>
-		<RolloverTextID>51376</RolloverTextID>
+		<!-- <RolloverTextID>51376</RolloverTextID> -->
+		<RolloverTextID>501072</RolloverTextID>
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
+		<!-- EDIT ADDED -->
+		<Flag>CivSpecificText</Flag>
 		<Prereqs>
 			<SpecificAge>Age3</SpecificAge>
 			<TechStatus status="Active">PVP_TechGatherWood2</TechStatus>
@@ -45168,9 +45240,12 @@
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechGatherGold1_ua</Icon>
-		<RolloverTextID>110224</RolloverTextID>
+		<!-- <RolloverTextID>110224</RolloverTextID> -->
+		<RolloverTextID>501074</RolloverTextID>
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
+		<!-- EDIT ADDED -->
+		<Flag>CivSpecificText</Flag>
 		<Prereqs>
 			<SpecificAge>Age1</SpecificAge>
 		</Prereqs>
@@ -45197,9 +45272,12 @@
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechGatherGold2_ua</Icon>
-		<RolloverTextID>110224</RolloverTextID>
+		<!-- <RolloverTextID>110224</RolloverTextID> -->
+		<RolloverTextID>501074</RolloverTextID>
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
+		<!-- EDIT ADDED -->
+		<Flag>CivSpecificText</Flag>
 		<Prereqs>
 			<SpecificAge>Age2</SpecificAge>
 			<TechStatus status="Active">PVP_TechGatherGold1</TechStatus>
@@ -45221,9 +45299,12 @@
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechGatherGold3_ua</Icon>
-		<RolloverTextID>110224</RolloverTextID>
+		<!-- <RolloverTextID>110224</RolloverTextID> -->
+		<RolloverTextID>501074</RolloverTextID>
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
+		<!-- EDIT ADDED -->
+		<Flag>CivSpecificText</Flag>
 		<Prereqs>
 			<SpecificAge>Age3</SpecificAge>
 			<TechStatus status="Active">PVP_TechGatherGold2</TechStatus>
@@ -45245,9 +45326,12 @@
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechGatherStone1_ua</Icon>
-		<RolloverTextID>110225</RolloverTextID>
+		<!-- <RolloverTextID>110225</RolloverTextID> -->
+		<RolloverTextID>501076</RolloverTextID>
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
+		<!-- EDIT ADDED -->
+		<Flag>CivSpecificText</Flag>
 		<Prereqs>
 			<SpecificAge>Age1</SpecificAge>
 		</Prereqs>
@@ -45268,9 +45352,12 @@
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechGatherStone2_ua</Icon>
-		<RolloverTextID>110225</RolloverTextID>
+		<!-- <RolloverTextID>110225</RolloverTextID> -->
+		<RolloverTextID>501076</RolloverTextID>
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
+		<!-- EDIT ADDED -->
+		<Flag>CivSpecificText</Flag>
 		<Prereqs>
 			<SpecificAge>Age2</SpecificAge>
 			<TechStatus status="Active">PVP_TechGatherStone1</TechStatus>
@@ -45292,9 +45379,12 @@
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechGatherStone3_ua</Icon>
-		<RolloverTextID>110225</RolloverTextID>
+		<!-- <RolloverTextID>110225</RolloverTextID> -->
+		<RolloverTextID>501076</RolloverTextID>
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
+		<!-- EDIT ADDED -->
+		<Flag>CivSpecificText</Flag>
 		<Prereqs>
 			<SpecificAge>Age3</SpecificAge>
 			<TechStatus status="Active">PVP_TechGatherStone2</TechStatus>
@@ -45316,9 +45406,12 @@
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechGatherFarm2_ua</Icon>
-		<RolloverTextID>51367</RolloverTextID>
+		<!-- <RolloverTextID>51367</RolloverTextID> -->
+		<RolloverTextID>501077</RolloverTextID>
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
+		<!-- EDIT ADDED -->
+		<Flag>CivSpecificText</Flag>
 		<Prereqs>
 			<SpecificAge>Age2</SpecificAge>
 			<TechStatus status="Active">TechGatherFarm1</TechStatus>
@@ -45337,9 +45430,12 @@
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechGatherFarm3_ua</Icon>
-		<RolloverTextID>52768</RolloverTextID>
+		<!-- <RolloverTextID>52768</RolloverTextID> -->
+		<RolloverTextID>501077</RolloverTextID>
 		<ContentPack>1</ContentPack>
 		<Flag>IsAward</Flag>
+		<!-- EDIT ADDED -->
+		<Flag>CivSpecificText</Flag>
 		<Prereqs>
 			<SpecificAge>Age3</SpecificAge>
 			<TechStatus status="Active">PVP_TechGatherFarm2</TechStatus>
@@ -45642,8 +45738,8 @@
 			<Effect type="TechStatus" status="obtainable">BabylonTechDeathmatch_Age1</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_NorseTechDeathmatch_Age1</Effect>
 			<Effect type="TechStatus" status="obtainable">NorseTechDeathmatch_Age1</Effect>
-			<!-- <Effect type="TechStatus" status="obtainable">PVP_IndiaTechDeathmatch_Age1</Effect>
-			<Effect type="TechStatus" status="obtainable">IndiaTechDeathmatch_Age1</Effect> -->
+			<Effect type="TechStatus" status="obtainable">PVP_IndiaTechDeathmatch_Age1</Effect>
+			<Effect type="TechStatus" status="obtainable">IndiaTechDeathmatch_Age1</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Global_GameMode_Lightning" type="Normal">
@@ -45775,7 +45871,7 @@
 		<Effects>
 			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
 			<Effect type="TechStatus" status="active">TechHunting1</Effect>
-			 <Effect type="TechStatus" status="unobtainable">TechLoom1</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechLoom1</Effect>
 			<Effect type="TechStatus" status="obtainable">GreekTechDeathmatch_Age2</Effect>
 			<Effect type="TechStatus" status="obtainable">GreekTechDeathmatch_Age3</Effect>
 			<Effect type="TechStatus" status="obtainable">GreekTechDeathmatch_Age4</Effect>
@@ -46109,7 +46205,7 @@
 				<Target type="ProtoUnit">Eg_Spc_PriestPtah</Target>
 			</Effect>
 			<Effect type="TechStatus" status="active">TechHunting1</Effect>
-			 <Effect type="TechStatus" status="unobtainable">TechLoom1</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechLoom1</Effect>
 			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
 			<Effect type="TechStatus" status="obtainable">EgyptTechDeathmatch_Age2</Effect>
 			<Effect type="TechStatus" status="obtainable">EgyptTechDeathmatch_Age3</Effect>
@@ -46430,7 +46526,7 @@
 				<Target type="ProtoUnit">Ce_Bldg_House</Target>
 			</Effect>
 			<Effect type="TechStatus" status="active">TechHunting1</Effect>
-			 <Effect type="TechStatus" status="unobtainable">TechLoom1</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechLoom1</Effect>
 			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
 			<Effect type="TechStatus" status="obtainable">CeltTechDeathmatch_Age2</Effect>
 			<Effect type="TechStatus" status="obtainable">CeltTechDeathmatch_Age3</Effect>
@@ -46729,7 +46825,7 @@
 		</Prereqs>
 		<Effects>
 			<Effect type="TechStatus" status="active">TechHunting1</Effect>
-			 <Effect type="TechStatus" status="unobtainable">TechLoom1</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechLoom1</Effect>
 			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
 			<Effect type="TechStatus" status="active">PersiaTechStorehouse1</Effect>
 			<Effect type="TechStatus" status="obtainable">PersiaTechDeathmatch_Age2</Effect>
@@ -47021,7 +47117,7 @@
 		</Prereqs>
 		<Effects>
 			<Effect type="TechStatus" status="active">TechHunting1</Effect>
-			 <Effect type="TechStatus" status="unobtainable">TechLoom1</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechLoom1</Effect>
 			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
 			<Effect type="TechStatus" status="obtainable">RomanTechDeathmatch_Age2</Effect>
 			<Effect type="TechStatus" status="obtainable">RomanTechDeathmatch_Age3</Effect>
@@ -47337,7 +47433,7 @@
 				<Target type="ProtoUnit">Ba_Spc_Priest</Target>
 			</Effect>
 			<Effect type="TechStatus" status="active">TechHunting1</Effect>
-			 <Effect type="TechStatus" status="unobtainable">TechLoom1</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechLoom1</Effect>
 			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
 			<Effect type="TechStatus" status="obtainable">BabylonTechDeathmatch_Age2</Effect>
 			<Effect type="TechStatus" status="obtainable">BabylonTechDeathmatch_Age3</Effect>
@@ -47649,7 +47745,7 @@
 		</Prereqs>
 		<Effects>
 			<Effect type="TechStatus" status="active">TechHunting1</Effect>
-			 <Effect type="TechStatus" status="unobtainable">TechLoom1</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechLoom1</Effect>
 			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
 			<Effect type="TechStatus" status="obtainable">NorseTechDeathmatch_Age2</Effect>
 			<Effect type="TechStatus" status="obtainable">NorseTechDeathmatch_Age3</Effect>
@@ -47936,15 +48032,359 @@
 		</Effects>
 	</Tech>
 	<!-- ================== -->
-	<Tech name="IndiaTechDeathmatch_Age1" type="Normal"/>
-	<Tech name="IndiaTechDeathmatch_Age2" type="Normal"/>
-	<Tech name="IndiaTechDeathmatch_Age3" type="Normal"/>
-	<Tech name="IndiaTechDeathmatch_Age4" type="Normal"/>
+	<Tech name="IndiaTechDeathmatch_Age1" type="Normal">
+		<DBID>6788</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">IndiaCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
+			<Effect type="TechStatus" status="active">TechHunting1</Effect>
+			<Effect type="TechStatus" status="unobtainable">TechLoom1</Effect>
+			<Effect type="TechStatus" status="obtainable">IndiaTechDeathmatch_Age2</Effect>
+			<Effect type="TechStatus" status="obtainable">IndiaTechDeathmatch_Age3</Effect>
+			<Effect type="TechStatus" status="obtainable">IndiaTechDeathmatch_Age4</Effect>
+			<Effect type="TechStatus" status="unobtainable">In_Ct_BldgWonder1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechDeathmatch_Age2" type="Normal">
+		<DBID>6789</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">IndiaCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">IndiaTechSpearman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechBarracksUpgrade1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechArcheryUpgrade1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechStablesUpgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherGold1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherFarm1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherStone1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechFishingBoat1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="unobtainable">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTownWatch1</Effect>
+			<Effect type="TechStatus" status="active">TechWheelbarrow1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor1</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechArmorWall1</Effect>
+			<!-- == -->
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="ResearchPoints" relativity="Assign">
+				<Target type="Tech">IndiaTechMonastery1A</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="ResearchPoints" relativity="Assign">
+				<Target type="Tech">IndiaTechMonastery1B</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechDeathmatch_Age3" type="Normal">
+		<DBID>6790</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">IndiaCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">IndiaTechGadaWarrior_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechBowman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechTuranga_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechBarracksUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechArcheryUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechStablesUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechMahoutCampUpgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood2</Effect>
+			<Effect type="TechStatus" status="active">TechGatherFarm2</Effect>
+			<Effect type="TechStatus" status="active">TechGatherStone2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">IndiaTechVimana_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="unobtainable">TechMarketExchance2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechWheelbarrow2</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechGathererElephant1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor2</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTower2</Effect>
+			<Effect type="TechStatus" status="active">TechArmorWall2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">IndiaTechSacredCow1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechMonkey1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">IndiaTechElephantDamageCost1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechSilkWeaving1</Effect>
+			<!-- == -->
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="ResearchPoints" relativity="Assign">
+				<Target type="Tech">IndiaTechMonastery2A</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="ResearchPoints" relativity="Assign">
+				<Target type="Tech">IndiaTechMonastery2B</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="ResearchPoints" relativity="Assign">
+				<Target type="Tech">IndiaTechMonastery2C</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechDeathmatch_Age4" type="Normal">
+		<DBID>6791</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">IndiaCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">IndiaTechRanger_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechBladeChariot_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechWarElephant_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechElephantArcher_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechJuggernaut_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechRam_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechBarracksUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechArcheryUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechStablesUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechMahoutCampUpgrade2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood3</Effect>
+			<Effect type="TechStatus" status="active">TechGatherFarm3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">IndiaTechFireShip_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechCaravan1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor3</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTower3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">IndiaTechPlantation1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechPriest1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechPalintonon_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="ResearchPoints" relativity="Assign">
+				<Target type="Tech">IndiaTechMonastery3A</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="ResearchPoints" relativity="Assign">
+				<Target type="Tech">IndiaTechMonastery3B</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="ResearchPoints" relativity="Assign">
+				<Target type="Tech">IndiaTechMonastery3C</Target>
+			</Effect>
+		</Effects>
+	</Tech>
 	<!-- ====== -->
-	<Tech name="PVP_IndiaTechDeathmatch_Age1" type="Normal"/>
-	<Tech name="PVP_IndiaTechDeathmatch_Age2" type="Normal"/>
-	<Tech name="PVP_IndiaTechDeathmatch_Age3" type="Normal"/>
-	<Tech name="PVP_IndiaTechDeathmatch_Age4" type="Normal"/>
+	<Tech name="PVP_IndiaTechDeathmatch_Age1" type="Normal">
+		<DBID>6792</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">IndiaCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">PVP_TechHunting1</Effect>
+			<Effect type="TechStatus" status="unobtainable">PVP_TechLoom1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherBerry1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_IndiaTechDeathmatch_Age2</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_IndiaTechDeathmatch_Age3</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_IndiaTechDeathmatch_Age4</Effect>
+			<Effect type="TechStatus" status="unobtainable">In_Ct_BldgWonder1</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_IndiaTechDeathmatch_Age2" type="Normal">
+		<DBID>6793</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">IndiaCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">IndiaTechSpearman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_IndiaTechBarracksUpgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_IndiaTechArcheryUpgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_IndiaTechStablesUpgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechGatherWood1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherGold1</Effect>
+			<Effect type="TechStatus" status="active">TechGatherFarm1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherStone1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechFishingBoat1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="unobtainable">TechMarketExchance1</Effect>
+			<Effect type="TechStatus" status="active">TechMarketTribute1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechTownWatch1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechWheelbarrow1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechScoutHPRegen1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack1</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor1</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechArmorWall1</Effect>
+			<!-- == -->
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="ResearchPoints" relativity="Assign">
+				<Target type="Tech">IndiaTechMonastery1A</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="ResearchPoints" relativity="Assign">
+				<Target type="Tech">IndiaTechMonastery1B</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_IndiaTechDeathmatch_Age3" type="Normal">
+		<DBID>6794</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">IndiaCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">IndiaTechGadaWarrior_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechBowman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechTuranga_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechBarracksUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechArcheryUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechStablesUpgrade2</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechMahoutCampUpgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechGatherWood2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherFarm2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherStone2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_PersiaTechFishingBoat2</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechVimana_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="unobtainable">TechMarketExchance2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechWheelbarrow2</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechGathererElephant1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack2</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor2</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechTower2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechArmorWall2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">IndiaTechSacredCow1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechMonkey1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">IndiaTechElephantDamageCost1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechSilkWeaving1</Effect>
+			<!-- == -->
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="ResearchPoints" relativity="Assign">
+				<Target type="Tech">IndiaTechMonastery2A</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="ResearchPoints" relativity="Assign">
+				<Target type="Tech">IndiaTechMonastery2B</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="ResearchPoints" relativity="Assign">
+				<Target type="Tech">IndiaTechMonastery2C</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_IndiaTechDeathmatch_Age4" type="Normal">
+		<DBID>6795</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">GlobalAutoLeveled_Shadow</TechStatus>
+			<TechStatus status="Active">IndiaCapStartCiv</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="active">IndiaTechRanger_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechBladeChariot_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechWarElephant_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechElephantArcher_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechJuggernaut_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechRam_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechBarracksUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechArcheryUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechStablesUpgrade3</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechMahoutCampUpgrade2</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechGatherWood3</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherFarm3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">IndiaTechFireShip_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechUtilityBoat_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechCaravan1</Effect>
+			<Effect type="TechStatus" status="active">TechMarkeTribute2</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechMarketArmor1</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">TechPierceAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeAttack3</Effect>
+			<Effect type="TechStatus" status="active">TechMeleeArmor3</Effect>
+			<Effect type="TechStatus" status="active">TechPierceArmor3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">PVP_TechTower3</Effect>
+			<!-- == -->
+			<Effect type="TechStatus" status="active">IndiaTechPlantation1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechPriest1</Effect>
+			<Effect type="TechStatus" status="active">PVP_IndiaTechPalintonon_Upgrade1</Effect>
+			<!-- == -->
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="ResearchPoints" relativity="Assign">
+				<Target type="Tech">IndiaTechMonastery3A</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="ResearchPoints" relativity="Assign">
+				<Target type="Tech">IndiaTechMonastery3B</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="ResearchPoints" relativity="Assign">
+				<Target type="Tech">IndiaTechMonastery3C</Target>
+			</Effect>
+		</Effects>
+	</Tech>
 	<!-- ================== -->
 	<Tech name="PVP_GreekTechWonder01" type="Normal">
 		<DBID>6796</DBID>
@@ -48209,7 +48649,46 @@
 			</Effect> -->
 		</Effects>
 	</Tech>
-	<Tech name="PVP_IndiaTechWonder01" type="Normal"/>
+	<Tech name="PVP_IndiaTechWonder01" type="Normal">
+		<DBID>6803</DBID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
+		<ContentPack>6</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TypeCount unit="In_Bldg_Wonder" count="1.0000" state="aliveState" operator="gte"/>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="-1.0000" scaling="0.0000" subtype="PopulationCount" relativity="Absolute">
+				<Target type="ProtoUnit">In_Cav_WarElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="-1.0000" scaling="0.0000" subtype="PopulationCount" relativity="Absolute">
+				<Target type="ProtoUnit">In_Arc_ElephantArcher</Target>
+			</Effect>
+			<Effect type="Data" amount="-2.0000" scaling="0.0000" subtype="PopulationCount" relativity="Absolute">
+				<Target type="ProtoUnit">In_Cav_Juggernaut</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_WarElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_ElephantArcher</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Juggernaut</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="ConvertResist" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_WarElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="ConvertResist" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_ElephantArcher</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="ConvertResist" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Juggernaut</Target>
+			</Effect>
+		</Effects>
+	</Tech>
 	<Tech name="PVP_Eg_Ct_UnitChariotArcher1" type="Normal">
 		<DBID>6804</DBID>
 		<DisplayNameID>54757</DisplayNameID>
@@ -48283,6 +48762,3571 @@
 			</Effect>
 			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="AreaDamageReduction" relativity="Percent">
 				<Target type="ProtoUnit">Pe_Inf_Spearman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- ==============================================-->
+	<!-- ================== Indians ===================-->
+	<!-- ==============================================-->
+	<Tech name="IndiaCapStartCiv" type="Normal">
+		<DBID>7000</DBID>
+		<DisplayNameID>67458</DisplayNameID>
+		<Status>UNOBTAINABLE</Status>
+		<ContentPack>25</ContentPack>
+		<Flag>Shadow</Flag>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">CapitolBldgIndian</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">CapitolBldgAll</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Inf_Scout</Target>
+			</Effect>
+			<Effect type="TechStatus" status="obtainable">IndiaTechScout1_Shadow</Effect>
+			<Effect type="Data" action="ShrineGather" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+			<Effect type="TechStatus" status="obtainable">IndiaTechSacredCow2</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaCapAge2" type="Normal">
+		<DBID>7001</DBID>
+		<DisplayNameID>67453</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Wood">200.0000</Cost>
+		<ResearchPoints>45.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\AgeUpL2_ua</Icon>
+		<RolloverTextID>67452</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>AgeUpgrade</Flag>
+		<Flag>IsAward</Flag>
+		<Effects>
+			<Effect type="SetAge">Age1</Effect>
+			<Effect type="Data" amount="1.3330" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">AbstractTownCenter</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3330" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractTownCenter</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_TownCenter</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaCapAge3" type="Normal">
+		<DBID>7002</DBID>
+		<DisplayNameID>67455</DisplayNameID>
+		<Cost resourcetype="Food">400.0000</Cost>
+		<Cost resourcetype="Wood">400.0000</Cost>
+		<Cost resourcetype="Gold">400.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\AgeUpL3_ua</Icon>
+		<RolloverTextID>501001</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>AgeUpgrade</Flag>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<TechStatus status="Active">IndiaCapAge2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetAge">Age2</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_TownCenter</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3330" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractTownCenter</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3330" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">AbstractTownCenter</Target>
+			</Effect>
+			<Effect type="Data" amount="5.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaCapAge4" type="Normal">
+		<DBID>7003</DBID>
+		<DisplayNameID>67457</DisplayNameID>
+		<Cost resourcetype="Food">1000.0000</Cost>
+		<Cost resourcetype="Wood">1000.0000</Cost>
+		<Cost resourcetype="Gold">1000.0000</Cost>
+		<Cost resourcetype="Stone">600.0000</Cost>
+		<ResearchPoints>75.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
+		<RolloverTextID>501002</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>AgeUpgrade</Flag>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<TechStatus status="Active">IndiaCapAge3</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetAge">Age3</Effect>
+			<Effect type="Data" amount="1.3330" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractTownCenter</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3330" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">AbstractTownCenter</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_TownCenter</Target>
+			</Effect>
+			<Effect type="Data" amount="5.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- ====================== -->
+	<!-- Building Capital Techs -->
+	<!-- ====================== -->
+	<!-- = Military Buildings = -->
+	<!-- ====================== -->
+	<Tech name="In_Ct_BldgBarracks1" type="Normal">
+		<DBID>5569</DBID>
+		<DisplayNameID>67473</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_Barracks</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_BldgArcheryRange1" type="Normal">
+		<DBID>5568</DBID>
+		<DisplayNameID>67472</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_ArcheryRange</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_BldgStables1" type="Normal">
+		<DBID>5577</DBID>
+		<DisplayNameID>67481</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_Stables</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_BldgMahoutCamp1" type="Normal">
+		<DBID>5577</DBID>
+		<DisplayNameID>67481</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_MahoutCamp</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_BldgFortress1" type="Normal">
+		<DBID>5573</DBID>
+		<DisplayNameID>67477</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_Fortress</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- ====================== -->
+	<!-- = Economy Buildings == -->
+	<!-- ====================== -->
+	<Tech name="In_Ct_BldgStorehouse1" type="Normal">
+		<DBID>5583</DBID>
+		<DisplayNameID>67487</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_StoreHouse</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_BldgFarm1" type="Normal">
+		<DBID>5572</DBID>
+		<DisplayNameID>67476</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_Farm</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_BldgDock1" type="Normal">
+		<DBID>5571</DBID>
+		<DisplayNameID>67475</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_Dock</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_BldgHouse1" type="Normal">
+		<DBID>5575</DBID>
+		<DisplayNameID>67479</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_House</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_BldgMarket1" type="Normal">
+		<DBID>5576</DBID>
+		<DisplayNameID>67480</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_Market</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_BldgTownCenter1" type="Normal">
+		<DBID>5578</DBID>
+		<DisplayNameID>67482</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_TownCenter</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_BldgWonder1" type="Normal">
+		<DBID>5581</DBID>
+		<DisplayNameID>67485</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age4</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_Wonder</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- ====================== -->
+	<!-- = Utility Buildings == -->
+	<!-- ====================== -->
+	<Tech name="In_Ct_BldgArmory1" type="Normal">
+		<DBID>5570</DBID>
+		<DisplayNameID>67474</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_Armory</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_BldgMonastery1" type="Normal">
+		<DBID>5582</DBID>
+		<DisplayNameID>67486</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Flag>Shadow</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_Monastery</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_BldgShrine1" type="Normal">
+		<DBID>5582</DBID>
+		<DisplayNameID>67486</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Flag>Shadow</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_BldgGuardTower1" type="Normal">
+		<DBID>5574</DBID>
+		<DisplayNameID>67478</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_GuardTower</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_BldgWatchPost1" type="Normal">
+		<DBID>5580</DBID>
+		<DisplayNameID>67484</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_LookoutTower</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_BldgWall1" type="Normal">
+		<DBID>5579</DBID>
+		<DisplayNameID>67483</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_WallConnector</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_WallStraight1</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_WallStraight2</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_WallStraight5</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_WallGate</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- ====================== -->
+	<!-- = Unit Capital Techs = -->
+	<!-- ====================== -->
+	<!-- === Military Units === -->
+	<!-- ====================== -->
+	<Tech name="In_Ct_UnitSpearman1" type="Normal">
+		<DBID>7022</DBID>
+		<DisplayNameID>67488</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Inf_Spearman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_UnitGadaWarrior1" type="Normal">
+		<DBID>4853</DBID>
+		<DisplayNameID>61539</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_UnitBowman1" type="Normal">
+		<DBID>4856</DBID>
+		<DisplayNameID>61542</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Arc_Bowman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_UnitRanger1" type="Normal">
+		<DBID>4858</DBID>
+		<DisplayNameID>61544</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Arc_Ranger</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_UnitTuranga1" type="Normal">
+		<DBID>4857</DBID>
+		<DisplayNameID>61543</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_UnitBladeChariot1" type="Normal">
+		<DBID>4859</DBID>
+		<DisplayNameID>61545</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.6666" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="0.5999" scaling="0.0000" subtype="Damage" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_UnitWarElephant1" type="Normal">
+		<DBID>4857</DBID>
+		<DisplayNameID>61543</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Cav_WarElephant</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_UnitElephantArcher1" type="Normal">
+		<DBID>4859</DBID>
+		<DisplayNameID>61545</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Arc_ElephantArcher</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_UnitJuggernaut1" type="Normal">
+		<DBID>4868</DBID>
+		<DisplayNameID>61554</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age4</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Cav_Juggernaut</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_UnitRam1" type="Normal">
+		<DBID>4860</DBID>
+		<DisplayNameID>61546</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Sie_Ram</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_UnitPalintonon1" type="Normal">
+		<DBID>7035</DBID>
+		<DisplayNameID>67495</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Sie_Palintonon</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- ====================== -->
+	<!-- === Economy Units ==== -->
+	<!-- ====================== -->
+	<Tech name="In_Ct_UnitVillager1" type="Normal">
+		<DBID>4867</DBID>
+		<DisplayNameID>61553</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Civ_Villager</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_UnitGathererElephant1" type="Normal">
+		<DBID>4867</DBID>
+		<DisplayNameID>61553</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_UnitFishingBoat1" type="Normal">
+		<DBID>4864</DBID>
+		<DisplayNameID>61550</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Civ_FishingBoat</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_UnitMerchantTransport1" type="Normal">
+		<DBID>4863</DBID>
+		<DisplayNameID>61549</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Civ_UtilityBoat</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_UnitVimana1" type="Normal">
+		<DBID>4865</DBID>
+		<DisplayNameID>61551</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Shp_Vimana</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_UnitFireship1" type="Normal">
+		<DBID>5593</DBID>
+		<DisplayNameID>67497</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Shp_FireShip</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_UnitCaravan1" type="Normal">
+		<DBID>4851</DBID>
+		<DisplayNameID>61504</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Civ_Caravan</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- ====================== -->
+	<!-- === Utility Units ==== -->
+	<!-- ====================== -->
+	<Tech name="In_Ct_UnitScout1" type="Normal">
+		<DBID>4842</DBID>
+		<DisplayNameID>61463</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Inf_Scout</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_UnitGuru1" type="Normal">
+		<DBID>4850</DBID>
+		<DisplayNameID>61503</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Spc_Guru</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_UnitSacredCow1" type="Normal">
+		<DBID>4909</DBID>
+		<DisplayNameID>62259</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_SacredCow</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_UnitMonkey1" type="Normal">
+		<DBID>5611</DBID>
+		<DisplayNameID>67515</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Inf_Monkey1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="In_Ct_UnitMonkey2" type="Normal">
+		<DBID>5611</DBID>
+		<DisplayNameID>67515</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Arc_Monkey2</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- ====================== -->
+	<!-- === Factory Techs ==== -->
+	<!-- ====================== -->
+	<Tech name="IndiaTechBarracksUpgrade1" type="Normal">
+		<DBID>5284</DBID>
+		<DisplayNameID>65152</DisplayNameID>
+		<Cost resourcetype="Food">150.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
+		<ResearchPoints>20.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfConditioning_ua</Icon>
+		<RolloverTextID>501003</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechBarracksUpgrade2" type="Normal">
+		<DBID>5282</DBID>
+		<DisplayNameID>65148</DisplayNameID>
+		<Cost resourcetype="Food">300.0000</Cost>
+		<Cost resourcetype="Gold">200.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfCombinedArms_ua</Icon>
+		<RolloverTextID>501004</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">IndiaTechBarracksUpgrade1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechBarracksUpgrade3" type="Normal">
+		<DBID>5286</DBID>
+		<DisplayNameID>65156</DisplayNameID>
+		<Cost resourcetype="Food">900.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfCloseCombatExpertise_ua</Icon>
+		<RolloverTextID>501005</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">IndiaTechBarracksUpgrade2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="IndiaTechArcheryUpgrade1" type="Normal">
+		<DBID>5281</DBID>
+		<DisplayNameID>65146</DisplayNameID>
+		<Cost resourcetype="Wood">75.0000</Cost>
+		<Cost resourcetype="Gold">50.0000</Cost>
+		<ResearchPoints>20.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechArchMarksmanship_ua</Icon>
+		<RolloverTextID>501006</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Ranger</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechArcheryUpgrade2" type="Normal">
+		<DBID>5290</DBID>
+		<DisplayNameID>65164</DisplayNameID>
+		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechArchImprovedFletching_ua</Icon>
+		<RolloverTextID>501007</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">IndiaTechArcheryUpgrade1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Ranger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Bowman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechArcheryUpgrade3" type="Normal">
+		<DBID>5283</DBID>
+		<DisplayNameID>65150</DisplayNameID>
+		<Cost resourcetype="Wood">900.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechArchCompositeBow_ua</Icon>
+		<RolloverTextID>501008</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">IndiaTechArcheryUpgrade2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Ranger</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Ranger</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="IndiaTechStablesUpgrade1" type="Normal">
+		<DBID>5287</DBID>
+		<DisplayNameID>65158</DisplayNameID>
+		<Cost resourcetype="Food">150.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
+		<ResearchPoints>20.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechStablesHorsemanship_ua</Icon>
+		<RolloverTextID>501009</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechStablesUpgrade2" type="Normal">
+		<DBID>5288</DBID>
+		<DisplayNameID>65160</DisplayNameID>
+		<Cost resourcetype="Food">300.0000</Cost>
+		<Cost resourcetype="Gold">200.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechStablesPurebred_ua</Icon>
+		<RolloverTextID>501010</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">IndiaTechStablesUpgrade1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechStablesUpgrade3" type="Normal">
+		<DBID>5289</DBID>
+		<DisplayNameID>65162</DisplayNameID>
+		<Cost resourcetype="Food">900.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechStablesHorseshoes_ua</Icon>
+		<RolloverTextID>501011</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">IndiaTechStablesUpgrade2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="IndiaTechMahoutCampUpgrade1" type="Normal">
+		<DBID>5267</DBID>
+		<DisplayNameID>501012</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Wood">100.0000</Cost>
+		<Cost resourcetype="Gold">200.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechMahoutTraining_ua</Icon>
+		<RolloverTextID>501013</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_WarElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_WarElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_ElephantArcher</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_ElephantArcher</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Juggernaut</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Juggernaut</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechMahoutCampUpgrade2" type="Normal">
+		<DBID>5268</DBID>
+		<DisplayNameID>501067</DisplayNameID>
+		<Cost resourcetype="Food">600.0000</Cost>
+		<Cost resourcetype="Wood">300.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechMahoutMastery_ua</Icon>
+		<RolloverTextID>501068</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">IndiaTechMahoutCampUpgrade1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_WarElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_WarElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_ElephantArcher</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_ElephantArcher</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Juggernaut</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Juggernaut</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- ====================== -->
+	<!-- === Champion Techs === -->
+	<!-- ====================== -->
+	<Tech name="IndiaTechSpearman_Upgrade1" type="Normal">
+		<DBID>7053</DBID>
+		<DisplayNameID>501014</DisplayNameID>
+		<Cost resourcetype="Gold">200.0000</Cost>
+		<ResearchPoints>20.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechSpearmanChampion_ua</Icon>
+		<RolloverTextID>501015</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="In_Inf_Spearman" culture="none" newName="501014"/>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_Spearman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechGadaWarrior_Upgrade1" type="Normal">
+		<DBID>5252</DBID>
+		<DisplayNameID>501016</DisplayNameID>
+		<Cost resourcetype="Gold">450.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechGadaWarriorChampion_ua</Icon>
+		<RolloverTextID>501017</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="In_Inf_GadaWarrior" culture="none" newName="501016"/>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
+			</Effect>
+			<!-- <Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Armor" damagetype="Hand" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
+			</Effect> -->
+			<Effect type="Data" amount="0.2500" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
+			</Effect>
+			<Effect type="Data" action="MeleeAttack" amount="2.0000" scaling="0.0000" subtype="MaximumRange" relativity="Absolute">
+				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="IndiaTechBowman_Upgrade1" type="Normal">
+		<DBID>5252</DBID>
+		<DisplayNameID>501018</DisplayNameID>
+		<Cost resourcetype="Gold">350.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechBowmanChampion_ua</Icon>
+		<RolloverTextID>501019</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="In_Arc_Bowman" culture="none" newName="501018"/>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Bowman</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechRanger_Upgrade1" type="Normal">
+		<DBID>5252</DBID>
+		<DisplayNameID>501020</DisplayNameID>
+		<Cost resourcetype="Gold">800.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechRangerChampion_ua</Icon>
+		<RolloverTextID>501021</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="In_Arc_Ranger" culture="none" newName="501020"/>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Ranger</Target>
+			</Effect>
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="AreaDamageReduction" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Ranger</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="IndiaTechTuranga_Upgrade1" type="Normal">
+		<DBID>5225</DBID>
+		<DisplayNameID>501022</DisplayNameID>
+		<Cost resourcetype="Gold">450.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechTurangaChampion_ua</Icon>
+		<RolloverTextID>501023</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="In_Cav_Turanga" culture="none" newName="501022"/>
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechBladeChariot_Upgrade1" type="Normal">
+		<DBID>5228</DBID>
+		<DisplayNameID>501024</DisplayNameID>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechBladeChariotChampion_ua</Icon>
+		<RolloverTextID>501025</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="In_Arc_BladeChariot" culture="none" newName="501024"/>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="UnitTypeVillager1" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.2500" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="IndiaTechWarElephant_Upgrade1" type="Normal">
+		<DBID>5228</DBID>
+		<DisplayNameID>501026</DisplayNameID>
+		<Cost resourcetype="Gold">800.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechWarElephantChampion_ua</Icon>
+		<RolloverTextID>501027</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="In_Cav_WarElephant" culture="none" newName="501026"/>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+				<Target type="ProtoUnit">In_Cav_WarElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_WarElephant</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechElephantArcher_Upgrade1" type="Normal">
+		<DBID>5228</DBID>
+		<DisplayNameID>501028</DisplayNameID>
+		<Cost resourcetype="Gold">1200.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechElephantArcherChampion_ua</Icon>
+		<RolloverTextID>501029</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="In_Arc_ElephantArcher" culture="none" newName="501028"/>
+			<Effect type="Data" action="RangedAttack" amount="1.1500" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_ElephantArcher</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.0000" scaling="0.0000" subtype="DamageArea" relativity="Absolute">
+				<Target type="ProtoUnit">In_Arc_ElephantArcher</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechJuggernaut_Upgrade1" type="Normal">
+		<DBID>5228</DBID>
+		<DisplayNameID>501030</DisplayNameID>
+		<Cost resourcetype="Gold">1200.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechJuggernautChampion_ua</Icon>
+		<RolloverTextID>501031</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="In_Cav_Juggernaut" culture="none" newName="501030"/>
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Juggernaut</Target>
+			</Effect>
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="Armor" damagetype="Hand" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Juggernaut</Target>
+			</Effect>
+			<Effect type="Data" amount="1000.0000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Juggernaut</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechRam_Upgrade1" type="Normal">
+		<DBID>5260</DBID>
+		<DisplayNameID>501032</DisplayNameID>
+		<Cost resourcetype="Gold">400.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechRamChampion_ua</Icon>
+		<RolloverTextID>501033</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="In_Sie_Ram" culture="none" newName="501032"/>
+			<Effect type="Data" amount="1000.0000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
+				<Target type="ProtoUnit">In_Sie_Ram</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Sie_Ram</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Sie_Ram</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechPalintonon_Upgrade1" type="Normal">
+		<DBID>7063</DBID>
+		<DisplayNameID>66193</DisplayNameID>
+		<Cost resourcetype="Gold">1200.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTechPalintononS_ua</Icon>
+		<RolloverTextID>66192</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="In_Sie_Palintonon" culture="none" newName="66194"/>
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">In_Sie_Palintonon</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">In_Sie_Palintonon</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechVimana_Upgrade1" type="Normal">
+		<DBID>5618</DBID>
+		<DisplayNameID>501034</DisplayNameID>
+		<Cost resourcetype="Gold">350.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechVimanaChampion_ua</Icon>
+		<RolloverTextID>501035</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="In_Shp_Vimana" culture="none" newName="501034"/>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Shp_Vimana</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechFireShip_Upgrade1" type="Normal">
+		<DBID>5622</DBID>
+		<DisplayNameID>67540</DisplayNameID>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\C07TechFireshipChampion_ua</Icon>
+		<RolloverTextID>67539</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="In_Shp_FireShip" culture="none" newName="67594"/>
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="DamageBonusReduction" relativity="Percent">
+				<Target type="ProtoUnit">In_Shp_FireShip</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- ====================== -->
+	<!-- ===== Other Techs ==== -->
+	<!-- ====================== -->
+	<Tech name="IndiaTechGathererElephant1" type="Normal">
+		<DBID>5432</DBID>
+		<DisplayNameID>501036</DisplayNameID>
+		<Cost resourcetype="Wood">225.0000</Cost>
+		<Cost resourcetype="Gold">225.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechCarryingBaskets_ua</Icon>
+		<RolloverTextID>501037</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="CarryCapacity" resource="Food" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="CarryCapacity" resource="Wood" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="CarryCapacity" resource="Stone" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="IndiaTechRMMonastery_1A" type="Normal">
+		<DBID>6666</DBID>
+		<DisplayNameID>501038</DisplayNameID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechIndrasGiftRM_ua</Icon>
+		<RolloverTextID>501039</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Flag>Shadow</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="obtainable">IndiaTechMonastery1A</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechMonastery1A" type="Normal">
+		<DBID>6666</DBID>
+		<DisplayNameID>501038</DisplayNameID>
+		<Cost resourcetype="Wood">175.0000</Cost>
+		<Cost resourcetype="Gold">175.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechIndrasGift_ua</Icon>
+		<RolloverTextID>501039</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
+				<Target type="ProtoUnit">Building</Target>
+			</Effect>
+			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery1B</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechRMMonastery_1B" type="Normal">
+		<DBID>6666</DBID>
+		<DisplayNameID>501040</DisplayNameID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechIndrasProsperityRM_ua</Icon>
+		<RolloverTextID>501041</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Flag>Shadow</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="obtainable">IndiaTechMonastery1B</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechMonastery1B" type="Normal">
+		<DBID>6666</DBID>
+		<DisplayNameID>501040</DisplayNameID>
+		<Cost resourcetype="Food">175.0000</Cost>
+		<Cost resourcetype="Gold">175.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechIndrasProsperity_ua</Icon>
+		<RolloverTextID>501041</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeCaravan1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery1A</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="IndiaTechRMMonastery_2A" type="Normal">
+		<DBID>6666</DBID>
+		<DisplayNameID>501042</DisplayNameID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechVanisHasteRM_ua</Icon>
+		<RolloverTextID>501043</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Flag>Shadow</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="obtainable">IndiaTechMonastery2A</Effect>
+			<Effect type="TechStatus" status="obtainable">IndiaTechMonastery2B</Effect>
+			<Effect type="TechStatus" status="obtainable">IndiaTechMonastery2C</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechMonastery2A" type="Normal">
+		<DBID>6666</DBID>
+		<DisplayNameID>501042</DisplayNameID>
+		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Gold">250.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechVanisHaste_ua</Icon>
+		<RolloverTextID>501043</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery2B</Effect>
+			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery2C</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechRMMonastery_2B" type="Normal">
+		<DBID>6666</DBID>
+		<DisplayNameID>501044</DisplayNameID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechVanisWisdomRM_ua</Icon>
+		<RolloverTextID>501045</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Flag>Shadow</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="obtainable">IndiaTechMonastery2B</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechMonastery2B" type="Normal">
+		<DBID>6666</DBID>
+		<DisplayNameID>501044</DisplayNameID>
+		<Cost resourcetype="Wood">200.0000</Cost>
+		<Cost resourcetype="Gold">200.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechVanisWisdom_ua</Icon>
+		<RolloverTextID>501045</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="TechAll"/>
+			</Effect>
+			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery2A</Effect>
+			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery2C</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechRMMonastery_2C" type="Normal">
+		<DBID>6666</DBID>
+		<DisplayNameID>501046</DisplayNameID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechVanisGripRM_ua</Icon>
+		<RolloverTextID>501047</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Flag>Shadow</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="obtainable">IndiaTechMonastery2C</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechMonastery2C" type="Normal">
+		<DBID>6666</DBID>
+		<DisplayNameID>501046</DisplayNameID>
+		<Cost resourcetype="Wood">250.0000</Cost>
+		<Cost resourcetype="Gold">150.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechVanisGrip_ua</Icon>
+		<RolloverTextID>501047</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Bldg_TownCenter</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="0.7000" scaling="0.0000" subtype="TargetSpeedBoost" relativity="Percent">
+				<Target type="ProtoUnit">In_Bldg_TownCenter</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Bldg_Fortress</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="0.7000" scaling="0.0000" subtype="TargetSpeedBoost" relativity="Percent">
+				<Target type="ProtoUnit">In_Bldg_Fortress</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Bldg_GuardTower</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="0.7000" scaling="0.0000" subtype="TargetSpeedBoost" relativity="Percent">
+				<Target type="ProtoUnit">In_Bldg_GuardTower</Target>
+			</Effect>
+			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery2A</Effect>
+			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery2B</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="IndiaTechRMMonastery_3A" type="Normal">
+		<DBID>6666</DBID>
+		<DisplayNameID>501048</DisplayNameID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechAshokasWrathRM_ua</Icon>
+		<RolloverTextID>501049</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Flag>Shadow</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="obtainable">IndiaTechMonastery3A</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechMonastery3A" type="Normal">
+		<DBID>6666</DBID>
+		<DisplayNameID>501048</DisplayNameID>
+		<Cost resourcetype="Wood">600.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechAshokasWrath_ua</Icon>
+		<RolloverTextID>501049</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.1500" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="0.1500" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery3B</Effect>
+			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery3C</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechRMMonastery_3B" type="Normal">
+		<DBID>6666</DBID>
+		<DisplayNameID>501050</DisplayNameID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechAshokasVirtueRM_ua</Icon>
+		<RolloverTextID>501051</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Flag>Shadow</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="obtainable">IndiaTechMonastery3B</Effect>
+			<Effect type="TechStatus" status="obtainable">IndiaTechMonastery3A</Effect>
+			<Effect type="TechStatus" status="obtainable">IndiaTechMonastery3C</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechMonastery3B" type="Normal">
+		<DBID>6666</DBID>
+		<DisplayNameID>501050</DisplayNameID>
+		<Cost resourcetype="Food">600.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechAshokasVirtue_ua</Icon>
+		<RolloverTextID>501051</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonusReduction" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonusReduction" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery3A</Effect>
+			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery3C</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechRMMonastery_3C" type="Normal">
+		<DBID>6666</DBID>
+		<DisplayNameID>501052</DisplayNameID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechAshokasWillRM_ua</Icon>
+		<RolloverTextID>501053</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Flag>Shadow</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="obtainable">IndiaTechMonastery3C</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechMonastery3C" type="Normal">
+		<DBID>6666</DBID>
+		<DisplayNameID>501052</DisplayNameID>
+		<Cost resourcetype="Food">400.0000</Cost>
+		<Cost resourcetype="Wood">400.0000</Cost>
+		<Cost resourcetype="Gold">400.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechAshokasWill_ua</Icon>
+		<RolloverTextID>501053</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
+				<Target type="ProtoUnit">In_Bldg_Barracks</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="BuildingWorkRate" relativity="Percent">
+				<Target type="ProtoUnit">In_Bldg_Barracks</Target>
+			</Effect>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
+				<Target type="ProtoUnit">In_Bldg_ArcheryRange</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="BuildingWorkRate" relativity="Percent">
+				<Target type="ProtoUnit">In_Bldg_ArcheryRange</Target>
+			</Effect>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
+				<Target type="ProtoUnit">In_Bldg_Stables</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="BuildingWorkRate" relativity="Percent">
+				<Target type="ProtoUnit">In_Bldg_Stables</Target>
+			</Effect>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
+				<Target type="ProtoUnit">In_Bldg_MahoutCamp</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="BuildingWorkRate" relativity="Percent">
+				<Target type="ProtoUnit">In_Bldg_MahoutCamp</Target>
+			</Effect>
+			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery3A</Effect>
+			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery3B</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="IndiaTechElephantDamageCost1" type="Normal">
+		<DBID>5432</DBID>
+		<DisplayNameID>501054</DisplayNameID>
+		<Cost resourcetype="Food">250.0000</Cost>
+		<Cost resourcetype="Wood">150.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechElephantTraining_ua</Icon>
+		<RolloverTextID>501055</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="Cost" resource="Food" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_WarElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="Cost" resource="Food" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_WarElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_ElephantArcher</Target>
+			</Effect>
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_ElephantArcher</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Juggernaut</Target>
+			</Effect>
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="Cost" resource="Food" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Juggernaut</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="IndiaTechSilkWeaving1" type="Normal">
+		<DBID>5432</DBID>
+		<DisplayNameID>501056</DisplayNameID>
+		<Cost resourcetype="Wood">125.0000</Cost>
+		<Cost resourcetype="Gold">150.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechSilkWeaving_ua</Icon>
+		<RolloverTextID>501057</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="AreaDamageReduction" relativity="Percent">
+				<Target type="ProtoUnit">AbstractInfantry</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="AreaDamageReduction" relativity="Percent">
+				<Target type="ProtoUnit">AbstractArcher</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="IndiaTechPriest1" type="Normal">
+		<DBID>5400</DBID>
+		<DisplayNameID>501058</DisplayNameID>
+		<Cost resourcetype="Gold">1000.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechDharma_ua</Icon>
+		<RolloverTextID>501059</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="In_Spc_Guru" culture="none" newName="501060"/>
+			<Effect type="Data" action="Convert" amount="0.7500" scaling="0.0000" subtype="WorkRate" unittype="StandardConvertable" relativity="Percent">
+				<Target type="ProtoUnit">In_Spc_Guru</Target>
+			</Effect>
+			<Effect type="Data" action="Convert" amount="0.7500" scaling="0.0000" subtype="WorkRate" unittype="ConvertableInfantry" relativity="Percent">
+				<Target type="ProtoUnit">In_Spc_Guru</Target>
+			</Effect>
+			<Effect type="Data" action="Convert" amount="0.7500" scaling="0.0000" subtype="WorkRate" unittype="ConvertableCavalry" relativity="Percent">
+				<Target type="ProtoUnit">In_Spc_Guru</Target>
+			</Effect>
+			<Effect type="Data" action="Convert" amount="0.7500" scaling="0.0000" subtype="WorkRate" unittype="ConvertableSiege" relativity="Percent">
+				<Target type="ProtoUnit">In_Spc_Guru</Target>
+			</Effect>
+			<Effect type="Data" action="Heal" amount="1.7500" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Percent">
+				<Target type="ProtoUnit">In_Spc_Guru</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="IndiaTechMonkey1" type="Normal">
+		<DBID>5400</DBID>
+		<DisplayNameID>501061</DisplayNameID>
+		<Cost resourcetype="Food">250.0000</Cost>
+		<Cost resourcetype="Wood">350.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechDivineOfferings_ua</Icon>
+		<RolloverTextID>501062</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_Monkey1</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_Monkey1</Target>
+			</Effect>
+			<Effect type="Data" amount="6.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">In_Inf_Monkey1</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Monkey2</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Monkey2</Target>
+			</Effect>
+			<Effect type="Data" amount="6.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">In_Arc_Monkey2</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechSacredCow1" type="Normal">
+		<DBID>5400</DBID>
+		<DisplayNameID>501063</DisplayNameID>
+		<Cost resourcetype="Food">350.0000</Cost>
+		<Cost resourcetype="Wood">250.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechKarma_ua</Icon>
+		<RolloverTextID>501064</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">In_SacredCow</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.0500" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">In_SacredCow</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.0500" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="IndiaTechSacredCow2" type="Normal">
+		<DBID>5455</DBID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TypeCount unit="In_SacredCow" count="30.0000" state="aliveState" operator="gte"/>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="AutoGather" amount="-999.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">In_SacredCow</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="IndiaTechPlantation1" type="Normal">
+		<DBID>5400</DBID>
+		<DisplayNameID>501065</DisplayNameID>
+		<Cost resourcetype="Wood">350.0000</Cost>
+		<Cost resourcetype="Gold">350.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechBountifulHarvest_ua</Icon>
+		<RolloverTextID>501066</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="GathererLimit" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_Farm</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Bldg_Farm</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
+				<Target type="ProtoUnit">In_Bldg_Farm</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- ====================== -->
+	<!-- ===== Milestones  ==== -->
+	<!-- ====================== -->
+	<Tech name="C08_L05_A" type="Normal">
+		<DBID>5672</DBID>
+		<DisplayNameID>500217</DisplayNameID>
+		<Status>UNOBTAINABLE</Status>
+		<RolloverTextID>500218</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Effects>
+			<Effect type="Data" amount="0.9500" scaling="0.0000" subtype="ResearchPoints" relativity="Percent">
+				<Target type="TechAll"/>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="C08_L05_B" type="Normal">
+		<DBID>5673</DBID>
+		<DisplayNameID>500219</DisplayNameID>
+		<Status>UNOBTAINABLE</Status>
+		<RolloverTextID>500220</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Effects>
+			<Effect type="Data" action="Gather" amount="1.2500" scaling="0.0000" subtype="Yield" unittype="Tree" relativity="Percent">
+				<Target type="ProtoUnit">AbstractVillager</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="C08_L10_A" type="Normal">
+		<DBID>5675</DBID>
+		<DisplayNameID>500221</DisplayNameID>
+		<Status>UNOBTAINABLE</Status>
+		<RolloverTextID>500222</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Effects>
+			<Effect type="Data" amount="0.9200" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeBldgTower</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="C08_L10_B" type="Normal">
+		<DBID>5676</DBID>
+		<DisplayNameID>500223</DisplayNameID>
+		<Status>UNOBTAINABLE</Status>
+		<RolloverTextID>500224</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Effects>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="DamageBonusReduction" relativity="Percent">
+				<Target type="ProtoUnit">Building</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="C08_L20_A" type="Normal">
+		<DBID>5677</DBID>
+		<DisplayNameID>500225</DisplayNameID>
+		<Status>UNOBTAINABLE</Status>
+		<RolloverTextID>500226</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Effects>
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractFarm</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="C08_L20_B" type="Normal">
+		<DBID>5678</DBID>
+		<DisplayNameID>500227</DisplayNameID>
+		<Status>UNOBTAINABLE</Status>
+		<RolloverTextID>500228</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Effects>
+			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeBldgMarket</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="C08_L30_A" type="Normal">
+		<DBID>5679</DBID>
+		<DisplayNameID>500229</DisplayNameID>
+		<Status>UNOBTAINABLE</Status>
+		<RolloverTextID>500230</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="ResourceTrickleRate" resource="Wood" relativity="Absolute">
+				<Target type="Player"/>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="C08_L30_B" type="Normal">
+		<DBID>5680</DBID>
+		<DisplayNameID>500231</DisplayNameID>
+		<Status>UNOBTAINABLE</Status>
+		<RolloverTextID>500232</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Effects>
+			<Effect type="Data" action="Gather" amount="1.0600" scaling="0.0000" subtype="WorkRate" unittype="AbstractFarm" relativity="Percent">
+				<Target type="ProtoUnit">AbstractVillager</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="C08_L40_A" type="Normal">
+		<DBID>5681</DBID>
+		<DisplayNameID>500233</DisplayNameID>
+		<Status>UNOBTAINABLE</Status>
+		<RolloverTextID>500234</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Effects>
+			<Effect type="Data" amount="0.9200" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeCaravan1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="C08_L40_B" type="Normal">
+		<DBID>5683</DBID>
+		<DisplayNameID>500235</DisplayNameID>
+		<Status>UNOBTAINABLE</Status>
+		<RolloverTextID>500236</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Effects>
+			<Effect type="Data" amount="1.0300" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeCaravan1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- ====================== -->
+	<!-- === PvP Overrides ==== -->
+	<!-- ====================== -->
+	<Tech name="PVP_IndiaCapAge3" type="Normal">
+		<DBID>5467</DBID>
+		<DisplayNameID>66639</DisplayNameID>
+		<Cost resourcetype="Food">300.0000</Cost>
+		<Cost resourcetype="Wood">300.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\AgeUpL3_ua</Icon>
+		<RolloverTextID>501001</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>AgeUpgrade</Flag>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<TechStatus status="Active">PVP_IndiaCapAge2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetAge">Age2</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_TownCenter</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3330" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractTownCenter</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3330" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">AbstractTownCenter</Target>
+			</Effect>
+			<Effect type="Data" amount="5.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_IndiaCapAge4" type="Normal">
+		<DBID>5119</DBID>
+		<DisplayNameID>63884</DisplayNameID>
+		<Cost resourcetype="Food">1000.0000</Cost>
+		<Cost resourcetype="Wood">1000.0000</Cost>
+		<Cost resourcetype="Gold">1000.0000</Cost>
+		<Cost resourcetype="Stone">600.0000</Cost>
+		<ResearchPoints>75.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
+		<RolloverTextID>501002</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>AgeUpgrade</Flag>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<TechStatus status="Active">PVP_IndiaCapAge3</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetAge">Age3</Effect>
+			<Effect type="Data" amount="1.3330" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">AbstractTownCenter</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3330" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">AbstractTownCenter</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_TownCenter</Target>
+			</Effect>
+			<Effect type="Data" amount="5.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_IndiaTechBarracksUpgrade1" type="Normal">
+		<DBID>7168</DBID>
+		<DisplayNameID>65152</DisplayNameID>
+		<Cost resourcetype="Food">50.0000</Cost>
+		<Cost resourcetype="Gold">25.0000</Cost>
+		<!-- <Cost resourcetype="Food">150.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost> -->
+		<ResearchPoints>20.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfConditioning_ua</Icon>
+		<RolloverTextID>110263</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_IndiaTechBarracksUpgrade2" type="Normal">
+		<DBID>7169</DBID>
+		<DisplayNameID>65148</DisplayNameID>
+		<Cost resourcetype="Food">300.0000</Cost>
+		<Cost resourcetype="Gold">200.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfCombinedArms_ua</Icon>
+		<RolloverTextID>110254</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">PVP_IndiaTechBarracksUpgrade1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_IndiaTechBarracksUpgrade3" type="Normal">
+		<DBID>7170</DBID>
+		<DisplayNameID>65156</DisplayNameID>
+		<Cost resourcetype="Food">900.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechInfCloseCombatExpertise_ua</Icon>
+		<RolloverTextID>110255</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">PVP_IndiaTechBarracksUpgrade2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_Spearman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_IndiaTechArcheryUpgrade1" type="Normal">
+		<DBID>7171</DBID>
+		<DisplayNameID>65146</DisplayNameID>
+		<Cost resourcetype="Wood">50.0000</Cost>
+		<Cost resourcetype="Gold">25.0000</Cost>
+		<!-- <Cost resourcetype="Wood">75.0000</Cost>
+		<Cost resourcetype="Gold">50.0000</Cost> -->
+		<ResearchPoints>20.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechArchMarksmanship_ua</Icon>
+		<RolloverTextID>110256</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Ranger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Ranger</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_IndiaTechArcheryUpgrade2" type="Normal">
+		<DBID>7172</DBID>
+		<DisplayNameID>65164</DisplayNameID>
+		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechArchImprovedFletching_ua</Icon>
+		<RolloverTextID>110257</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">PVP_IndiaTechArcheryUpgrade1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Ranger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Ranger</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_IndiaTechArcheryUpgrade3" type="Normal">
+		<DBID>7173</DBID>
+		<DisplayNameID>65150</DisplayNameID>
+		<Cost resourcetype="Wood">900.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechArchCompositeBow_ua</Icon>
+		<RolloverTextID>110258</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">PVP_IndiaTechArcheryUpgrade2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Ranger</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Ranger</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Bowman</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Ranger</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_IndiaTechMahoutCampUpgrade1" type="Normal">
+		<DBID>5549</DBID>
+		<DisplayNameID>501012</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Wood">100.0000</Cost>
+		<Cost resourcetype="Gold">200.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechMahoutTraining_ua</Icon>
+		<RolloverTextID>501013</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_WarElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_WarElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_ElephantArcher</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_ElephantArcher</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Juggernaut</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Juggernaut</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_IndiaTechMahoutCampUpgrade2" type="Normal">
+		<DBID>5554</DBID>
+		<DisplayNameID>501067</DisplayNameID>
+		<Cost resourcetype="Food">600.0000</Cost>
+		<Cost resourcetype="Wood">300.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechMahoutMastery_ua</Icon>
+		<RolloverTextID>501068</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">PVP_IndiaTechMahoutCampUpgrade1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_WarElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_WarElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_ElephantArcher</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_ElephantArcher</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Juggernaut</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Juggernaut</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_In_Ct_BldgDock1" type="Normal">
+		<DBID>5792</DBID>
+		<DisplayNameID>61322</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_Dock</Target>
+			</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_PersiaTechFishingBoat2</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_TechUtilityBoat_Upgrade1</Effect>
+			<Effect type="Data" amount="-100.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">In_Civ_UtilityBoat</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_In_Ct_BldgTownCenter1" type="Normal">
+		<DBID>5812</DBID>
+		<DisplayNameID>61323</DisplayNameID>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_TownCenter</Target>
+			</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_TechScoutHPRegen1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_TechMarketArmor1</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_IndiaTechWonder01</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_IndiaTechPalintonon_Upgrade1" type="Normal">
+		<DBID>5764</DBID>
+		<DisplayNameID>64622</DisplayNameID>
+		<Cost resourcetype="Gold">1000.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTechPalintononS_ua</Icon>
+		<RolloverTextID>110061</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="RangedAttack" amount="1.1500" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+				<Target type="ProtoUnit">In_Sie_Palintonon</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">In_Sie_Palintonon</Target>
+			</Effect>
+			<Effect type="SetName" proto="In_Sie_Palintonon" culture="none" newName="64623"/>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_IndiaTechStablesUpgrade1" type="Normal">
+		<DBID>5547</DBID>
+		<DisplayNameID>67401</DisplayNameID>
+		<Cost resourcetype="Food">150.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
+		<ResearchPoints>20.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechStablesHorsemanship_ua</Icon>
+		<RolloverTextID>110259</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_IndiaTechStablesUpgrade2" type="Normal">
+		<DBID>5548</DBID>
+		<DisplayNameID>67403</DisplayNameID>
+		<Cost resourcetype="Food">300.0000</Cost>
+		<Cost resourcetype="Gold">200.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechStablesPurebred_ua</Icon>
+		<RolloverTextID>110260</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+			<TechStatus status="Active">PVP_IndiaTechStablesUpgrade1</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_IndiaTechStablesUpgrade3" type="Normal">
+		<DBID>5555</DBID>
+		<DisplayNameID>67417</DisplayNameID>
+		<Cost resourcetype="Food">900.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>80.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechStablesHorseshoes_ua</Icon>
+		<RolloverTextID>110261</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+			<TechStatus status="Active">PVP_IndiaTechStablesUpgrade2</TechStatus>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_IndiaTechHunting1" type="Normal">
+		<DBID>5685</DBID>
+		<DisplayNameID>68158</DisplayNameID>
+		<Cost resourcetype="Wood">75.0000</Cost>
+		<Cost resourcetype="Gold">50.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechHunting1_ua</Icon>
+		<RolloverTextID>501071</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Flag>CivSpecificText</Flag>
+		<Effects>
+			<Effect type="Data" action="Gather" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="Huntable" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Huntable" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.2500" scaling="0.0000" subtype="Yield" unittype="Huntable" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" action="Gather" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="Huntable" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Huntable" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.2500" scaling="0.0000" subtype="Yield" unittype="Huntable" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechScout1_Shadow" type="Normal">
+		<DBID>5579</DBID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<TypeCount unit="In_Inf_Scout" count="1.0000" state="aliveState" operator="lt"/>
+			<TypeCount unit="In_Bldg_TownCenter" count="1.0000" state="aliveState" operator="gte"/>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="60.0000" scaling="0.0000" subtype="TrainPoints" relativity="Assign">
+				<Target type="ProtoUnit">In_Inf_Scout</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="BuildLimit" relativity="Assign">
+				<Target type="ProtoUnit">In_Inf_Scout</Target>
+			</Effect>
+			<Effect type="Data" action="SpawnIndianScout" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">AbstractTownCenter</Target>
+			</Effect>
+			<Effect type="TechStatus" status="obtainable">IndiaTechScout2_Shadow</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechScout2_Shadow" type="Normal">
+		<DBID>5580</DBID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<TechStatus status="Active">IndiaTechScout1_Shadow</TechStatus>
+			<TypeCount unit="In_Inf_Scout" count="1.0000" state="aliveState" operator="gte"/>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="obtainable">IndiaTechScout3_Shadow</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechScout3_Shadow" type="Normal">
+		<DBID>5580</DBID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Effects>
+			<Effect type="Data" amount="0.0000" scaling="0.0000" subtype="BuildLimit" relativity="Assign">
+				<Target type="ProtoUnit">In_Inf_Scout</Target>
+			</Effect>
+			<Effect type="Data" action="SpawnIndianScout" amount="0.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">AbstractTownCenter</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- Indian Advisors -->
+	<Tech name="Advisor_Param_E" type="Normal">
+		<DBID>6200</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
+			</Effect>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">In_SacredCow</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.1500" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.1500" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">In_SacredCow</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Param_R" type="Normal">
+		<DBID>6201</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.6000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
+			</Effect>
+			<Effect type="Data" amount="0.6000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">In_SacredCow</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.1200" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.1200" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">In_SacredCow</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Param_U" type="Normal">
+		<DBID>6202</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">In_SacredCow</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.0900" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.0900" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">In_SacredCow</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Param_C" type="Normal">
+		<DBID>6203</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">In_SacredCow</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.0600" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.0600" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">In_SacredCow</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Sanjay_E" type="Normal">
+		<DBID>6204</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="TechAll"/>
+			</Effect>
+			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Sanjay_R" type="Normal">
+		<DBID>6205</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="TechAll"/>
+			</Effect>
+			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Sanjay_U" type="Normal">
+		<DBID>6206</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.9100" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="TechAll"/>
+			</Effect>
+			<Effect type="Data" amount="0.9100" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Sanjay_C" type="Normal">
+		<DBID>6207</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="0.9400" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="TechAll"/>
+			</Effect>
+			<Effect type="Data" amount="0.9400" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Bhima_E" type="Normal">
+		<DBID>6208</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
+			</Effect>
+			<Effect type="Data" amount="0.2000" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Bhima_R" type="Normal">
+		<DBID>6209</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.1600" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
+			</Effect>
+			<Effect type="Data" amount="0.1600" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Bhima_U" type="Normal">
+		<DBID>6210</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.1200" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
+			</Effect>
+			<Effect type="Data" amount="0.1200" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Bhima_C" type="Normal">
+		<DBID>6211</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.0800" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
+			</Effect>
+			<Effect type="Data" amount="0.0800" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Maitreyi_E" type="Normal">
+		<DBID>6212</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Maitreyi_R" type="Normal">
+		<DBID>6213</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Maitreyi_U" type="Normal">
+		<DBID>6214</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Maitreyi_C" type="Normal">
+		<DBID>6215</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Dhanesh_E" type="Normal">
+		<DBID>6216</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="AreaDamageReduction" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Dhanesh_R" type="Normal">
+		<DBID>6217</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.1200" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3400" scaling="0.0000" subtype="AreaDamageReduction" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Dhanesh_U" type="Normal">
+		<DBID>6218</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.0900" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2700" scaling="0.0000" subtype="AreaDamageReduction" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Dhanesh_C" type="Normal">
+		<DBID>6219</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.0600" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="AreaDamageReduction" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Singh_E" type="Normal">
+		<DBID>6220</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="3.0000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_Monkey1</Target>
+			</Effect>
+			<Effect type="Data" amount="3.0000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Monkey2</Target>
+			</Effect>
+			<Effect type="Data" amount="20.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">In_Inf_Monkey1</Target>
+			</Effect>
+			<Effect type="Data" amount="20.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">In_Arc_Monkey2</Target>
+			</Effect>
+			<Effect type="Data" amount="20.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Assign">
+				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
+			</Effect>
+			<Effect type="Data" action="ShrineGather" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Assign">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Singh_R" type="Normal">
+		<DBID>6221</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="2.7000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_Monkey1</Target>
+			</Effect>
+			<Effect type="Data" amount="2.7000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Monkey2</Target>
+			</Effect>
+			<Effect type="Data" amount="16.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">In_Inf_Monkey1</Target>
+			</Effect>
+			<Effect type="Data" amount="16.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">In_Arc_Monkey2</Target>
+			</Effect>
+			<Effect type="Data" amount="16.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Assign">
+				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
+			</Effect>
+			<Effect type="Data" action="ShrineGather" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Assign">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Singh_U" type="Normal">
+		<DBID>6222</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="2.4000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_Monkey1</Target>
+			</Effect>
+			<Effect type="Data" amount="2.4000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Monkey2</Target>
+			</Effect>
+			<Effect type="Data" amount="12.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">In_Inf_Monkey1</Target>
+			</Effect>
+			<Effect type="Data" amount="12.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">In_Arc_Monkey2</Target>
+			</Effect>
+			<Effect type="Data" amount="12.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Assign">
+				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
+			</Effect>
+			<Effect type="Data" action="ShrineGather" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Assign">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Singh_C" type="Normal">
+		<DBID>6223</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="2.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Inf_Monkey1</Target>
+			</Effect>
+			<Effect type="Data" amount="2.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Monkey2</Target>
+			</Effect>
+			<Effect type="Data" amount="8.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">In_Inf_Monkey1</Target>
+			</Effect>
+			<Effect type="Data" amount="8.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">In_Arc_Monkey2</Target>
+			</Effect>
+			<Effect type="Data" amount="8.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Assign">
+				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
+			</Effect>
+			<Effect type="Data" action="ShrineGather" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Assign">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Vishkanya_E" type="Normal">
+		<DBID>6224</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="RangedAttack" amount="1.2500" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Vishkanya_R" type="Normal">
+		<DBID>6225</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Vishkanya_U" type="Normal">
+		<DBID>6226</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="RangedAttack" amount="1.1500" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Vishkanya_C" type="Normal">
+		<DBID>6227</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" action="RangedAttack" amount="1.1000" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Ashoka_L" type="Normal">
+		<DBID>6228</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="-1.0000" scaling="0.0000" subtype="PopulationCount" relativity="Absolute">
+				<Target type="ProtoUnit">In_Cav_Juggernaut</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Chanakya_L" type="Normal">
+		<DBID>6229</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect action="Convert" amount="0.00" relativity="Absolute" subtype="ActionEnable" type="Data">
+				<Target type="ProtoUnit">In_Spc_Guru</Target>
+			</Effect>
+			<Effect type="Data" action="Convert" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="StandardConvertable" relativity="Assign">
+				<Target type="ProtoUnit">In_Spc_Guru</Target>
+			</Effect>
+			<Effect type="Data" action="Convert" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="ConvertableInfantry" relativity="Assign">
+				<Target type="ProtoUnit">In_Spc_Guru</Target>
+			</Effect>
+			<Effect type="Data" action="Convert" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="ConvertableCavalry" relativity="Assign">
+				<Target type="ProtoUnit">In_Spc_Guru</Target>
+			</Effect>
+			<Effect type="Data" action="Convert" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="ConvertableSiege" relativity="Assign">
+				<Target type="ProtoUnit">In_Spc_Guru</Target>
+			</Effect>
+			<Effect type="Data" action="Convert" amount="0.0000" scaling="0.0000" subtype="MaximumRange" relativity="Assign">
+				<Target type="ProtoUnit">In_Spc_Guru</Target>
+			</Effect>
+			<Effect action="Heal" amount="0.00" relativity="Absolute" subtype="ActionEnable" type="Data">
+				<Target type="ProtoUnit">In_Spc_Guru</Target>
+			</Effect>
+			<Effect action="AreaHeal" amount="1.00" relativity="Absolute" subtype="ActionEnable" type="Data">
+				<Target type="ProtoUnit">In_Spc_Guru</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="Advisor_Chandragupta_L" type="Normal">
+		<DBID>6230</DBID>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
+		<ContentPack>1</ContentPack>
+		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_WarElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_WarElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_ElephantArcher</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.1000" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_ElephantArcher</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<!-- == -->
+	<Tech name="IndianHero01_Boost01" type="Normal">
+		<DBID>6231</DBID>
+		<DisplayNameID>502118</DisplayNameID>
+		<Cost resourcetype="Gold">100.0000</Cost>
+		<ResearchPoints>1.0000</ResearchPoints>
+		<Status>OBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\C06TechTotalWar_ua</Icon>
+		<RolloverTextID>502119</RolloverTextID>
+		<ContentPack>27</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age0</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+				<Target type="ProtoUnit">NPC_IndianHero01</Target>
+			</Effect>
+			<Effect type="Data" action="PoisonAttack" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
+				<Target type="ProtoUnit">NPC_IndianHero01</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndianHero01_Boost02" type="Normal">
+		<DBID>6231</DBID>
+		<DisplayNameID>502120</DisplayNameID>
+		<Cost resourcetype="Gold">100.0000</Cost>
+		<ResearchPoints>1.0000</ResearchPoints>
+		<Status>OBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\C06TechTotalWar_ua</Icon>
+		<RolloverTextID>502121</RolloverTextID>
+		<ContentPack>27</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age0</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+				<Target type="ProtoUnit">NPC_IndianHero01</Target>
+			</Effect>
+			<Effect type="Data" action="PoisonAttack" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
+				<Target type="ProtoUnit">NPC_IndianHero01</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndianHero01_Action01_Unlock" type="Normal">
+		<DBID>5663</DBID>
+		<DisplayNameID>67757</DisplayNameID>
+		<Cost resourcetype="Gold">150.0000</Cost>
+		<ResearchPoints>1.0000</ResearchPoints>
+		<Status>OBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\Star\HeartPlus_ua</Icon>
+		<RolloverTextID>502113</RolloverTextID>
+		<ContentPack>27</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age0</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="obtainable">IndianHero01_Action01</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndianHero01_Action02_Unlock" type="Normal">
+		<DBID>5664</DBID>
+		<DisplayNameID>67759</DisplayNameID>
+		<Cost resourcetype="Gold">150.0000</Cost>
+		<ResearchPoints>1.0000</ResearchPoints>
+		<Status>OBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\Star\C04Star_FleetOfFoot_ua</Icon>
+		<RolloverTextID>502116</RolloverTextID>
+		<ContentPack>27</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age0</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="TechStatus" status="obtainable">IndianHero01_Action02</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndianHero01_Action01" type="Normal">
+		<DBID>5646</DBID>
+		<ResearchPoints>1.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\Star\HeartPlus_ua</Icon>
+		<RolloverTextID>502113</RolloverTextID>
+		<ContentPack>27</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age0</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="Aura" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Percent">
+				<Target type="ProtoUnit">NPC_IndianHero01</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndianHero01_Action02" type="Normal">
+		<DBID>5645</DBID>
+		<ResearchPoints>1.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\Star\C04Star_FleetOfFoot_ua</Icon>
+		<RolloverTextID>502116</RolloverTextID>
+		<ContentPack>27</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age0</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="Charge" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
+				<Target type="ProtoUnit">NPC_IndianHero01</Target>
 			</Effect>
 		</Effects>
 	</Tech>

@@ -744,5 +744,125 @@
 		<string _locid="703117">A basic defensive building. Provides garrison for &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Priestesses of Ra&lt;/color&gt;.</string>
 		<string _locid="703118">A strong defensive building. Trains &lt;color=0.32 0.65 1.0&gt;Palintonons&lt;/color&gt;. Provides garrison for &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Engineers&lt;/color&gt;.</string>
 		<string _locid="703119">Trains &lt;color=0.32 0.65 1.0&gt;Horsemen&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Carpentoms&lt;/color&gt;.</string>
+		<!-- ====================================================-->
+		<!--  Indian Strings (706001-707000) -->
+		<!-- ====================================================-->
+		<string _locid="706001">Gada Warrior</string>
+		<string _locid="706002">Swinging a club, the Gada Warrior dispatches other Infantry units with ease.</string>
+		<string _locid="706003">Ranger</string>
+		<string _locid="706004">Armed against piercing attacks, the javelin-wielding Ranger excels at taking out other Ranged units.</string>
+		<string _locid="706005">Trains Turangas and Blade Chariots</string>
+		<string _locid="706006">Turanga</string>
+		<string _locid="706007">Mounted on horseback and armed with a heavy spear, the Turanga easily defeats archers but is vulnerable to attack from Spearman.</string>
+		<string _locid="706008">Blade Chariot</string>
+		<string _locid="706009">Able to inflict high damage with great agility, the Blade Chariot controls the battlefield with its attack speed and mobility.</string>
+		<string _locid="706010">Juggernaut</string>
+		<string _locid="706011">Clad in heavy armor from head to toe, the fearsome Juggernaut lays waste to enemies and buildings alike with its colossal splash damage.</string>
+		<string _locid="706012">A strong defensive building. Trains &lt;color=0.32 0.65 1.0&gt;Rams&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Palintonons&lt;/color&gt;. Provides garrison for &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gatherer Elephants&lt;/color&gt;.</string>
+		<string _locid="706013">Carrying a giant log by hand, the Ram makes quick work of any building in its way.</string>
+		<string _locid="706014">Vimana</string>
+		<string _locid="706015">Built from Indian teak, the Vimana rivals some of the toughest ships on the sea.</string>
+		<string _locid="706016">Trains &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gatherer Elephants&lt;/color&gt;. Provides a resource drop site. Increases population limit by 20. Provides garrison for &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gatherer Elephants&lt;/color&gt;.</string>
+		<string _locid="706017">A basic worker unit, the Villager gathers resources, builds Buildings, and repairs damaged Buildings and Siege units, but cannot gather from &lt;color=0.32 0.65 1.0&gt;Herdable&lt;/color&gt; animals.</string>
+		<string _locid="706018">Gatherer Elephant</string>
+		<string _locid="706019">A specialist worker unit, the Gatherer Elephant quickly gathers all resources except &lt;color=0.32 0.65 1.0&gt;Herdable&lt;/color&gt; animals but cannot build any buildings except Plantations, or repair any buildings.</string>
+		<string _locid="706020">Plantation</string>
+		<string _locid="706021">Provides unlimited source of Food that &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gatherer Elephants&lt;/color&gt; can gather from.</string>
+		<string _locid="706022">Monastery</string>
+		<string _locid="706023">Trains &lt;color=0.32 0.65 1.0&gt;Gurus&lt;/color&gt;. Researches advanced upgrades.</string>
+		<string _locid="706024">Guru</string>
+		<string _locid="706025">Providing support in and out of combat, the Guru converts enemy units and heals friendly units out of combat.</string>
+		<string _locid="706026">Shrine</string>
+		<string _locid="706027">Trains &lt;color=0.32 0.65 1.0&gt;Sacred Cows&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Club Monkeys&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Fire Monkeys&lt;/color&gt;. Researches advanced upgrades. Provides a small trickle of Gold, and an additional trickle of Gold when &lt;color=0.32 0.65 1.0&gt;Herdable&lt;/color&gt; animals are tasked to it.</string>
+		<string _locid="706028">Sacred Cow</string>
+		<string _locid="706029">A sacred animal that provides a trickle of Gold at a faster rate than other &lt;color=0.32 0.65 1.0&gt;Herdable&lt;/color&gt; animals.</string>
+		<string _locid="706030">Club Monkey</string>
+		<string _locid="706031">Clever and agile, the Club Monkey specializes in disrupting its enemies and harassing  Villagers. Can heal other monkeys.</string>
+		<string _locid="706032">Fire Monkey</string>
+		<string _locid="706033">Quick and troublesome, the Fire Monkey excels at destroying enemy Buildings but is vulnerable to attacks from military units. Can heal other monkeys.</string>
+		<string _locid="706034">A fast-moving unit with exceptional sight, the Scout specializes in exploring the map and scouting enemy territory. Respawns at the Town Center after a short while the first time it dies. Builds &lt;color=0.32 0.65 1.0&gt;Watch Posts&lt;/color&gt;.</string>
+		<string _locid="706035">A basic defensive building. Provides garrison for &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gatherer Elephants&lt;/color&gt;.</string>
+		<string _locid="706036">Trains War Elephants, Elephant Archers and Juggernauts</string>
+		<string _locid="706037">Mahout Camp</string>
+		<string _locid="706038">Striking fear in the hearts of its enemies, the mighty War Elephant deals area damage to all who oppose it.</string>
+		<!-- Storehouse Techs -->
+		<string _locid="706039">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt; Food gathering from &lt;color=0.32 0.65 1.0&gt;Berry Bushes&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Gathering Rate&lt;/color&gt;</string>
+		<string _locid="706040">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt; Wood gathering from &lt;color=0.32 0.65 1.0&gt;Trees&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Gathering Rate&lt;/color&gt;</string>
+		<string _locid="706041">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt; Food gathering from &lt;color=0.32 0.65 1.0&gt;Farms&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Gathering Rate&lt;/color&gt;</string>
+		<string _locid="706042">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt; Gold gathering from &lt;color=0.32 0.65 1.0&gt;Gold Deposits&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+12% Gathering Rate&lt;/color&gt;</string>
+		<string _locid="706043">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt; Stone gathering from &lt;color=0.32 0.65 1.0&gt;Stone Mines&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+12% Gathering Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Conservation&lt;/color&gt;</string>
+		<string _locid="706044">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt; Food gathering from &lt;color=0.32 0.65 1.0&gt;Huntable&lt;/color&gt; animals.*&lt;color=0.0 1.0 0.0&gt;+10% Gathering Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Huntables&lt;/color&gt;</string>
+		<!-- == -->
+		<string _locid="706045">Spearman Champion</string>
+		<string _locid="706046">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Snare&lt;/color&gt;</string>
+		<string _locid="706047">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gada Warrior&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;</string>
+		<string _locid="706048">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gada Warrior&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;</string>
+		<string _locid="706049">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gada Warrior&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;</string>
+		<string _locid="706050">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Ranger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;</string>
+		<string _locid="706051">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Ranger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Line-of-Sight&lt;/color&gt;</string>
+		<string _locid="706052">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Ranger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;</string>
+		<string _locid="706053">Improves &lt;color=0.32 0.65 1.0&gt;Turanga&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Blade Chariot&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="706054">Improves &lt;color=0.32 0.65 1.0&gt;Turanga&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Blade Chariot&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<string _locid="706055">Improves &lt;color=0.32 0.65 1.0&gt;Turanga&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Blade Chariot&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="706056">Mahout Training</string>
+		<string _locid="706057">Improves &lt;color=0.32 0.65 1.0&gt;War Elephant&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Elephant Archer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Juggernaut&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+5% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
+		<string _locid="706058">Spearman Champion</string>
+		<string _locid="706059">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Pierce Armor&lt;/color&gt;</string>
+		<string _locid="706060">Gada Warrior Champion</string>
+		<string _locid="706061">Improves &lt;color=0.32 0.65 1.0&gt;Gada Warrior&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+2 Melee Attack Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Ignore Armor&lt;/color&gt;</string>
+		<string _locid="706062">Bowman Champion</string>
+		<string _locid="706063">Improves &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
+		<string _locid="706064">Ranger Champion</string>
+		<string _locid="706065">Improves &lt;color=0.32 0.65 1.0&gt;Ranger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Splash Damage Immunity&lt;/color&gt;</string>
+		<string _locid="706066">Turanga Champion</string>
+		<string _locid="706067">Improves &lt;color=0.32 0.65 1.0&gt;Turanga&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Melee-Cavalry Armor&lt;/color&gt;</string>
+		<string _locid="706068">Blade Chariot Champion</string>
+		<string _locid="706069">Improves &lt;color=0.32 0.65 1.0&gt;Blade Chariot&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Line-of-Sight&lt;/color&gt;</string>
+		<string _locid="706070">War Elephant Champion</string>
+		<string _locid="706071">Improves &lt;color=0.32 0.65 1.0&gt;War Elephant&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Ignore Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
+		<string _locid="706072">Elephant Archer Champion</string>
+		<string _locid="706073">Improves &lt;color=0.32 0.65 1.0&gt;Elephant Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1 Damage Area&lt;/color&gt;</string>
+		<string _locid="706074">Juggernaut Champion</string>
+		<string _locid="706075">Improves &lt;color=0.32 0.65 1.0&gt;Juggernaut&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Melee-Infantry Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Snare Immunity&lt;/color&gt;</string>
+		<string _locid="706076">Ram Champion</string>
+		<string _locid="706077">Improves &lt;color=0.32 0.65 1.0&gt;Ram&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Snare Immunity&lt;/color&gt;</string>
+		<string _locid="706078">Vimana Champion</string>
+		<string _locid="706079">Improves &lt;color=0.32 0.65 1.0&gt;Vimana&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;</string>
+		<string _locid="706080">Carrying Baskets</string>
+		<string _locid="706081">Improves &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Carry Capacity&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
+		<!-- == -->
+		<string _locid="706082">Indra&apos;s Gift</string>
+		<string _locid="706083">\n\n&lt;color=1.0 1.0 0.0&gt;Choose-One technology&lt;/color&gt; \n\n175 &lt;icon=&quot;(32)(UserInterface/InGame/ResourceWood_ua)&quot;&gt;  175 &lt;icon=&quot;(32)(UserInterface/InGame/ResourceGold_ua)&quot;&gt; \n\nResearch Time: 40s &lt;icon=&quot;(32)(UserInterface/Icons/UnitStats/US_BuildTime_ua)&quot;&gt;  \n\n \nImproves &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Build Time&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Indra&apos;s Prosperity&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt; \n\n• &lt;color=1.0 1.0 0.0&gt;Only one Choose-One technology from each group can be researched during the course of a game.&lt;/color&gt;</string>
+		<string _locid="706084">Indra&apos;s Prosperity</string>
+		<string _locid="706085">\n\n&lt;color=1.0 1.0 0.0&gt;Choose-One technology&lt;/color&gt; \n\n175 &lt;icon=&quot;(32)(UserInterface/InGame/ResourceFood_ua)&quot;&gt;  175 &lt;icon=&quot;(32)(UserInterface/InGame/ResourceGold_ua)&quot;&gt; \n\nResearch Time: 40s &lt;icon=&quot;(32)(UserInterface/Icons/UnitStats/US_BuildTime_ua)&quot;&gt;  \n\n \nImproves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Caravan&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-15% Training Time&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Indra&apos;s Gift&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt; \n\n• &lt;color=1.0 1.0 0.0&gt;Only one Choose-One technology from each group can be researched during the course of a game.&lt;/color&gt;</string>
+		<!-- == -->
+		<string _locid="706086">Vani&apos;s Haste</string>
+		<string _locid="706087">\n\n&lt;color=1.0 1.0 0.0&gt;Choose-One technology&lt;/color&gt; \n\n150 &lt;icon=&quot;(32)(UserInterface/InGame/ResourceWood_ua)&quot;&gt;  250 &lt;icon=&quot;(32)(UserInterface/InGame/ResourceGold_ua)&quot;&gt; \n\nResearch Time: 60s &lt;icon=&quot;(32)(UserInterface/Icons/UnitStats/US_BuildTime_ua)&quot;&gt;  \n\n \nIncreases &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; unit movement speed.*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Vani&apos;s Wisdom&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;and&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Vani&apos;s Grip&lt;/color&gt; &lt;/color&gt; \n\n• &lt;color=1.0 1.0 0.0&gt;Only one Choose-One technology from each group can be researched during the course of a game.&lt;/color&gt;</string>
+		<string _locid="706088">Vani&apos;s Wisdom</string>
+		<string _locid="706089">\n\n&lt;color=1.0 1.0 0.0&gt;Choose-One technology&lt;/color&gt; \n\n200 &lt;icon=&quot;(32)(UserInterface/InGame/ResourceWood_ua)&quot;&gt;  200 &lt;icon=&quot;(32)(UserInterface/InGame/ResourceGold_ua)&quot;&gt; \n\nResearch Time: 60s &lt;icon=&quot;(32)(UserInterface/Icons/UnitStats/US_BuildTime_ua)&quot;&gt;  \n\n \nReduces cost of all upgrades.*&lt;color=0.0 1.0 0.0&gt;-15% Cost&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Vani&apos;s Haste&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;and&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Vani&apos;s Grip&lt;/color&gt; &lt;/color&gt; \n\n• &lt;color=1.0 1.0 0.0&gt;Only one Choose-One technology from each group can be researched during the course of a game.&lt;/color&gt;</string>
+		<string _locid="706090">Vani&apos;s Grip</string>
+		<string _locid="706091">\n\n&lt;color=1.0 1.0 0.0&gt;Choose-One technology&lt;/color&gt; \n\n250 &lt;icon=&quot;(32)(UserInterface/InGame/ResourceWood_ua)&quot;&gt;  150 &lt;icon=&quot;(32)(UserInterface/InGame/ResourceGold_ua)&quot;&gt; \n\nResearch Time: 60s &lt;icon=&quot;(32)(UserInterface/Icons/UnitStats/US_BuildTime_ua)&quot;&gt;  \n\n \nImproves &lt;color=0.32 0.65 1.0&gt;Guard Tower&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Fortress&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+30% Snare&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Vani&apos;s Wisdom&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;and&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Vani&apos;s Haste&lt;/color&gt; &lt;/color&gt; \n\n• &lt;color=1.0 1.0 0.0&gt;Only one Choose-One technology from each group can be researched during the course of a game.&lt;/color&gt;</string>
+		<!-- == -->
+		<string _locid="706092">Ashoka&apos;s Wrath</string>
+		<string _locid="706093">\n\n&lt;color=1.0 1.0 0.0&gt;Choose-One technology&lt;/color&gt; \n\n600 &lt;icon=&quot;(32)(UserInterface/InGame/ResourceWood_ua)&quot;&gt;  600 &lt;icon=&quot;(32)(UserInterface/InGame/ResourceGold_ua)&quot;&gt; \n\nResearch Time: 80s &lt;icon=&quot;(32)(UserInterface/Icons/UnitStats/US_BuildTime_ua)&quot;&gt;  \n\n \nImproves &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; units.*&lt;color=0.0 1.0 0.0&gt;+15% Ignore Armor&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Ashoka&apos;s Virtue&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;and&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Ashoka&apos;s Will&lt;/color&gt; &lt;/color&gt; \n\n• &lt;color=1.0 1.0 0.0&gt;Only one Choose-One technology from each group can be researched during the course of a game.&lt;/color&gt;</string>
+		<string _locid="706094">Ashoka&apos;s Virtue</string>
+		<string _locid="706095">\n\n&lt;color=1.0 1.0 0.0&gt;Choose-One technology&lt;/color&gt; \n\n600 &lt;icon=&quot;(32)(UserInterface/InGame/ResourceWood_ua)&quot;&gt;  600 &lt;icon=&quot;(32)(UserInterface/InGame/ResourceGold_ua)&quot;&gt; \n\nResearch Time: 80s &lt;icon=&quot;(32)(UserInterface/Icons/UnitStats/US_BuildTime_ua)&quot;&gt;  \n\n \nImproves &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; units.*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage Protection&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Ashoka&apos;s Wrath&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;and&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Ashoka&apos;s Will&lt;/color&gt; &lt;/color&gt; \n\n• &lt;color=1.0 1.0 0.0&gt;Only one Choose-One technology from each group can be researched during the course of a game.&lt;/color&gt;</string>
+		<string _locid="706096">Ashoka&apos;s Will</string>
+		<string _locid="706097">\n\n&lt;color=1.0 1.0 0.0&gt;Choose-One technology&lt;/color&gt; \n\n400 &lt;icon=&quot;(32)(UserInterface/InGame/ResourceFood_ua)&quot;&gt;  400 &lt;icon=&quot;(32)(UserInterface/InGame/ResourceWood_ua)&quot;&gt;  400 &lt;icon=&quot;(32)(UserInterface/InGame/ResourceGold_ua)&quot;&gt; \n\nResearch Time: 80s &lt;icon=&quot;(32)(UserInterface/Icons/UnitStats/US_BuildTime_ua)&quot;&gt;  \n\n \nImproves &lt;color=0.32 0.65 1.0&gt;Barracks&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Archery Range&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Stables&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Mahout Camp&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-25% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Train/Research Rate&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Ashoka&apos;s Wrath&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;and&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Ashoka&apos;s Virtue&lt;/color&gt; &lt;/color&gt; \n\n• &lt;color=1.0 1.0 0.0&gt;Only one Choose-One technology from each group can be researched during the course of a game.&lt;/color&gt;</string>
+		<!-- == -->
+		<string _locid="706098">Elephant Training</string>
+		<string _locid="706099">Improves &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;War Elephant&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Elephant Archer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Juggernaut&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-10% Food Cost&lt;/color&gt;&lt;color=0.0 1.0 0.0&gt;\n(-10% Wood Cost &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Elephant Archer&lt;/color&gt;&lt;color=0.0 1.0 0.0&gt;)&lt;/color&gt;</string>
+		<string _locid="706100">Silk Weaving</string>
+		<string _locid="706101">Improves &lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Splash Damage Armor&lt;/color&gt;</string>
+		<string _locid="706102">Dharma</string>
+		<string _locid="706103">Improves &lt;color=0.32 0.65 1.0&gt;Guru&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+75% Healing Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Conversion Rate&lt;/color&gt;</string>
+		<string _locid="706104">Divine Offerings</string>
+		<string _locid="706105">Improves &lt;color=0.32 0.65 1.0&gt;Club Monkey&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Fire Monkey&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Movement Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+6 Build Limit&lt;/color&gt;</string>
+		<string _locid="706106">Karma</string>
+		<string _locid="706107">Improves &lt;color=0.32 0.65 1.0&gt;Sacred Cow&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Shrine&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+0.05 Gold Per Second&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Sacred Cow&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Shrine&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;</string>
+		<string _locid="706108">Bountiful Harvest</string>
+		<string _locid="706109">Improves &lt;color=0.32 0.65 1.0&gt;Plantation&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-25% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1 Gatherer Limit&lt;/color&gt;</string>
+		<string _locid="706110">Mahout Mastery</string>
+		<string _locid="706111">Improves &lt;color=0.32 0.65 1.0&gt;War Elephant&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Elephant Archer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Juggernaut&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
 	</language>
 </stringtable>

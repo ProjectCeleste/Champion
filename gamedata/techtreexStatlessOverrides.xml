@@ -284,6 +284,23 @@
 	<Tech name="RomanTechSPQR">PVP_RomanTechSPQR</Tech>
 	<Tech name="RomanTechHorseman_Upgrade1">PVP_RomanTechHorseman_Upgrade1</Tech>
 	<Tech name="RomanTechBolster">PVP_RomanTechBolster</Tech>
+	<!-- IN -->
+	<Tech name="IndiaCapAge3">PVP_IndiaCapAge3</Tech>
+	<Tech name="IndiaCapAge4">PVP_IndiaCapAge4</Tech>
+	<Tech name="In_Ct_BldgTownCenter1">PVP_In_Ct_BldgTownCenter1</Tech>
+	<Tech name="In_Ct_BldgDock1">PVP_In_Ct_BldgDock1</Tech>
+	<Tech name="IndiaTechBarracksUpgrade1">PVP_IndiaTechBarracksUpgrade1</Tech>
+	<Tech name="IndiaTechBarracksUpgrade2">PVP_IndiaTechBarracksUpgrade2</Tech>
+	<Tech name="IndiaTechBarracksUpgrade3">PVP_IndiaTechBarracksUpgrade3</Tech>
+	<Tech name="IndiaTechArcheryUpgrade1">PVP_IndiaTechArcheryUpgrade1</Tech>
+	<Tech name="IndiaTechArcheryUpgrade2">PVP_IndiaTechArcheryUpgrade2</Tech>
+	<Tech name="IndiaTechArcheryUpgrade3">PVP_IndiaTechArcheryUpgrade3</Tech>
+	<Tech name="IndiaTechStablesUpgrade1">PVP_IndiaTechStablesUpgrade1</Tech>
+	<Tech name="IndiaTechStablesUpgrade2">PVP_IndiaTechStablesUpgrade2</Tech>
+	<Tech name="IndiaTechStablesUpgrade3">PVP_IndiaTechStablesUpgrade3</Tech>
+	<Tech name="IndiaTechMahoutCampUpgrade1">PVP_IndiaTechMahoutCampUpgrade1</Tech>
+	<Tech name="IndiaTechMahoutCampUpgrade2">PVP_IndiaTechMahoutCampUpgrade2</Tech>
+	<Tech name="IndiaTechPalintonon_Upgrade1">PVP_IndiaTechPalintonon_Upgrade1</Tech>
 	<!-- GLOBAL -->
 	<Tech name="TechCaravan1">PVP_TechCaravan1</Tech>
 	<Tech name="TechGatherWood2">PVP_TechGatherWood2</Tech>
