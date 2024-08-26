@@ -26,6 +26,8 @@
 		<name>Gather</name>
 		<type>Gather</type>
 		<maxrange>0.5</maxrange>
+		<!-- EDIT ADDED -->
+		<rate type="AbstractShrine">0.0</rate>
 		<rate type="AbstractFruit">1.0</rate>
 		<rate type="Tree">1.0</rate>
 		<rate type="Herdable">1.0</rate>

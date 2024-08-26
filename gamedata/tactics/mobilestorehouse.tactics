@@ -15,6 +15,8 @@
 		<!-- EDIT ADDED -->
 		<maxrange>2.45</maxrange>
 		<!-- EDIT ORG 1.75 -->
+		<!-- EDIT ADDED -->
+		<rate type="AbstractShrine">0.0</rate>
 		<rate type="AbstractFruit">0.0001</rate>
 		<rate type="AbstractFish">0.0001</rate>
 		<rate type="Tree">0.0001</rate>

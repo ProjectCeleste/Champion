@@ -1,6 +1,21 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 
 <tactics>
+	<!-- EDIT ADDED -->
+	<action>
+		<name stringid="43019">AutoGather</name>
+		<type>AutoGather</type>
+		<persistent>1</persistent>
+	</action>
+	<action>
+		<name stringid="63007">ShrineGather</name>
+		<type>Gather</type>
+		<anim>IdleGather</anim>
+		<timer>1.0</timer>
+		<maxrange>3.0</maxrange>
+		<rate type="AbstractShrine">0.5</rate>
+		<dropsitegathering>0</dropsitegathering>
+	</action>
 	<action>
 		<name>AutoConvert</name>
 		<type>AutoConvert</type>
@@ -16,7 +31,11 @@
 	</action>
 	<tactic>
 		Normal
+		<!-- EDIT ADDED -->
+		<action>AutoGather</action>
+		<action>ShrineGather</action>
 		<action>Discover</action>
 		<action>AutoConvert</action>
+		<action>AutoGatherGold</action>
 	</tactic>
 </tactics>

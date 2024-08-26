@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<tactics>
+	<action>
+		<name stringid="58250">RangedAttack</name>
+		<type>Attack</type>
+		<attackaction>1</attackaction>
+		<rangedlogic>1</rangedlogic>
+		<maxheight>5</maxheight>
+		<anim>RangedAttack</anim>
+		<trackrating>24</trackrating>
+		<projectile>Proj_TorchMonkey</projectile>
+		<rate type="All">1.0 </rate>
+		<doesnotneedtofacetarget>0</doesnotneedtofacetarget>
+		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>
+		<hitpercent>1.0</hitpercent>
+		<hitpercenttype>CriticalAttack</hitpercenttype>
+		<targetground>1</targetground>
+		<maxspread>2.0</maxspread>
+		<spreadfactor>0.075</spreadfactor>
+		<perfectaccuracy>1</perfectaccuracy>
+	</action>
+	<action>
+		<name>Build</name>
+		<type>Build</type>
+		<anim>Build</anim>
+		<maxrange>0.2</maxrange>
+		<rate type="Building">1.0</rate>
+	</action>
+	<action>
+		<name>Heal</name>
+		<type>Heal</type>
+		<active>1</active>
+		<maxrange>2</maxrange>
+		<rate type="In_Inf_Monkey1">10.0 </rate>
+		<rate type="In_Arc_Monkey2">10.0 </rate>
+		<anim>Heal</anim>
+	</action>
+	<action>
+		<name stringid="57824">SelfHeal</name>
+		<type>Heal</type>
+		<active>0</active>
+		<maxrange>12</maxrange>
+		<rate type="LogicalTypeHealed">0.0 </rate>
+		<persistent>1</persistent>
+	</action>
+	<action>
+		<name>Discover</name>
+		<type>Discover</type>
+		<anim>Idle</anim>
+		<maxrange>5.0</maxrange>
+		<rate type="AbstractNugget">0.1</rate>
+	</action>
+	<tactic>
+		Volley
+		<action priority="100">Heal</action>
+		<action priority="80">RangedAttack</action>
+		<action>Build</action>
+		<action>SelfHeal</action>
+		<action>Discover</action>
+		<attacktype>LogicalTypeRangedUnitsAttack</attacktype>
+		<autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype>
+		<attackresponsetype>LogicalTypePriestUnitsAttack</attackresponsetype>
+		<runaway>0</runaway>
+		<autoretarget>1</autoretarget>
+		<idleanim>Idle</idleanim>
+		<boredanim>Bored</boredanim>
+		<deathanim>Death</deathanim>
+		<walkanim>Walk</walkanim>
+		<joganim>Jog</joganim>
+	</tactic>
+</tactics>

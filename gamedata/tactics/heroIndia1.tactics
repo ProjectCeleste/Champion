@@ -1,0 +1,95 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<tactics>
+	<action>
+		<name stringid="58251">MeleeAttack</name>
+		<type>Attack</type>
+		<maxrange>1.75</maxrange>
+		<rate type="All">1.0 </rate>
+		<attackaction>1</attackaction>
+		<handlogic>1</handlogic>
+		<anim>MeleeAttack</anim>
+		<hitpercentanim hitpercenttype="CriticalAttack">CriticalHit</hitpercentanim>
+		<hitpercentanim hitpercenttype="KillingBlow">Finisher</hitpercentanim>
+		<impacteffect>effects\impacts\melee</impacteffect>
+		<basedamagecap>1</basedamagecap>
+		<targetspeedboost>1.0</targetspeedboost>
+		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>
+		<hitpercent>1.0</hitpercent>
+		<hitpercenttype>CriticalAttack</hitpercenttype>
+	</action>
+	<action>
+		<name>Heal</name>
+		<type>Heal</type>
+		<active>0</active>
+		<maxrange>12</maxrange>
+		<rate type="LogicalTypeHealed">50.0 </rate>
+		<anim>Heal</anim>
+	</action>
+	<action>
+		<name stringid="57824">SelfHeal</name>
+		<type>Heal</type>
+		<active>1</active>
+		<maxrange>12</maxrange>
+		<rate type="LogicalTypeHealed">10.0 </rate>
+		<persistent>1</persistent>
+	</action>
+	<action>
+		<name>Discover</name>
+		<type>Discover</type>
+		<anim>Idle</anim>
+		<maxrange>5.0</maxrange>
+		<rate type="AbstractNugget">0.1</rate>
+	</action>
+	<action>
+		<name stringid="61888">BurningAttack</name>
+		<type>Attack</type>
+		<attackaction>1</attackaction>
+		<handlogic>1</handlogic>
+		<anim>MeleeAttack</anim>
+		<hitpercentanim hitpercenttype="CriticalAttack">CriticalHit</hitpercentanim>
+		<reloadanim>Reload</reloadanim>
+		<idleanim>Idle</idleanim>
+		<trackrating>24</trackrating>
+		<rate type="Unit">1.0 </rate>
+		<hitpercentdamagemultiplier>1.0</hitpercentdamagemultiplier>
+		<hitpercent>1.0</hitpercent>
+		<hitpercenttype>CriticalAttack</hitpercenttype>
+		<maxspread>5.0</maxspread>
+		<spreadfactor>0.075</spreadfactor>
+		<damageovertimerate>10.0</damageovertimerate>
+		<damageovertimeduration>8.0</damageovertimeduration>
+		<fire>1.0</fire>
+		<active>0</active>
+	</action>
+	<action>
+		<name>Aura</name>
+		<type>AutoRangedModify</type>
+		<active>0</active>
+		<maxrange>24</maxrange>
+		<persistent>1</persistent>
+		<modifytype>MaxHP</modifytype>
+		<modifymultiplier>1.5</modifymultiplier>
+		<modelattachment>effects\gameplay\buffs\chief_unitbuff_01.xml</modelattachment>
+		<modelattachmentbone>GRANNYROOTBONE</modelattachmentbone>
+	</action>
+	<tactic>
+		Melee
+		<action priority="100">BurningAttack</action>
+		<action priority="90">MeleeAttack</action>
+		<action>Discover</action>
+		<action>SelfHeal</action>
+		<action>Aura</action>
+		<speedmodifier>1.0</speedmodifier>
+		<attacktype>LogicalTypeHandUnitsAttack</attacktype>
+		<autoattacktype>LogicalTypeHandUnitsAutoAttack</autoattacktype>
+		<attackresponsetype>LogicalTypeHandUnitsAttack</attackresponsetype>
+		<runaway>0</runaway>
+		<autoretarget>1</autoretarget>
+		<idleanim>Idle</idleanim>
+		<boredanim>Bored</boredanim>
+		<deathanim>Death</deathanim>
+		<walkanim>Walk</walkanim>
+		<joganim>Jog</joganim>
+	</tactic>
+</tactics>

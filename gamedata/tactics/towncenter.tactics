@@ -82,6 +82,19 @@
 		<singleuse>0</singleuse>
 		<persistent>1</persistent>
 	</action>
+	<action>
+		<name>SpawnIndianScout</name>
+		<type>Maintain</type>
+		<MaintainEntry>
+		  <TrainCount>1</TrainCount>
+		  <UnitsOwned>1</UnitsOwned>
+		  <RateMultiplier>1.0</RateMultiplier>
+		  <TrainProtoUnit>In_Inf_Scout</TrainProtoUnit>
+		</MaintainEntry>
+		<active>0</active>
+		<singleuse>1</singleuse>
+		<persistent>1</persistent>
+	</action>
 	<tactic>
 		Normal
 		<attacktype>LogicalTypeRangedUnitsAttack</attacktype>
@@ -89,6 +102,7 @@
 		<attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype>
 		<action priority="100">RangedAttack</action>
 		<!-- EDIT ADDED -->
+		<action>SpawnIndianScout</action>
 		<action>SpawnSheep_E</action>
 		<action>SpawnSheep_R</action>
 		<action>SpawnSheep_U</action>

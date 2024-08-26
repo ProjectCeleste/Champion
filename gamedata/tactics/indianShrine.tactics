@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<tactics>
+	<action>
+		<name stringid="43019">AutoGather</name>
+		<type>AutoGather</type>
+		<persistent>1</persistent>
+	</action>
+	<action>
+		<name stringid="43019">Magnet</name>
+		<type>Magnet</type>
+		<persistent>1</persistent>
+		<timer>3.0</timer>
+		<modifyabstracttype>Herdable</modifyabstracttype>
+	</action>
+	<!-- <action>
+		<name>SpawnMeleeMonkey</name>
+		<type>Maintain</type>
+		<MaintainEntry>
+		  <TrainCount>1</TrainCount>
+		  <UnitsOwned>1</UnitsOwned>
+		  <RateMultiplier>1.0</RateMultiplier>
+		  <TrainProtoUnit>In_Inf_Monkey1</TrainProtoUnit>
+		</MaintainEntry>
+		<MaintainEntry>
+		  <TrainCount>1</TrainCount>
+		  <UnitsOwned>1</UnitsOwned>
+		  <RateMultiplier>1.0</RateMultiplier>
+		  <TrainProtoUnit>In_Arc_Monkey2</TrainProtoUnit>
+		</MaintainEntry>
+		<active>1</active>
+		<singleuse>0</singleuse>
+		<persistent>1</persistent>
+	</action> -->
+	<!-- <action>
+		<name>SpawnRangedMonkey</name>
+		<type>Maintain</type>
+		<MaintainEntry>
+		  <TrainCount>1</TrainCount>
+		  <UnitsOwned>1</UnitsOwned>
+		  <RateMultiplier>1.0</RateMultiplier>
+		  <TrainProtoUnit>In_Arc_Monkey2</TrainProtoUnit>
+		</MaintainEntry>
+		<active>0</active>
+		<singleuse>0</singleuse>
+		<persistent>1</persistent>
+	</action> -->
+	<tactic>
+		Normal
+		<action>AutoGather</action>
+		<action>Magnet</action>
+		<!-- <action>SpawnMeleeMonkey</action> -->
+		<!-- <action>SpawnRangedMonkey</action> -->
+	</tactic>
+</tactics>

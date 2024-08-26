@@ -9,7 +9,7 @@
 		<maxheight>0</maxheight>
 		<anim>RangedAttack</anim>
 		<trackrating>12</trackrating>
-		<projectile>Proj_Arrow</projectile>
+		<projectile>Proj_Firepot</projectile>
 		<rate type="All">1.0 </rate>
 		<doesnotneedtofacetarget>1</doesnotneedtofacetarget>
 		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>
