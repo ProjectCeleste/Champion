@@ -5734,7 +5734,8 @@
 		<PlacementFile>dock.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Dock64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarBocks_ua</PortraitIcon>
-		<RolloverTextID>49724</RolloverTextID>
+		<RolloverTextID>70002</RolloverTextID>
+		<!-- <RolloverTextID>49724</RolloverTextID> -->
 		<ShortRolloverTextID>49723</ShortRolloverTextID>
 		<InitialHitpoints>2250.0000</InitialHitpoints>
 		<MaxHitpoints>2250.0000</MaxHitpoints>
@@ -5910,7 +5911,8 @@
 		<PlacementFile>buildinglarge.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Market64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarMarket_ua</PortraitIcon>
-		<RolloverTextID>49736</RolloverTextID>
+		<RolloverTextID>70001</RolloverTextID>
+		<!-- <RolloverTextID>49736</RolloverTextID> -->
 		<ShortRolloverTextID>49735</ShortRolloverTextID>
 		<InitialHitpoints>2250.0000</InitialHitpoints>
 		<MaxHitpoints>2250.0000</MaxHitpoints>
@@ -18506,7 +18508,8 @@
 		<PlacementFile>dock.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Dock64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarBocks_ua</PortraitIcon>
-		<RolloverTextID>53871</RolloverTextID>
+		<RolloverTextID>70002</RolloverTextID>
+		<!-- <RolloverTextID>53871</RolloverTextID> -->
 		<ShortRolloverTextID>53870</ShortRolloverTextID>
 		<InitialHitpoints>2250.0000</InitialHitpoints>
 		<MaxHitpoints>2250.0000</MaxHitpoints>
@@ -19026,7 +19029,8 @@
 		<PlacementFile>buildinglarge.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Market64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarMarket_ua</PortraitIcon>
-		<RolloverTextID>53953</RolloverTextID>
+		<!-- <RolloverTextID>53953</RolloverTextID> -->
+		<RolloverTextID>70001</RolloverTextID>
 		<ShortRolloverTextID>53952</ShortRolloverTextID>
 		<InitialHitpoints>2250.0000</InitialHitpoints>
 		<MaxHitpoints>2250.0000</MaxHitpoints>
@@ -44961,7 +44965,8 @@
 		<PlacementFile>dock.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Dock64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarBocks_ua</PortraitIcon>
-		<RolloverTextID>58496</RolloverTextID>
+		<RolloverTextID>70002</RolloverTextID>
+		<!-- <RolloverTextID>58496</RolloverTextID> -->
 		<ShortRolloverTextID>58495</ShortRolloverTextID>
 		<InitialHitpoints>2250.0000</InitialHitpoints>
 		<MaxHitpoints>2250.0000</MaxHitpoints>
@@ -45456,7 +45461,8 @@
 		<PlacementFile>buildinglarge.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Market64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarMarket_ua</PortraitIcon>
-		<RolloverTextID>58520</RolloverTextID>
+		<RolloverTextID>70001</RolloverTextID>
+		<!-- <RolloverTextID>58520</RolloverTextID> -->
 		<ShortRolloverTextID>58519</ShortRolloverTextID>
 		<InitialHitpoints>2250.0000</InitialHitpoints>
 		<MaxHitpoints>2250.0000</MaxHitpoints>
@@ -57399,7 +57405,8 @@
 		<PlacementFile>dock.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Dock64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarBocks_ua</PortraitIcon>
-		<RolloverTextID>61003</RolloverTextID>
+		<!-- <RolloverTextID>61003</RolloverTextID> -->
+		<RolloverTextID>70002</RolloverTextID>
 		<ShortRolloverTextID>61002</ShortRolloverTextID>
 		<InitialHitpoints>2250.0000</InitialHitpoints>
 		<MaxHitpoints>2250.0000</MaxHitpoints>
@@ -57924,7 +57931,8 @@
 		<PlacementFile>buildinglarge.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Market64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarMarket_ua</PortraitIcon>
-		<RolloverTextID>61029</RolloverTextID>
+		<!-- <RolloverTextID>61029</RolloverTextID> -->
+		<RolloverTextID>70001</RolloverTextID>
 		<ShortRolloverTextID>61028</ShortRolloverTextID>
 		<InitialHitpoints>2250.0000</InitialHitpoints>
 		<MaxHitpoints>2250.0000</MaxHitpoints>
@@ -79161,7 +79169,7 @@
 		<Flag>ColonyPlacementCenter</Flag>
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
-		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
 		<Flag>BringsUpQuestProTip</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -79231,7 +79239,7 @@
 		<Flag>ColonyPlacementCenter</Flag>
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
-		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
 		<Flag>BringsUpQuestProTip</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -79301,7 +79309,7 @@
 		<Flag>ColonyPlacementCenter</Flag>
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
-		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
 		<Flag>BringsUpQuestProTip</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -79371,7 +79379,7 @@
 		<Flag>ColonyPlacementCenter</Flag>
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
-		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
 		<Flag>BringsUpQuestProTip</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -79441,7 +79449,7 @@
 		<Flag>ColonyPlacementCenter</Flag>
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
-		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
 		<Flag>BringsUpQuestProTip</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -79511,7 +79519,7 @@
 		<Flag>ColonyPlacementCenter</Flag>
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
-		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
 		<Flag>BringsUpQuestProTip</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -79581,7 +79589,7 @@
 		<Flag>ColonyPlacementCenter</Flag>
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
-		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
 		<Flag>BringsUpQuestProTip</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -79651,7 +79659,7 @@
 		<Flag>ColonyPlacementCenter</Flag>
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
-		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
 		<Flag>BringsUpQuestProTip</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -79721,7 +79729,7 @@
 		<Flag>ColonyPlacementCenter</Flag>
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
-		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
 		<Flag>BringsUpQuestProTip</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -79791,7 +79799,7 @@
 		<Flag>ColonyPlacementCenter</Flag>
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
-		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
 		<Flag>BringsUpQuestProTip</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -79861,7 +79869,7 @@
 		<Flag>ColonyPlacementCenter</Flag>
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
-		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
 		<Flag>BringsUpQuestProTip</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -79931,7 +79939,7 @@
 		<Flag>ColonyPlacementCenter</Flag>
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
-		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
 		<Flag>BringsUpQuestProTip</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -80001,7 +80009,7 @@
 		<Flag>ColonyPlacementCenter</Flag>
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
-		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
 		<Flag>BringsUpQuestProTip</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -85286,7 +85294,8 @@
 		<PlacementFile>dock.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Dock64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarBocks_ua</PortraitIcon>
-		<RolloverTextID>65987</RolloverTextID>
+		<RolloverTextID>70002</RolloverTextID>
+		<!-- <RolloverTextID>65987</RolloverTextID> -->
 		<ShortRolloverTextID>65986</ShortRolloverTextID>
 		<InitialHitpoints>2250.0000</InitialHitpoints>
 		<MaxHitpoints>2250.0000</MaxHitpoints>
@@ -85675,7 +85684,8 @@
 		<PlacementFile>buildinglarge.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Market64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarMarket_ua</PortraitIcon>
-		<RolloverTextID>66007</RolloverTextID>
+		<!-- <RolloverTextID>66007</RolloverTextID> -->
+		<RolloverTextID>70001</RolloverTextID>
 		<ShortRolloverTextID>66006</ShortRolloverTextID>
 		<InitialHitpoints>2250.0000</InitialHitpoints>
 		<MaxHitpoints>2250.0000</MaxHitpoints>
@@ -94495,7 +94505,8 @@
 		<PlacementFile>dock.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Dock64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarBocks_ua</PortraitIcon>
-		<RolloverTextID>67147</RolloverTextID>
+		<RolloverTextID>70002</RolloverTextID>
+		<!-- <RolloverTextID>67147</RolloverTextID> -->
 		<ShortRolloverTextID>67146</ShortRolloverTextID>
 		<InitialHitpoints>2250.0000</InitialHitpoints>
 		<MaxHitpoints>2250.0000</MaxHitpoints>
@@ -94996,7 +95007,8 @@
 		<PlacementFile>buildinglarge.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Market64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarMarket_ua</PortraitIcon>
-		<RolloverTextID>67171</RolloverTextID>
+		<!-- <RolloverTextID>67171</RolloverTextID> -->
+		<RolloverTextID>70001</RolloverTextID>
 		<ShortRolloverTextID>67170</ShortRolloverTextID>
 		<InitialHitpoints>2250.0000</InitialHitpoints>
 		<MaxHitpoints>2250.0000</MaxHitpoints>
@@ -106460,7 +106472,7 @@
 			<DamageType>Hand</DamageType>
 		</ProtoAction>
 	</Unit>
-	<!--CyprusTheGreat-->
+	<!--CyrusTheGreat-->
 	<Unit id='1498' name='BlankUnit'>
 		<DBID>3295</DBID>
 	</Unit>
@@ -106523,7 +106535,7 @@
 		<Flag>ColonyPlacementCenter</Flag>
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
-		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
 		<Flag>BringsUpQuestProTip</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -106668,7 +106680,7 @@
 		<Flag>ColonyPlacementCenter</Flag>
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
-		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
 		<Flag>BringsUpQuestProTip</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -106739,7 +106751,7 @@
 		<Flag>ColonyPlacementCenter</Flag>
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
-		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
 		<Flag>BringsUpQuestProTip</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -106809,7 +106821,7 @@
 		<Flag>ColonyPlacementCenter</Flag>
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
-		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
 		<Flag>BringsUpQuestProTip</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -108977,7 +108989,7 @@
 		<Flag>ColonyPlacementCenter</Flag>
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
-		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
 		<Flag>BringsUpQuestProTip</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -111962,7 +111974,7 @@
 		<Flag>ColonyPlacementCenter</Flag>
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
-		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
 		<Flag>BringsUpQuestProTip</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -112032,7 +112044,7 @@
 		<Flag>ColonyPlacementCenter</Flag>
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
-		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
 		<Flag>BringsUpQuestProTip</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -112382,7 +112394,7 @@
 		<Flag>ColonyPlacementCenter</Flag>
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
-		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
 		<Flag>BringsUpQuestProTip</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -112452,7 +112464,7 @@
 		<Flag>ColonyPlacementCenter</Flag>
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
-		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
 		<Flag>BringsUpQuestProTip</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -115208,7 +115220,8 @@
 		<PlacementFile>buildinglarge.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Market64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarMarket_ua</PortraitIcon>
-		<RolloverTextID>66007</RolloverTextID>
+		<!-- <RolloverTextID>66007</RolloverTextID> -->
+		<RolloverTextID>70001</RolloverTextID>
 		<ShortRolloverTextID>66006</ShortRolloverTextID>
 		<InitialHitpoints>2250.0000</InitialHitpoints>
 		<MaxHitpoints>2250.0000</MaxHitpoints>
@@ -115793,7 +115806,8 @@
 		<PlacementFile>dock.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Buildings\Dock64_ua</Icon>
 		<PortraitIcon>UserInterface\Icons\Buildings\AvatarBocks_ua</PortraitIcon>
-		<RolloverTextID>67147</RolloverTextID>
+		<RolloverTextID>70002</RolloverTextID>
+		<!-- <RolloverTextID>67147</RolloverTextID> -->
 		<ShortRolloverTextID>67146</ShortRolloverTextID>
 		<InitialHitpoints>2250.0000</InitialHitpoints>
 		<MaxHitpoints>2250.0000</MaxHitpoints>
@@ -121925,7 +121939,7 @@
 		<InitialHitpoints>1200.0000</InitialHitpoints>
 		<MaxHitpoints>1200.0000</MaxHitpoints>
 		<LOS>32.0000</LOS>
-		<VisualScale>0.6000</VisualScale>
+		<VisualScale>1.0000</VisualScale>
 		<ProjectileProtoUnit>Proj_BoltClusterFire</ProjectileProtoUnit>
 		<BuildPoints>50.0000</BuildPoints>
 		<Bounty>5.0000</Bounty>
@@ -123863,7 +123877,7 @@
 		<Flag>ColonyPlacementCenter</Flag>
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
-		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
 		<Flag>BringsUpQuestProTip</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -123933,7 +123947,7 @@
 		<Flag>ColonyPlacementCenter</Flag>
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
-		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
 		<Flag>BringsUpQuestProTip</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -126702,7 +126716,7 @@
 		<Flag>ColonyPlacementCenter</Flag>
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
-		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
 		<Flag>BringsUpQuestProTip</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -126772,7 +126786,7 @@
 		<Flag>ColonyPlacementCenter</Flag>
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
-		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
 		<Flag>BringsUpQuestProTip</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -126842,7 +126856,7 @@
 		<Flag>ColonyPlacementCenter</Flag>
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
-		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
 		<Flag>BringsUpQuestProTip</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -126912,7 +126926,7 @@
 		<Flag>ColonyPlacementCenter</Flag>
 		<Flag>TileAlignPlacement</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
-		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
 		<Flag>BringsUpQuestProTip</Flag>
 		<Flag>Tracked</Flag>
 		<Contain>AbstractVillager</Contain>
@@ -128789,5 +128803,75 @@
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
 		<Flag>Tracked</Flag>
 		<Command>Delete</Command>
+	</Unit>
+	<Unit id ='2221' name ='Gn_VanityShowCase_SpartanWarrior'>
+		<DBID>4075</DBID>
+		<DisplayNameID>430163</DisplayNameID>
+		<EditorNameID>430164</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>4.2000</ObstructionRadiusX>
+		<ObstructionRadiusZ>4.5000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste/Equipment/Vanity/VanityShowCase_SpartanWarrior.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>UserInterface\Icons\Buildings\VendorFactionBlue_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Buildings\AvatarVendorFactionBlue_ua</PortraitIcon>
+		<RolloverTextID>140102</RolloverTextID>
+		<ShortRolloverTextID>140103</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>10.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Gn_VanityShowCase_UltimateGreek</SoundFile>
+		<BuilderLimit>14</BuilderLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>Economic</UnitType>
+		<UnitType>CountsTowardEconomicScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>RewardDelivery</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>StartsAtFullEfficiency</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>PaintTextureWhenPlacing</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>StartingColonyBuilding</Flag>
+		<Flag>ColonyPlacementCenter</Flag>
+		<Flag>TileAlignPlacement</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<!-- <Flag>TieAnimTimeToBuildPercent</Flag> -->
+		<Flag>BringsUpQuestProTip</Flag>
+		<Flag>Tracked</Flag>
+		<Contain>AbstractVillager</Contain>
+		<Command row ='0' page ='10' column ='2'>Eject</Command>
+		<Command row ='0' page ='10' column ='3'>TownBell</Command>
+		<Command row ='0' page ='10' column ='3'>ReturnToWork</Command>
+		<Command row ='0' page ='10' column ='4'>Delete</Command>
+		<Command row ='0' page ='10' column ='0'>SetGatherPointEconomy</Command>
+		<Command row ='0' page ='10' column ='1'>SetGatherPointMilitary</Command>
 	</Unit>
 </Proto>

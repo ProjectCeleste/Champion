@@ -8564,9 +8564,9 @@
 		<string _locid="58831">Fortresses cost 12% less</string>
 		<string _locid="58832">Fortresses cost 15% less</string> -->
 		<string _locid="58833">Druids and Augurs train in 20% less time, have 20% more health, move 15% faster and heal 15% farther</string>
-		<string _locid="58834">Druids and Augurs train in 27% less time, have 27% more health move 20% faster and heal 20% farther</string>
-		<string _locid="58835">Druids and Augurs train in 34% less time, have 34% more health move 25% faster and heal 25% farther</string>
-		<string _locid="58836">Druids and Augurs train in 40% less time, have 40% more health move 30% faster and heal 30% farther</string>
+		<string _locid="58834">Druids and Augurs train in 27% less time, have 27% more health, move 20% faster and heal 20% farther</string>
+		<string _locid="58835">Druids and Augurs train in 34% less time, have 34% more health, move 25% faster and heal 25% farther</string>
+		<string _locid="58836">Druids and Augurs train in 40% less time, have 40% more health, move 30% faster and heal 30% farther</string>
 		<!-- <string _locid="58833">Druids and Augurs train in 10% less time and have 10% more health</string>
 		<string _locid="58834">Druids and Augurs train in 15% less time and have 15% more health</string>
 		<string _locid="58835">Druids and Augurs train in 20% less time and have 20% more health</string>
@@ -14500,7 +14500,7 @@
 		<string _locid="66154">Sapper upgrade 1</string>
 		<string _locid="66155">Villager upgrade 1</string>
 		<string _locid="66156">Reduces training and research time at all Buildings, provides a small trickle of Food</string>
-		<string _locid="66157">Reduces training and research time at all Buildings, provides a small trickle of Food \n ● Cost increases by &lt;color=0.0 1.0 0.0&gt;+10&lt;/color&gt; &lt;icon=&quot;(32)(UserInterface/InGame/ResourceWood_ua)&quot;&gt; and &lt;color=0.0 1.0 0.0&gt;+10&lt;/color&gt; &lt;icon=&quot;(32)(UserInterface/InGame/ResourceGold_ua)&quot;&gt; per constructed &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt;.</string>
+		<string _locid="66157">Reduces training and research time at all Buildings, provides a small trickle of Food \n ● Cost increases by &lt;color=0.0 1.0 0.0&gt;+10&lt;/color&gt; &lt;icon=&quot;(32)(UserInterface/InGame/ResourceWood_ua)&quot;&gt; and &lt;color=0.0 1.0 0.0&gt;+10&lt;/color&gt; &lt;icon=&quot;(32)(UserInterface/InGame/ResourceGold_ua)&quot;&gt; per constructed &lt;color=0.32 0.65 1.0&gt;Garden&lt;/color&gt;</string>
 		<!-- <string _locid="66156">Reduces training and research time at all Buildings</string>
 		<string _locid="66157">Reduces training and research time at all Buildings</string> -->
 		<string _locid="66158">Garden</string>
@@ -16876,6 +16876,10 @@
 		<string _locid="69021">I have a special city blueprint to give you! Be sure to check out my Empire Bazaar. Perhaps you will find something else you need.</string>
 		<string _locid="69022">Windy&apos;s Wild Widgets (Gear Store)</string>
 		<!-- ==================================================== -->
+		<!-- Dock and Market Trade Preview -->
+		<string _locid="70001">Exchanges resources, trains Caravans \n\n● Press the &lt;color=1.0 1.0 0.0&gt;Display Trade Preview&lt;/color&gt; hotkey (default: &lt;color=1.0 1.0 0.0&gt;Shift + Z&lt;/color&gt;) when placing the foundation to see an estimate of how much Gold your &lt;color=0.32 0.65 1.0&gt;Caravans&lt;/color&gt; will bring when tasked to each available &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt;</string>
+		<string _locid="70002">Trains Ships, resource drop site \n\n● Press the &lt;color=1.0 1.0 0.0&gt;Display Trade Preview&lt;/color&gt; hotkey (default: &lt;color=1.0 1.0 0.0&gt;Shift + Z&lt;/color&gt;) when placing the foundation to see an estimate of how much Gold your &lt;color=0.32 0.65 1.0&gt;Merchant Transports&lt;/color&gt; will bring when tasked to each available &lt;color=0.32 0.65 1.0&gt;Dock&lt;/color&gt;</string>
+		<!-- ==================================================== -->
 		<!-- Celeste Gear Pack -->
 		<string _locid="100000">Master Assassin&apos;s Gauntlets</string>
 		<string _locid="100001">Heavy Spear of Sacrifice</string>
@@ -17057,6 +17061,10 @@
 		<string _locid="100225">Reinforced Noose Pole</string>
 		<string _locid="100226">Nai-Key Horse Shoes</string>
 		<string _locid="100227">Osiris&apos; Golden Bandages</string>
+		<string _locid="100228">Lightning Build Watch Post</string>
+		<string _locid="100229">Puh-Ma Horse Shoes</string>
+		<string _locid="100230">Bolstered Noose Pole</string>
+		<string _locid="100231">Anubis&apos; Blackened Bandages</string>
 		<!-- ====================================================-->
 		<!-- Celeste PVP Balance Changes -->
 		<string _locid="110028">Improves &lt;color=0.32 0.65 1.0&gt;Sapper&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
@@ -17668,7 +17676,7 @@
 		<string _locid="150097">Siege Towers have 15% more health, deal 30% more damage, cost one less population and deal 50% bonus damage against buildings</string>
 		<!-- <string _locid="150097">Siege Towers have 15% more health, deal 15% more damage and cost one less population</string> -->
 		<string _locid="150098">Chief Vemundr</string>
-		<string _locid="150099">Ulfheðinns have 30% more health and attack 20% faster. War Dogs have 300% more health and 36 additional can be created</string>
+		<string _locid="150099">Ulfheðinns have 30% more health and attack 20% faster. War Dogs have 300% more health and 36 additional can be trained</string>
 		<!-- Legendary Advisors Set 3 -->
 		<string _locid="150100">Grand Engineer Themistokles</string>
 		<string _locid="150101">Ballistas cost one less population, attack 50% faster and have +1 Area Damage, but deal 25% less damage per hit</string>
@@ -17700,10 +17708,10 @@
 		<string _locid="150126">Hypaspists are 20% more resistant to pierce damage and have 20% more health</string>
 		<string _locid="150127">Hypaspists are 15% more resistant to pierce damage and have 15% more health</string>
 		<string _locid="150128">Camel Rider Userhet</string>
-		<string _locid="150129">Camel Riders deal 30% more damage, deal 30% bonus damage against cavalry units and have 30% more health</string>
-		<string _locid="150130">Camel Riders deal 25% more damage, deal 25% bonus damage against cavalry units and have 25% more health</string>
-		<string _locid="150131">Camel Riders deal 20% more damage, deal 20% bonus damage against cavalry units and have 20% more health</string>
-		<string _locid="150132">Camel Riders deal 15% more damage, deal 15% bonus damage against cavalry units and have 15% more health</string>
+		<string _locid="150129">Camel Riders deal 30% more damage, deal 30% bonus damage against Cavalry units and have 30% more health</string>
+		<string _locid="150130">Camel Riders deal 25% more damage, deal 25% bonus damage against Cavalry units and have 25% more health</string>
+		<string _locid="150131">Camel Riders deal 20% more damage, deal 20% bonus damage against Cavalry units and have 20% more health</string>
+		<string _locid="150132">Camel Riders deal 15% more damage, deal 15% bonus damage against Cavalry units and have 15% more health</string>
 		<string _locid="150133">General Seneb</string>
 		<string _locid="150134">Siege units deal 25% bonus damage against buildings</string>
 		<string _locid="150135">Siege units deal 20% bonus damage against buildings</string>
@@ -17774,10 +17782,10 @@
 		<string _locid="150200">Siege Towers attack 30% faster and farther and have +1 Area Damage when using their Ranged Attack</string>
 		<string _locid="150201">Siege Towers attack 20% faster and farther and have +1 Area Damage when using their Ranged Attack</string>
 		<string _locid="150202">Senior Architect Audun</string>
-		<string _locid="150203">Longhouses generate 1.0 wood per second and have 25% more health</string>
-		<string _locid="150204">Longhouses generate 0.75 wood per second and have 20% more health</string>
-		<string _locid="150205">Longhouses generate 0.5 wood per second and have 15% more health</string>
-		<string _locid="150206">Longhouses generate 0.25 wood per second and have 10% more health</string>
+		<string _locid="150203">Longhouses generate 1.0 Wood per second and have 25% more health</string>
+		<string _locid="150204">Longhouses generate 0.75 Wood per second and have 20% more health</string>
+		<string _locid="150205">Longhouses generate 0.5 Wood per second and have 15% more health</string>
+		<string _locid="150206">Longhouses generate 0.25 Wood per second and have 10% more health</string>
 		<string _locid="150207">Bear Hunter Torhild</string>
 		<string _locid="150208">Skirmishers and Bowmen attack 30% farther and move 15% faster</string>
 		<string _locid="150209">Skirmishers and Bowmen attack 25% farther and move 12% faster</string>
@@ -17990,6 +17998,18 @@
 		<string _locid="160603">Gear Winner Message in Mail 3</string>
 		<string _locid="160604">Gear Winner Message in Mail 4</string>
 		<string _locid="160605">Gear Winner Message in Mail 5</string>
+		<!-- ====================================================-->
+		<!-- == Crafting and Production -->
+		<string _locid="160800">Filter by Item Rarity</string>
+		<string _locid="160801">All Rarities</string>
+		<string _locid="160802">Filter by Item Type</string>
+		<string _locid="160803">This item can be crafted in a stack. Use the arrow keys to change the output stack size.</string>
+		<string _locid="160804">Increase output stack size.</string>
+		<string _locid="160805">Decrease output stack size.</string>
+		<string _locid="160806">All Recipes</string>
+		<string _locid="160807">Find Recipe</string>
+		<string _locid="160808">Find a recipe by typing its name.</string>
+		<!-- ====================================================-->
 		<!-- ====================================================-->
 		<!-- Celeste Vendor Stuff -->
 		<string _locid="170001">Epic Treasure Chest</string>
@@ -19043,6 +19063,9 @@
 		<string _locid="202239">Summons a Headless Horseman, a Soul Guardian and an Emerald Guardian</string>
 		<string _locid="202240">Undying Allies</string>
 		<string _locid="202241">Marduk&apos;s Shield of the Unyielding</string>
+		<!-- Summer Event 2024 -->
+		<string _locid="202242">Pep-Kemi</string>
+		<string _locid="202243">Imset</string>
 		<!-- ====================================================-->
 		<!-- New Gaia (205001-207000) -->
 		<!-- ==================================================== -->
@@ -19465,6 +19488,10 @@
 		<string _locid="210646">Unlocked by Default</string>
 		<string _locid="210647">Every season, you can earn seasonal titles and badges by progressing through your seasonal quest line.</string>
 		<!-- ====================================================-->
+		<!-- Legendary Consumables (220000-221000) -->
+		<!-- ====================================================-->
+		<string _locid="220000">Summons 10 Cows as a Food resource</string>
+		<!-- ====================================================-->
 		<!-- New Loading Screens (290001-299999) -->
 		<!-- ====================================================-->
 		<!-- PvP Guide -->
@@ -19587,6 +19614,7 @@
 		<string _locid="300044" symbol="cStringStackSize">&lt;color=1.0 1.0 0.0&gt;Can be stacked&lt;/color&gt; (Max: %d)</string>
 		<string _locid="300045" symbol="cStringConfirmStartOfflineMode">Are you sure you want to switch to offline mode? \n \nYou will have to restart the game to access online features.</string>
 		<string _locid="300046" symbol="cStringActionYield">Conservation: %s%.1f%%</string>
+		<string _locid="300047" symbol="cStringTooManyActiveQuests">You have reached the maximum number of active quests. Abandon some of them from the Quest Map before accepting additional quests.</string>
 		<!-- ====================================================-->
 		<!-- PDLC Store Fix (301000-301999) -->
 		<string _locid="301000">Exclusive Advisors</string>
@@ -20386,9 +20414,9 @@
 		<string _locid="420101">Legionaries move 15% faster, train in 25% less time and ignore 25% of the enemy&apos;s armor</string>
 		<string _locid="420102">Julius Caesar</string>
 		<string _locid="420103">All Military units are 30% more resistant to bonus damage and deal 10% more damage</string>
-		<string _locid="420104">Pompey The Great</string>
+		<string _locid="420104">Pompey the Great</string>
 		<string _locid="420105">Houses generate 1.25 Gold per second and 4 additional can be built, Officer units cost one less population</string>
-		<string _locid="420106">Crassus The Rich</string>
+		<string _locid="420106">Crassus the Rich</string>
 		<string _locid="420107">Gallic Horsemen deal 20% more damage and train in 10% less time</string>
 		<string _locid="420108">Gallic Horsemen deal 16% more damage and train in 8% less time</string>
 		<string _locid="420109">Gallic Horsemen deal 12% more damage and train in 6% less time</string>
@@ -20399,11 +20427,11 @@
 		<string _locid="420114">Auxilia Camp units cost 12% less and train in 12% less time</string>
 		<string _locid="420115">Auxilia Camp units cost 8% less and train in 8% less time</string>
 		<string _locid="420116">Senator Octavius</string>
-		<string _locid="420117">All military units cost 30% less Food and Wood</string>
-		<string _locid="420118">All military units cost 25% less Food and Wood</string>
-		<string _locid="420119">All military units cost 20% less Food and Wood</string>
-		<string _locid="420120">All military units cost 15% less Food and Wood</string>
-		<string _locid="420121">Gladius The Glorious</string>
+		<string _locid="420117">All Military units cost 30% less Food and Wood</string>
+		<string _locid="420118">All Military units cost 25% less Food and Wood</string>
+		<string _locid="420119">All Military units cost 20% less Food and Wood</string>
+		<string _locid="420120">All Military units cost 15% less Food and Wood</string>
+		<string _locid="420121">Gladius the Glorious</string>
 		<!-- ==================================================== -->
 		<!-- Other Strings (430001-440000) -->
 		<!-- ==================================================== -->
@@ -20574,6 +20602,12 @@
 		<string _locid="430160">Akkadian Heavy Gloves</string>
 		<string _locid="430161">Nordic Heavy Gloves</string>
 		<string _locid="430162">Mauryan Heavy Gloves</string>
+		<string _locid="430163">Spartan Warrior Showcase</string>
+		<string _locid="430164">Gn_VanityShowCase_SpartanWarrior__</string>
+		<string _locid="430165">Spartan Warrior Helm</string>
+		<string _locid="430166">Spartan Warrior Shield</string>
+		<string _locid="430167">Spartan Warrior Weapon</string>
+		<string _locid="430168">Spartan Warrior</string>
 		<!-- ==================================================== -->
 		<!-- Campaign Strings (440001-450000) -->
 		<!-- ==================================================== -->
@@ -20677,11 +20711,11 @@
 		<string _locid="440085">Produces Animal Hides, &lt;color=&quot;0.27 1.0 0.36&quot;&gt;Leather&lt;/color&gt;, &lt;color=&quot;0.24 0.60 1.0&quot;&gt;Fine Leather&lt;/color&gt; and &lt;color=0.80 0.32 1.0&gt;Arctic Fox Furs&lt;/color&gt;</string>
 		<string _locid="440086">Produces Copper Ingots, &lt;color=&quot;0.27 1.0 0.36&quot;&gt;Bronze Ingots&lt;/color&gt;, &lt;color=&quot;0.24 0.60 1.0&quot;&gt;Iron Ingots&lt;/color&gt; and &lt;color=0.80 0.32 1.0&gt;Pure Gold Ingots&lt;/color&gt;</string>
 		<string _locid="440087">Produces Grain, &lt;color=&quot;0.27 1.0 0.36&quot;&gt;Olive Oil&lt;/color&gt;, &lt;color=&quot;0.24 0.60 1.0&quot;&gt;Spices&lt;/color&gt; and &lt;color=0.80 0.32 1.0&gt;White Honey&lt;/color&gt;</string>
-		<string _locid="440088">Produces &lt;color=&quot;0.27 1.0 0.36&quot;&gt;Garnets&lt;/color&gt;, &lt;color=&quot;0.24 0.60 1.0&quot;&gt;Gemstones&lt;/color&gt; and &lt;color=0.80 0.32 1.0&gt;Flawless Diamonds&lt;/color&gt;</string>
-		<string _locid="440089">Produces &lt;color=&quot;0.27 1.0 0.36&quot;&gt;Work Tools&lt;/color&gt;, &lt;color=&quot;0.24 0.60 1.0&quot;&gt;Precision Tools&lt;/color&gt; and &lt;color=0.80 0.32 1.0&gt;Archimedes&apos; Tools&lt;/color&gt;</string>
-		<string _locid="440090">Produces &lt;color=&quot;0.27 1.0 0.36&quot;&gt;Resin Vials&lt;/color&gt;, &lt;color=&quot;0.24 0.60 1.0&quot;&gt;Bitumen Glue&lt;/color&gt; and &lt;color=0.80 0.32 1.0&gt;Philosopher&apos;s Stones&lt;/color&gt;</string>
-		<string _locid="440091">Produces &lt;color=&quot;0.27 1.0 0.36&quot;&gt;Wool Cloth&lt;/color&gt;, &lt;color=&quot;0.24 0.60 1.0&quot;&gt;Cotton Cloth&lt;/color&gt; and &lt;color=0.80 0.32 1.0&gt;Silk Cloth&lt;/color&gt;</string>
-		<string _locid="440092">Produces &lt;color=&quot;0.27 1.0 0.36&quot;&gt;Scrolls of Lore&lt;/color&gt;, &lt;color=&quot;0.24 0.60 1.0&quot;&gt;Vellum Scripts&lt;/color&gt; and &lt;color=0.80 0.32 1.0&gt;Illuminated Codexes&lt;/color&gt;</string>
+		<string _locid="440088">Produces &lt;color=&quot;0.27 1.0 0.36&quot;&gt;Garnets&lt;/color&gt;, &lt;color=&quot;0.24 0.60 1.0&quot;&gt;Gemstones&lt;/color&gt;, &lt;color=0.80 0.32 1.0&gt;Flawless Diamonds&lt;/color&gt; and &lt;color=1.0 0.66 0.25&gt;Immaculate Pearls&lt;/color&gt;</string>
+		<string _locid="440089">Produces &lt;color=&quot;0.27 1.0 0.36&quot;&gt;Work Tools&lt;/color&gt;, &lt;color=&quot;0.24 0.60 1.0&quot;&gt;Precision Tools&lt;/color&gt;, &lt;color=0.80 0.32 1.0&gt;Archimedes&apos; Tools&lt;/color&gt; and &lt;color=1.0 0.66 0.25&gt;Vitruvius&apos; Tools&lt;/color&gt;</string>
+		<string _locid="440090">Produces &lt;color=&quot;0.27 1.0 0.36&quot;&gt;Resin Vials&lt;/color&gt;, &lt;color=&quot;0.24 0.60 1.0&quot;&gt;Bitumen Glue&lt;/color&gt;, &lt;color=0.80 0.32 1.0&gt;Philosopher&apos;s Stones&lt;/color&gt; and &lt;color=1.0 0.66 0.25&gt;Ostanes&apos; Stones&lt;/color&gt;</string>
+		<string _locid="440091">Produces &lt;color=&quot;0.27 1.0 0.36&quot;&gt;Wool Cloth&lt;/color&gt;, &lt;color=&quot;0.24 0.60 1.0&quot;&gt;Cotton Cloth&lt;/color&gt;, &lt;color=0.80 0.32 1.0&gt;Silk Cloth&lt;/color&gt; and &lt;color=1.0 0.66 0.25&gt;Muslin Cloth&lt;/color&gt;</string>
+		<string _locid="440092">Produces &lt;color=&quot;0.27 1.0 0.36&quot;&gt;Scrolls of Lore&lt;/color&gt;, &lt;color=&quot;0.24 0.60 1.0&quot;&gt;Vellum Scripts&lt;/color&gt;, &lt;color=0.80 0.32 1.0&gt;Illuminated Codexes&lt;/color&gt; and &lt;color=1.0 0.66 0.25&gt;Engraved Plates&lt;/color&gt;</string>
 		<!-- Rostam In Zabol -->
 		<string _locid="440100">Pashang</string>
 		<string _locid="440101">Pirooz</string>
@@ -20818,7 +20852,7 @@
 		<string _locid="600004">Visit Discord</string>
 		<string _locid="600005">Visit our Forums and Discord for the latest updates and information!</string>
 		<!-- This is the patch notes string -->
-		<string _locid="600006">\n\nBalance Changes:\n----------\n-\n----------\n\nSparta PvP Updates:\n----------\n- Four Lakes, Acropolis and Wildwoods leave the map pool. Bandit Canyon, Grasslands and Babylonian Basin take their place. Current Sparta Ranked map pool:\n	- Equal Footing\n	- Ghost Lake\n	- Treasure Island\n	- Bandit Canyon\n	- Oasis\n	- Mountain Crossing\n	- Grasslands\n	- Sheltered Pass\n	- Savannah\n	- Babylonian Basin\n----------\n\nMap Updates:\n----------\n-\n----------\n\nQuest Updates:\n----------\n-\n----------\n\nBugfixes:\n----------\n-\n----------\n\nChampion Mode:\n----------\n- Greeks:\n	- Priest: Cost reduced to 85g, from 100g.\n	- Temple: Cost reduced to 125w, from 150w.\n- Egyptians\n	-\n- Celts:\n	-\n- Persians:\n	- Spearman Champion: Now also grants +20% Splash Damage Armor. Movement Speed bonus increased to +20%, from +15%. Cost increased to 400g, from 300g.\n- Romans:\n	- Pontifex: Cost increased to 60g, from 50g.\n	- Templum: Cost reduced to 125w, from 150w.\n- Babylonians:\n	- Spearman Champion: Now also grants +20% Splash Damage Armor. Cost increased to 250g, from 200g.\n- Norse:\n	- Longhouse: Cost reduced to 90w, from 100w.\n- Global Changes:\n	-\n----------\n\nArt Updates:\n----------\n-\n----------\n\nUI Updates:\n----------\n- Fixed several inconsistencies between the displayed amount of the Quest Rotation System's regional bonuses and the actual reward handed out by the server.\n----------\n\nOther Updates:\n----------\n- The third set of Legendary Gear craftables are now available.\n- Added Epic versions of several Scout Special items that cover the level ranges of 28 to 40.\n----------\n\nXLive Changes:\n----------\n-\n----------\n\nBackend Changes:\n----------\n-\n----------</string>
+		<string _locid="600006">Changelog\n\nBalance Changes:\n----------\n- Persians' unit lineup changed for City Defense and City Conquest quests:\n	- Old Lineup: Sparabara, Bowman, Asabara, Mercenary Healer, Mercenary Defender\n	- New Lineup: Spearman, Bowmant, Asabara, Mercenary Healer, Mercenary Defender\n----------\n\nSparta PvP Updates:\n----------\n- Bandit Canyon, Mountain Crossing, Savannah and Babylonian Basin leave the map pool. Coastal, Swamp Pass, Inland and Watering Hole take their places. Current Sparta Ranked map pool:\n	- Equal Footing\n	- Ghost Lake\n	- Treasure Island\n	- Coastal\n	- Oasis\n	- Swamp Pass\n	- Grasslands\n	- Sheltered Pass\n	- Inland\n	- Watering Hole\n----------\n\nMap Updates:\n----------\n-\n----------\n\nQuest Updates:\n----------\n- Changed the rewards of the Summer Archive quests back to their off-season amounts\n- Added a missing Winter Event quest (Winter Breeze) to the Winter Archive building\n- Removed the bonus multipliers from Rhakotis Legendary quests\n- City Conquest Argos: Added 1 more legendary chest to both the main and the optional rewards\n- Legendary: Beckoners of Chaos: Changed the Movement Speed of the Priest Boss to 6 from 0.1 in the quest\n----------\n\nBugfixes:\n----------\n- Fixed an issue where units would get stuck in certain conditions in the quest Etruscan Raiders\n- Fixed an issue where training a Palintonon did not fail the optional objective in the quest Legendary: False Promises\n- Fixed an issue where enemy units would get stuck in treelines in the quest Legendary: Fabii you're a Rich Man (and other variants)\n- Fixed an issue where player 2 would spawn with the villagers of the player 1's civilization in the quest Legendary: Death Or Taxes (and other variants)\n----------\n\nChampion Mode:\n----------\n- Greeks:\n	-\n- Egyptians\n	-\n- Celts:\n	-\n- Persians:\n	-\n- Romans:\n	-\n- Babylonians:\n	-\n- Norse:\n	-\n- Global Changes:\n	-\n----------\n\nArt Updates:\n----------\n- Fixed the "missing flag" flag on several gaia-owned buildings.\n- Added two missing Celtic Bushes in the scenario editor.\n----------\n\nUI Updates:\n----------\n- Added indicators for the Display Trade Preview hotkey in the Villager building construction menu (Docks and Markets).\n----------\n\nOther Updates:\n----------\n-\n----------\n\nXLive Changes:\n----------\n-\n----------\n\nBackend Changes:\n----------\n-\n----------</string>
 		<!-- == -->
 	</language>
 </stringtable>
