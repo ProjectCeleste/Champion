@@ -75,6 +75,7 @@ module.exports = {
 		'DamageBonusEg_Cav_CamelRider': { text: 'Bonus vs. <span class="text-highlight">Camel Rider</span>', icon: 'US_BonusDamagevsCavalry_ua.webp' },
 		'DamageBonusGr_Cav_Sarissophoroi': { text: 'Bonus vs. <span class="text-highlight">Sarissophoroi</span>', icon: 'US_BonusDamagevsCavalry_ua.webp' },
 		'DamageBonusRo_Civ_Engineer': { text: 'Bonus vs. <span class="text-highlight">Engineer</span>', icon: 'US_BonusDamagevsVillager_ua.webp' },
+		'DamageBonusIn_SacredCow': { text: 'Bonus vs. <span class="text-highlight">Sacred Cow</span>', icon: 'US_BonusDamagevsHuntable_ua.webp' },
 		'ArmorHand': { text: 'Melee-Inf. Armor', icon: 'US_InfArmor_ua.webp' },
 		'ArmorCavalry': { text: 'Melee-Cav. Armor', icon: 'US_CavArmor_ua.webp' },
 		'ArmorSiege': { text: 'Crush Armor', icon: 'US_SeigeArmor_ua.webp' },

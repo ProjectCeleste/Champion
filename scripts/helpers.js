@@ -91,7 +91,8 @@ module.exports = {
             string = string.replace(positive[0], '')
                 .replace(/&lt;color=0\.0 1\.0 0\.0&gt;((.+|(?!&lt;color=))?)&lt;\/color&gt;/g, '$1')
                 .replace(/&lt;\/color&gt;/g, "") // Fix for persian spearman champion
-            return { text: positive[1] + string, positive: true }
+            const text = positive[1].replace(/&lt;\/color&gt;/g, "").replace(/&lt;color=0\.0 1\.0 0\.0&gt;/g, "") // Fix for india Karma
+            return { text: text + string, positive: true }
         }
 
         const negative = string.match(/&lt;color=1\.0 0\.0 0\.0&gt;((.+|(?!&lt;color=))?)&lt;\/color&gt;/)

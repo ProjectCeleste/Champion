@@ -50,9 +50,10 @@
           <span class="stat-value" v-if="type" v-html="$options.filters.highlight(type)"></span>
         </div>
         <div v-for="key in orderedStatsKeys" v-bind:key="key" class="stat-row">
-          <span class="stat-title" v-html="$options.filters.highlight(C.unitStats[key].text) + ':'"></span>
+          <span class="stat-title" v-html="$options.filters.highlight((C.unitStats[key] || {text: key}).text) + ':'"></span>
           <span class="stat-value">{{ stats[key] }}</span>
           <img
+            v-if="C.unitStats[key]"
             :src="require(`../assets/img/Art/UserInterface/Icons/UnitStats/${C.unitStats[key].icon}`)"
             class="stat-icon"
           />
