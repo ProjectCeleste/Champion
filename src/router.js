@@ -8,7 +8,10 @@ Vue.use(Router)
 const routes = []
 const C = require('./constants.js')
 
-for(let civ in C.civs) {
+for(const civ in C.civs) {
+    if (C.hiddenCivs.includes(civ)) {
+        continue
+    }
     routes.push({
         path: civ,
         name: civ,

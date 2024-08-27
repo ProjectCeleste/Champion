@@ -26,6 +26,7 @@ module.exports = {
 		norse: 'C07',
 		indian: 'C08',
 	},
+	hiddenCivs: ['indian'],
 	civNames: {
 		greek: 'Greeks',
 		egypt: 'Egyptians',

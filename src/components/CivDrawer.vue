@@ -3,10 +3,11 @@
     <div class="civ-drawer" @click.stop>
       <h4 class="text-heading">Civilizations</h4>
       <ul class="civ-drawer-list">
-        <li v-for="(value, civ) in C.civs" :key="civ" @click="$router.push('/' + civ)">
+        <li v-for="(_, civ) in C.civs" :key="civ" @click="$router.push('/' + civ)" :class="{hidden: C.hiddenCivs.includes(civ)}">
           <img :src="icon(civ)" class="civ-drawer-list-img" />
           {{ C.civNames[civ] }}
         </li>
+        <li v-for="(_, civ) in C.hiddenCivs" :key="civ">Soon...</li>
       </ul>
     </div>
   </transition>
@@ -61,6 +62,10 @@ export default {
       text-shadow: 2px 0 2px #192b33;
       font-family: "Ashley Crawford MT";
       padding: 3px 8px;
+      height: 56px;
+      display: flex;
+      flex-direction: row;
+      align-items: center;
     }
 
     li:not(:last-child) {
