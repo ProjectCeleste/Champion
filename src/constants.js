@@ -24,7 +24,7 @@ module.exports = {
 		roman: 'C05',
 		babylon: 'C06',
 		norse: 'C07',
-		// indian: 'C08',
+		indian: 'C08',
 	},
 	civNames: {
 		greek: 'Greeks',
@@ -34,7 +34,7 @@ module.exports = {
 		babylon: 'Babylonians',
 		norse: 'Norse',
 		roman: 'Romans',
-		// indian: 'Indians',
+		indian: 'Indians',
 	},
 	backgrounds: {
 		economy: 'Art/UserInterface/CapitalTech/%CIV%/EconomyTechBackground%CIV%_ua.webp',

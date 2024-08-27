@@ -79,7 +79,6 @@ function parseTech(e, tech, data) {
 
     if (ageOverrides[tech]) {
         age = ageOverrides[tech]
-        console.log(tech, age)
     }
 
     let tab
