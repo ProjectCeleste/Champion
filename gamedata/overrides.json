@@ -1106,7 +1106,7 @@
                 {
                     "tech": "In_Ct_UnitMonkey1",
                     "pos": {
-                        "r": 10,
+                        "r": 16,
                         "c": 36
                     },
                     "stats": {
@@ -1116,7 +1116,7 @@
                 {
                     "tech": "In_Ct_UnitMonkey2",
                     "pos": {
-                        "r": 10,
+                        "r": 16,
                         "c": 40
                     },
                     "stats": {
