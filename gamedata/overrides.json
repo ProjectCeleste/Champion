@@ -1022,18 +1022,19 @@
         "military": [
             [],
             [],
-            [],
+            [
+                {
+                    "tech": "In_Ct_UnitRam1",
+                    "stats": {
+                        "ConvertResist": "2.00"
+                    }
+                }
+            ],
             [
                 {
                     "tech": "In_Ct_UnitJuggernaut1",
                     "stats": {
                         "ConvertResist": "0.85"
-                    }
-                },
-                {
-                    "tech": "In_Ct_UnitRam1",
-                    "stats": {
-                        "ConvertResist": "2.00"
                     }
                 },
                 {
