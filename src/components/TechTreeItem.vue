@@ -2,7 +2,7 @@
   <div class="techtree-element" @mouseleave="onMouseLeave" @mousemove="onMouseMove">
     <img
       :src="require(`../assets/img/Art/${item.icon}`)"
-      :class="{'small-bldg-img': item.title.indexOf('Farm') != -1 || item.title.indexOf('Gold Mine') != -1 || item.title.indexOf('Millarium') != -1 }"
+      :class="{'small-bldg-img': item.title.indexOf('Farm') != -1 || item.title.indexOf('Gold Mine') != -1 || item.title.indexOf('Millarium') != -1  || item.title.indexOf('Plantation') != -1}"
     />
   </div>
 </template>
