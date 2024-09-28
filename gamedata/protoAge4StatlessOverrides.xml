@@ -495,6 +495,17 @@
 	<ProtoUnitOverride name="Ce_Deer">
 		<TrainPoints>20.0000</TrainPoints>
 		<Tactics>pvp_convertable.tactics</Tactics>
+		<ProtoAction>
+			<Name>ShrineGather</Name>
+			<Rate type ='AbstractShrine'>0.040000</Rate>
+			<Active>0</Active>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>AutoGather</Name>
+			<Rate type ='Gold'>0.000100</Rate>
+			<Type>AutoGather</Type>
+			<Active>0</Active>
+		</ProtoAction>
 		<LOS>10.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Arc_Slinger">
@@ -3870,22 +3881,77 @@
 	<!-- Herdables -->
 	<ProtoUnitOverride name="Cow">
 		<Tactics>pvp_convertable.tactics</Tactics>
+		<ProtoAction>
+			<Name>ShrineGather</Name>
+			<Rate type ='AbstractShrine'>0.040000</Rate>
+			<Active>0</Active>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>AutoGather</Name>
+			<Rate type ='Gold'>0.030000</Rate>
+			<Type>AutoGather</Type>
+			<Active>0</Active>
+		</ProtoAction>
 		<LOS>10.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Goat">
 		<Tactics>pvp_convertable.tactics</Tactics>
+		<ProtoAction>
+			<Name>ShrineGather</Name>
+			<Rate type ='AbstractShrine'>0.040000</Rate>
+			<Active>0</Active>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>AutoGather</Name>
+			<Rate type ='Gold'>0.030000</Rate>
+			<Type>AutoGather</Type>
+			<Active>0</Active>
+		</ProtoAction>
 		<LOS>10.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Sheep">
 		<Tactics>pvp_convertable.tactics</Tactics>
+		<ProtoAction>
+			<Name>ShrineGather</Name>
+			<Rate type ='AbstractShrine'>0.040000</Rate>
+			<Active>0</Active>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>AutoGather</Name>
+			<Rate type ='Gold'>0.030000</Rate>
+			<Type>AutoGather</Type>
+			<Active>0</Active>
+		</ProtoAction>
 		<LOS>10.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="SheepBrown">
 		<Tactics>pvp_convertable.tactics</Tactics>
+		<ProtoAction>
+			<Name>ShrineGather</Name>
+			<Rate type ='AbstractShrine'>0.040000</Rate>
+			<Active>0</Active>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>AutoGather</Name>
+			<Rate type ='Gold'>0.030000</Rate>
+			<Type>AutoGather</Type>
+			<Active>0</Active>
+		</ProtoAction>
 		<LOS>10.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pig">
 		<Tactics>pvp_convertable.tactics</Tactics>
+		<ProtoAction>
+			<Name>ShrineGather</Name>
+			<Rate type ='AbstractShrine'>0.040000</Rate>
+			<Active>0</Active>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>AutoGather</Name>
+			<Rate type ='Gold'>0.030000</Rate>
+			<Type>AutoGather</Type>
+			<Active>0</Active>
+		</ProtoAction>
 		<LOS>10.0000</LOS>
 	</ProtoUnitOverride>
 	<!-- Projectiles -->

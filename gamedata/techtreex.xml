@@ -50394,8 +50394,8 @@
 	<Tech name="IndiaTechMonastery1A" type="Normal">
 		<DBID>6666</DBID>
 		<DisplayNameID>501038</DisplayNameID>
-		<Cost resourcetype="Wood">175.0000</Cost>
-		<Cost resourcetype="Gold">175.0000</Cost>
+		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Gold">150.0000</Cost>
 		<ResearchPoints>40.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C08TechIndrasGift_ua</Icon>
@@ -50406,7 +50406,7 @@
 			<SpecificAge>Age1</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
+			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
 				<Target type="ProtoUnit">Building</Target>
 			</Effect>
 			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery1B</Effect>
@@ -50432,8 +50432,8 @@
 	<Tech name="IndiaTechMonastery1B" type="Normal">
 		<DBID>6666</DBID>
 		<DisplayNameID>501040</DisplayNameID>
-		<Cost resourcetype="Food">175.0000</Cost>
-		<Cost resourcetype="Gold">175.0000</Cost>
+		<Cost resourcetype="Food">150.0000</Cost>
+		<Cost resourcetype="Gold">150.0000</Cost>
 		<ResearchPoints>40.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C08TechIndrasProsperity_ua</Icon>
@@ -50444,13 +50444,13 @@
 			<SpecificAge>Age1</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeCaravan1</Target>
 			</Effect>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
 			</Effect>
 			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery1A</Effect>
@@ -50479,8 +50479,8 @@
 	<Tech name="IndiaTechMonastery2A" type="Normal">
 		<DBID>6666</DBID>
 		<DisplayNameID>501042</DisplayNameID>
-		<Cost resourcetype="Wood">150.0000</Cost>
-		<Cost resourcetype="Gold">250.0000</Cost>
+		<Cost resourcetype="Wood">175.0000</Cost>
+		<Cost resourcetype="Gold">275.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C08TechVanisHaste_ua</Icon>
@@ -50521,8 +50521,8 @@
 	<Tech name="IndiaTechMonastery2B" type="Normal">
 		<DBID>6666</DBID>
 		<DisplayNameID>501044</DisplayNameID>
-		<Cost resourcetype="Wood">200.0000</Cost>
-		<Cost resourcetype="Gold">200.0000</Cost>
+		<Cost resourcetype="Wood">250.0000</Cost>
+		<Cost resourcetype="Gold">250.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C08TechVanisWisdom_ua</Icon>
@@ -50533,7 +50533,7 @@
 			<SpecificAge>Age2</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="TechAll"/>
 			</Effect>
 			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery2A</Effect>
@@ -50560,8 +50560,8 @@
 	<Tech name="IndiaTechMonastery2C" type="Normal">
 		<DBID>6666</DBID>
 		<DisplayNameID>501046</DisplayNameID>
-		<Cost resourcetype="Wood">250.0000</Cost>
-		<Cost resourcetype="Gold">150.0000</Cost>
+		<Cost resourcetype="Wood">275.0000</Cost>
+		<Cost resourcetype="Gold">175.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C08TechVanisGrip_ua</Icon>
@@ -50572,22 +50572,22 @@
 			<SpecificAge>Age2</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.3500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">In_Bldg_TownCenter</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="0.7000" scaling="0.0000" subtype="TargetSpeedBoost" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="0.6500" scaling="0.0000" subtype="TargetSpeedBoost" relativity="Percent">
 				<Target type="ProtoUnit">In_Bldg_TownCenter</Target>
 			</Effect>
-			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.3500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">In_Bldg_Fortress</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="0.7000" scaling="0.0000" subtype="TargetSpeedBoost" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="0.6500" scaling="0.0000" subtype="TargetSpeedBoost" relativity="Percent">
 				<Target type="ProtoUnit">In_Bldg_Fortress</Target>
 			</Effect>
-			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.3500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">In_Bldg_GuardTower</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="0.7000" scaling="0.0000" subtype="TargetSpeedBoost" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="0.6500" scaling="0.0000" subtype="TargetSpeedBoost" relativity="Percent">
 				<Target type="ProtoUnit">In_Bldg_GuardTower</Target>
 			</Effect>
 			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery2A</Effect>
@@ -51437,7 +51437,7 @@
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_PersiaTechFishingBoat2</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_TechUtilityBoat_Upgrade1</Effect>
-			<Effect type="Data" amount="-100.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
+			<Effect type="Data" amount="-150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">In_Civ_UtilityBoat</Target>
 			</Effect>
 		</Effects>
@@ -51467,6 +51467,12 @@
 			</Effect>
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="-35.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
+				<Target type="ProtoUnit">In_Bldg_TownCenter</Target>
+			</Effect>
+			<Effect type="Data" amount="150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">In_Civ_Caravan</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -51764,10 +51770,7 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="CostAll" relativity="Percent">
-				<Target type="TechAll"/>
-			</Effect>
-			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Military</Target>
 			</Effect>
 		</Effects>
@@ -51778,10 +51781,7 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="CostAll" relativity="Percent">
-				<Target type="TechAll"/>
-			</Effect>
-			<Effect type="Data" amount="0.8800" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Military</Target>
 			</Effect>
 		</Effects>
@@ -51792,10 +51792,7 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.9100" scaling="0.0000" subtype="CostAll" relativity="Percent">
-				<Target type="TechAll"/>
-			</Effect>
-			<Effect type="Data" amount="0.9100" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Military</Target>
 			</Effect>
 		</Effects>
@@ -51806,10 +51803,7 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.9400" scaling="0.0000" subtype="CostAll" relativity="Percent">
-				<Target type="TechAll"/>
-			</Effect>
-			<Effect type="Data" amount="0.9400" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Military</Target>
 			</Effect>
 		</Effects>
@@ -51820,9 +51814,6 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
-				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
-			</Effect>
 			<Effect type="Data" amount="0.2000" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
 				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
 			</Effect>
@@ -51834,9 +51825,6 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="1.1600" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
-				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
-			</Effect>
 			<Effect type="Data" amount="0.1600" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
 				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
 			</Effect>
@@ -51848,9 +51836,6 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="1.1200" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
-				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
-			</Effect>
 			<Effect type="Data" amount="0.1200" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
 				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
 			</Effect>
@@ -51862,9 +51847,6 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="1.0800" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
-				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
-			</Effect>
 			<Effect type="Data" amount="0.0800" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
 				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
 			</Effect>
@@ -52224,7 +52206,7 @@
 		<Cost resourcetype="Gold">100.0000</Cost>
 		<ResearchPoints>1.0000</ResearchPoints>
 		<Status>OBTAINABLE</Status>
-		<Icon>UserInterface\Icons\Techs\C06TechTotalWar_ua</Icon>
+		<Icon>Celeste\UserInterface\Icons\Techs\AdvisorTechKayanidBloodline_ua</Icon>
 		<RolloverTextID>502119</RolloverTextID>
 		<ContentPack>27</ContentPack>
 		<Flag>IsAward</Flag>
@@ -52232,11 +52214,20 @@
 			<SpecificAge>Age0</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
-				<Target type="ProtoUnit">NPC_IndianHero01</Target>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeCavalryHeavy1</Target>
 			</Effect>
-			<Effect type="Data" action="PoisonAttack" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
-				<Target type="ProtoUnit">NPC_IndianHero01</Target>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Armor" damagetype="Hand" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeCavalryHeavy1</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeCavalryHeavy1</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeCavalryHeavy1</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Armor" damagetype="Siege" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeCavalryHeavy1</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -52246,7 +52237,7 @@
 		<Cost resourcetype="Gold">100.0000</Cost>
 		<ResearchPoints>1.0000</ResearchPoints>
 		<Status>OBTAINABLE</Status>
-		<Icon>UserInterface\Icons\Techs\C06TechTotalWar_ua</Icon>
+		<Icon>Celeste\UserInterface\Icons\Techs\AdvisorTechPashotansStrength_ua</Icon>
 		<RolloverTextID>502121</RolloverTextID>
 		<ContentPack>27</ContentPack>
 		<Flag>IsAward</Flag>
@@ -52254,21 +52245,21 @@
 			<SpecificAge>Age0</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
-				<Target type="ProtoUnit">NPC_IndianHero01</Target>
+			<Effect type="Data" amount="0.2500" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+				<Target type="ProtoUnit">UnitTypeCavalryHeavy1</Target>
 			</Effect>
-			<Effect type="Data" action="PoisonAttack" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
-				<Target type="ProtoUnit">NPC_IndianHero01</Target>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeCavalryHeavy1</Target>
 			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="IndianHero01_Action01_Unlock" type="Normal">
 		<DBID>5663</DBID>
-		<DisplayNameID>67757</DisplayNameID>
+		<DisplayNameID>502112</DisplayNameID>
 		<Cost resourcetype="Gold">150.0000</Cost>
 		<ResearchPoints>1.0000</ResearchPoints>
 		<Status>OBTAINABLE</Status>
-		<Icon>UserInterface\Icons\Techs\Star\HeartPlus_ua</Icon>
+		<Icon>UserInterface\Icons\Techs\Star\SwordImpact_ua</Icon>
 		<RolloverTextID>502113</RolloverTextID>
 		<ContentPack>27</ContentPack>
 		<Flag>IsAward</Flag>
@@ -52281,7 +52272,7 @@
 	</Tech>
 	<Tech name="IndianHero01_Action02_Unlock" type="Normal">
 		<DBID>5664</DBID>
-		<DisplayNameID>67759</DisplayNameID>
+		<DisplayNameID>502115</DisplayNameID>
 		<Cost resourcetype="Gold">150.0000</Cost>
 		<ResearchPoints>1.0000</ResearchPoints>
 		<Status>OBTAINABLE</Status>
@@ -52300,7 +52291,7 @@
 		<DBID>5646</DBID>
 		<ResearchPoints>1.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
-		<Icon>UserInterface\Icons\Techs\Star\HeartPlus_ua</Icon>
+		<Icon>UserInterface\Icons\Techs\Star\SwordImpact_ua</Icon>
 		<RolloverTextID>502113</RolloverTextID>
 		<ContentPack>27</ContentPack>
 		<Flag>IsAward</Flag>
@@ -52308,8 +52299,20 @@
 			<SpecificAge>Age0</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" action="Aura" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Percent">
-				<Target type="ProtoUnit">NPC_IndianHero01</Target>
+			<Effect type="Data" amount="100.0000" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeCavalryHeavy1</Target>
+			</Effect>
+			<Effect type="Data" amount="100.0000" scaling="0.0000" subtype="Armor" damagetype="Hand" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeCavalryHeavy1</Target>
+			</Effect>
+			<Effect type="Data" amount="100.0000" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeCavalryHeavy1</Target>
+			</Effect>
+			<Effect type="Data" amount="100.0000" scaling="0.0000" subtype="Armor" damagetype="Siege" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeCavalryHeavy1</Target>
+			</Effect>
+			<Effect type="Data" action="MeleeAttack" amount="2.0000" scaling="0.0000" subtype="DamageArea" relativity="Absolute">
+				<Target type="ProtoUnit">UnitTypeCavalryHeavy1</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -52325,8 +52328,14 @@
 			<SpecificAge>Age0</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" action="Charge" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Assign">
-				<Target type="ProtoUnit">NPC_IndianHero01</Target>
+			<Effect type="Data" action="Aura" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeCavalryHeavy1</Target>
+			</Effect>
+			<Effect type="Data" action="MeleeAttack" amount="1.4000" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeCavalryHeavy1</Target>
+			</Effect>
+			<Effect type="Data" action="BurningAttack" amount="1.4000" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeCavalryHeavy1</Target>
 			</Effect>
 		</Effects>
 	</Tech>

@@ -18869,6 +18869,10 @@
 		<string _locid="201311">Find Shrine</string>
 		<string _locid="201312">Find Monastery</string>
 		<string _locid="201313">Research Carrying Baskets (India)</string>
+		<string _locid="201314">Select All Norse War Dogs</string>
+		<string _locid="201315">Select All Indian Monkeys</string>
+		<string _locid="201316">Select All Indian Gatherer Elephants</string>
+		<string _locid="201317">Select All Herdables</string>
 		<!-- ====================================================-->
 		<!-- New Server Tooltips (202001-205000) -->
 		<!-- ==================================================== -->
@@ -19263,6 +19267,7 @@
 		<string _locid="208339">Complete the quest &lt;color=1.0 1.0 0.0&gt;Blessing of the Simurgh&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   Rostam in Zabol&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;40&lt;/color&gt;</string>
 		<string _locid="208340">Complete the quest &lt;color=1.0 1.0 0.0&gt;Lost Blueprints of Socrates&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   Aiding Socrates&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;40&lt;/color&gt;</string>
 		<string _locid="208341">Complete the quest &lt;color=1.0 1.0 0.0&gt;Londinium&apos;s Savior&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   The Conquest of Britannia&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;40&lt;/color&gt;</string>
+		<string _locid="208342">Complete the quest &lt;color=1.0 1.0 0.0&gt;Jagannatha&apos;s Fury&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   Emissary to Pataliputra&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;20&lt;/color&gt;</string>
 		<!-- Quest Rotation System -->
 		<string _locid="208400">Featured Region for Legendary Quests:</string>
 		<string _locid="208401">Featured Region for Elite Quests:</string>
@@ -19715,6 +19720,13 @@
 		<string _locid="301705">Longhouses provide +10 pop and garrison for Villagers</string>
 		<string _locid="301706">Use cool units such as the Throwing Axeman, Berserker, War Dog and Seer</string>
 		<string _locid="301707">Train the mighty Norse Chief to boost your units&apos; health</string>
+		<string _locid="301801">Indian Civilization Pack</string>
+		<string _locid="301802">Knowledge is Power!</string>
+		<string _locid="301803">Juggernauts with colossal splash damage, multiple Elephant units</string>
+		<string _locid="301804">Technology focus, diverse military</string>
+		<string _locid="301805">Sacred Cows and other Herdables provide passive Gold income</string>
+		<string _locid="301806">Train Gatherer Elephants to boost your economy</string>
+		<string _locid="301807">Access Choose-One Techs: Technologies that can greatly boost your civilization, but only one per group can be researched</string>
 		<!-- Rostam in Zabol Quest Pack -->
 		<!-- Tooltip -->
 		<string _locid="302000">New Quests Available!</string>
@@ -20947,8 +20959,8 @@
 		<string _locid="500039">Gathers resources, cannot gather from Herdables, constructs and repairs Buildings</string>
 		<string _locid="500040">Gathers resources, cannot gather from Herdables, constructs and repairs Buildings</string>
 		<string _locid="500041">In_Civ_Villager__</string>
-		<string _locid="500042">Gathers resources at a much faster rate than &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;, cannot gather from Herdables, can only contruct Plantations, cannot repair Buildings</string>
-		<string _locid="500043">Gathers resources at a much faster rate than &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;, cannot gather from Herdables, can only contruct Plantations, cannot repair Buildings</string>
+		<string _locid="500042">Gathers resources at a much faster rate than &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;, cannot gather from Herdables, can only construct Plantations, cannot repair Buildings</string>
+		<string _locid="500043">Gathers resources at a much faster rate than &lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;, cannot gather from Herdables, can only construct Plantations, cannot repair Buildings</string>
 		<string _locid="500044">Gatherer Elephant</string>
 		<string _locid="500045">In_Civ_GathererElephant__</string>
 		<string _locid="500046">Converts enemy units, heals friendly units out of combat</string>
@@ -20957,7 +20969,7 @@
 		<string _locid="500049">In_Spc_Guru__</string>
 		<string _locid="500050">In_Civ_Caravan__</string>
 		<string _locid="500051">In_Civ_FishingBoat__</string>
-		<string _locid="500052">No_Civ_UtilityBoat__</string>
+		<string _locid="500052">In_Civ_UtilityBoat__</string>
 		<string _locid="500053">Vimana</string>
 		<string _locid="500054">In_Shp_Vimana__</string>
 		<string _locid="500055">In_Shp_FireShip__</string>
@@ -21135,10 +21147,10 @@
 		<string _locid="500225">Horticulture</string>
 		<string _locid="500226">Decreases Farm and Plantation build time by 25%.</string>
 		<string _locid="500227">Rope Geometry</string>
-		<string _locid="500228">Decreases Market cost by 4%.</string>
+		<string _locid="500228">Decreases Market cost by 12%.</string>
 		<string _locid="500229">Timber Hauling</string>
 		<string _locid="500230">Grants a small trickle of 1.0 Wood per second.</string>
-		<string _locid="500231">Agronomy</string>
+		<string _locid="500231">Argonomy</string>
 		<string _locid="500232">Increases Villager and Gatherer Elephant gathering rate from Farms and Plantations by 6%.</string>
 		<string _locid="500233">Trade Guilds</string>
 		<string _locid="500234">Decreases Caravan cost by 8%.</string>
@@ -21172,6 +21184,10 @@
 		<string _locid="500260">Strong defensive Building, trains advanced units, provides garrison for Villagers and Gatherer Elephants</string>
 		<string _locid="500261">{E^Source of Food^}{C03^Source of Food, can be sacrificed by &lt;color=0.32 0.65 1.0&gt;Augurs&lt;/color&gt; for powerful boosts^}{C08^Can be tasked to &lt;color=0.32 0.65 1.0&gt;Shrines&lt;/color&gt; to generate Gold^}</string>
 		<string _locid="500262">{E^Source of Food^}{C03^Source of Food, can be sacrificed by &lt;color=0.32 0.65 1.0&gt;Augurs&lt;/color&gt; for powerful boosts^}{C08^Can be tasked to &lt;color=0.32 0.65 1.0&gt;Shrines&lt;/color&gt; to generate Gold^}</string>
+		<string _locid="500263">Pro Indian</string>
+		<string _locid="500264">Pro Indian Civilization</string>
+		<string _locid="500265">Pro Indian Civilization Pack</string>
+		<string _locid="500266">You&apos;ve reached the end of the demo.\n \nIf you want more information about this civilization, click the &apos;More&apos; button.</string>
 		<!-- ==================================================== -->
 		<!-- Techs (501000-502000) -->
 		<!-- ==================================================== -->
@@ -21215,16 +21231,16 @@
 		<string _locid="501037">Improves &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Carry Capacity&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
 		<!-- == -->
 		<string _locid="501038">Indra&apos;s Gift</string>
-		<string _locid="501039">Improves &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Build Time&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Indra&apos;s Prosperity&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;</string>
+		<string _locid="501039">Improves &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-15% Build Time&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Indra&apos;s Prosperity&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;</string>
 		<string _locid="501040">Indra&apos;s Prosperity</string>
-		<string _locid="501041">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Caravan&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-15% Training Time&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Indra&apos;s Gift&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;</string>
+		<string _locid="501041">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Caravan&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-10% Training Time&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Indra&apos;s Gift&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;</string>
 		<!-- == -->
 		<string _locid="501042">Vani&apos;s Haste</string>
 		<string _locid="501043">Increases &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; unit movement speed.*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Vani&apos;s Wisdom&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;and&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Vani&apos;s Grip&lt;/color&gt; &lt;/color&gt;</string>
 		<string _locid="501044">Vani&apos;s Wisdom</string>
-		<string _locid="501045">Reduces cost of all upgrades.*&lt;color=0.0 1.0 0.0&gt;-15% Cost&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Vani&apos;s Haste&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;and&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Vani&apos;s Grip&lt;/color&gt; &lt;/color&gt;</string>
+		<string _locid="501045">Reduces cost of all upgrades.*&lt;color=0.0 1.0 0.0&gt;-10% Cost&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Vani&apos;s Haste&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;and&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Vani&apos;s Grip&lt;/color&gt; &lt;/color&gt;</string>
 		<string _locid="501046">Vani&apos;s Grip</string>
-		<string _locid="501047">Improves &lt;color=0.32 0.65 1.0&gt;Guard Tower&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Fortress&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+30% Snare&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Vani&apos;s Wisdom&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;and&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Vani&apos;s Haste&lt;/color&gt; &lt;/color&gt;</string>
+		<string _locid="501047">Improves &lt;color=0.32 0.65 1.0&gt;Guard Tower&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Fortress&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+35% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+35% Snare&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Vani&apos;s Wisdom&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;and&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Vani&apos;s Haste&lt;/color&gt; &lt;/color&gt;</string>
 		<!-- == -->
 		<string _locid="501048">Ashoka&apos;s Wrath</string>
 		<string _locid="501049">Improves &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; units.*&lt;color=0.0 1.0 0.0&gt;+15% Ignore Armor&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Ashoka&apos;s Virtue&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;and&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Ashoka&apos;s Will&lt;/color&gt; &lt;/color&gt;</string>
@@ -21262,7 +21278,7 @@
 		<string _locid="501075">{E^Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; Stone gathering from &lt;color=0.32 0.65 1.0&gt;Stone Mines&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+12% Gathering Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Conservation&lt;/color&gt;^}{C08^Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt; Stone gathering from &lt;color=0.32 0.65 1.0&gt;Stone Mines&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+12% Gathering Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Conservation&lt;/color&gt;^}</string>
 		<string _locid="501076">{E^Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; Stone gathering from &lt;color=0.32 0.65 1.0&gt;Stone Mines&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+12% Gathering Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+30% Conservation&lt;/color&gt;^}{C08^Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt; Stone gathering from &lt;color=0.32 0.65 1.0&gt;Stone Mines&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+12% Gathering Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+30% Conservation&lt;/color&gt;^}</string>
 		<!-- == -->
-		<string _locid="501077">{E^Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; Food gathering from &lt;color=0.32 0.65 1.0&gt;Farms&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Gathering Rate&lt;/color&gt;^}{C08^Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt; Food gathering from &lt;color=0.32 0.65 1.0&gt;Farms&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Gathering Rate&lt;/color&gt;^}</string>
+		<string _locid="501077">{E^Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; Food gathering from &lt;color=0.32 0.65 1.0&gt;Farms&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Gathering Rate&lt;/color&gt;^}{C08^Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt; Food gathering from &lt;color=0.32 0.65 1.0&gt;Plantations&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Farms&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Gathering Rate&lt;/color&gt;^}</string>
 		<!-- == -->
 		<!-- Clubs -->
 		<string _locid="501800">Aged Bone Club</string>
@@ -21313,15 +21329,15 @@
 		<string _locid="502003">Sacred Cows and Shrines cost 30% less and generate an additional 0.09 gold per second</string>
 		<string _locid="502004">Sacred Cows and Shrines cost 20% less and generate an additional 0.06 gold per second</string>
 		<string _locid="502005">Sanjay, Collector of the Scrolls</string>
-		<string _locid="502006">All upgrades and Military units cost 15% less</string>
-		<string _locid="502007">All upgrades and Military units cost 12% less</string>
-		<string _locid="502008">All upgrades and Military units cost 9% less</string>
-		<string _locid="502009">All upgrades and Military units cost 6% less</string>
+		<string _locid="502006">All Military units train in 25% less time</string>
+		<string _locid="502007">All Military units train in 20% less time</string>
+		<string _locid="502008">All Military units train in 15% less time</string>
+		<string _locid="502009">All Military units train in 10% less time</string>
 		<string _locid="502010">Gada Master Bhima</string>
-		<string _locid="502011">Gada Warriors deal 20% more damage and ignore 20% of the enemy's armor</string>
-		<string _locid="502012">Gada Warriors deal 16% more damage and ignore 16% of the enemy's armor</string>
-		<string _locid="502013">Gada Warriors deal 12% more damage and ignore 12% of the enemy's armor</string>
-		<string _locid="502014">Gada Warriors deal 8% more damage and ignore 8% of the enemy's armor</string>
+		<string _locid="502011">Gada Warriors ignore 20% of the enemy's armor</string>
+		<string _locid="502012">Gada Warriors ignore 16% of the enemy's armor</string>
+		<string _locid="502013">Gada Warriors ignore 12% of the enemy's armor</string>
+		<string _locid="502014">Gada Warriors ignore 8% of the enemy's armor</string>
 		<string _locid="502015">Devi Maitreyi</string>
 		<string _locid="502016">Turangas deal 50% more damage to Cavalry and Ranged units</string>
 		<string _locid="502017">Turangas deal 40% more damage to Cavalry and Ranged units</string>
@@ -21350,27 +21366,56 @@
 		<string _locid="502040">War Elephants deal 10% more damage and an additional 50% bonus damage against buildings, Elephant Archers attack and move 10% faster</string>
 		<!-- == -->
 		<string _locid="502100">Pataliputra Trader</string>
-		<string _locid="502101">GoodGuyIndian</string>
+		<string _locid="502101">Tivala</string>
 		<string _locid="502102">NPC_IndianHero01__</string>
 		<string _locid="502103">Brave cavalry hero of India</string>
-		<string _locid="502104">BuddyIndian</string>
-		<string _locid="502105">Loyal friend to GoodGuyIndian</string>
-		<string _locid="502106">GoodGuyIndian&apos;s Brother</string>
-		<string _locid="502107">GoodGuyIndian&apos;s Cousin</string>
-		<string _locid="502108">GoodGuyIndian&apos;s Other Cousin</string>
-		<string _locid="502109">GoodGuyIndian&apos;s House</string>
-		<string _locid="502110">GoodGuyIndian&apos;s Friend&apos;s House</string>
-		<string _locid="502111">GoodGuyIndian&apos;s Storage</string>
-		<string _locid="502112">Power 1</string>
-		<string _locid="502113">Unlocks &lt;color=0.32 0.65 1.0&gt;Heroic Command&lt;/color&gt; activated ability.*&lt;color=0.0 1.0 0.0&gt;Power 1 Tech Effect 1&lt;/color&gt;</string>
-		<string _locid="502114">&lt;color=1.0 0.85 0.0&gt;Power 1&lt;/color=1.0 0.85 0.0&gt; - Click to activate. Duration: [xx] Seconds. &lt;color=0.0 1.0 0.0&gt;Effect 1 Speed While Active&lt;/color&gt;</string>
-		<string _locid="502115">Power 2</string>
-		<string _locid="502116">Unlocks &lt;color=0.32 0.65 1.0&gt;Heroic Command&lt;/color&gt; activated ability.*&lt;color=0.0 1.0 0.0&gt;Power 2 Tech Effect 1&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Power 2 Tech Effect 2&lt;/color&gt;</string>
-		<string _locid="502117">&lt;color=1.0 0.85 0.0&gt;Power 2&lt;/color=1.0 0.85 0.0&gt; - Click to activate. Duration: [xx] Seconds. &lt;color=0.0 1.0 0.0&gt;Effect 1 and Effect 2 While Active&lt;/color&gt;</string>
-		<string _locid="502118">Passive 1</string>
-		<string _locid="502119">Improves &lt;color=0.32 0.65 1.0&gt;GoodGuyIndian&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Effect 1&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Effect 2&lt;/color&gt;</string>
-		<string _locid="502120">Passive 2</string>
-		<string _locid="502121">Improves &lt;color=0.32 0.65 1.0&gt;GoodGuyIndian&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Effect 1&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Effect 2&lt;/color&gt;</string>
+		<string _locid="502104">Vishnu Kumar</string>
+		<string _locid="502105">Loyal friend to Tivala</string>
+		<string _locid="502106">Tivala&apos;s Brother</string>
+		<string _locid="502107">Tivala&apos;s Cousin</string>
+		<string _locid="502108">Tivala&apos;s Other Cousin</string>
+		<string _locid="502109">Tivala&apos;s House</string>
+		<string _locid="502110">Vishnu Kumar&apos;s House</string>
+		<string _locid="502111">Tivala&apos;s Storage</string>
+		<string _locid="502112">Gold-bound Tusks</string>
+		<string _locid="502113">Unlocks &lt;color=0.32 0.65 1.0&gt;Heroic Command&lt;/color&gt; activated ability.*&lt;color=0.0 1.0 0.0&gt;Grants Damage Invulnerability&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+2 Area Damage&lt;/color&gt;</string>
+		<string _locid="502114">&lt;color=1.0 0.85 0.0&gt;Gold-bound Tusks&lt;/color=1.0 0.85 0.0&gt; - Click to activate. Duration: 8 Seconds. &lt;color=0.0 1.0 0.0&gt;Damage Invulnerability And +2 Area Damage While Active&lt;/color&gt;</string>
+		<string _locid="502115">Nandan Agility</string>
+		<string _locid="502116">Unlocks &lt;color=0.32 0.65 1.0&gt;Heroic Command&lt;/color&gt; activated ability.*&lt;color=0.0 1.0 0.0&gt;Grants Movement Speed Aura&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Attack Rate&lt;/color&gt;</string>
+		<string _locid="502117">&lt;color=1.0 0.85 0.0&gt;Nandan Agility&lt;/color=1.0 0.85 0.0&gt; - Click to activate. Duration: 15 Seconds. &lt;color=0.0 1.0 0.0&gt;Grants Movement Speed Aura And Attack Rate While Active&lt;/color&gt;</string>
+		<string _locid="502118">Mahinda&apos;s Fortitude</string>
+		<string _locid="502119">Improves &lt;color=0.32 0.65 1.0&gt;Tivala&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Armor&lt;/color&gt;</string>
+		<string _locid="502120">Bindusara&apos;s Blessing </string>
+		<string _locid="502121">Improves &lt;color=0.32 0.65 1.0&gt;Tivala&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Ignore Armor&lt;/color&gt;</string>
+		<string _locid="502122">Bandar</string>
+		<string _locid="502123">In_QG_BigMonkey__Bandar</string>
+		<string _locid="502124">Loves bananas</string>
+		<string _locid="502125">Loves bananas</string>
+		<string _locid="502126">A ferocious Club Monkey from India</string>
+		<string _locid="502127">A ferocious Club Monkey from India</string>
+		<string _locid="502128">Club Monkey from India</string>
+		<string _locid="502129">Van_Cap_IndiaMonkey01_</string>
+		<string _locid="502130">A ferocious Fire Monkey from India</string>
+		<string _locid="502131">A ferocious Fire Monkey from India</string>
+		<string _locid="502132">Fire Monkey from India</string>
+		<string _locid="502133">Van_Cap_IndiaMonkey02_</string>
+		<string _locid="502134">Simha Singh</string>
+		<string _locid="502135">Defiant Lieutenant</string>
+		<string _locid="502136">Susima</string>
+		<string _locid="502137">Ashoka's older brother and challenger to the throne</string>
+		<string _locid="502138">Jabbar Kapur</string>
+		<string _locid="502139">Veteran treasure hunter</string>
+		<string _locid="502140">Avinash Singh</string>
+		<string _locid="502141">Dhanesh's Mansion</string>
+		<string _locid="502142">Dhanesh's Servants' Quarters</string>
+		<string _locid="502143">Blacksmith Kaveh's Armory</string>
+		<string _locid="502144">Vyalah Kumar</string>
+		<string _locid="502145">Vicious cavalry hero and loyal friend of Pabbata</string>
+		<string _locid="502146">Bagha the Tiger</string>
+		<string _locid="502147">Hates bananas</string>
+		<string _locid="502148">Mohan the Warrior</string>
+		<string _locid="502149">Brave infantry hero of India</string>
+		<string _locid="502150">Pabbata's Lost Armor</string>
 		<!-- == -->
 		<!-- Game News UI (600000-699999) -->
 		<string _locid="600000">What&apos;s New?</string>
@@ -21380,7 +21425,7 @@
 		<string _locid="600004">Visit Discord</string>
 		<string _locid="600005">Visit our Forums and Discord for the latest updates and information!</string>
 		<!-- This is the patch notes string -->
-		<string _locid="600006">Summer Event 2024 content pre-loaded. The Event will go live on 2024/07/22 12:01 UTC.\n\nBalance Changes:\n----------\n-\n----------\n\nSparta PvP Updates:\n----------\n-\n----------\n\nMap Updates:\n----------\n-\n----------\n\nQuest Updates:\n----------\n-\n----------\n\nBugfixes:\n----------\n- Fixed an issue where the Roman civilization started incorrectly in Age III instead of Age II in some Champion Mode quests.\n- Fixed an issue where Babylonian Sappers did not correctly have their train time reduced via the Conditioning upgrade in Champion Mode.\n- Fixed an issue where some of the items from the Heroic Spartan vanity set did not correctly display their 3D models.\n- Fixed an issue where the Greek civilization did not spawn with the correct gear set in City Defense and City Conquest quests.\n----------\n\nChampion Mode:\n----------\n- Greeks:\n	-\n- Egyptians\n	-\n- Celts:\n	-\n- Persians:\n	-\n- Romans:\n	-\n- Babylonians:\n	-\n- Norse:\n	-\n- Global Changes:\n	-\n----------\n\nArt Updates:\n----------\n-\n----------\n\nUI Updates:\n----------\n- Made several description text inconsistency fixes for advisors.\n----------\n\nOther Updates:\n----------\n-\n----------\n\nXLive Changes:\n----------\n-\n----------\n\nBackend Changes:\n----------\n-\n----------</string>
+		<string _locid="600006">Changelog\n\nBalance Changes:\n----------\n- Persians' unit lineup changed for City Defense and City Conquest quests:\n	- Old Lineup: Sparabara, Bowman, Asabara, Mercenary Healer, Mercenary Defender\n	- New Lineup: Spearman, Bowmant, Asabara, Mercenary Healer, Mercenary Defender\n----------\n\nSparta PvP Updates:\n----------\n- Bandit Canyon, Mountain Crossing, Savannah and Babylonian Basin leave the map pool. Coastal, Swamp Pass, Inland and Watering Hole take their places. Current Sparta Ranked map pool:\n	- Equal Footing\n	- Ghost Lake\n	- Treasure Island\n	- Coastal\n	- Oasis\n	- Swamp Pass\n	- Grasslands\n	- Sheltered Pass\n	- Inland\n	- Watering Hole\n----------\n\nMap Updates:\n----------\n-\n----------\n\nQuest Updates:\n----------\n- Changed the rewards of the Summer Archive quests back to their off-season amounts\n- Added a missing Winter Event quest (Winter Breeze) to the Winter Archive building\n- Removed the bonus multipliers from Rhakotis Legendary quests\n- City Conquest Argos: Added 1 more legendary chest to both the main and the optional rewards\n- Legendary: Beckoners of Chaos: Changed the Movement Speed of the Priest Boss to 6 from 0.1 in the quest\n----------\n\nBugfixes:\n----------\n- Fixed an issue where units would get stuck in certain conditions in the quest Etruscan Raiders\n- Fixed an issue where training a Palintonon did not fail the optional objective in the quest Legendary: False Promises\n- Fixed an issue where enemy units would get stuck in treelines in the quest Legendary: Fabii you're a Rich Man (and other variants)\n- Fixed an issue where player 2 would spawn with the villagers of the player 1's civilization in the quest Legendary: Death Or Taxes (and other variants)\n----------\n\nChampion Mode:\n----------\n- Greeks:\n	-\n- Egyptians\n	-\n- Celts:\n	-\n- Persians:\n	-\n- Romans:\n	-\n- Babylonians:\n	-\n- Norse:\n	-\n- Global Changes:\n	-\n----------\n\nArt Updates:\n----------\n- Fixed the "missing flag" flag on several gaia-owned buildings.\n- Added two missing Celtic Bushes in the scenario editor.\n----------\n\nUI Updates:\n----------\n- Added indicators for the Display Trade Preview hotkey in the Villager building construction menu (Docks and Markets).\n----------\n\nOther Updates:\n----------\n-\n----------\n\nXLive Changes:\n----------\n-\n----------\n\nBackend Changes:\n----------\n-\n----------</string>
 		<!-- == -->
 	</language>
 </stringtable>

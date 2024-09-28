@@ -10340,12 +10340,12 @@
 		<!-- EDIT ADDED -->
 		<ProtoAction>
 			<Name>ShrineGather</Name>
-			<Rate type ='AbstractShrine'>0.070000</Rate>
+			<Rate type ='AbstractShrine'>0.040000</Rate>
 			<Active>0</Active>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>AutoGather</Name>
-			<Rate type ='Gold'>0.050000</Rate>
+			<Rate type ='Gold'>0.030000</Rate>
 			<Type>AutoGather</Type>
 			<Active>0</Active>
 		</ProtoAction>
@@ -28444,12 +28444,12 @@
 		<!-- EDIT ADDED -->
 		<ProtoAction>
 			<Name>ShrineGather</Name>
-			<Rate type ='AbstractShrine'>0.070000</Rate>
+			<Rate type ='AbstractShrine'>0.040000</Rate>
 			<Active>0</Active>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>AutoGather</Name>
-			<Rate type ='Gold'>0.050000</Rate>
+			<Rate type ='Gold'>0.030000</Rate>
 			<Type>AutoGather</Type>
 			<Active>0</Active>
 		</ProtoAction>
@@ -38729,12 +38729,12 @@
 		<!-- EDIT ADDED -->
 		<ProtoAction>
 			<Name>ShrineGather</Name>
-			<Rate type ='AbstractShrine'>0.070000</Rate>
+			<Rate type ='AbstractShrine'>0.040000</Rate>
 			<Active>0</Active>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>AutoGather</Name>
-			<Rate type ='Gold'>0.050000</Rate>
+			<Rate type ='Gold'>0.030000</Rate>
 			<Type>AutoGather</Type>
 			<Active>0</Active>
 		</ProtoAction>
@@ -52615,12 +52615,12 @@
 		<!-- EDIT ADDED -->
 		<ProtoAction>
 			<Name>ShrineGather</Name>
-			<Rate type ='AbstractShrine'>0.070000</Rate>
+			<Rate type ='AbstractShrine'>0.040000</Rate>
 			<Active>0</Active>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>AutoGather</Name>
-			<Rate type ='Gold'>0.050000</Rate>
+			<Rate type ='Gold'>0.030000</Rate>
 			<Type>AutoGather</Type>
 			<Active>0</Active>
 		</ProtoAction>
@@ -65120,7 +65120,7 @@
 		<!-- EDIT ADDED -->
 		<ProtoAction>
 			<Name>ShrineGather</Name>
-			<Rate type ='AbstractShrine'>0.070000</Rate>
+			<Rate type ='AbstractShrine'>0.040000</Rate>
 			<Active>0</Active>
 		</ProtoAction>
 		<ProtoAction>
@@ -99552,12 +99552,12 @@
 		<!-- EDIT ADDED -->
 		<ProtoAction>
 			<Name>ShrineGather</Name>
-			<Rate type ='AbstractShrine'>0.070000</Rate>
+			<Rate type ='AbstractShrine'>0.040000</Rate>
 			<Active>0</Active>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>AutoGather</Name>
-			<Rate type ='Gold'>0.050000</Rate>
+			<Rate type ='Gold'>0.030000</Rate>
 			<Type>AutoGather</Type>
 			<Active>0</Active>
 		</ProtoAction>
@@ -99628,12 +99628,12 @@
 		<!-- EDIT ADDED -->
 		<ProtoAction>
 			<Name>ShrineGather</Name>
-			<Rate type ='AbstractShrine'>0.070000</Rate>
+			<Rate type ='AbstractShrine'>0.040000</Rate>
 			<Active>0</Active>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>AutoGather</Name>
-			<Rate type ='Gold'>0.050000</Rate>
+			<Rate type ='Gold'>0.030000</Rate>
 			<Type>AutoGather</Type>
 			<Active>0</Active>
 		</ProtoAction>
@@ -99704,12 +99704,12 @@
 		<!-- EDIT ADDED -->
 		<ProtoAction>
 			<Name>ShrineGather</Name>
-			<Rate type ='AbstractShrine'>0.070000</Rate>
+			<Rate type ='AbstractShrine'>0.040000</Rate>
 			<Active>0</Active>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>AutoGather</Name>
-			<Rate type ='Gold'>0.050000</Rate>
+			<Rate type ='Gold'>0.030000</Rate>
 			<Type>AutoGather</Type>
 			<Active>0</Active>
 		</ProtoAction>
@@ -110252,8 +110252,8 @@
 		<CorpseDecalTime>0.0000</CorpseDecalTime>
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
-		<Icon>Celeste\HalloweenEvent\BlackTiger/BlackTiger64_ua</Icon>
-		<PortraitIcon>Celeste\HalloweenEvent\BlackTiger/AvatarBlackTiger_ua</PortraitIcon>
+		<Icon>Celeste/HalloweenEvent/BlackTiger/BlackTiger64_ua</Icon>
+		<PortraitIcon>Celeste/HalloweenEvent/BlackTiger/AvatarBlackTiger_ua</PortraitIcon>
 		<RolloverTextID>171210</RolloverTextID>
 		<ShortRolloverTextID>171210</ShortRolloverTextID>
 		<InitialHitpoints>250.0000</InitialHitpoints>
@@ -110798,12 +110798,12 @@
 		<!-- EDIT ADDED -->
 		<ProtoAction>
 			<Name>ShrineGather</Name>
-			<Rate type ='AbstractShrine'>0.070000</Rate>
+			<Rate type ='AbstractShrine'>0.040000</Rate>
 			<Active>0</Active>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>AutoGather</Name>
-			<Rate type ='Gold'>0.050000</Rate>
+			<Rate type ='Gold'>0.030000</Rate>
 			<Type>AutoGather</Type>
 			<Active>0</Active>
 		</ProtoAction>
@@ -124512,12 +124512,12 @@
 		<!-- EDIT ADDED -->
 		<ProtoAction>
 			<Name>ShrineGather</Name>
-			<Rate type ='AbstractShrine'>0.070000</Rate>
+			<Rate type ='AbstractShrine'>0.040000</Rate>
 			<Active>0</Active>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>AutoGather</Name>
-			<Rate type ='Gold'>0.050000</Rate>
+			<Rate type ='Gold'>0.030000</Rate>
 			<Type>AutoGather</Type>
 			<Active>0</Active>
 		</ProtoAction>
@@ -128060,7 +128060,7 @@
 		<Tactics>indianShrine.tactics</Tactics>
 		<ProtoAction>
 			<Name>AutoGather</Name>
-			<Rate type ='Gold'>0.500000</Rate>
+			<Rate type ='Gold'>0.200000</Rate>
 			<Type>AutoGather</Type>
 			<Active>1</Active>
 		</ProtoAction>
@@ -128561,6 +128561,8 @@
 		<Tech row ='1' page ='0' column ='0'>TechFishingBoat3</Tech>
 		<Tech row ='1' page ='0' column ='2'>IndiaTechVimana_Upgrade1</Tech>
 		<Tech row ='1' page ='0' column ='3'>IndiaTechFireShip_Upgrade1</Tech>
+		<Tech row ='1' page ='0' column ='0'>PVP_PersiaTechFishingBoat2</Tech>
+		<!--EDIT ADDED-->
 		<Tech row ='1' page ='0' column ='1'>PVP_TechUtilityBoat_Upgrade1</Tech>
 		<!--EDIT ADDED-->
 		<Flag>CollidesWithProjectiles</Flag>
@@ -130176,7 +130178,7 @@
 		<TrainPoints>19.0000</TrainPoints>
 		<Bounty>5.0000</Bounty>
 		<Cost resourcetype ='Food'>225.0000</Cost>
-		<Cost resourcetype ='Gold'>40.0000</Cost>
+		<Cost resourcetype ='Gold'>50.0000</Cost>
 		<CarryCapacity resourcetype ='Food'>100.0000</CarryCapacity>
 		<AllowedAge>2</AllowedAge>
 		<VisualScale>0.8800</VisualScale>
@@ -130227,7 +130229,7 @@
 		<Tactics>melee.tactics</Tactics>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<Damage>11.000000</Damage>
+			<Damage>12.000000</Damage>
 			<ROF>0.000000</ROF>
 			<DamageArea>2.000000</DamageArea>
 			<DamageFlags>GaiaEnemy</DamageFlags>
@@ -130318,10 +130320,10 @@
 		<Tactics>multiRanged.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>20.000000</Damage>
+			<Damage>17.000000</Damage>
 			<DamageBonus type ='In_SacredCow'>0.000100</DamageBonus>
 			<ROF>0.000000</ROF>
-			<MaxRange>22.000000</MaxRange>
+			<MaxRange>20.000000</MaxRange>
 			<DamageArea>1.000000</DamageArea>
 			<DamageFlags>GaiaEnemy</DamageFlags>
 			<DamageType>Ranged</DamageType>
@@ -130355,8 +130357,8 @@
 		<PortraitIcon>Celeste\UserInterface\Icons\Units\Indians\AvatarIJuggernaut_ua</PortraitIcon>
 		<RolloverTextID>500078</RolloverTextID>
 		<ShortRolloverTextID>500079</ShortRolloverTextID>
-		<InitialHitpoints>2070.0000</InitialHitpoints>
-		<MaxHitpoints>2070.0000</MaxHitpoints>
+		<InitialHitpoints>1920.0000</InitialHitpoints>
+		<MaxHitpoints>1920.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
 		<ConvertResist>0.8500</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
@@ -130395,7 +130397,7 @@
 		<UnitType>ConvertsHerds</UnitType>
 		<UnitType>AbstractHandCavalry</UnitType>
 		<UnitType>AbstractTransportable</UnitType>
-		<UnitType>UnitTypeCavalryHeavy1</UnitType>
+		<!-- <UnitType>UnitTypeCavalryHeavy1</UnitType> -->
 		<UnitType>ConvertableCavalry</UnitType>
 		<UnitType>EquipmentFilterMilitary</UnitType>
 		<Armor type ='Ranged' value ='0.4000'/>
@@ -130417,7 +130419,7 @@
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<Damage>30.000000</Damage>
-			<DamageBonus type ='Building'>5.000000</DamageBonus>
+			<DamageBonus type ='Building'>4.000000</DamageBonus>
 			<DamageBonus type ='In_SacredCow'>0.000100</DamageBonus>
 			<ROF>0.000000</ROF>
 			<DamageArea>4.000000</DamageArea>
@@ -133257,9 +133259,8 @@
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
-		<!-- TODO ADD PORTRAIT -->
-		<Icon>Celeste\UserInterface\Icons\Vanity\RomanBush01_ua</Icon>
-		<PortraitIcon>Celeste\UserInterface\Icons\Vanity\AvatarRomanBush01_ua</PortraitIcon>
+		<Icon>Celeste\UserInterface\Icons\Vanity\IndianBush01_ua</Icon>
+		<PortraitIcon>Celeste\UserInterface\Icons\Vanity\AvatarIndianBush01_ua</PortraitIcon>
 		<RolloverTextID>68349</RolloverTextID>
 		<ShortRolloverTextID>68348</ShortRolloverTextID>
 		<InitialHitpoints>10000.0000</InitialHitpoints>
@@ -133315,9 +133316,8 @@
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
-		<!-- TODO ADD PORTRAIT -->
-		<Icon>Celeste\UserInterface\Icons\Vanity\RomanBush02_ua</Icon>
-		<PortraitIcon>Celeste\UserInterface\Icons\Vanity\AvatarRomanBush02_ua</PortraitIcon>
+		<Icon>Celeste\UserInterface\Icons\Vanity\IndianBush02_ua</Icon>
+		<PortraitIcon>Celeste\UserInterface\Icons\Vanity\AvatarIndianBush02_ua</PortraitIcon>
 		<RolloverTextID>68353</RolloverTextID>
 		<ShortRolloverTextID>68352</ShortRolloverTextID>
 		<InitialHitpoints>10000.0000</InitialHitpoints>
@@ -133373,9 +133373,8 @@
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
-		<!-- TODO ADD PORTRAIT -->
-		<Icon>Celeste\UserInterface\Icons\Vanity\RomanFountain_ua</Icon>
-		<PortraitIcon>Celeste\UserInterface\Icons\Vanity\AvatarRomanFountain_ua</PortraitIcon>
+		<Icon>Celeste\UserInterface\Icons\Vanity\IndianFountain_ua</Icon>
+		<PortraitIcon>Celeste\UserInterface\Icons\Vanity\AvatarIndianFountain_ua</PortraitIcon>
 		<RolloverTextID>68357</RolloverTextID>
 		<ShortRolloverTextID>68356</ShortRolloverTextID>
 		<InitialHitpoints>10000.0000</InitialHitpoints>
@@ -133431,8 +133430,8 @@
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
-		<Icon>Celeste\UserInterface\Icons\Vanity\RomanPillar_ua</Icon>
-		<PortraitIcon>Celeste\UserInterface\Icons\Vanity\AvatarRomanPillar_ua</PortraitIcon>
+		<Icon>Celeste\UserInterface\Icons\Vanity\IndianPillar_ua</Icon>
+		<PortraitIcon>Celeste\UserInterface\Icons\Vanity\AvatarIndianPillar_ua</PortraitIcon>
 		<RolloverTextID>68361</RolloverTextID>
 		<ShortRolloverTextID>68360</ShortRolloverTextID>
 		<InitialHitpoints>10000.0000</InitialHitpoints>
@@ -133488,8 +133487,8 @@
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
-		<Icon>Celeste\UserInterface\Icons\Vanity\RomanStatue_ua</Icon>
-		<PortraitIcon>Celeste\UserInterface\Icons\Vanity\AvatarRomanStatue_ua</PortraitIcon>
+		<Icon>Celeste\UserInterface\Icons\Vanity\IndianStatue_ua</Icon>
+		<PortraitIcon>Celeste\UserInterface\Icons\Vanity\AvatarIndianStatue_ua</PortraitIcon>
 		<RolloverTextID>500156</RolloverTextID>
 		<ShortRolloverTextID>500156</ShortRolloverTextID>
 		<InitialHitpoints>10000.0000</InitialHitpoints>
@@ -135578,8 +135577,8 @@
 		<AnimFile>Celeste\CivIndian\Buildings\Capital\Decorations\WaterGazebo\WaterGazebo.xml</AnimFile>
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
-		<Icon>UserInterface\Icons\Vanity\Gazebo_EgyptSquare_ua</Icon>
-		<PortraitIcon>UserInterface\Icons\Vanity\AvatarGazebo_EgyptSquare_ua</PortraitIcon>
+		<Icon>Celeste\UserInterface\Icons\Vanity\IndianGazebo_ua</Icon>
+		<PortraitIcon>Celeste\UserInterface\Icons\Vanity\AvatarIndianGazebo_ua</PortraitIcon>
 		<RolloverTextID>500208</RolloverTextID>
 		<ShortRolloverTextID>500208</ShortRolloverTextID>
 		<InitialHitpoints>10000.0000</InitialHitpoints>
@@ -136962,7 +136961,8 @@
 		<!-- <MaxVelocity>15.0000</MaxVelocity> -->
 		<MovementType>air</MovementType>
 		<AnimFile>Equipment\Generic\Projectile_Torch.xml</AnimFile>
-		<Lifespan>3.0000</Lifespan>
+		<!-- <Lifespan>3.0000</Lifespan> -->
+		<Lifespan>0.6000</Lifespan>
 		<LOS>0.0000</LOS>
 		<VisualScale>1.0000</VisualScale>
 		<SoundFile>Proj_CatRock</SoundFile>
@@ -136989,8 +136989,8 @@
 	</Unit>
 	<Unit id ='2223' name ='CowIndian'>
 		<DBID>4077</DBID>
-		<DisplayNameID>51032</DisplayNameID>
-		<EditorNameID>51033</EditorNameID>
+		<DisplayNameID>500237</DisplayNameID>
+		<EditorNameID>500238</EditorNameID>
 		<ObstructionRadiusX>0.4900</ObstructionRadiusX>
 		<ObstructionRadiusZ>0.4900</ObstructionRadiusZ>
 		<FormationCategory>Protected</FormationCategory>
@@ -137002,9 +137002,9 @@
 		<AnimFile>Celeste\World\Animals\CowIndian\CowIndian.xml</AnimFile>
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
-		<Icon>UserInterface\Icons\Units\Gaia\Cow64_ua</Icon>
+		<Icon>Celeste\UserInterface\Icons\Units\Gaia\CowIndian64_ua</Icon>
 		<MinimapIcon>UserInterface\Icons\MiniMap\SmallUnitMinimapIcon_ua</MinimapIcon>
-		<PortraitIcon>UserInterface\Icons\Units\Gaia\AvatarCow_ua</PortraitIcon>
+		<PortraitIcon>Celeste\UserInterface\Icons\Units\Gaia\AvatarCowIndian_ua</PortraitIcon>
 		<SelectionPriority>10</SelectionPriority>
 		<RolloverTextID>51031</RolloverTextID>
 		<ShortRolloverTextID>51030</ShortRolloverTextID>
@@ -137044,8 +137044,19 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Tracked</Flag>
 		<Tactics>questConvert.tactics</Tactics>
+		<ProtoAction>
+			<Name>ShrineGather</Name>
+			<Rate type ='AbstractShrine'>0.040000</Rate>
+			<Active>0</Active>
+		</ProtoAction>
+		<ProtoAction>
+			<Name>AutoGather</Name>
+			<Rate type ='Gold'>0.030000</Rate>
+			<Type>AutoGather</Type>
+			<Active>0</Active>
+		</ProtoAction>
 	</Unit>
-    <Unit id ='2224' name ='Env_IndianBushV2'>
+	<Unit id ='2224' name ='Env_IndianBushV2'>
 		<DBID>4078</DBID>
 		<DisplayNameID>50184</DisplayNameID>
 		<EditorNameID>500199</EditorNameID>
@@ -137076,7 +137087,7 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Invulnerable</Flag>
 	</Unit>
-    <Unit id ='2225' name ='Env_IndianBushV3'>
+	<Unit id ='2225' name ='Env_IndianBushV3'>
 		<DBID>4079</DBID>
 		<DisplayNameID>50184</DisplayNameID>
 		<EditorNameID>500199</EditorNameID>
@@ -137107,7 +137118,7 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Invulnerable</Flag>
 	</Unit>
-    <Unit id ='2226' name ='Env_IndianSmallPlants'>
+	<Unit id ='2226' name ='Env_IndianSmallPlants'>
 		<DBID>4080</DBID>
 		<DisplayNameID>50184</DisplayNameID>
 		<EditorNameID>500199</EditorNameID>
@@ -137138,7 +137149,7 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Invulnerable</Flag>
 	</Unit>
-    <Unit id ='2227' name ='Env_IndianGrass'>
+	<Unit id ='2227' name ='Env_IndianGrass'>
 		<DBID>4081</DBID>
 		<DisplayNameID>50184</DisplayNameID>
 		<EditorNameID>500199</EditorNameID>
@@ -137169,7 +137180,7 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Invulnerable</Flag>
 	</Unit>
-    <Unit id ='2228' name ='Env_IndianMushroom'>
+	<Unit id ='2228' name ='Env_IndianMushroom'>
 		<DBID>4082</DBID>
 		<DisplayNameID>50184</DisplayNameID>
 		<EditorNameID>500199</EditorNameID>
@@ -137232,7 +137243,7 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>Invulnerable</Flag>
 	</Unit>
-    <Unit id ='2230' name ='Env_IndianFlowers'>
+	<Unit id ='2230' name ='Env_IndianFlowers'>
 		<DBID>4084</DBID>
 		<DisplayNameID>50008</DisplayNameID>
 		<EditorNameID>50009</EditorNameID>
@@ -137265,9 +137276,8 @@
 	</Unit>
 	<Unit id ='2231' name ='In_QG_BigMonkey'>
 		<DBID>4085</DBID>
-		<DisplayNameID>410066</DisplayNameID>
-		<EditorNameID>410067</EditorNameID>
-		<Trait1>ConEpicInf</Trait1>
+		<DisplayNameID>502122</DisplayNameID>
+		<EditorNameID>502123</EditorNameID>
 		<ObstructionRadiusX>0.4900</ObstructionRadiusX>
 		<ObstructionRadiusZ>0.4900</ObstructionRadiusZ>
 		<FormationCategory>Body</FormationCategory>
@@ -137279,10 +137289,10 @@
 		<CorpseDecalTime>0.0000</CorpseDecalTime>
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
-		<Icon>Celeste\UserInterface\Icons\Units\Romans\RLegionary64_ua</Icon>
-		<PortraitIcon>Celeste\UserInterface\Icons\Units\Romans\AvatarRLegionary_ua</PortraitIcon>
-		<RolloverTextID>410065</RolloverTextID>
-		<ShortRolloverTextID>410065</ShortRolloverTextID>
+		<Icon>Celeste\UserInterface\Icons\Units\Gaia\BigMonkey64_ua</Icon>
+		<PortraitIcon>Celeste\UserInterface\Icons\Units\Gaia\AvatarBigMonkey_ua</PortraitIcon>
+		<RolloverTextID>502124</RolloverTextID>
+		<ShortRolloverTextID>502125</ShortRolloverTextID>
 		<InitialHitpoints>2000.0000</InitialHitpoints>
 		<MaxHitpoints>2000.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
@@ -137290,8 +137300,8 @@
 		<TrainPoints>10.0000</TrainPoints>
 		<CarryCapacity resourcetype ='Food'>100.0000</CarryCapacity>
 		<AllowedAge>1</AllowedAge>
-		<VisualScale>1.0000</VisualScale>
-		<SoundFile>Gr_QG_Achilles</SoundFile>
+		<VisualScale>1.0500</VisualScale>
+		<SoundFile>Monkey_Big</SoundFile>
 		<Decay delay ='0.2500' duration ='0.1500'/>
 		<UnitType>LogicalTypeAnimalsAttack</UnitType>
 		<UnitType>LogicalTypeFailQuest</UnitType>
@@ -137300,7 +137310,6 @@
 		<UnitType>LogicalTypeNeededForVictory</UnitType>
 		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
 		<UnitType>LogicalTypeLandMilitary</UnitType>
-		<UnitType>LogicalTypeScout</UnitType>
 		<UnitType>LogicalTypeValidSPCUnitsDeadCondition</UnitType>
 		<UnitType>LogicalTypeGarrisonInShips</UnitType>
 		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
@@ -137317,8 +137326,8 @@
 		<UnitType>AbstractInfantry</UnitType>
 		<UnitType>CountsTowardMilitaryScore</UnitType>
 		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>AbstractTransportable</UnitType>
 		<UnitType>StandardConvertable</UnitType>
-		<UnitType>UnitTypeInfantryBasic1</UnitType>
 		<Armor type ='Hand' value ='0.5000'/>
 		<Armor type ='Siege' value ='0.3000'/>
 		<Armor type ='Ranged' value ='0.2000'/>
@@ -137338,7 +137347,7 @@
 			<Damage>50.000000</Damage>
 			<ROF>0.000000</ROF>
 			<DamageType>Hand</DamageType>
-			<ImpactEffect>effects\impacts\sword</ImpactEffect>
+			<ImpactEffect>effects\impacts\meleelite</ImpactEffect>
 			<DamageBonus type ='AbstractInfantry'>1.500000</DamageBonus>
 		</ProtoAction>
 	</Unit>
@@ -137406,8 +137415,8 @@
 		<DisplayNameID>502101</DisplayNameID>
 		<EditorNameID>502102</EditorNameID>
 		<UnitLevel>1</UnitLevel>
-		<ObstructionRadiusX>0.8900</ObstructionRadiusX>
-		<ObstructionRadiusZ>0.8900</ObstructionRadiusZ>
+		<ObstructionRadiusX>1.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.0000</ObstructionRadiusZ>
 		<FormationCategory>Body</FormationCategory>
 		<MaxVelocity>8.0000</MaxVelocity>
 		<MaxRunVelocity>12.0000</MaxRunVelocity>
@@ -137417,9 +137426,8 @@
 		<CorpseDecalTime>0.0000</CorpseDecalTime>
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
-		<!-- TODO ADD PORTRAIT -->
-		<Icon>Celeste\UserInterface\Icons\Units\Indians\IJuggernaut64_ua</Icon>
-		<PortraitIcon>Celeste\UserInterface\Icons\Units\Indians\AvatarIJuggernaut_ua</PortraitIcon>
+		<Icon>Celeste\UserInterface\Icons\Units\Indians\IIndianHero64_ua</Icon>
+		<PortraitIcon>Celeste\UserInterface\Icons\Units\Indians\AvatarIIndianHero_ua</PortraitIcon>
 		<RolloverTextID>502103</RolloverTextID>
 		<ShortRolloverTextID>502103</ShortRolloverTextID>
 		<InitialHitpoints>2000.0000</InitialHitpoints>
@@ -137450,12 +137458,13 @@
 		<UnitType>ConvertsHerds</UnitType>
 		<UnitType>AbstractTransportable</UnitType>
 		<UnitType>UnitTypeScout1</UnitType>
+		<UnitType>UnitTypeCavalryHeavy1</UnitType>
 		<!-- <UnitType>UnitTypeMobileStorehouse1</UnitType> -->
 		<Armor type ='Ranged' value ='0.2500'/>
 		<Armor type ='Hand' value ='0.2500'/>
 		<Armor type ='Cavalry' value ='0.2500'/>
-		<Tech row ='0' page ='0' column ='3'>IndianHero01_Boost01</Tech>
-		<Tech row ='0' page ='0' column ='4'>IndianHero01_Boost02</Tech>
+		<Tech row ='0' page ='0' column ='4'>IndianHero01_Boost01</Tech>
+		<Tech row ='0' page ='0' column ='3'>IndianHero01_Boost02</Tech>
 		<Tech row ='0' page ='0' column ='0'>IndianHero01_Action01_Unlock</Tech>
 		<Tech row ='0' page ='0' column ='1'>IndianHero01_Action02_Unlock</Tech>
 		<Flag>CollidesWithProjectiles</Flag>
@@ -137492,15 +137501,111 @@
 			<Name>Aura</Name>
 			<Active>0</Active>
 		</ProtoAction>
-		<ProtoAction>
-			<Name>BurningAttack</Name>
-			<Damage>50.000000</Damage>
-			<ROF>0.000000</ROF>
-			<MaxRange>3.000000</MaxRange>
-			<Active>0</Active>
-			<DamageArea>4.000000</DamageArea>
-			<DamageFlags>Gaia Enemy</DamageFlags>
-			<DamageType>Cavalry</DamageType>
-		</ProtoAction>
+	</Unit>
+	<Unit id ='2233' name ='Van_Cap_IndiaMonkey01'>
+		<DBID>4088</DBID>
+		<DisplayNameID>502128</DisplayNameID>
+		<EditorNameID>502129</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>0.5000</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.7500</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\CivGeneric\Decorations\IndianMonkeys\Monkey01.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>Celeste\UserInterface\Icons\Units\Indians\IMeleeMonkey64_ua</Icon>
+		<MinimapIcon>UserInterface\Icons\MiniMap\SmallUnitMinimapIcon_ua</MinimapIcon>
+		<PortraitIcon>Celeste\UserInterface\Icons\Units\Indians\AvatarIMeleeMonkey_ua</PortraitIcon>
+		<RolloverTextID>502126</RolloverTextID>
+		<ShortRolloverTextID>502127</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<VisualScale>1.5000</VisualScale>
+		<LOS>12.0000</LOS>
+		<BuildPoints>5.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>In_Inf_Monkey1</SoundFile>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>RotateInPlace</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>Tracked</Flag>
+		<Command>Delete</Command>
+	</Unit>
+	<Unit id ='2234' name ='Van_Cap_IndiaMonkey02'>
+		<DBID>4089</DBID>
+		<DisplayNameID>502132</DisplayNameID>
+		<EditorNameID>502133</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>0.5000</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.7500</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\CivGeneric\Decorations\IndianMonkeys\Monkey02.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>Celeste\UserInterface\Icons\Units\Indians\IRangedMonkey64_ua</Icon>
+		<MinimapIcon>UserInterface\Icons\MiniMap\SmallUnitMinimapIcon_ua</MinimapIcon>
+		<PortraitIcon>Celeste\UserInterface\Icons\Units\Indians\AvatarIRangedMonkey_ua</PortraitIcon>
+		<RolloverTextID>502130</RolloverTextID>
+		<ShortRolloverTextID>502131</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<VisualScale>1.5000</VisualScale>
+		<LOS>12.0000</LOS>
+		<BuildPoints>5.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>In_Inf_Monkey1</SoundFile>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>RotateInPlace</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>Tracked</Flag>
+		<Command>Delete</Command>
 	</Unit>
 </Proto>
