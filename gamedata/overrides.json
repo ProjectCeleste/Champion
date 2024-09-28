@@ -1099,12 +1099,20 @@
             [
                 {
                     "tech": "In_Ct_UnitMonkey1",
+                    "pos": {
+                        "r": 8,
+                        "c": 40
+                    },
                     "stats": {
                         "SnareResist": "0.50"
                     }
                 },
                 {
                     "tech": "In_Ct_UnitMonkey2",
+                    "pos": {
+                        "r": 5,
+                        "c": 40
+                    },
                     "stats": {
                         "SnareResist": "0.50"
                     }
@@ -1112,13 +1120,56 @@
             ],
             [
                 {
+                    "tech": "IndiaTechRMMonastery_2A",
+                    "pos": {
+                        "r": 1,
+                        "c": 23
+                    }
+                },
+                {
+                    "tech": "IndiaTechRMMonastery_2B",
+                    "pos": {
+                        "r": 1,
+                        "c": 18
+                    }
+                },
+                {
+                    "tech": "IndiaTechRMMonastery_2C",
+                    "pos": {
+                        "r": 1,
+                        "c": 28
+                    }
+                },
+                {
                     "tech": "In_Ct_UnitGuru1",
                     "stats": {
                         "ConvertResist": "2.00"
                     }
                 }
             ],
-            []
+            [
+                {
+                    "tech": "IndiaTechRMMonastery_3A",
+                    "pos": {
+                        "r": 2,
+                        "c": 18
+                    }
+                },
+                {
+                    "tech": "IndiaTechRMMonastery_3B",
+                    "pos": {
+                        "r": 2,
+                        "c": 23
+                    }
+                },
+                {
+                    "tech": "IndiaTechRMMonastery_3C",
+                    "pos": {
+                        "r": 2,
+                        "c": 28
+                    }
+                }
+            ]
         ]
     }
 }
