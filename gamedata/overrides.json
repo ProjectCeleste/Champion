@@ -1098,10 +1098,16 @@
             [],
             [
                 {
+                    "tech": "In_Ct_UnitSacredCow1",
+                    "pos": {
+                        "r": 5
+                    }
+                },
+                {
                     "tech": "In_Ct_UnitMonkey1",
                     "pos": {
-                        "r": 8,
-                        "c": 40
+                        "r": 10,
+                        "c": 36
                     },
                     "stats": {
                         "SnareResist": "0.50"
@@ -1110,7 +1116,7 @@
                 {
                     "tech": "In_Ct_UnitMonkey2",
                     "pos": {
-                        "r": 5,
+                        "r": 10,
                         "c": 40
                     },
                     "stats": {
