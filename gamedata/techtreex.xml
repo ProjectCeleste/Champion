@@ -50394,9 +50394,9 @@
 	<Tech name="IndiaTechMonastery1A" type="Normal">
 		<DBID>6666</DBID>
 		<DisplayNameID>501038</DisplayNameID>
-		<Cost resourcetype="Wood">150.0000</Cost>
-		<Cost resourcetype="Gold">150.0000</Cost>
-		<ResearchPoints>40.0000</ResearchPoints>
+		<Cost resourcetype="Wood">125.0000</Cost>
+		<Cost resourcetype="Gold">125.0000</Cost>
+		<ResearchPoints>20.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C08TechIndrasGift_ua</Icon>
 		<RolloverTextID>501039</RolloverTextID>
@@ -50432,9 +50432,9 @@
 	<Tech name="IndiaTechMonastery1B" type="Normal">
 		<DBID>6666</DBID>
 		<DisplayNameID>501040</DisplayNameID>
-		<Cost resourcetype="Food">150.0000</Cost>
-		<Cost resourcetype="Gold">150.0000</Cost>
-		<ResearchPoints>40.0000</ResearchPoints>
+		<Cost resourcetype="Food">125.0000</Cost>
+		<Cost resourcetype="Gold">125.0000</Cost>
+		<ResearchPoints>20.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C08TechIndrasProsperity_ua</Icon>
 		<RolloverTextID>501041</RolloverTextID>
@@ -50481,7 +50481,7 @@
 		<DisplayNameID>501042</DisplayNameID>
 		<Cost resourcetype="Wood">175.0000</Cost>
 		<Cost resourcetype="Gold">275.0000</Cost>
-		<ResearchPoints>60.0000</ResearchPoints>
+		<ResearchPoints>40.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C08TechVanisHaste_ua</Icon>
 		<RolloverTextID>501043</RolloverTextID>
@@ -50523,7 +50523,7 @@
 		<DisplayNameID>501044</DisplayNameID>
 		<Cost resourcetype="Wood">250.0000</Cost>
 		<Cost resourcetype="Gold">250.0000</Cost>
-		<ResearchPoints>60.0000</ResearchPoints>
+		<ResearchPoints>40.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C08TechVanisWisdom_ua</Icon>
 		<RolloverTextID>501045</RolloverTextID>
@@ -50562,7 +50562,7 @@
 		<DisplayNameID>501046</DisplayNameID>
 		<Cost resourcetype="Wood">275.0000</Cost>
 		<Cost resourcetype="Gold">175.0000</Cost>
-		<ResearchPoints>60.0000</ResearchPoints>
+		<ResearchPoints>40.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C08TechVanisGrip_ua</Icon>
 		<RolloverTextID>501047</RolloverTextID>
@@ -50617,7 +50617,7 @@
 		<DisplayNameID>501048</DisplayNameID>
 		<Cost resourcetype="Wood">600.0000</Cost>
 		<Cost resourcetype="Gold">600.0000</Cost>
-		<ResearchPoints>80.0000</ResearchPoints>
+		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C08TechAshokasWrath_ua</Icon>
 		<RolloverTextID>501049</RolloverTextID>
@@ -50661,7 +50661,7 @@
 		<DisplayNameID>501050</DisplayNameID>
 		<Cost resourcetype="Food">600.0000</Cost>
 		<Cost resourcetype="Gold">600.0000</Cost>
-		<ResearchPoints>80.0000</ResearchPoints>
+		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C08TechAshokasVirtue_ua</Icon>
 		<RolloverTextID>501051</RolloverTextID>
@@ -50704,7 +50704,7 @@
 		<Cost resourcetype="Food">400.0000</Cost>
 		<Cost resourcetype="Wood">400.0000</Cost>
 		<Cost resourcetype="Gold">400.0000</Cost>
-		<ResearchPoints>80.0000</ResearchPoints>
+		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C08TechAshokasWill_ua</Icon>
 		<RolloverTextID>501053</RolloverTextID>
@@ -51100,7 +51100,7 @@
 		<Flag>AgeUpgrade</Flag>
 		<Flag>IsAward</Flag>
 		<Prereqs>
-			<TechStatus status="Active">PVP_IndiaCapAge2</TechStatus>
+			<TechStatus status="Active">IndiaCapAge2</TechStatus>
 		</Prereqs>
 		<Effects>
 			<Effect type="SetAge">Age2</Effect>

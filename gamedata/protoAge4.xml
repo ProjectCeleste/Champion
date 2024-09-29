@@ -129950,7 +129950,7 @@
 			<Name>RangedAttack</Name>
 			<Damage>9.500000</Damage>
 			<ROF>0.000000</ROF>
-			<MaxRange>15.000000</MaxRange>
+			<MaxRange>20.000000</MaxRange>
 			<DamageType>Ranged</DamageType>
 			<MaxHeight>2.000000</MaxHeight>
 			<ImpactEffect>effects\impacts\meleelite</ImpactEffect>
@@ -136962,7 +136962,7 @@
 		<MovementType>air</MovementType>
 		<AnimFile>Equipment\Generic\Projectile_Torch.xml</AnimFile>
 		<!-- <Lifespan>3.0000</Lifespan> -->
-		<Lifespan>0.6000</Lifespan>
+		<Lifespan>1.8000</Lifespan>
 		<LOS>0.0000</LOS>
 		<VisualScale>1.0000</VisualScale>
 		<SoundFile>Proj_CatRock</SoundFile>

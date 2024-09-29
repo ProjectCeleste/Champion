@@ -1091,6 +1091,7 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="In_Bldg_MahoutCamp">
 		<BuildPoints>35.0000</BuildPoints>
+		<Cost resourcetype="Wood">275.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="In_Inf_GadaWarrior">
 		<TrainPoints>16.5000</TrainPoints>
@@ -3761,7 +3762,7 @@
 		<Cost resourcetype="Stone">1500.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="In_Bldg_Wonder">
-		<RolloverTextID>110243</RolloverTextID>
+		<RolloverTextID>110244</RolloverTextID>
 		<ShortRolloverTextID>110252</ShortRolloverTextID>
 		<BuildPoints>750.0000</BuildPoints>
 		<Cost resourcetype="Wood">1500.0000</Cost>
