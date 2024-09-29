@@ -1105,12 +1105,18 @@
                 },
                 {
                     "tech": "In_Ct_UnitMonkey1",
+                    "pos": {
+                        "r": 7
+                    },
                     "stats": {
                         "SnareResist": "0.50"
                     }
                 },
                 {
                     "tech": "In_Ct_UnitMonkey2",
+                    "pos": {
+                        "r": 7
+                    },
                     "stats": {
                         "SnareResist": "0.50"
                     }
