@@ -1096,7 +1096,26 @@
         ],
         "utility": [
             [],
-            [],
+            [
+                {
+                    "tech": "In_Ct_BldgShrine1",
+                    "pos": {
+                        "r": 0
+                    }
+                },
+                {
+                    "tech": "In_Ct_UnitMonkey1",
+                    "stats": {
+                        "SnareResist": "0.50"
+                    }
+                },
+                {
+                    "tech": "In_Ct_UnitMonkey2",
+                    "stats": {
+                        "SnareResist": "0.50"
+                    }
+                }
+            ],
             [
                 {
                     "tech": "In_Ct_UnitGuru1",
