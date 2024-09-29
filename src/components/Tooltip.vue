@@ -1,7 +1,8 @@
 <template>
   <div class="tooltip">
     <div class="tooltip-header">
-      <img :src="require(`../assets/img/Art/${icon}`)" class="tooltip-icon" />
+      <img v-if="icon" :src="require(`../assets/img/Art/${icon}`)" class="tooltip-icon" />
+      <img v-else src="https://via.placeholder.com/64" class="tooltip-icon" />
       <div class="tooltip-header-text">
         <span class="tooltip-title">{{ title }}</span>
         <div class="tooltip-cost">

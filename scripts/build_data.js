@@ -61,7 +61,6 @@ for (let key in constants.civs) {
 }
 
 function parseTech(e, tech, data) {
-
     const override = helpers.findByAttributeValue(pvpOverrides, 'name', tech)
 
     if (override) {
@@ -390,7 +389,7 @@ for (let keyCiv in overrides) {
     }
 }
 
-helpers.removeTechAttribute(data)
+// helpers.removeTechAttribute(data)
 
 helpers.save(highlightedWords, './src/highlight.json')
 helpers.save(data, './src/data.json')

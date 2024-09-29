@@ -1,9 +1,11 @@
 <template>
   <div class="techtree-element" @mouseleave="onMouseLeave" @mousemove="onMouseMove">
     <img
+      v-if="item.title && item.icon"
       :src="require(`../assets/img/Art/${item.icon}`)"
       :class="{'small-bldg-img': item.title.indexOf('Farm') != -1 || item.title.indexOf('Gold Mine') != -1 || item.title.indexOf('Millarium') != -1  || item.title.indexOf('Plantation') != -1}"
     />
+    <img v-else src="https://via.placeholder.com/64"/>
   </div>
 </template>
 <script>

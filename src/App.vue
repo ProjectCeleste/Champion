@@ -3,7 +3,7 @@
         <router-view/>
         <keep-alive>
             <tooltip v-if="hover"
-                :title="item.title"
+                :title="item.title || item.tech || 'undefined'"
                 :icon="item.iconHover"
                 :description="item.desc"
                 :type="item.type"
