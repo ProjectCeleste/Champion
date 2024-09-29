@@ -84,6 +84,18 @@ module.exports = {
         array[indexR] = array[indexWR]
         array[indexWR] = tmp
     },
+    parseCivSpecific(string, civId) {
+        if (string.includes(`{${civId}^`)) {
+            string = string.replace(/\{E\^(.*?)\^\}/g, '')
+                .replace(new RegExp(`\\{${civId}\\^(.*?)\\^\\}`, 'g'), '$1')
+                .replace(/\{C[0-9]{2}\^(.*?)\^\}/g, '')
+        } else {
+            string = string.replace(/\{E\^(.*?)\^\}/g, '$1')
+                .replace(/\{C[0-9]{2}\^(.*?)\^\}/g, '')
+                
+        }
+        return string
+    },
     parseUpgrade(string) {
         string = string.replace(/&lt;color=0\.32 0\.65 1\.0&gt;(.*?)&lt;\/color&gt;/g, "$1").replace(/\\n/g, '<br>')
         const positive = string.match(/&lt;color=0\.0 1\.0 0\.0&gt;((.+|(?!&lt;color=))?)&lt;\/color&gt;/)
@@ -110,15 +122,8 @@ module.exports = {
         return string
     },
     parseDescription(string, civId) {
-        if (string.includes(`{${civId}^`)) {
-            string = string.replace(/\{E\^(.*?)\^\}/g, '')
-                .replace(new RegExp(`\\{${civId}\\^(.*?)\\^\\}`, 'g'), '$1')
-                .replace(/\{C[0-9]{2}\^(.*?)\^\}/g, '')
-        } else {
-            string = string.replace(/\{C[0-9]{2}\^(.*?)\^\}/g, '')
-                .replace(/\{E\^(.*?)\^\}/g, '$1')
-        }
-        return string.replace(/&lt;color=1\.0 0\.0 0\.0&gt;(.*?)&lt;\/color&gt;/g, '<span class="text-negative">$1</span>')
+        return this.parseCivSpecific(string, civId)
+                    .replace(/&lt;color=1\.0 0\.0 0\.0&gt;(.*?)&lt;\/color&gt;/g, '<span class="text-negative">$1</span>')
                     .replace(/&lt;color=0\.0 1\.0 0\.0&gt;(.*?)&lt;\/color&gt;/g, '<span class="text-positive">$1</span>')
                     .replace(/&lt;color=1\.0 1\.0 0\.0&gt;(.*?)&lt;\/color&gt;/g, '<span class="text-neutral">$1</span>')
                     .replace(/&lt;color=0\.94 0\.51 0\.23&gt;(.*?)&lt;\/color&gt;/g, '<span class="text-bronze">$1</span>')

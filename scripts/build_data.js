@@ -149,7 +149,7 @@ function parseTech(e, tech, data) {
             gold  = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'Gold')
             stone = helpers.findByAttributeValue(info.Cost, 'resourcetype', 'Stone')
             time = info.ResearchPoints
-            const split = description['#text'].split('*')
+            const split = helpers.parseCivSpecific(description['#text'], constants.civs[civ.toLowerCase()]).split('*')
             description = split[0].replace(/&lt;color=0\.32 0\.65 1\.0&gt;(.*?)&lt;\/color&gt;/g, "$1")
 
             for (let i = 1; i < split.length; i++) {
