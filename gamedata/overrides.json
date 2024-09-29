@@ -1100,7 +1100,13 @@
                 {
                     "tech": "In_Ct_BldgShrine1",
                     "pos": {
-                        "r": 0
+                        "r": 0.5
+                    }
+                },
+                {
+                    "tech": "In_Ct_UnitSacredCow1",
+                    "pos": {
+                        "r": 1.5
                     }
                 },
                 {
