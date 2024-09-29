@@ -1104,18 +1104,6 @@
                     }
                 },
                 {
-                    "tech": "In_Ct_UnitMonkey1",
-                    "stats": {
-                        "SnareResist": "0.50"
-                    }
-                },
-                {
-                    "tech": "In_Ct_UnitMonkey2",
-                    "stats": {
-                        "SnareResist": "0.50"
-                    }
-                },
-                {
                     "tech": "IndiaTechRMMonastery_1A",
                     "cost":{
                         "food":0,
@@ -1197,6 +1185,18 @@
                 }
             ],
             [
+                {
+                    "tech": "In_Ct_UnitMonkey1",
+                    "stats": {
+                        "SnareResist": "0.50"
+                    }
+                },
+                {
+                    "tech": "In_Ct_UnitMonkey2",
+                    "stats": {
+                        "SnareResist": "0.50"
+                    }
+                },
                 {
                     "tech": "In_Ct_UnitGuru1",
                     "stats": {
