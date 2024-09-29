@@ -1186,18 +1186,6 @@
             ],
             [
                 {
-                    "tech": "In_Ct_UnitMonkey1",
-                    "stats": {
-                        "SnareResist": "0.50"
-                    }
-                },
-                {
-                    "tech": "In_Ct_UnitMonkey2",
-                    "stats": {
-                        "SnareResist": "0.50"
-                    }
-                },
-                {
                     "tech": "In_Ct_UnitGuru1",
                     "stats": {
                         "ConvertResist": "2.00"
