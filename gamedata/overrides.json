@@ -1104,29 +1104,95 @@
                     }
                 },
                 {
-                    "tech": "In_Ct_UnitSacredCow1",
-                    "pos": {
-                        "r": 5
-                    }
-                },
-                {
                     "tech": "In_Ct_UnitMonkey1",
-                    "pos": {
-                        "r": 8,
-                        "c": 36
-                    },
                     "stats": {
                         "SnareResist": "0.50"
                     }
                 },
                 {
                     "tech": "In_Ct_UnitMonkey2",
-                    "pos": {
-                        "r": 8,
-                        "c": 40
-                    },
                     "stats": {
                         "SnareResist": "0.50"
+                    }
+                },
+                {
+                    "tech": "IndiaTechRMMonastery_1A",
+                    "cost":{
+                        "food":0,
+                        "wood":125,
+                        "gold":125,
+                        "stone":0,
+                        "time":20
+                    }
+                },
+                {
+                    "tech": "IndiaTechRMMonastery_1B",
+                    "cost":{
+                        "food":125,
+                        "wood":0,
+                        "gold":125,
+                        "stone":0,
+                        "time":20
+                    }
+                },
+                {
+                    "tech": "IndiaTechRMMonastery_2A",
+                    "cost":{
+                        "food":0,
+                        "wood":175,
+                        "gold":275,
+                        "stone":0,
+                        "time":40
+                    }
+                },
+                {
+                    "tech": "IndiaTechRMMonastery_2B",
+                    "cost":{
+                        "food":0,
+                        "wood":250,
+                        "gold":250,
+                        "stone":0,
+                        "time":40
+                    }
+                },
+                {
+                    "tech": "IndiaTechRMMonastery_2C",
+                    "cost":{
+                        "food":0,
+                        "wood":275,
+                        "gold":175,
+                        "stone":0,
+                        "time":40
+                    }
+                },
+                {
+                    "tech": "IndiaTechRMMonastery_3A",
+                    "cost":{
+                        "food":600,
+                        "wood":0,
+                        "gold":600,
+                        "stone":0,
+                        "time":60
+                    }
+                },
+                {
+                    "tech": "IndiaTechRMMonastery_3B",
+                    "cost":{
+                        "food":0,
+                        "wood":600,
+                        "gold":600,
+                        "stone":0,
+                        "time":60
+                    }
+                },
+                {
+                    "tech": "IndiaTechRMMonastery_3C",
+                    "cost":{
+                        "food":400,
+                        "wood":400,
+                        "gold":400,
+                        "stone":0,
+                        "time":60
                     }
                 }
             ],
