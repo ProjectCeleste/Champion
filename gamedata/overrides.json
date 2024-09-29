@@ -1098,12 +1098,6 @@
             [],
             [
                 {
-                    "tech": "In_Ct_BldgShrine1",
-                    "pos": {
-                        "r": 0
-                    }
-                },
-                {
                     "tech": "IndiaTechRMMonastery_1A",
                     "cost":{
                         "food":0,
