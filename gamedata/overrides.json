@@ -1098,6 +1098,12 @@
             [],
             [
                 {
+                    "tech": "In_Ct_BldgShrine1",
+                    "pos": {
+                        "r": 0
+                    }
+                },
+                {
                     "tech": "In_Ct_UnitSacredCow1",
                     "pos": {
                         "r": 5
@@ -1106,7 +1112,7 @@
                 {
                     "tech": "In_Ct_UnitMonkey1",
                     "pos": {
-                        "r": 16,
+                        "r": 8,
                         "c": 36
                     },
                     "stats": {
@@ -1116,7 +1122,7 @@
                 {
                     "tech": "In_Ct_UnitMonkey2",
                     "pos": {
-                        "r": 16,
+                        "r": 8,
                         "c": 40
                     },
                     "stats": {
