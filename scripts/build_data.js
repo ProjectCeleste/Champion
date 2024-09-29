@@ -274,7 +274,7 @@ function parseTech(e, tech, data) {
             tech: tech,
             title: locid['#text'].replace(/&apos;/g, '\''),
             type: type,
-            desc: helpers.parseDescription(description),
+            desc: helpers.parseDescription(description, constants.civs[civ.toLowerCase()]),
             icon: e.icon.replace(/\\/g, '/') + '_Normal_ua.webp',
             iconHover: (isUpgrade ?
                             info.Icon.replace(/\\/g, '/').replace(/Techs/g, 'techs') :
