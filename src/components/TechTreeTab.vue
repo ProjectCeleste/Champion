@@ -79,7 +79,7 @@ $maxcol: 58;
   left: (6.5 / $maxcol) * 100%;
 }
 
-$maxrow: 8;
+$maxrow: 7;
 @for $i from 1 through $maxrow {
   .tt-row-#{$i} {
     top: (($i - 1) / $maxrow) * 100%;
