@@ -1100,19 +1100,19 @@
                 {
                     "tech": "In_Ct_BldgShrine1",
                     "pos": {
-                        "r": 0.0
+                        "r": 0
                     }
                 },
                 {
                     "tech": "In_Ct_UnitSacredCow1",
                     "pos": {
-                        "r": 4
+                        "r": 4.5
                     }
                 },
                 {
                     "tech": "In_Ct_UnitMonkey1",
                     "pos": {
-                        "r": 7
+                        "r": 7.5
                     },
                     "stats": {
                         "SnareResist": "0.50"
@@ -1121,7 +1121,7 @@
                 {
                     "tech": "In_Ct_UnitMonkey2",
                     "pos": {
-                        "r": 7
+                        "r": 7.5
                     },
                     "stats": {
                         "SnareResist": "0.50"
@@ -1130,21 +1130,21 @@
                 {
                     "tech": "IndiaTechSacredCow1",
                     "pos": {
-                        "r": 3.5,
+                        "r": 2,
                         "c": 40
                     }
                 },
                 {
                     "tech": "IndiaTechMonkey1",
                     "pos": {
-                        "r": 3.5,
+                        "r": 2,
                         "c": 36
                     }
                 },
                 {
                     "tech": "IndiaTechPlantation1",
                     "pos": {
-                        "r": 7.5,
+                        "r": 7,
                         "c": 38
                     }
                 }
