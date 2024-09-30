@@ -1126,6 +1126,27 @@
                     "stats": {
                         "SnareResist": "0.50"
                     }
+                },
+                {
+                    "tech": "IndiaTechSacredCow1",
+                    "pos": {
+                        "r": 3.5,
+                        "c": 40
+                    }
+                },
+                {
+                    "tech": "IndiaTechMonkey1",
+                    "pos": {
+                        "r": 3.5,
+                        "c": 36
+                    }
+                },
+                {
+                    "tech": "IndiaTechPlantation1",
+                    "pos": {
+                        "r": 7.5,
+                        "c": 38
+                    }
                 }
             ],
             [
