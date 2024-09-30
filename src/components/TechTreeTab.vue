@@ -79,11 +79,31 @@ $maxcol: 58;
   left: (6.5 / $maxcol) * 100%;
 }
 
-$maxrow: 7;
+$maxrow: 9;
 @for $i from 1 through $maxrow {
   .tt-row-#{$i} {
     top: (($i - 1) / $maxrow) * 100%;
   }
+}
+
+.tt-row-0 {
+  top: 0;
+}
+
+.tt-row-0-5 {
+  top: ((0.5 - 1) / $maxrow) * 100%;
+}
+
+.tt-row-1-5 {
+  top: ((1.5 - 1) / $maxrow) * 100%;
+}
+
+.tt-row-2-5 {
+  top: ((2.5 - 1) / $maxrow) * 100%;
+}
+
+.tt-row-3-5 {
+  top: ((3.5 - 1) / $maxrow) * 100%;
 }
 
 .tt-row-4-5 {
@@ -92,6 +112,14 @@ $maxrow: 7;
 
 .tt-row-5-5 {
   top: ((5.5 - 1) / $maxrow) * 100%;
+}
+
+.tt-row-6-5 {
+  top: ((6.5 - 1) / $maxrow) * 100%;
+}
+
+.tt-row-7-5 {
+  top: ((7.5 - 1) / $maxrow) * 100%;
 }
 
 .tt-row-8-5 {
