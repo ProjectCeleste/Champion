@@ -1028,13 +1028,19 @@
                     "stats": {
                         "ConvertResist": "2.00"
                     }
+                },
+                {
+                    "tech": "In_Ct_UnitJuggernaut1",
+                    "stats": {
+                        "SnareResist": "0.25"
+                    }
                 }
             ],
             [
                 {
                     "tech": "In_Ct_UnitJuggernaut1",
                     "stats": {
-                        "ConvertResist": "0.85",
+                        "ConvertResist": "0.90",
                         "SnareResist": "0.25"
                     }
                 },
