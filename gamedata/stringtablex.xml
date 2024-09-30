@@ -21220,7 +21220,7 @@
 		<string _locid="501026">War Elephant Champion</string>
 		<string _locid="501027">Improves &lt;color=0.32 0.65 1.0&gt;War Elephant&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Ignore Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
 		<string _locid="501028">Elephant Archer Champion</string>
-		<string _locid="501029">Improves &lt;color=0.32 0.65 1.0&gt;Elephant Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1 Damage Area&lt;/color&gt;</string>
+		<string _locid="501029">Improves &lt;color=0.32 0.65 1.0&gt;Elephant Archer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+30% Snare&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1 Damage Area&lt;/color&gt;</string>
 		<string _locid="501030">Juggernaut Champion</string>
 		<string _locid="501031">Improves &lt;color=0.32 0.65 1.0&gt;Juggernaut&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Melee-Infantry Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Snare Immunity&lt;/color&gt;</string>
 		<string _locid="501032">Ram Champion</string>
@@ -21261,7 +21261,7 @@
 		<string _locid="501063">Karma</string>
 		<string _locid="501064">Improves &lt;color=0.32 0.65 1.0&gt;Sacred Cow&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Shrine&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+0.05 Gold Per Second&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Sacred Cow&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Shrine&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;</string>
 		<string _locid="501065">Bountiful Harvest</string>
-		<string _locid="501066">Improves &lt;color=0.32 0.65 1.0&gt;Plantation&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-25% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1 Gatherer Limit&lt;/color&gt;</string>
+		<string _locid="501066">Improves &lt;color=0.32 0.65 1.0&gt;Plantation&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-20% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1 Gatherer Limit&lt;/color&gt;</string>
 		<string _locid="501067">Mahout Mastery</string>
 		<string _locid="501068">Improves &lt;color=0.32 0.65 1.0&gt;War Elephant&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Elephant Archer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Juggernaut&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
 		<!-- Economy Upgrade Civ-Specific Texts -->
@@ -21361,7 +21361,7 @@
 		<string _locid="502035">Ashoka the Great</string>
 		<string _locid="502036">Juggernauts cost one less population</string>
 		<string _locid="502037">Chanakya</string>
-		<string _locid="502038">Gurus can no longer convert, but gain the ability to heal in a large area in combat</string>
+		<string _locid="502038">Gurus can no longer convert, but gain the ability to heal at a slower rate in a large area in combat</string>
 		<string _locid="502039">Chandragupta Maurya</string>
 		<string _locid="502040">War Elephants deal 10% more damage and an additional 50% bonus damage against buildings, Elephant Archers attack and move 10% faster</string>
 		<!-- == -->

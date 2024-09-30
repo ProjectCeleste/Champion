@@ -10340,12 +10340,12 @@
 		<!-- EDIT ADDED -->
 		<ProtoAction>
 			<Name>ShrineGather</Name>
-			<Rate type ='AbstractShrine'>0.040000</Rate>
+			<Rate type ='AbstractShrine'>0.100000</Rate>
 			<Active>0</Active>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>AutoGather</Name>
-			<Rate type ='Gold'>0.030000</Rate>
+			<Rate type ='Gold'>0.060000</Rate>
 			<Type>AutoGather</Type>
 			<Active>0</Active>
 		</ProtoAction>
@@ -28444,12 +28444,12 @@
 		<!-- EDIT ADDED -->
 		<ProtoAction>
 			<Name>ShrineGather</Name>
-			<Rate type ='AbstractShrine'>0.040000</Rate>
+			<Rate type ='AbstractShrine'>0.100000</Rate>
 			<Active>0</Active>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>AutoGather</Name>
-			<Rate type ='Gold'>0.030000</Rate>
+			<Rate type ='Gold'>0.060000</Rate>
 			<Type>AutoGather</Type>
 			<Active>0</Active>
 		</ProtoAction>
@@ -38729,12 +38729,12 @@
 		<!-- EDIT ADDED -->
 		<ProtoAction>
 			<Name>ShrineGather</Name>
-			<Rate type ='AbstractShrine'>0.040000</Rate>
+			<Rate type ='AbstractShrine'>0.100000</Rate>
 			<Active>0</Active>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>AutoGather</Name>
-			<Rate type ='Gold'>0.030000</Rate>
+			<Rate type ='Gold'>0.060000</Rate>
 			<Type>AutoGather</Type>
 			<Active>0</Active>
 		</ProtoAction>
@@ -52615,12 +52615,12 @@
 		<!-- EDIT ADDED -->
 		<ProtoAction>
 			<Name>ShrineGather</Name>
-			<Rate type ='AbstractShrine'>0.040000</Rate>
+			<Rate type ='AbstractShrine'>0.100000</Rate>
 			<Active>0</Active>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>AutoGather</Name>
-			<Rate type ='Gold'>0.030000</Rate>
+			<Rate type ='Gold'>0.060000</Rate>
 			<Type>AutoGather</Type>
 			<Active>0</Active>
 		</ProtoAction>
@@ -65120,7 +65120,7 @@
 		<!-- EDIT ADDED -->
 		<ProtoAction>
 			<Name>ShrineGather</Name>
-			<Rate type ='AbstractShrine'>0.040000</Rate>
+			<Rate type ='AbstractShrine'>0.100000</Rate>
 			<Active>0</Active>
 		</ProtoAction>
 		<ProtoAction>
@@ -99552,12 +99552,12 @@
 		<!-- EDIT ADDED -->
 		<ProtoAction>
 			<Name>ShrineGather</Name>
-			<Rate type ='AbstractShrine'>0.040000</Rate>
+			<Rate type ='AbstractShrine'>0.100000</Rate>
 			<Active>0</Active>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>AutoGather</Name>
-			<Rate type ='Gold'>0.030000</Rate>
+			<Rate type ='Gold'>0.060000</Rate>
 			<Type>AutoGather</Type>
 			<Active>0</Active>
 		</ProtoAction>
@@ -99628,12 +99628,12 @@
 		<!-- EDIT ADDED -->
 		<ProtoAction>
 			<Name>ShrineGather</Name>
-			<Rate type ='AbstractShrine'>0.040000</Rate>
+			<Rate type ='AbstractShrine'>0.100000</Rate>
 			<Active>0</Active>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>AutoGather</Name>
-			<Rate type ='Gold'>0.030000</Rate>
+			<Rate type ='Gold'>0.060000</Rate>
 			<Type>AutoGather</Type>
 			<Active>0</Active>
 		</ProtoAction>
@@ -99704,12 +99704,12 @@
 		<!-- EDIT ADDED -->
 		<ProtoAction>
 			<Name>ShrineGather</Name>
-			<Rate type ='AbstractShrine'>0.040000</Rate>
+			<Rate type ='AbstractShrine'>0.100000</Rate>
 			<Active>0</Active>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>AutoGather</Name>
-			<Rate type ='Gold'>0.030000</Rate>
+			<Rate type ='Gold'>0.060000</Rate>
 			<Type>AutoGather</Type>
 			<Active>0</Active>
 		</ProtoAction>
@@ -110798,12 +110798,12 @@
 		<!-- EDIT ADDED -->
 		<ProtoAction>
 			<Name>ShrineGather</Name>
-			<Rate type ='AbstractShrine'>0.040000</Rate>
+			<Rate type ='AbstractShrine'>0.100000</Rate>
 			<Active>0</Active>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>AutoGather</Name>
-			<Rate type ='Gold'>0.030000</Rate>
+			<Rate type ='Gold'>0.060000</Rate>
 			<Type>AutoGather</Type>
 			<Active>0</Active>
 		</ProtoAction>
@@ -124458,7 +124458,8 @@
 		<MovementType>land</MovementType>
 		<TurnRate>10.0000</TurnRate>
 		<WanderDistance>4</WanderDistance>
-		<AnimFile>World\Animals\Pig\Pig.xml</AnimFile>
+		<!-- World\Animals\Pig\Pig.xml-->
+		<AnimFile>World\Resources\Pig\Pig.xml</AnimFile>
 		<ImpactType>Flesh</ImpactType>
 		<PhysicsInfo>dude</PhysicsInfo>
 		<Icon>UserInterface\Icons\Units\Gaia\Pig64_ua</Icon>
@@ -124512,12 +124513,12 @@
 		<!-- EDIT ADDED -->
 		<ProtoAction>
 			<Name>ShrineGather</Name>
-			<Rate type ='AbstractShrine'>0.040000</Rate>
+			<Rate type ='AbstractShrine'>0.100000</Rate>
 			<Active>0</Active>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>AutoGather</Name>
-			<Rate type ='Gold'>0.030000</Rate>
+			<Rate type ='Gold'>0.060000</Rate>
 			<Type>AutoGather</Type>
 			<Active>0</Active>
 		</ProtoAction>
@@ -128001,7 +128002,7 @@
 		<BuildPoints>50.0000</BuildPoints>
 		<BuildLimit>3</BuildLimit>
 		<Bounty>4.0000</Bounty>
-		<Cost resourcetype ='Wood'>250.0000</Cost>
+		<Cost resourcetype ='Wood'>150.0000</Cost>
 		<InitialResource resourcetype ='Gold'>999.0000</InitialResource>
 		<CarryCapacity resourcetype ='Gold'>100.0000</CarryCapacity>
 		<ResourceSubType>Gold</ResourceSubType>
@@ -129626,7 +129627,7 @@
 		<TrainPoints>11.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
 		<Cost resourcetype ='Food'>30.0000</Cost>
-		<Cost resourcetype ='Gold'>20.0000</Cost>
+		<Cost resourcetype ='Gold'>25.0000</Cost>
 		<AllowedAge>0</AllowedAge>
 		<VisualScale>1.0000</VisualScale>
 		<SoundFile>In_Inf_Spearman</SoundFile>
@@ -130137,7 +130138,7 @@
 		<Tactics>ranged.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>39.000000</Damage>
+			<Damage>38.000000</Damage>
 			<ROF>0.000000</ROF>
 			<MaxRange>15.000000</MaxRange>
 			<DamageType>Ranged</DamageType>
@@ -130360,7 +130361,7 @@
 		<InitialHitpoints>1920.0000</InitialHitpoints>
 		<MaxHitpoints>1920.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
-		<ConvertResist>0.8500</ConvertResist>
+		<ConvertResist>0.9000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>39.0000</TrainPoints>
 		<TargetSpeedBoostResist>1.3333</TargetSpeedBoostResist>
@@ -130775,11 +130776,11 @@
 		<Tactics>questConvert.tactics</Tactics>
 		<ProtoAction>
 			<Name>ShrineGather</Name>
-			<Rate type ='AbstractShrine'>0.080000</Rate>
+			<Rate type ='AbstractShrine'>0.180000</Rate>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>AutoGather</Name>
-			<Rate type ='Gold'>0.070000</Rate>
+			<Rate type ='Gold'>0.120000</Rate>
 			<Type>AutoGather</Type>
 			<Active>0</Active>
 		</ProtoAction>
@@ -137046,12 +137047,12 @@
 		<Tactics>questConvert.tactics</Tactics>
 		<ProtoAction>
 			<Name>ShrineGather</Name>
-			<Rate type ='AbstractShrine'>0.040000</Rate>
+			<Rate type ='AbstractShrine'>0.100000</Rate>
 			<Active>0</Active>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>AutoGather</Name>
-			<Rate type ='Gold'>0.030000</Rate>
+			<Rate type ='Gold'>0.060000</Rate>
 			<Type>AutoGather</Type>
 			<Active>0</Active>
 		</ProtoAction>

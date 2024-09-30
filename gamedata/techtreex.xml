@@ -35190,6 +35190,18 @@
 			<Effect type="Data" amount="150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">Gr_Civ_Caravan</Target>
 			</Effect>
+			<Effect type="Data" action="ShrineGather" amount="0.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Assign">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+			<Effect type="Data" action="ShrineGather" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Assign">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="PVP_Eg_Ct_BldgTownCenter1" type="Normal">
@@ -35243,6 +35255,18 @@
 			<Effect type="Data" amount="150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">Eg_Civ_Caravan</Target>
 			</Effect>
+			<Effect type="Data" action="ShrineGather" amount="0.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Assign">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+			<Effect type="Data" action="ShrineGather" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Assign">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="PVP_Pe_Ct_BldgTownCenter1" type="Normal">
@@ -35273,6 +35297,18 @@
 			</Effect>
 			<Effect type="Data" amount="150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">Pe_Civ_Caravan</Target>
+			</Effect>
+			<Effect type="Data" action="ShrineGather" amount="0.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Assign">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+			<Effect type="Data" action="ShrineGather" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Assign">
+				<Target type="ProtoUnit">Herdable</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -35308,6 +35344,18 @@
 			</Effect>
 			<Effect type="Data" action="Charge" amount="1.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
 				<Target type="ProtoUnit">Ce_Inf_WoadRaider</Target>
+			</Effect>
+			<Effect type="Data" action="ShrineGather" amount="0.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Assign">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+			<Effect type="Data" action="ShrineGather" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Assign">
+				<Target type="ProtoUnit">Herdable</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -35389,6 +35437,18 @@
 			<Effect type="Data" amount="150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Civ_Caravan</Target>
 			</Effect>
+			<Effect type="Data" action="ShrineGather" amount="0.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Assign">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+			<Effect type="Data" action="ShrineGather" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Assign">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="PVP_No_Ct_BldgTownCenter1" type="Normal">
@@ -35420,6 +35480,18 @@
 			</Effect>
 			<Effect type="Data" amount="150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">No_Civ_Caravan</Target>
+			</Effect>
+			<Effect type="Data" action="ShrineGather" amount="0.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Assign">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+			<Effect type="Data" action="ShrineGather" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Assign">
+				<Target type="ProtoUnit">Herdable</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -39350,6 +39422,18 @@
 			</Effect>
 			<Effect type="Data" amount="150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">Ro_Civ_Caravan</Target>
+			</Effect>
+			<Effect type="Data" action="ShrineGather" amount="0.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.0000" scaling="0.0000" subtype="ActionEnable" relativity="Absolute">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+			<Effect type="Data" action="AutoGather" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Assign">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+			<Effect type="Data" action="ShrineGather" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Assign">
+				<Target type="ProtoUnit">Herdable</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -49368,12 +49452,18 @@
 			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="1.6666" scaling="0.0000" subtype="Haste" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.5000" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="0.6666" scaling="0.0000" subtype="Damage" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+			<!-- <Effect type="Data" action="RangedAttack" amount="1.6666" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
 			</Effect>
 			<Effect type="Data" action="RangedAttack" amount="0.5999" scaling="0.0000" subtype="Damage" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
-			</Effect>
+			</Effect> -->
 		</Effects>
 	</Tech>
 	<Tech name="In_Ct_UnitWarElephant1" type="Normal">
@@ -50218,6 +50308,9 @@
 			<Effect type="Data" action="RangedAttack" amount="1.0000" scaling="0.0000" subtype="DamageArea" relativity="Absolute">
 				<Target type="ProtoUnit">In_Arc_ElephantArcher</Target>
 			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="0.6900" scaling="0.0000" subtype="TargetSpeedBoost" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_ElephantArcher</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="IndiaTechJuggernaut_Upgrade1" type="Normal">
@@ -50479,8 +50572,8 @@
 	<Tech name="IndiaTechMonastery2A" type="Normal">
 		<DBID>6666</DBID>
 		<DisplayNameID>501042</DisplayNameID>
-		<Cost resourcetype="Wood">175.0000</Cost>
-		<Cost resourcetype="Gold">275.0000</Cost>
+		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Gold">250.0000</Cost>
 		<ResearchPoints>40.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C08TechVanisHaste_ua</Icon>
@@ -50521,8 +50614,8 @@
 	<Tech name="IndiaTechMonastery2B" type="Normal">
 		<DBID>6666</DBID>
 		<DisplayNameID>501044</DisplayNameID>
-		<Cost resourcetype="Wood">250.0000</Cost>
-		<Cost resourcetype="Gold">250.0000</Cost>
+		<Cost resourcetype="Wood">200.0000</Cost>
+		<Cost resourcetype="Gold">200.0000</Cost>
 		<ResearchPoints>40.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C08TechVanisWisdom_ua</Icon>
@@ -50560,8 +50653,8 @@
 	<Tech name="IndiaTechMonastery2C" type="Normal">
 		<DBID>6666</DBID>
 		<DisplayNameID>501046</DisplayNameID>
-		<Cost resourcetype="Wood">275.0000</Cost>
-		<Cost resourcetype="Gold">175.0000</Cost>
+		<Cost resourcetype="Wood">250.0000</Cost>
+		<Cost resourcetype="Gold">150.0000</Cost>
 		<ResearchPoints>40.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C08TechVanisGrip_ua</Icon>
@@ -50714,28 +50807,28 @@
 			<SpecificAge>Age3</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
 				<Target type="ProtoUnit">In_Bldg_Barracks</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="BuildingWorkRate" relativity="Percent">
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="BuildingWorkRate" relativity="Percent">
 				<Target type="ProtoUnit">In_Bldg_Barracks</Target>
 			</Effect>
-			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
 				<Target type="ProtoUnit">In_Bldg_ArcheryRange</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="BuildingWorkRate" relativity="Percent">
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="BuildingWorkRate" relativity="Percent">
 				<Target type="ProtoUnit">In_Bldg_ArcheryRange</Target>
 			</Effect>
-			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
 				<Target type="ProtoUnit">In_Bldg_Stables</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="BuildingWorkRate" relativity="Percent">
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="BuildingWorkRate" relativity="Percent">
 				<Target type="ProtoUnit">In_Bldg_Stables</Target>
 			</Effect>
-			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
 				<Target type="ProtoUnit">In_Bldg_MahoutCamp</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="BuildingWorkRate" relativity="Percent">
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="BuildingWorkRate" relativity="Percent">
 				<Target type="ProtoUnit">In_Bldg_MahoutCamp</Target>
 			</Effect>
 			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery3A</Effect>
@@ -50839,14 +50932,17 @@
 			<Effect type="Data" action="Heal" amount="1.7500" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Percent">
 				<Target type="ProtoUnit">In_Spc_Guru</Target>
 			</Effect>
+			<Effect type="Data" action="AreaHeal" amount="1.7500" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Percent">
+				<Target type="ProtoUnit">In_Spc_Guru</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<!-- == -->
 	<Tech name="IndiaTechMonkey1" type="Normal">
 		<DBID>5400</DBID>
 		<DisplayNameID>501061</DisplayNameID>
-		<Cost resourcetype="Food">250.0000</Cost>
-		<Cost resourcetype="Wood">350.0000</Cost>
+		<Cost resourcetype="Food">100.0000</Cost>
+		<Cost resourcetype="Wood">250.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C08TechDivineOfferings_ua</Icon>
@@ -50880,8 +50976,8 @@
 	<Tech name="IndiaTechSacredCow1" type="Normal">
 		<DBID>5400</DBID>
 		<DisplayNameID>501063</DisplayNameID>
-		<Cost resourcetype="Food">350.0000</Cost>
-		<Cost resourcetype="Wood">250.0000</Cost>
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Wood">150.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C08TechKarma_ua</Icon>
@@ -50927,8 +51023,8 @@
 	<Tech name="IndiaTechPlantation1" type="Normal">
 		<DBID>5400</DBID>
 		<DisplayNameID>501065</DisplayNameID>
-		<Cost resourcetype="Wood">350.0000</Cost>
-		<Cost resourcetype="Gold">350.0000</Cost>
+		<Cost resourcetype="Wood">175.0000</Cost>
+		<Cost resourcetype="Gold">175.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C08TechBountifulHarvest_ua</Icon>
@@ -50936,16 +51032,16 @@
 		<ContentPack>25</ContentPack>
 		<Flag>IsAward</Flag>
 		<Prereqs>
-			<SpecificAge>Age3</SpecificAge>
+			<SpecificAge>Age2</SpecificAge>
 		</Prereqs>
 		<Effects>
 			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="GathererLimit" relativity="Absolute">
 				<Target type="ProtoUnit">In_Bldg_Farm</Target>
 			</Effect>
-			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">In_Bldg_Farm</Target>
 			</Effect>
-			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
 				<Target type="ProtoUnit">In_Bldg_Farm</Target>
 			</Effect>
 		</Effects>
@@ -51991,6 +52087,9 @@
 			<Effect type="Data" action="ShrineGather" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Assign">
 				<Target type="ProtoUnit">Herdable</Target>
 			</Effect>
+			<Effect type="Data" amount="0.0000" scaling="0.0000" subtype="GathererLimit" relativity="Assign">
+				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Singh_R" type="Normal">
@@ -52019,6 +52118,9 @@
 			</Effect>
 			<Effect type="Data" action="ShrineGather" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Assign">
 				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+			<Effect type="Data" amount="0.0000" scaling="0.0000" subtype="GathererLimit" relativity="Assign">
+				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -52049,6 +52151,9 @@
 			<Effect type="Data" action="ShrineGather" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Assign">
 				<Target type="ProtoUnit">Herdable</Target>
 			</Effect>
+			<Effect type="Data" amount="0.0000" scaling="0.0000" subtype="GathererLimit" relativity="Assign">
+				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Singh_C" type="Normal">
@@ -52077,6 +52182,9 @@
 			</Effect>
 			<Effect type="Data" action="ShrineGather" amount="0.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Assign">
 				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+			<Effect type="Data" amount="0.0000" scaling="0.0000" subtype="GathererLimit" relativity="Assign">
+				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
 			</Effect>
 		</Effects>
 	</Tech>
