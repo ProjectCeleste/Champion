@@ -1030,7 +1030,7 @@
                     }
                 },
                 {
-                    "tech": "In_Ct_UnitJuggernaut1",
+                    "tech": "In_Ct_UnitBladeChariot1",
                     "stats": {
                         "SnareResist": "0.25"
                     }
