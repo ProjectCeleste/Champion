@@ -125,6 +125,13 @@
 			<Effect type="Data" action="RangedAttack" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Huntable" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" action="Gather" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="Huntable" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Huntable" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="TechLoom1" type="Normal">
@@ -2688,6 +2695,12 @@
 			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
 			<!-- EDIT ORG 0.92-->
 		</Effects>
 	</Tech>
@@ -2709,6 +2722,15 @@
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
+			<Effect type="Data" action="Gather" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="Tree" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="CarryCapacity" resource="Wood" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.2000" scaling="0.0000" subtype="Yield" unittype="Tree" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Kleon_C" type="Normal">
@@ -2735,6 +2757,15 @@
 			<Effect type="Data" action="Gather" amount="1.0900" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Bldg_GoldMine</Target>
 			</Effect>
+			<Effect type="Data" action="Gather" amount="1.0900" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0900" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.2000" scaling="0.0000" subtype="Yield" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Erastos_R" type="Normal">
@@ -2751,6 +2782,15 @@
 			</Effect>
 			<Effect type="Data" action="Gather" amount="1.8500" scaling="0.0000" subtype="Yield" unittype="Stone" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.2000" scaling="0.0000" subtype="WorkRate" unittype="Stone" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="CarryCapacity" resource="Stone" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.8500" scaling="0.0000" subtype="Yield" unittype="Stone" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
 			</Effect>
 			<!-- EDIT ORG 1.20 -->
 		</Effects>
@@ -2788,6 +2828,27 @@
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
+			<Effect type="Data" action="Gather" amount="1.0600" scaling="0.0000" subtype="WorkRate" unittype="AbstractFish" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.0600" scaling="0.0000" subtype="WorkRate" unittype="Huntable" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.0600" scaling="0.0000" subtype="WorkRate" unittype="AbstractFruit" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="FishGather" amount="1.0600" scaling="0.0000" subtype="WorkRate" unittype="AbstractFish" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.2000" scaling="0.0000" subtype="Yield" unittype="Huntable" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.2000" scaling="0.0000" subtype="Yield" unittype="AbstractFruit" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="FishGather" amount="1.2000" scaling="0.0000" subtype="Yield" unittype="AbstractFish" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Philon_R" type="Normal">
@@ -3030,6 +3091,12 @@
 			</Effect>
 			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="CarryCapacity" resource="Food" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.0800" scaling="0.0000" subtype="WorkRate" unittype="AbstractFarm" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="CarryCapacity" resource="Food" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -4383,6 +4450,12 @@
 			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="CarryCapacity" resource="Food" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
+			<Effect type="Data" action="Gather" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="AbstractFarm" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="CarryCapacity" resource="Food" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Sophia_R" type="Normal">
@@ -4397,6 +4470,12 @@
 			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="CarryCapacity" resource="Food" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
+			<Effect type="Data" action="Gather" amount="1.1600" scaling="0.0000" subtype="WorkRate" unittype="AbstractFarm" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="CarryCapacity" resource="Food" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Sophia_E" type="Normal">
@@ -4410,6 +4489,12 @@
 			</Effect>
 			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="CarryCapacity" resource="Food" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.2000" scaling="0.0000" subtype="WorkRate" unittype="AbstractFarm" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="CarryCapacity" resource="Food" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -4496,6 +4581,27 @@
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
+			<Effect type="Data" action="Gather" amount="1.0900" scaling="0.0000" subtype="WorkRate" unittype="AbstractFish" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.0900" scaling="0.0000" subtype="WorkRate" unittype="Huntable" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.0900" scaling="0.0000" subtype="WorkRate" unittype="AbstractFruit" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="FishGather" amount="1.0900" scaling="0.0000" subtype="WorkRate" unittype="AbstractFish" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.2700" scaling="0.0000" subtype="Yield" unittype="Huntable" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.2700" scaling="0.0000" subtype="Yield" unittype="AbstractFruit" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="FishGather" amount="1.2700" scaling="0.0000" subtype="Yield" unittype="AbstractFish" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Aapep_R" type="Normal">
@@ -4535,6 +4641,27 @@
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
+			<Effect type="Data" action="Gather" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="AbstractFish" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="Huntable" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="AbstractFruit" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="FishGather" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="AbstractFish" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.3400" scaling="0.0000" subtype="Yield" unittype="Huntable" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.3400" scaling="0.0000" subtype="Yield" unittype="AbstractFruit" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="FishGather" amount="1.3400" scaling="0.0000" subtype="Yield" unittype="AbstractFish" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Aapep_E" type="Normal">
@@ -4574,6 +4701,27 @@
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
+			<Effect type="Data" action="Gather" amount="1.1500" scaling="0.0000" subtype="WorkRate" unittype="AbstractFish" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.1500" scaling="0.0000" subtype="WorkRate" unittype="Huntable" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.1500" scaling="0.0000" subtype="WorkRate" unittype="AbstractFruit" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="FishGather" amount="1.1500" scaling="0.0000" subtype="WorkRate" unittype="AbstractFish" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.4000" scaling="0.0000" subtype="Yield" unittype="Huntable" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.4000" scaling="0.0000" subtype="Yield" unittype="AbstractFruit" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="FishGather" amount="1.4000" scaling="0.0000" subtype="Yield" unittype="AbstractFish" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Kleon_U" type="Normal">
@@ -4599,6 +4747,15 @@
 			</Effect>
 			<Effect type="Data" action="Gather" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Bldg_GoldMine</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1200" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.2700" scaling="0.0000" subtype="Yield" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -4626,6 +4783,15 @@
 			<Effect type="Data" action="Gather" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Bldg_GoldMine</Target>
 			</Effect>
+			<Effect type="Data" action="Gather" amount="1.1600" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1600" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.3400" scaling="0.0000" subtype="Yield" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Kleon_E" type="Normal">
@@ -4652,6 +4818,15 @@
 			<Effect type="Data" action="Gather" amount="1.2000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Bldg_GoldMine</Target>
 			</Effect>
+			<Effect type="Data" action="Gather" amount="1.2000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.4000" scaling="0.0000" subtype="Yield" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Agathon_U" type="Normal">
@@ -4666,6 +4841,12 @@
 			<!-- EDIT ORG 0.88-->
 			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -4682,6 +4863,12 @@
 			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Agathon_E" type="Normal">
@@ -4697,6 +4884,12 @@
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!-- EDIT ORG 0.80-->
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Hyginus_E" type="Normal">
@@ -4904,6 +5097,15 @@
 			<Effect type="Data" action="Gather" amount="1.5500" scaling="0.0000" subtype="Yield" unittype="Stone" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
+			<Effect type="Data" action="Gather" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="Stone" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="CarryCapacity" resource="Stone" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.5500" scaling="0.0000" subtype="Yield" unittype="Stone" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
 			<!-- EDIT ORG 1.10 -->
 		</Effects>
 	</Tech>
@@ -4922,6 +5124,15 @@
 			<Effect type="Data" action="Gather" amount="1.7000" scaling="0.0000" subtype="Yield" unittype="Stone" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
+			<Effect type="Data" action="Gather" amount="1.1500" scaling="0.0000" subtype="WorkRate" unittype="Stone" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="CarryCapacity" resource="Stone" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.7000" scaling="0.0000" subtype="Yield" unittype="Stone" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
 			<!-- EDIT ORG 1.15 -->
 		</Effects>
 	</Tech>
@@ -4939,6 +5150,15 @@
 			</Effect>
 			<Effect type="Data" action="Gather" amount="2.0000" scaling="0.0000" subtype="Yield" unittype="Stone" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.2500" scaling="0.0000" subtype="WorkRate" unittype="Stone" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="CarryCapacity" resource="Stone" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="2.0000" scaling="0.0000" subtype="Yield" unittype="Stone" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
 			</Effect>
 			<!-- EDIT ORG 1.25 -->
 		</Effects>
@@ -5056,6 +5276,21 @@
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="CarryCapacity" resource="Food" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="CarryCapacity" resource="Wood" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="CarryCapacity" resource="Stone" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Zephyros_U" type="Normal">
@@ -5083,6 +5318,21 @@
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="CarryCapacity" resource="Food" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="CarryCapacity" resource="Wood" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="CarryCapacity" resource="Stone" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Zephyros_E" type="Normal">
@@ -5109,7 +5359,21 @@
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="CarryCapacity" resource="Stone" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
-			<!-- EDIT ADDED -->
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="CarryCapacity" resource="Food" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="CarryCapacity" resource="Wood" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="CarryCapacity" resource="Stone" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Bes_C" type="Normal">
@@ -5166,6 +5430,15 @@
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
+			<Effect type="Data" action="Gather" amount="1.0600" scaling="0.0000" subtype="WorkRate" unittype="Tree" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0600" scaling="0.0000" subtype="CarryCapacity" resource="Wood" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.1000" scaling="0.0000" subtype="Yield" unittype="Tree" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Thutmose_U" type="Normal">
@@ -5186,6 +5459,15 @@
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
+			<Effect type="Data" action="Gather" amount="1.0800" scaling="0.0000" subtype="WorkRate" unittype="Tree" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.0800" scaling="0.0000" subtype="CarryCapacity" resource="Wood" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.1500" scaling="0.0000" subtype="Yield" unittype="Tree" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Thutmose_E" type="Normal">
@@ -5206,6 +5488,15 @@
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<!-- EDIT ADDED -->
+			<Effect type="Data" action="Gather" amount="1.1200" scaling="0.0000" subtype="WorkRate" unittype="Tree" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1200" scaling="0.0000" subtype="CarryCapacity" resource="Wood" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.2500" scaling="0.0000" subtype="Yield" unittype="Tree" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Hyginus_R" type="Normal">
@@ -12799,7 +13090,7 @@
 		<Flag>IsAward</Flag>
 		<Prereqs>
 			<SpecificAge>Age2</SpecificAge>
-			<TechStatus status="Active">Advisor_Aapep_R</TechStatus>
+			<!-- <TechStatus status="Active">Advisor_Aapep_R</TechStatus> -->
 		</Prereqs>
 		<Effects>
 			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
@@ -20024,6 +20315,9 @@
 		<Effects>
 			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
 			</Effect>
 			<!-- EDIT ORG 0.9200 -->
 		</Effects>
@@ -44312,6 +44606,9 @@
 			<Effect type="Data" action="Gather" amount="1.2500" scaling="0.0000" subtype="WorkRate" unittype="Herdable" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
+			<Effect type="Data" action="Gather" amount="1.2500" scaling="0.0000" subtype="WorkRate" unittype="Herdable" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
 			<!-- <Effect type="Data" action="Gather" amount="1.2500" scaling="0.0000" subtype="Yield" unittype="Herdable" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect> -->
@@ -44335,6 +44632,9 @@
 			<Effect type="Data" action="Gather" amount="1.2000" scaling="0.0000" subtype="WorkRate" unittype="Herdable" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
+			<Effect type="Data" action="Gather" amount="1.2000" scaling="0.0000" subtype="WorkRate" unittype="Herdable" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Shahriyar_U" type="Normal">
@@ -44355,6 +44655,9 @@
 			<Effect type="Data" action="Gather" amount="1.1500" scaling="0.0000" subtype="WorkRate" unittype="Herdable" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
+			<Effect type="Data" action="Gather" amount="1.1500" scaling="0.0000" subtype="WorkRate" unittype="Herdable" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Shahriyar_C" type="Normal">
@@ -44374,6 +44677,9 @@
 			</Effect>
 			<Effect type="Data" action="Gather" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="Herdable" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
+			</Effect>
+			<Effect type="Data" action="Gather" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="Herdable" relativity="Percent">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -48876,6 +49182,8 @@
 				<Target type="ProtoUnit">Herdable</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">IndiaTechSacredCow2</Effect>
+			<Effect type="TechStatus" status="obtainable">IndiaTechSheep1</Effect>
+			<Effect type="TechStatus" status="obtainable">IndiaTechSacredDeer1</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="IndiaCapAge2" type="Normal">
@@ -48930,9 +49238,12 @@
 			<Effect type="Data" amount="1.3330" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">AbstractTownCenter</Target>
 			</Effect>
-			<Effect type="Data" amount="5.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
 				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
 			</Effect>
+			<!-- <Effect type="Data" amount="5.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect> -->
 		</Effects>
 	</Tech>
 	<Tech name="IndiaCapAge4" type="Normal">
@@ -48963,9 +49274,9 @@
 			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
 				<Target type="ProtoUnit">In_Bldg_TownCenter</Target>
 			</Effect>
-			<Effect type="Data" amount="5.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+			<!-- <Effect type="Data" amount="5.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
 				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
-			</Effect>
+			</Effect> -->
 		</Effects>
 	</Tech>
 	<!-- ====================== -->
@@ -50170,7 +50481,7 @@
 	<Tech name="IndiaTechBowman_Upgrade1" type="Normal">
 		<DBID>5252</DBID>
 		<DisplayNameID>501018</DisplayNameID>
-		<Cost resourcetype="Gold">350.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
 		<ResearchPoints>40.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C08TechBowmanChampion_ua</Icon>
@@ -50208,7 +50519,7 @@
 			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_Ranger</Target>
 			</Effect>
-			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="AreaDamageReduction" relativity="Percent">
+			<Effect type="Data" amount="4.0000" scaling="0.0000" subtype="AreaDamageReduction" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_Ranger</Target>
 			</Effect>
 		</Effects>
@@ -50258,7 +50569,10 @@
 			<Effect type="Data" action="RangedAttack" amount="1.2500" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="LOS" relativity="Percent">
+			<!-- <Effect type="Data" amount="1.2500" scaling="0.0000" subtype="LOS" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect> -->
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
 			</Effect>
 		</Effects>
@@ -50290,7 +50604,7 @@
 	<Tech name="IndiaTechElephantArcher_Upgrade1" type="Normal">
 		<DBID>5228</DBID>
 		<DisplayNameID>501028</DisplayNameID>
-		<Cost resourcetype="Gold">1200.0000</Cost>
+		<Cost resourcetype="Gold">1000.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C08TechElephantArcherChampion_ua</Icon>
@@ -50434,9 +50748,10 @@
 	<Tech name="IndiaTechGathererElephant1" type="Normal">
 		<DBID>5432</DBID>
 		<DisplayNameID>501036</DisplayNameID>
-		<Cost resourcetype="Wood">225.0000</Cost>
-		<Cost resourcetype="Gold">225.0000</Cost>
-		<ResearchPoints>30.0000</ResearchPoints>
+		<Cost resourcetype="Food">75.0000</Cost>
+		<Cost resourcetype="Wood">100.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
+		<ResearchPoints>20.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C08TechCarryingBaskets_ua</Icon>
 		<RolloverTextID>501037</RolloverTextID>
@@ -50988,7 +51303,7 @@
 			<SpecificAge>Age2</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+			<Effect type="Data" amount="5.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
 				<Target type="ProtoUnit">In_SacredCow</Target>
 			</Effect>
 			<Effect type="Data" action="AutoGather" amount="0.0500" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
@@ -51209,9 +51524,12 @@
 			<Effect type="Data" amount="1.3330" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">AbstractTownCenter</Target>
 			</Effect>
-			<Effect type="Data" amount="5.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
 				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
 			</Effect>
+			<!-- <Effect type="Data" amount="5.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
+			</Effect> -->
 		</Effects>
 	</Tech>
 	<Tech name="PVP_IndiaCapAge4" type="Normal">
@@ -51242,9 +51560,9 @@
 			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
 				<Target type="ProtoUnit">In_Bldg_TownCenter</Target>
 			</Effect>
-			<Effect type="Data" amount="5.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
+			<!-- <Effect type="Data" amount="5.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
 				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
-			</Effect>
+			</Effect> -->
 		</Effects>
 	</Tech>
 	<Tech name="PVP_IndiaTechBarracksUpgrade1" type="Normal">
@@ -51786,16 +52104,16 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<Effect type="Data" amount="0.2500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
 			</Effect>
-			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<Effect type="Data" amount="0.2500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">In_SacredCow</Target>
 			</Effect>
-			<Effect type="Data" action="AutoGather" amount="0.1500" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+			<Effect type="Data" action="AutoGather" amount="0.7500" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
 			</Effect>
-			<Effect type="Data" action="AutoGather" amount="0.1500" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+			<Effect type="Data" action="AutoGather" amount="0.7500" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">In_SacredCow</Target>
 			</Effect>
 		</Effects>
@@ -51806,16 +52124,16 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.6000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<Effect type="Data" amount="0.3500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
 			</Effect>
-			<Effect type="Data" amount="0.6000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<Effect type="Data" amount="0.3500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">In_SacredCow</Target>
 			</Effect>
-			<Effect type="Data" action="AutoGather" amount="0.1200" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+			<Effect type="Data" action="AutoGather" amount="0.6500" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
 			</Effect>
-			<Effect type="Data" action="AutoGather" amount="0.1200" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+			<Effect type="Data" action="AutoGather" amount="0.6500" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">In_SacredCow</Target>
 			</Effect>
 		</Effects>
@@ -51826,16 +52144,16 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<Effect type="Data" amount="0.4500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
 			</Effect>
-			<Effect type="Data" amount="0.7000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<Effect type="Data" amount="0.4500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">In_SacredCow</Target>
 			</Effect>
-			<Effect type="Data" action="AutoGather" amount="0.0900" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+			<Effect type="Data" action="AutoGather" amount="0.5500" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
 			</Effect>
-			<Effect type="Data" action="AutoGather" amount="0.0900" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+			<Effect type="Data" action="AutoGather" amount="0.5500" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">In_SacredCow</Target>
 			</Effect>
 		</Effects>
@@ -51846,16 +52164,16 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<Effect type="Data" amount="0.5500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
 			</Effect>
-			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<Effect type="Data" amount="0.5500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">In_SacredCow</Target>
 			</Effect>
-			<Effect type="Data" action="AutoGather" amount="0.0600" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+			<Effect type="Data" action="AutoGather" amount="0.4500" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
 			</Effect>
-			<Effect type="Data" action="AutoGather" amount="0.0600" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+			<Effect type="Data" action="AutoGather" amount="0.4500" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">In_SacredCow</Target>
 			</Effect>
 		</Effects>
@@ -51910,7 +52228,7 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.2000" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
 			</Effect>
 		</Effects>
@@ -51921,7 +52239,7 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.1600" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+			<Effect type="Data" amount="1.1600" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
 			</Effect>
 		</Effects>
@@ -51932,7 +52250,7 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.1200" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+			<Effect type="Data" amount="1.1200" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
 			</Effect>
 		</Effects>
@@ -51943,7 +52261,7 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="0.0800" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+			<Effect type="Data" amount="1.0800" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
 			</Effect>
 		</Effects>
@@ -51960,6 +52278,9 @@
 			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">In_Cav_Turanga</Target>
 			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Maitreyi_R" type="Normal">
@@ -51972,6 +52293,9 @@
 				<Target type="ProtoUnit">In_Cav_Turanga</Target>
 			</Effect>
 			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">In_Cav_Turanga</Target>
 			</Effect>
 		</Effects>
@@ -51988,6 +52312,9 @@
 			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">In_Cav_Turanga</Target>
 			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Maitreyi_C" type="Normal">
@@ -52000,6 +52327,9 @@
 				<Target type="ProtoUnit">In_Cav_Turanga</Target>
 			</Effect>
 			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">In_Cav_Turanga</Target>
 			</Effect>
 		</Effects>
@@ -52293,16 +52623,16 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">In_Cav_WarElephant</Target>
 			</Effect>
-			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">In_Cav_WarElephant</Target>
 			</Effect>
-			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_ElephantArcher</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="1.1000" scaling="0.0000" subtype="Haste" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.1500" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_ElephantArcher</Target>
 			</Effect>
 		</Effects>
@@ -52444,6 +52774,38 @@
 			</Effect>
 			<Effect type="Data" action="BurningAttack" amount="1.4000" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeCavalryHeavy1</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechSheep1" type="Normal">
+		<DBID>5646</DBID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TypeCount unit="SheepBrown" count="30.0000" state="aliveState" operator="gte"/>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="AutoGather" amount="-999.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">SheepBrown</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechSacredDeer1" type="Normal">
+		<DBID>5647</DBID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TypeCount unit="Ce_Deer" count="30.0000" state="aliveState" operator="gte"/>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="AutoGather" amount="-999.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">Ce_Deer</Target>
 			</Effect>
 		</Effects>
 	</Tech>

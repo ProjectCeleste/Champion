@@ -1101,6 +1101,7 @@
 		<TrainPoints>22.5000</TrainPoints>
 		<MaxVelocity>8.0000</MaxVelocity>
 		<MaxRunVelocity>12.00000</MaxRunVelocity>
+		<MaxHitpoints>330.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="In_Arc_Bowman">
 		<ProtoAction>
@@ -1119,10 +1120,11 @@
 		<LOS>22.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="In_Arc_ElephantArcher">
+		<Cost resourcetype ='Gold'>75.0000</Cost>
 		<Tactics>pvp_eleArcher.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>17.000000</Damage>
+			<Damage>21.000000</Damage>
 			<DamageBonus type ='In_SacredCow'>0.000100</DamageBonus>
 			<ROF>0.000000</ROF>
 			<MaxRange>20.000000</MaxRange>
@@ -1143,6 +1145,13 @@
 			<Rate type ='Gold'>0.080000</Rate>
 			<Type>AutoGather</Type>
 			<Active>0</Active>
+		</ProtoAction>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="In_Cav_Turanga">
+		<Armor type="Ranged" value="0.3000"/>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>17.000000</Damage>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<!-- ===============================-->

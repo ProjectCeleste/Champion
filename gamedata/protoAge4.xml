@@ -6189,7 +6189,8 @@
 		<LOS>20.0000</LOS>
 		<BuildPoints>50.0000</BuildPoints>
 		<Bounty>4.0000</Bounty>
-		<Cost resourcetype ='Wood'>300.0000</Cost>
+		<Cost resourcetype ='Wood'>200.0000</Cost>
+		<!-- <Cost resourcetype ='Wood'>300.0000</Cost> -->
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>2</AllowedAge>
 		<InputContext>Gr_TempleAccel</InputContext>
@@ -18067,7 +18068,8 @@
 		<DisplayNameID>53786</DisplayNameID>
 		<EditorNameID>53787</EditorNameID>
 		<UnitLevel>1</UnitLevel>
-		<PopulationCount>5</PopulationCount>
+		<PopulationCount>4</PopulationCount>
+		<!-- <PopulationCount>5</PopulationCount> -->
 		<Trait1>Bows</Trait1>
 		<Trait2>Arrows</Trait2>
 		<Trait3>ArmorCloth</Trait3>
@@ -18075,8 +18077,10 @@
 		<ObstructionRadiusX>0.9900</ObstructionRadiusX>
 		<ObstructionRadiusZ>0.9900</ObstructionRadiusZ>
 		<FormationCategory>Ranged</FormationCategory>
-		<MaxVelocity>6.0000</MaxVelocity>
-		<MaxRunVelocity>9.0000</MaxRunVelocity>
+		<MaxVelocity>6.5000</MaxVelocity>
+		<!-- <MaxVelocity>6.0000</MaxVelocity> -->
+		<MaxRunVelocity>9.7500</MaxRunVelocity>
+		<!-- <MaxRunVelocity>9.0000</MaxRunVelocity> -->
 		<MovementType>land</MovementType>
 		<TurnRate>10.0000</TurnRate>
 		<AnimFile>CivEgyptian\Units\Mounted\ElephantArcher\ElephantArcher.xml</AnimFile>
@@ -18086,14 +18090,16 @@
 		<PortraitIcon>UserInterface\Icons\Units\AvatarEElephantArcher_ua</PortraitIcon>
 		<RolloverTextID>53785</RolloverTextID>
 		<ShortRolloverTextID>53784</ShortRolloverTextID>
-		<InitialHitpoints>700.0000</InitialHitpoints>
-		<MaxHitpoints>700.0000</MaxHitpoints>
+		<InitialHitpoints>560.0000</InitialHitpoints>
+		<MaxHitpoints>560.0000</MaxHitpoints>
 		<LOS>30.0000</LOS>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
-		<TrainPoints>25.0000</TrainPoints>
+		<!-- <TrainPoints>25.0000</TrainPoints> -->
+		<TrainPoints>22.0000</TrainPoints>
 		<Bounty>5.0000</Bounty>
-		<Cost resourcetype ='Food'>225.0000</Cost>
+		<!-- <Cost resourcetype ='Food'>225.0000</Cost> -->
+		<Cost resourcetype ='Wood'>225.0000</Cost>
 		<Cost resourcetype ='Gold'>150.0000</Cost>
 		<AllowedAge>3</AllowedAge>
 		<VisualScale>1.0000</VisualScale>
@@ -18142,7 +18148,8 @@
 		<Tactics>multiRanged.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>50.000000</Damage>
+			<Damage>40.000000</Damage>
+			<!-- <Damage>50.000000</Damage> -->
 			<ROF>0.000000</ROF>
 			<MaxRange>27.000000</MaxRange>
 			<DamageArea>1.000000</DamageArea>
@@ -57137,7 +57144,8 @@
 		<LOS>20.0000</LOS>
 		<BuildPoints>50.0000</BuildPoints>
 		<Bounty>4.0000</Bounty>
-		<Cost resourcetype ='Wood'>300.0000</Cost>
+		<Cost resourcetype ='Wood'>200.0000</Cost>
+		<!-- <Cost resourcetype ='Wood'>300.0000</Cost> -->
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>1</AllowedAge>
 		<VisualScale>1.0000</VisualScale>
@@ -95574,7 +95582,8 @@
 		<LOS>20.0000</LOS>
 		<BuildPoints>50.0000</BuildPoints>
 		<Bounty>4.0000</Bounty>
-		<Cost resourcetype ='Wood'>300.0000</Cost>
+		<Cost resourcetype ='Wood'>200.0000</Cost>
+		<!-- <Cost resourcetype ='Wood'>300.0000</Cost> -->
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>2</AllowedAge>
 		<VisualScale>1.0000</VisualScale>
@@ -115498,7 +115507,8 @@
 		<LOS>20.0000</LOS>
 		<BuildPoints>50.0000</BuildPoints>
 		<Bounty>4.0000</Bounty>
-		<Cost resourcetype ='Wood'>300.0000</Cost>
+		<Cost resourcetype ='Wood'>200.0000</Cost>
+		<!-- <Cost resourcetype ='Wood'>300.0000</Cost> -->
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>2</AllowedAge>
 		<InputContext>Ro_TemplumAccel</InputContext>
@@ -127827,7 +127837,8 @@
 		<LOS>20.0000</LOS>
 		<BuildPoints>50.0000</BuildPoints>
 		<Bounty>4.0000</Bounty>
-		<Cost resourcetype ='Wood'>300.0000</Cost>
+		<Cost resourcetype ='Wood'>200.0000</Cost>
+		<!-- <Cost resourcetype ='Wood'>300.0000</Cost> -->
 		<BuildingWorkRate>1.0000</BuildingWorkRate>
 		<AllowedAge>1</AllowedAge>
 		<VisualScale>1.0000</VisualScale>
@@ -129135,9 +129146,10 @@
 			<Rate type ='Huntable'>10.000000</Rate>
 			<ROF>0.000000</ROF>
 		</ProtoAction>
+		<!-- This is the heal from the Legendary Advisor-->
 		<ProtoAction>
 			<Name>AreaHeal</Name>
-			<Rate type ='LogicalTypeHealed'>7.000000</Rate>
+			<Rate type ='LogicalTypeHealed'>14.000000</Rate>
 			<MaxRange>16.000000</MaxRange>
 			<Active>0</Active>
 		</ProtoAction>
@@ -129985,11 +129997,11 @@
 		<PortraitIcon>Celeste\UserInterface\Icons\Units\Indians\AvatarITuranga_ua</PortraitIcon>
 		<RolloverTextID>67102</RolloverTextID>
 		<ShortRolloverTextID>67103</ShortRolloverTextID>
-		<InitialHitpoints>480.0000</InitialHitpoints>
-		<MaxHitpoints>480.0000</MaxHitpoints>
+		<InitialHitpoints>460.0000</InitialHitpoints>
+		<MaxHitpoints>460.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
 		<UnitAIType>HandCombative</UnitAIType>
-		<TrainPoints>16.5000</TrainPoints>
+		<TrainPoints>16.0000</TrainPoints>
 		<Bounty>2.0000</Bounty>
 		<Cost resourcetype ='Food'>65.0000</Cost>
 		<Cost resourcetype ='Gold'>45.0000</Cost>
@@ -130027,7 +130039,7 @@
 		<UnitType>ConvertableCavalry</UnitType>
 		<UnitType>UnitTypeCounter</UnitType>
 		<UnitType>EquipmentFilterMilitary</UnitType>
-		<Armor type ='Ranged' value ='0.3000'/>
+		<Armor type ='Ranged' value ='0.4000'/>
 		<Armor type ='Siege' value ='0.5000'/>
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>ObscuredByUnits</Flag>
@@ -130048,7 +130060,7 @@
 		</ProtoAction>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<Damage>15.000000</Damage>
+			<Damage>18.000000</Damage>
 			<ROF>0.000000</ROF>
 			<DamageType>Cavalry</DamageType>
 			<ImpactEffect>effects\impacts\meleelite</ImpactEffect>
@@ -130081,8 +130093,8 @@
 		<PortraitIcon>Celeste\UserInterface\Icons\Units\Indians\AvatarIBladeChariot_ua</PortraitIcon>
 		<RolloverTextID>500066</RolloverTextID>
 		<ShortRolloverTextID>500067</ShortRolloverTextID>
-		<InitialHitpoints>300.0000</InitialHitpoints>
-		<MaxHitpoints>300.0000</MaxHitpoints>
+		<InitialHitpoints>380.0000</InitialHitpoints>
+		<MaxHitpoints>380.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
@@ -130230,7 +130242,7 @@
 		<Tactics>melee.tactics</Tactics>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<Damage>12.000000</Damage>
+			<Damage>14.000000</Damage>
 			<ROF>0.000000</ROF>
 			<DamageArea>2.000000</DamageArea>
 			<DamageFlags>GaiaEnemy</DamageFlags>
@@ -130321,7 +130333,7 @@
 		<Tactics>multiRanged.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>17.000000</Damage>
+			<Damage>23.000000</Damage>
 			<DamageBonus type ='In_SacredCow'>0.000100</DamageBonus>
 			<ROF>0.000000</ROF>
 			<MaxRange>20.000000</MaxRange>
@@ -130731,11 +130743,11 @@
 		<UnitAIType>HerdAnimal</UnitAIType>
 		<TrainPoints>18.0000</TrainPoints>
 		<!-- EDIT ORG 30 -->
-		<BuildLimit>10</BuildLimit>
+		<BuildLimit>15</BuildLimit>
 		<!-- EDIT ORG 25-->
 		<Bounty>0.0000</Bounty>
-		<Cost resourcetype ='Food'>35.0000</Cost>
-		<Cost resourcetype ='Wood'>15.0000</Cost>
+		<Cost resourcetype ='Food'>15.0000</Cost>
+		<Cost resourcetype ='Wood'>10.0000</Cost>
 		<InitialResource resourcetype ='Food'>250.0000</InitialResource>
 		<CarryCapacity resourcetype ='Food'>1.0000</CarryCapacity>
 		<ResourceSubType>meat</ResourceSubType>

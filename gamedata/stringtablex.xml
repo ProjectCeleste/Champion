@@ -2736,26 +2736,26 @@
 		<string _locid="51594">Select All Military</string>
 		<string _locid="51595">Select All Idle Villagers</string>
 		<string _locid="52077">Survivalist Agathon</string>
-		<string _locid="52078">Villagers cost 10% less Food and have 20% more health</string>
+		<string _locid="52078">Villagers and Gatherer Elephants cost 10% less Food and have 20% more health</string>
 		<!-- <string _locid="52078">Villagers cost 8% less Food and have 20% more health</string> -->
 		<string _locid="52079">Lumberjack Thutmose</string>
-		<string _locid="52080">Villagers gather Wood 6% faster from Trees, carry 6% more and have 10% conservation</string>
+		<string _locid="52080">Villagers and Gatherer Elephants gather Wood 6% faster from Trees, carry 6% more and have 10% conservation</string>
 		<!-- <string _locid="52080">Villagers gather 5% more Wood from Trees</string> -->
 		<string _locid="52081">Miner Kleon</string>
-		<string _locid="52082">Villagers gather Gold 6% faster from Gold Deposits, carry 6% more and have 20% conservation</string>
+		<string _locid="52082">Villagers and Gatherer Elephants gather Gold 6% faster from Gold Deposits, carry 6% more and have 20% conservation</string>
 		<!-- <string _locid="52082">Villagers gather 6% more Gold from Gold Deposits </string> -->
 		<string _locid="52083">Rockhound Erastos</string>
-		<string _locid="52084">Villagers gather Stone 10% faster from Stone Mines, carry 20% more and have 55% conservation</string>
+		<string _locid="52084">Villagers and Gatherer Elephants gather Stone 10% faster from Stone Mines, carry 20% more and have 55% conservation</string>
 		<!-- <string _locid="52084">Villagers gather 10% more Stone from Stone Mines</string> -->
 		<string _locid="52085">Net Maker Aapep</string>
-		<string _locid="52086">Villagers gather Food 6% faster from fish, berry bushes, and huntable animals and have 20% conservation</string>
+		<string _locid="52086">Villagers and Gatherer Elephants gather Food 6% faster from fish, berry bushes, and huntable animals and have 20% conservation</string>
 		<!-- <string _locid="52086">Villagers gather Food 6% faster from fish, berry bushes, and huntable animals</string> -->
 		<string _locid="52087">Closet Organizer Irene</string>
 		<string _locid="52088">Storehouse upgrades cost 45% less</string>
 		<string _locid="52089">Apprentice Mason Philon</string>
 		<string _locid="52090">Buildings build in 8% less time</string>
 		<string _locid="52091">Seed-Master Agape</string>
-		<string _locid="52092">Villagers gather Food 8% faster from Farms and Plantations and carry 20% more</string>
+		<string _locid="52092">Villagers and Gatherer Elephants gather Food 8% faster from Farms and Plantations and carry 20% more</string>
 		<string _locid="52093">Archer Sergeant Timon</string>
 		<string _locid="52094">Ranged units train in 6% less time</string>
 		<string _locid="52095">Infantry Sergeant Herakleides</string>
@@ -2823,7 +2823,7 @@
 		<string _locid="52146">Palintonons, Stone Throwers and Log Throwers can attack and see 10% farther, Stone Throwers and Log Throwers attack 10% faster</string>
 		<!--<string _locid="52146">Palintonons and Stone Throwers can attack and see 20% farther</string> -->
 		<string _locid="52147">Slave Driver Zephyros</string>
-		<string _locid="52148">Villagers move 10% faster and carry 10% more resources</string>
+		<string _locid="52148">Villagers and Gatherer Elephants move 10% faster and carry 10% more resources</string>
 		<!-- EDIT ORG <string _locid="52148">Villagers move 10% faster</string> -->
 		<string _locid="52149">Savvy Merchant Zeno</string>
 		<string _locid="52166">Caravans trade for 15% more Gold and train in 6% less time</string>
@@ -6907,31 +6907,31 @@
 		<string _locid="56979" symbol="cStringGetMailFailedMailError">An unexpected mail error occurred in retrieving this item.</string>
 		<string _locid="56980" symbol="cStringGetMailFailedNeedCoinCODItem">You do not have enough Coin available to complete this transaction.</string>
 		<string _locid="56981" symbol="cStringConfirmCOD">Are you sure you want to buy this item for %d Coin?</string>
-		<string _locid="56982">Villagers cost 15% less Food and have 30% more health</string>
-		<string _locid="56983">Villagers cost 20% less Food and have 40% more health</string>
-		<string _locid="56984">Villagers cost 25% less Food and have 50% more health</string>
+		<string _locid="56982">Villagers and Gatherer Elephants cost 15% less Food and have 30% more health</string>
+		<string _locid="56983">Villagers and Gatherer Elephants cost 20% less Food and have 40% more health</string>
+		<string _locid="56984">Villagers and Gatherer Elephants cost 25% less Food and have 50% more health</string>
 		<!-- <string _locid="56982">Villagers cost 12% less Food and have 30% more health</string>
 		<string _locid="56983">Villagers cost 16% less Food and have 40% more health</string>
 		<string _locid="56984">Villagers cost 20% less Food and have 50% more health</string> -->
-		<string _locid="56985">Villagers gather Wood 8% faster from Trees, carry 8% more and have 15% conservation </string>
-		<string _locid="56986">Villagers gather Wood 10% faster from Trees, carry 10% more and have 20% conservation</string>
+		<string _locid="56985">Villagers and Gatherer Elephants gather Wood 8% faster from Trees, carry 8% more and have 15% conservation </string>
+		<string _locid="56986">Villagers and Gatherer Elephants gather Wood 10% faster from Trees, carry 10% more and have 20% conservation</string>
 		<!-- <string _locid="56985">Villagers gather 6% more Wood from Trees</string>
 		<string _locid="56986">Villagers gather 7% more Wood from Trees</string>-->
-		<string _locid="56988">Villagers gather Gold 12% faster from Gold Deposits, carry 12% more and have 27% conservation</string>
-		<string _locid="56989">Villagers gather Gold 16% faster from Gold Deposits, carry 16% more and have 34% conservation</string>
-		<string _locid="56990">Villagers gather Gold 20% faster from Gold Deposits, carry 20% more and have 40% conservation</string>
+		<string _locid="56988">Villagers and Gatherer Elephants gather Gold 12% faster from Gold Deposits, carry 12% more and have 27% conservation</string>
+		<string _locid="56989">Villagers and Gatherer Elephants gather Gold 16% faster from Gold Deposits, carry 16% more and have 34% conservation</string>
+		<string _locid="56990">Villagers and Gatherer Elephants gather Gold 20% faster from Gold Deposits, carry 20% more and have 40% conservation</string>
 		<!-- <string _locid="56988">Villagers gather 9% more Gold from Gold Deposits</string>
 		<string _locid="56989">Villagers gather 12% more Gold from Gold Deposits</string>
 		<string _locid="56990">Villagers gather 15% more Gold from Gold Deposits</string> -->
-		<string _locid="56991">Villagers gather Stone 15% faster from Stone Mines, carry 30% more and have 70% conservation</string>
-		<string _locid="56992">Villagers gather Stone 20% faster from Stone Mines, carry 40% more and have 85% conservation</string>
-		<string _locid="56993">Villagers gather Stone 25% faster from Stone Mines, carry 50% more and have 100% conservation</string>
+		<string _locid="56991">Villagers and Gatherer Elephants gather Stone 15% faster from Stone Mines, carry 30% more and have 70% conservation</string>
+		<string _locid="56992">Villagers and Gatherer Elephants gather Stone 20% faster from Stone Mines, carry 40% more and have 85% conservation</string>
+		<string _locid="56993">Villagers and Gatherer Elephants gather Stone 25% faster from Stone Mines, carry 50% more and have 100% conservation</string>
 		<!-- <string _locid="56991">Villagers gather 15% more Stone from Stone Mines</string>
 		<string _locid="56992">Villagers gather 20% more Stone from Stone Mines</string>
 		<string _locid="56993">Villagers gather 25% more Stone from Stone Mines</string> -->
-		<string _locid="56994">Villagers gather Food 9% faster from fish, berry bushes, and huntable animals and have 27% conservation</string>
-		<string _locid="56995">Villagers gather Food 12% faster from fish, berry bushes, and huntable animals and have 34% conservation</string>
-		<string _locid="56996">Villagers gather Food 15% faster from fish, berry bushes, and huntable animals and have 40% conservation</string>
+		<string _locid="56994">Villagers and Gatherer Elephants gather Food 9% faster from fish, berry bushes, and huntable animals and have 27% conservation</string>
+		<string _locid="56995">Villagers and Gatherer Elephants gather Food 12% faster from fish, berry bushes, and huntable animals and have 34% conservation</string>
+		<string _locid="56996">Villagers and Gatherer Elephants gather Food 15% faster from fish, berry bushes, and huntable animals and have 40% conservation</string>
 		<!-- <string _locid="56994">Villagers gather Food 8% faster from fish, berry bushes, and huntable animals</string>
 		<string _locid="56995">Villagers gather Food 10% faster from fish, berry bushes, and huntable animals</string>
 		<string _locid="56996">Villagers gather Food 12% faster from fish, berry bushes, and huntable animals</string> -->
@@ -6941,9 +6941,9 @@
 		<string _locid="57000">Buildings build in 12% less time</string>
 		<string _locid="57001">Buildings build in 16% less time</string>
 		<string _locid="57002">Buildings build in 20% less time</string>
-		<string _locid="57003">Villagers gather Food 12% faster from Farms and Plantations and carry 30% more</string>
-		<string _locid="57004">Villagers gather Food 16% faster from Farms and Plantations and carry 40% more</string>
-		<string _locid="57005">Villagers gather Food 20% faster from Farms and Plantations and carry 50% more</string>
+		<string _locid="57003">Villagers and Gatherer Elephants gather Food 12% faster from Farms and Plantations and carry 30% more</string>
+		<string _locid="57004">Villagers and Gatherer Elephants gather Food 16% faster from Farms and Plantations and carry 40% more</string>
+		<string _locid="57005">Villagers and Gatherer Elephants gather Food 20% faster from Farms and Plantations and carry 50% more</string>
 		<!-- <string _locid="57003">Villagers gather Food 8% faster from Farms</string>
 		<string _locid="57004">Villagers gather Food 10% faster from Farms</string>
 		<string _locid="57005">Villagers gather Food 12% faster from Farms</string> -->
@@ -7164,9 +7164,9 @@
 		<!-- <string _locid="57172">Palintonons and Stone Throwers can attack and see 25% farther</string>
 		<string _locid="57173">Palintonons and Stone Throwers can attack and see 30% farther</string>
 		<string _locid="57174">Palintonons and Stone Throwers can attack and see 35% farther</string> -->
-		<string _locid="57175">Villagers move 15% faster and carry 15% more resources</string>
-		<string _locid="57176">Villagers move 20% faster and carry 20% more resources</string>
-		<string _locid="57177">Villagers move 25% faster and carry 25% more resources</string>
+		<string _locid="57175">Villagers and Gatherer Elephants move 15% faster and carry 15% more resources</string>
+		<string _locid="57176">Villagers and Gatherer Elephants move 20% faster and carry 20% more resources</string>
+		<string _locid="57177">Villagers and Gatherer Elephants move 25% faster and carry 25% more resources</string>
 		<!-- EDIT ORG <string _locid="57175">Villagers move 15% faster</string>
 		<string _locid="57176">Villagers move 20% faster</string>
 		<string _locid="57177">Villagers move 25% faster</string> -->
@@ -10082,7 +10082,7 @@
 		<string _locid="60579" symbol="cStringInsufficientHDSpaceToLaunchQuest">You have insufficient hard drive space to launch a quest. Please free at least 100 MB of hard drive space.</string>
 		<string _locid="60580">Can only be sold to a store. \n...or can it?</string>
 		<!-- <string _locid="60580">Can only be sold to a store.</string> -->
-		<string _locid="60581">Villagers gather Wood 12% faster from Trees, carry 12% more and have 25% conservation</string>
+		<string _locid="60581">Villagers and Gatherer Elephants gather Wood 12% faster from Trees, carry 12% more and have 25% conservation</string>
 		<!-- <string _locid="60581">Villagers gather 8% more Wood from Trees.</string> -->
 		<string _locid="60582" symbol="cStringTradeInitiate">%s would like to trade with you.</string>
 		<string _locid="60583" symbol="cStringTradeWait">Waiting for other player.</string>
@@ -11586,7 +11586,7 @@
 		<!-- <string _locid="62383">Barracks cost 15% less</string> -->
 		<string _locid="62384">Cavalry units regenerate 3 health every second</string>
 		<!-- EDIT ORG <string _locid="62384">Cavalry units move 5% faster</string> -->
-		<string _locid="62385">Villagers train in 20% less time</string>
+		<string _locid="62385">Villagers and Gatherer Elephants train in 20% less time</string>
 		<!-- EDIT ORG <string _locid="62385">Villagers train in 8% less time</string> -->
 		<string _locid="62386">All ships have 25% more health</string>
 		<!-- <string _locid="62386">Ships have 25% more health</string> -->
@@ -17834,10 +17834,10 @@
 		<string _locid="150243">Scorpios attack 15% faster and deal 15% more damage</string>
 		<string _locid="150244">Scorpios attack 10% faster and deal 10% more damage</string>
 		<string _locid="150245">Good Shepherd Shahriyar</string>
-		<string _locid="150246">Town Centers spawn a free sheep once every 15 seconds, up to 12, Villagers gather Food 25% faster from herdable animals</string>
-		<string _locid="150247">Town Centers spawn a free sheep once every 20 seconds, up to 12, Villagers gather Food 20% faster from herdable animals</string>
-		<string _locid="150248">Town Centers spawn a free sheep once every 25 seconds, up to 12, Villagers gather Food 15% faster from herdable animals</string>
-		<string _locid="150249">Town Centers spawn a free sheep once every 30 seconds, up to 12, Villagers gather Food 10% faster from herdable animals</string>
+		<string _locid="150246">Town Centers spawn a free sheep once every 15 seconds, up to 12, Villagers and Gatherer Elephants gather Food 25% faster from herdable animals</string>
+		<string _locid="150247">Town Centers spawn a free sheep once every 20 seconds, up to 12, Villagers and Gatherer Elephants gather Food 20% faster from herdable animals</string>
+		<string _locid="150248">Town Centers spawn a free sheep once every 25 seconds, up to 12, Villagers and Gatherer Elephants gather Food 15% faster from herdable animals</string>
+		<string _locid="150249">Town Centers spawn a free sheep once every 30 seconds, up to 12, Villagers and Gatherer Elephants gather Food 10% faster from herdable animals</string>
 		<string _locid="150250">Siege Tactician Titus</string>
 		<string _locid="150251">Battering Rams, Siege Towers, Rams and Farbjoðrs have 20% more health and move 20% faster</string>
 		<string _locid="150252">Battering Rams, Siege Towers, Rams and Farbjoðrs have 16% more health and move 16% faster</string>
@@ -21191,9 +21191,9 @@
 		<!-- ==================================================== -->
 		<!-- Techs (501000-502000) -->
 		<!-- ==================================================== -->
-		<string _locid="501000">Advances civilization to Bronze Age and improves &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Advance to Bronze Age&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;</string>
-		<string _locid="501001">Advances civilization to Silver Age and improves &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Advance to Silver Age&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;</string>
-		<string _locid="501002">Advances civilization to Golden Age and improves &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Advance to Golden Age&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;</string>
+		<string _locid="501000">Advances civilization to Bronze Age and improves &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Advance to Bronze Age&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;</string>
+		<string _locid="501001">Advances civilization to Silver Age and improves &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Advance to Silver Age&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Gatherer Elephant&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;</string>
+		<string _locid="501002">Advances civilization to Golden Age and improves &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Advance to Golden Age&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+33% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Town Center&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;</string>
 		<string _locid="501003">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gada Warrior&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-20% Training Time&lt;/color&gt;</string>
 		<string _locid="501004">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gada Warrior&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;</string>
 		<string _locid="501005">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gada Warrior&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Damage&lt;/color&gt;</string>
@@ -21216,7 +21216,7 @@
 		<string _locid="501022">Turanga Champion</string>
 		<string _locid="501023">Improves &lt;color=0.32 0.65 1.0&gt;Turanga&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Melee-Cavalry Armor&lt;/color&gt;</string>
 		<string _locid="501024">Blade Chariot Champion</string>
-		<string _locid="501025">Improves &lt;color=0.32 0.65 1.0&gt;Blade Chariot&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Line-of-Sight&lt;/color&gt;</string>
+		<string _locid="501025">Improves &lt;color=0.32 0.65 1.0&gt;Blade Chariot&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Maximum Range&lt;/color&gt;</string>
 		<string _locid="501026">War Elephant Champion</string>
 		<string _locid="501027">Improves &lt;color=0.32 0.65 1.0&gt;War Elephant&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Ignore Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
 		<string _locid="501028">Elephant Archer Champion</string>
@@ -21259,7 +21259,7 @@
 		<string _locid="501061">Divine Offerings</string>
 		<string _locid="501062">Improves &lt;color=0.32 0.65 1.0&gt;Club Monkey&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Fire Monkey&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Movement Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+6 Build Limit&lt;/color&gt;</string>
 		<string _locid="501063">Karma</string>
-		<string _locid="501064">Improves &lt;color=0.32 0.65 1.0&gt;Sacred Cow&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Shrine&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+0.05 Gold Per Second&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Sacred Cow&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Shrine&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;</string>
+		<string _locid="501064">Improves &lt;color=0.32 0.65 1.0&gt;Sacred Cow&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Shrine&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+0.05 Gold Per Second&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Sacred Cow&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Shrine&lt;/color&gt; &lt;color=0.0 1.0 0.0&gt;Build Limit&lt;/color&gt;</string>
 		<string _locid="501065">Bountiful Harvest</string>
 		<string _locid="501066">Improves &lt;color=0.32 0.65 1.0&gt;Plantation&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-20% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1 Gatherer Limit&lt;/color&gt;</string>
 		<string _locid="501067">Mahout Mastery</string>
@@ -21324,25 +21324,25 @@
 		<string _locid="501840">Heroic Indian</string>
 		<!-- Indian Advisors -->
 		<string _locid="502000">Rajguru Param</string>
-		<string _locid="502001">Sacred Cows and Shrines cost 50% less and generate an additional 0.15 gold per second</string>
-		<string _locid="502002">Sacred Cows and Shrines cost 40% less and generate an additional 0.12 gold per second</string>
-		<string _locid="502003">Sacred Cows and Shrines cost 30% less and generate an additional 0.09 gold per second</string>
-		<string _locid="502004">Sacred Cows and Shrines cost 20% less and generate an additional 0.06 gold per second</string>
+		<string _locid="502001">Sacred Cows and Shrines cost 75% less and generate an additional 0.75 gold per second</string>
+		<string _locid="502002">Sacred Cows and Shrines cost 60% less and generate an additional 0.65 gold per second</string>
+		<string _locid="502003">Sacred Cows and Shrines cost 55% less and generate an additional 0.55 gold per second</string>
+		<string _locid="502004">Sacred Cows and Shrines cost 45% less and generate an additional 0.45 gold per second</string>
 		<string _locid="502005">Sanjay, Collector of the Scrolls</string>
 		<string _locid="502006">All Military units train in 25% less time</string>
 		<string _locid="502007">All Military units train in 20% less time</string>
 		<string _locid="502008">All Military units train in 15% less time</string>
 		<string _locid="502009">All Military units train in 10% less time</string>
 		<string _locid="502010">Gada Master Bhima</string>
-		<string _locid="502011">Gada Warriors ignore 20% of the enemy's armor</string>
-		<string _locid="502012">Gada Warriors ignore 16% of the enemy's armor</string>
-		<string _locid="502013">Gada Warriors ignore 12% of the enemy's armor</string>
-		<string _locid="502014">Gada Warriors ignore 8% of the enemy's armor</string>
+		<string _locid="502011">Gada Warriors have 20% more health</string>
+		<string _locid="502012">Gada Warriors have 16% more health</string>
+		<string _locid="502013">Gada Warriors have 12% more health</string>
+		<string _locid="502014">Gada Warriors have 8% more health</string>
 		<string _locid="502015">Devi Maitreyi</string>
-		<string _locid="502016">Turangas deal 50% more damage to Cavalry and Ranged units</string>
-		<string _locid="502017">Turangas deal 40% more damage to Cavalry and Ranged units</string>
-		<string _locid="502018">Turangas deal 30% more damage to Cavalry and Ranged units</string>
-		<string _locid="502019">Turangas deal 20% more damage to Cavalry and Ranged units</string>
+		<string _locid="502016">Turangas deal 50% more damage to Cavalry and Ranged units and move 25% faster</string>
+		<string _locid="502017">Turangas deal 40% more damage to Cavalry and Ranged units and move 20% faster</string>
+		<string _locid="502018">Turangas deal 30% more damage to Cavalry and Ranged units and move 15% faster</string>
+		<string _locid="502019">Turangas deal 20% more damage to Cavalry and Ranged units and move 10% faster</string>
 		<string _locid="502020">Silk Trader Dhanesh</string>
 		<string _locid="502021">All Military units have 15% more Health and are 40% more resistant to splash damage</string>
 		<string _locid="502022">All Military units have 12% more Health and are 34% more resistant to splash damage</string>
@@ -21363,7 +21363,7 @@
 		<string _locid="502037">Chanakya</string>
 		<string _locid="502038">Gurus can no longer convert, but gain the ability to heal at a slower rate in a large area in combat</string>
 		<string _locid="502039">Chandragupta Maurya</string>
-		<string _locid="502040">War Elephants deal 10% more damage and an additional 50% bonus damage against buildings, Elephant Archers attack and move 10% faster</string>
+		<string _locid="502040">War Elephants deal 25% more damage and an additional 100% bonus damage against buildings, Elephant Archers attack and move 15% faster</string>
 		<!-- == -->
 		<string _locid="502100">Pataliputra Trader</string>
 		<string _locid="502101">Tivala</string>
@@ -21425,7 +21425,7 @@
 		<string _locid="600004">Visit Discord</string>
 		<string _locid="600005">Visit our Forums and Discord for the latest updates and information!</string>
 		<!-- This is the patch notes string -->
-		<string _locid="600006">Changelog\n\nBalance Changes:\n----------\n-\n----------\n\nSparta PvP Updates:\n----------\n-\n----------\n\nMap Updates:\n----------\n-\n----------\n\nQuest Updates:\n----------\n-\n----------\n\nBugfixes:\n----------\n-\n----------\n\nChampion Mode:\n----------\n- Greeks:\n	-\n- Egyptians\n	-\n- Celts:\n	-\n- Persians:\n	-\n- Romans:\n	-\n- Babylonians:\n	-\n- Norse:\n	-\n- Global Changes:\n	-\n----------\n\nArt Updates:\n----------\n-\n----------\n\nUI Updates:\n----------\n-\n----------\n\nOther Updates:\n----------\n-\n----------\n\nXLive Changes:\n----------\n-\n----------\n\nBackend Changes:\n----------\n- Added server logging for the "You Are Not Eligible Quest" error to find out the cause of the error for future patches.\n- Prevented Indian Advisors from dropping. (Dev Warning: Any and all Indian-specific items, including gear, Advisors or anything else will be wiped out from the game when the Indians launch, so we kindly ask you to refrain from selling these to other players. People who exploit bugs or glitches will be facing potential suspension from the game. You have been warned!)\n----------</string>
+		<string _locid="600006">Balance Changes:\n----------\n- Greek Temple: Cost reduced to 200w, from 300w.\n- Persian War Academy: Cost reduced to 200w, from 300w.\n- Roman Templum: Cost reduced to 200w, from 300w.\n- Norse Great Hall: Cost reduced to 200w, from 300w.\n----------\n\nSparta PvP Updates:\n----------\n-\n----------\n\nMap Updates:\n----------\n-\n----------\n\nQuest Updates:\n----------\n-\n----------\n\nBugfixes:\n----------\n- Fixed an issue where the Egyptian Elephant Archer had its stats reset to a previous patch's data.\n----------\n\nChampion Mode:\n----------\n- Greeks:\n	-\n- Egyptians\n	-\n- Celts:\n	-\n- Persians:\n	-\n- Romans:\n	-\n- Babylonians:\n	-\n- Norse:\n	-\n- Global Changes:\n	-\n----------\n\nArt Updates:\n----------\n-\n----------\n\nUI Updates:\n----------\n-\n----------\n\nOther Updates:\n----------\n-\n----------\n\nXLive Changes:\n----------\n-\n----------\n\nBackend Changes:\n----------\n-\n----------</string>
 		<!-- == -->
 	</language>
 </stringtable>
