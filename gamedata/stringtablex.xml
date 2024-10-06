@@ -21145,7 +21145,7 @@
 		<string _locid="500223">Stonework</string>
 		<string _locid="500224">Increases Building bonus damage protection by 15%.</string>
 		<string _locid="500225">Horticulture</string>
-		<string _locid="500226">Decreases Farm and Plantation build time by 25%.</string>
+		<string _locid="500226">Decreases Farm and Plantation build time by 50%.</string>
 		<string _locid="500227">Rope Geometry</string>
 		<string _locid="500228">Decreases Market cost by 12%.</string>
 		<string _locid="500229">Timber Hauling</string>
@@ -21214,7 +21214,7 @@
 		<string _locid="501020">Ranger Champion</string>
 		<string _locid="501021">Improves &lt;color=0.32 0.65 1.0&gt;Ranger&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+300% Splash Damage Armor&lt;/color&gt;</string>
 		<string _locid="501022">Turanga Champion</string>
-		<string _locid="501023">Improves &lt;color=0.32 0.65 1.0&gt;Turanga&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Melee-Cavalry Armor&lt;/color&gt;</string>
+		<string _locid="501023">Improves &lt;color=0.32 0.65 1.0&gt;Turanga&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Melee-Cavalry Armor&lt;/color&gt;</string>
 		<string _locid="501024">Blade Chariot Champion</string>
 		<string _locid="501025">Improves &lt;color=0.32 0.65 1.0&gt;Blade Chariot&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Maximum Range&lt;/color&gt;</string>
 		<string _locid="501026">War Elephant Champion</string>
@@ -21324,10 +21324,10 @@
 		<string _locid="501840">Heroic Indian</string>
 		<!-- Indian Advisors -->
 		<string _locid="502000">Rajguru Param</string>
-		<string _locid="502001">Sacred Cows and Shrines cost 75% less and generate an additional 0.75 gold per second</string>
-		<string _locid="502002">Sacred Cows and Shrines cost 60% less and generate an additional 0.65 gold per second</string>
-		<string _locid="502003">Sacred Cows and Shrines cost 55% less and generate an additional 0.55 gold per second</string>
-		<string _locid="502004">Sacred Cows and Shrines cost 45% less and generate an additional 0.45 gold per second</string>
+		<string _locid="502001">Sacred Cows and Shrines generate an additional 0.75 gold per second, Shrines cost 75% less</string>
+		<string _locid="502002">Sacred Cows and Shrines generate an additional 0.65 gold per second, Shrines cost 60% less</string>
+		<string _locid="502003">Sacred Cows and Shrines generate an additional 0.55 gold per second, Shrines cost 55% less</string>
+		<string _locid="502004">Sacred Cows and Shrines generate an additional 0.45 gold per second, Shrines cost 45% less</string>
 		<string _locid="502005">Sanjay, Collector of the Scrolls</string>
 		<string _locid="502006">All Military units train in 25% less time</string>
 		<string _locid="502007">All Military units train in 20% less time</string>
@@ -21339,10 +21339,10 @@
 		<string _locid="502013">Gada Warriors have 12% more health</string>
 		<string _locid="502014">Gada Warriors have 8% more health</string>
 		<string _locid="502015">Devi Maitreyi</string>
-		<string _locid="502016">Turangas deal 50% more damage to Cavalry and Ranged units and move 25% faster</string>
-		<string _locid="502017">Turangas deal 40% more damage to Cavalry and Ranged units and move 20% faster</string>
-		<string _locid="502018">Turangas deal 30% more damage to Cavalry and Ranged units and move 15% faster</string>
-		<string _locid="502019">Turangas deal 20% more damage to Cavalry and Ranged units and move 10% faster</string>
+		<string _locid="502016">Turangas deal 50% more damage to Cavalry units, have 10% more health and move 10% faster</string>
+		<string _locid="502017">Turangas deal 40% more damage to Cavalry units, have 8% more health and move 8% faster</string>
+		<string _locid="502018">Turangas deal 30% more damage to Cavalry units, have 6% more health and move 6% faster</string>
+		<string _locid="502019">Turangas deal 20% more damage to Cavalry units, have 4% more health and move 4% faster</string>
 		<string _locid="502020">Silk Trader Dhanesh</string>
 		<string _locid="502021">All Military units have 15% more Health and are 40% more resistant to splash damage</string>
 		<string _locid="502022">All Military units have 12% more Health and are 34% more resistant to splash damage</string>
@@ -21354,10 +21354,10 @@
 		<string _locid="502028">Monkeys have 140% more health and 12 additional of each can be trained, Shrines no longer generate Gold, but 12 additional can be built</string>
 		<string _locid="502029">Monkeys have 110% more health and 8 additional of each can be trained, Shrines no longer generate Gold, but 8 additional can be built</string>
 		<string _locid="502030">Master Archer Vishkanya</string>
-		<string _locid="502031">Blade Chariots attack and move 25% faster</string>
-		<string _locid="502032">Blade Chariots attack and move 20% faster</string>
-		<string _locid="502033">Blade Chariots attack and move 15% faster</string>
-		<string _locid="502034">Blade Chariots attack and move 10% faster</string>
+		<string _locid="502031">Blade Chariots attack and move 20% faster and see 25% farther</string>
+		<string _locid="502032">Blade Chariots attack and move 16% faster and see 20% farther</string>
+		<string _locid="502033">Blade Chariots attack and move 12% faster and see 15% farther</string>
+		<string _locid="502034">Blade Chariots attack and move 8% faster and see 10% farther</string>
 		<string _locid="502035">Ashoka the Great</string>
 		<string _locid="502036">Juggernauts cost one less population</string>
 		<string _locid="502037">Chanakya</string>

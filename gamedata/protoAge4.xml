@@ -128072,7 +128072,7 @@
 		<Tactics>indianShrine.tactics</Tactics>
 		<ProtoAction>
 			<Name>AutoGather</Name>
-			<Rate type ='Gold'>0.200000</Rate>
+			<Rate type ='Gold'>1.000000</Rate>
 			<Type>AutoGather</Type>
 			<Active>1</Active>
 		</ProtoAction>
@@ -128947,7 +128947,7 @@
 		<LOS>18.0000</LOS>
 		<!-- <ProjectileProtoUnit>Proj_SpearVillager</ProjectileProtoUnit> -->
 		<UnitAIType>Civilian</UnitAIType>
-		<TrainPoints>28.0000</TrainPoints>
+		<TrainPoints>25.0000</TrainPoints>
 		<BuildLimit>5</BuildLimit>
 		<Bounty>1.0000</Bounty>
 		<Cost resourcetype ='Food'>120.0000</Cost>
@@ -129724,8 +129724,8 @@
 		<PortraitIcon>Celeste\UserInterface\Icons\Units\Indians\AvatarIGadaWarrior_ua</PortraitIcon>
 		<RolloverTextID>500059</RolloverTextID>
 		<ShortRolloverTextID>500060</ShortRolloverTextID>
-		<InitialHitpoints>240.0000</InitialHitpoints>
-		<MaxHitpoints>240.0000</MaxHitpoints>
+		<InitialHitpoints>260.0000</InitialHitpoints>
+		<MaxHitpoints>260.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>13.0000</TrainPoints>
@@ -129781,11 +129781,11 @@
 		<Tactics>melee.tactics</Tactics>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<Damage>13.000000</Damage>
+			<Damage>15.000000</Damage>
 			<ROF>0.000000</ROF>
 			<DamageType>Hand</DamageType>
 			<ImpactEffect>effects\impacts\sword</ImpactEffect>
-			<DamageBonus type ='AbstractInfantry'>2.000000</DamageBonus>
+			<DamageBonus type ='AbstractInfantry'>1.500000</DamageBonus>
 		</ProtoAction>
 	</Unit>
 	<Unit id ='2113' name ='In_Arc_Bowman'>
@@ -130039,7 +130039,7 @@
 		<UnitType>ConvertableCavalry</UnitType>
 		<UnitType>UnitTypeCounter</UnitType>
 		<UnitType>EquipmentFilterMilitary</UnitType>
-		<Armor type ='Ranged' value ='0.4000'/>
+		<Armor type ='Ranged' value ='0.5000'/>
 		<Armor type ='Siege' value ='0.5000'/>
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>ObscuredByUnits</Flag>
@@ -130057,6 +130057,7 @@
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<DamageBonus type ='AbstractArcher'>2.500000</DamageBonus>
+			<DamageBonus type ='AbstractPriest'>1.500000</DamageBonus>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
@@ -130248,7 +130249,7 @@
 			<DamageFlags>GaiaEnemy</DamageFlags>
 			<DamageType>Cavalry</DamageType>
 			<ImpactEffect>effects\impacts\sword</ImpactEffect>
-			<DamageBonus type ='AbstractArcher'>1.500000</DamageBonus>
+			<DamageBonus type ='AbstractArcher'>2.000000</DamageBonus>
 			<DamageBonus type ='AbstractArtillery'>3.000000</DamageBonus>
 			<DamageBonus type ='In_SacredCow'>0.000100</DamageBonus>
 		</ProtoAction>
@@ -130333,7 +130334,7 @@
 		<Tactics>multiRanged.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>23.000000</Damage>
+			<Damage>25.000000</Damage>
 			<DamageBonus type ='In_SacredCow'>0.000100</DamageBonus>
 			<ROF>0.000000</ROF>
 			<MaxRange>20.000000</MaxRange>
@@ -130636,8 +130637,8 @@
 		<ObstructionRadiusX>0.9900</ObstructionRadiusX>
 		<ObstructionRadiusZ>0.9900</ObstructionRadiusZ>
 		<FormationCategory>Body</FormationCategory>
-		<MaxVelocity>8.0000</MaxVelocity>
-		<MaxRunVelocity>12.0000</MaxRunVelocity>
+		<MaxVelocity>10.0000</MaxVelocity>
+		<MaxRunVelocity>15.0000</MaxRunVelocity>
 		<MovementType>land</MovementType>
 		<TurnRate>10.0000</TurnRate>
 		<AnimFile>Celeste\CivIndian\Units\Infantry\Scout\Scout.xml</AnimFile>
@@ -130747,7 +130748,7 @@
 		<!-- EDIT ORG 25-->
 		<Bounty>0.0000</Bounty>
 		<Cost resourcetype ='Food'>15.0000</Cost>
-		<Cost resourcetype ='Wood'>10.0000</Cost>
+		<Cost resourcetype ='Wood'>5.0000</Cost>
 		<InitialResource resourcetype ='Food'>250.0000</InitialResource>
 		<CarryCapacity resourcetype ='Food'>1.0000</CarryCapacity>
 		<ResourceSubType>meat</ResourceSubType>

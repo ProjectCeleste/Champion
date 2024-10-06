@@ -50451,7 +50451,7 @@
 	<Tech name="IndiaTechGadaWarrior_Upgrade1" type="Normal">
 		<DBID>5252</DBID>
 		<DisplayNameID>501016</DisplayNameID>
-		<Cost resourcetype="Gold">450.0000</Cost>
+		<Cost resourcetype="Gold">400.0000</Cost>
 		<ResearchPoints>40.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C08TechGadaWarriorChampion_ua</Icon>
@@ -50541,6 +50541,9 @@
 		<Effects>
 			<Effect type="SetName" proto="In_Cav_Turanga" culture="none" newName="501022"/>
 			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">In_Cav_Turanga</Target>
 			</Effect>
 			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
@@ -50802,8 +50805,8 @@
 	<Tech name="IndiaTechMonastery1A" type="Normal">
 		<DBID>6666</DBID>
 		<DisplayNameID>501038</DisplayNameID>
-		<Cost resourcetype="Wood">125.0000</Cost>
-		<Cost resourcetype="Gold">125.0000</Cost>
+		<Cost resourcetype="Wood">100.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
 		<ResearchPoints>20.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C08TechIndrasGift_ua</Icon>
@@ -50840,8 +50843,8 @@
 	<Tech name="IndiaTechMonastery1B" type="Normal">
 		<DBID>6666</DBID>
 		<DisplayNameID>501040</DisplayNameID>
-		<Cost resourcetype="Food">125.0000</Cost>
-		<Cost resourcetype="Gold">125.0000</Cost>
+		<Cost resourcetype="Food">100.0000</Cost>
+		<Cost resourcetype="Gold">100.0000</Cost>
 		<ResearchPoints>20.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C08TechIndrasProsperity_ua</Icon>
@@ -51154,8 +51157,8 @@
 	<Tech name="IndiaTechElephantDamageCost1" type="Normal">
 		<DBID>5432</DBID>
 		<DisplayNameID>501054</DisplayNameID>
-		<Cost resourcetype="Food">250.0000</Cost>
-		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Food">150.0000</Cost>
+		<Cost resourcetype="Wood">125.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C08TechElephantTraining_ua</Icon>
@@ -51196,8 +51199,8 @@
 	<Tech name="IndiaTechSilkWeaving1" type="Normal">
 		<DBID>5432</DBID>
 		<DisplayNameID>501056</DisplayNameID>
-		<Cost resourcetype="Wood">125.0000</Cost>
-		<Cost resourcetype="Gold">150.0000</Cost>
+		<Cost resourcetype="Wood">100.0000</Cost>
+		<Cost resourcetype="Gold">125.0000</Cost>
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C08TechSilkWeaving_ua</Icon>
@@ -51424,7 +51427,7 @@
 		<ContentPack>25</ContentPack>
 		<Flag>IsAward</Flag>
 		<Effects>
-			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
+			<Effect type="Data" amount="0.5000" scaling="0.0000" subtype="BuildPoints" relativity="Percent">
 				<Target type="ProtoUnit">AbstractFarm</Target>
 			</Effect>
 		</Effects>
@@ -52107,9 +52110,9 @@
 			<Effect type="Data" amount="0.2500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
 			</Effect>
-			<Effect type="Data" amount="0.2500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<!-- <Effect type="Data" amount="0.2500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">In_SacredCow</Target>
-			</Effect>
+			</Effect> -->
 			<Effect type="Data" action="AutoGather" amount="0.7500" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
 			</Effect>
@@ -52127,9 +52130,9 @@
 			<Effect type="Data" amount="0.3500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
 			</Effect>
-			<Effect type="Data" amount="0.3500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<!-- <Effect type="Data" amount="0.3500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">In_SacredCow</Target>
-			</Effect>
+			</Effect> -->
 			<Effect type="Data" action="AutoGather" amount="0.6500" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
 			</Effect>
@@ -52147,9 +52150,9 @@
 			<Effect type="Data" amount="0.4500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
 			</Effect>
-			<Effect type="Data" amount="0.4500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<!-- <Effect type="Data" amount="0.4500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">In_SacredCow</Target>
-			</Effect>
+			</Effect> -->
 			<Effect type="Data" action="AutoGather" amount="0.5500" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
 			</Effect>
@@ -52167,9 +52170,9 @@
 			<Effect type="Data" amount="0.5500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
 			</Effect>
-			<Effect type="Data" amount="0.5500" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<!-- <Effect type="Data" amount="0.5500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">In_SacredCow</Target>
-			</Effect>
+			</Effect> -->
 			<Effect type="Data" action="AutoGather" amount="0.4500" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
 			</Effect>
@@ -52275,10 +52278,13 @@
 			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">In_Cav_Turanga</Target>
 			</Effect>
-			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+			<!-- <Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect> -->
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">In_Cav_Turanga</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">In_Cav_Turanga</Target>
 			</Effect>
 		</Effects>
@@ -52292,10 +52298,10 @@
 			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">In_Cav_Turanga</Target>
 			</Effect>
-			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.0800" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">In_Cav_Turanga</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" amount="1.0800" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">In_Cav_Turanga</Target>
 			</Effect>
 		</Effects>
@@ -52309,10 +52315,10 @@
 			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">In_Cav_Turanga</Target>
 			</Effect>
-			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.0600" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">In_Cav_Turanga</Target>
 			</Effect>
-			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" amount="1.0600" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">In_Cav_Turanga</Target>
 			</Effect>
 		</Effects>
@@ -52326,10 +52332,10 @@
 			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">In_Cav_Turanga</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArcher" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.0400" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">In_Cav_Turanga</Target>
 			</Effect>
-			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" amount="1.0400" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">In_Cav_Turanga</Target>
 			</Effect>
 		</Effects>
@@ -52524,10 +52530,13 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" action="RangedAttack" amount="1.2500" scaling="0.0000" subtype="Haste" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="LOS" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
 			</Effect>
 		</Effects>
@@ -52538,10 +52547,13 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="Haste" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.1600" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" amount="1.1600" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="LOS" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
 			</Effect>
 		</Effects>
@@ -52552,10 +52564,13 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" action="RangedAttack" amount="1.1500" scaling="0.0000" subtype="Haste" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.1200" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
 			</Effect>
-			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" amount="1.1200" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="LOS" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
 			</Effect>
 		</Effects>
@@ -52566,10 +52581,13 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" action="RangedAttack" amount="1.1000" scaling="0.0000" subtype="Haste" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.0800" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
 			</Effect>
-			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" amount="1.0800" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="LOS" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
 			</Effect>
 		</Effects>
