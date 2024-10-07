@@ -1135,7 +1135,7 @@
                     }
                 },
                 {
-                    "tech": "IndiaTechRMMonastery1A",
+                    "tech": "IndiaTechMonastery1A",
                     "description":"Improves &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-15% Build Time&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Indra&apos;s Prosperity&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;",
                     "cost":{
                     "food":100,
