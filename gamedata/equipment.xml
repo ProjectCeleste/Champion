@@ -16983,7 +16983,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>3</grantinglevel>
 		<ranks>
-			<rank tech="IndiaTechMonastery_1A" cost="0" descid="706083"/>
+			<rank tech="IndiaTechRMMonastery_1A" cost="0" descid="706083"/>
 		</ranks>
 	</equipment>
 	<equipment version="0" id="1496">
@@ -17002,7 +17002,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>3</grantinglevel>
 		<ranks>
-			<rank tech="IndiaTechMonastery_1B" cost="0" descid="706085"/>
+			<rank tech="IndiaTechRMMonastery_1B" cost="0" descid="706085"/>
 		</ranks>
 	</equipment>
 	<!-- Choose One III -->
@@ -17022,7 +17022,7 @@
 		<grantedatlevel>false</grantedatlevel>
 		<grantinglevel>0</grantinglevel>
 		<ranks>
-			<rank tech="IndiaTechMonastery_2A" cost="1" descid="706087"/>
+			<rank tech="IndiaTechRMMonastery_2A" cost="1" descid="706087"/>
 		</ranks>
 	</equipment>
 	<equipment version="0" id="1498">
@@ -17041,7 +17041,7 @@
 		<grantedatlevel>false</grantedatlevel>
 		<grantinglevel>0</grantinglevel>
 		<ranks>
-			<rank tech="IndiaTechMonastery_2B" cost="0" descid="706089"/>
+			<rank tech="IndiaTechRMMonastery_2B" cost="0" descid="706089"/>
 		</ranks>
 		<prereq>1497</prereq>
 	</equipment>
@@ -17061,7 +17061,7 @@
 		<grantedatlevel>false</grantedatlevel>
 		<grantinglevel>0</grantinglevel>
 		<ranks>
-			<rank tech="IndiaTechMonastery_2C" cost="0" descid="706091"/>
+			<rank tech="IndiaTechRMMonastery_2C" cost="0" descid="706091"/>
 		</ranks>
 		<prereq>1497</prereq>
 	</equipment>
@@ -17140,7 +17140,7 @@
 		<grantedatlevel>false</grantedatlevel>
 		<grantinglevel>0</grantinglevel>
 		<ranks>
-			<rank tech="IndiaTechMonastery_3A" cost="0" descid="706093"/>
+			<rank tech="IndiaTechRMMonastery_3A" cost="0" descid="706093"/>
 		</ranks>
 		<prereq>1504</prereq>
 	</equipment>
@@ -17160,7 +17160,7 @@
 		<grantedatlevel>false</grantedatlevel>
 		<grantinglevel>0</grantinglevel>
 		<ranks>
-			<rank tech="IndiaTechMonastery_3B" cost="1" descid="706095"/>
+			<rank tech="IndiaTechRMMonastery_3B" cost="1" descid="706095"/>
 		</ranks>
 	</equipment>
 	<equipment version="0" id="1505">
@@ -17179,7 +17179,7 @@
 		<grantedatlevel>false</grantedatlevel>
 		<grantinglevel>0</grantinglevel>
 		<ranks>
-			<rank tech="IndiaTechMonastery_3C" cost="0" descid="706097"/>
+			<rank tech="IndiaTechRMMonastery_3C" cost="0" descid="706097"/>
 		</ranks>
 		<prereq>1504</prereq>
 	</equipment>
