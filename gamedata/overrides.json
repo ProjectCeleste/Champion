@@ -1193,7 +1193,89 @@
                     "stats": {
                         "ConvertResist": "2.00"
                     }
-                }
+                },
+                {
+                    "tech": "IndiaTechRMMonastery_2A",
+                    "title": "Vani's Haste",
+                    "desc": "Increases Military unit movement speed.",
+                    "icon": "Celeste/UserInterface/Icons/techs/c08/c08_utility_techtree/c08_buildingtechvanishaste_Normal_ua.webp",
+                    "iconHover": "Celeste/UserInterface/Icons/techs/C08TechVanisHasteRM_ua.webp",
+                    "pos": {
+                      "r": 1,
+                      "c": 23
+                    },
+                    "cost": {
+                        "w": 150,
+                        "g": 250,
+                        "t": 40
+                    },
+                    "up": [
+                      {
+                        "text": "+10% Movement Speed",
+                        "positive": true
+                      },
+                      {
+                        "text": "Disables <span class=\"text-highlight\">Vani's Wisdom</span> and <span class=\"text-highlight\">Vani's Grip</span>",
+                        "positive": null
+                      }
+                    ]
+                  },
+                  {
+                    "tech": "IndiaTechRMMonastery_2B",
+                    "title": "Vani's Wisdom",
+                    "desc": "Reduces cost of all upgrades.",
+                    "icon": "Celeste/UserInterface/Icons/techs/c08/c08_utility_techtree/c08_buildingtechvaniswisdom_Normal_ua.webp",
+                    "iconHover": "Celeste/UserInterface/Icons/techs/C08TechVanisWisdomRM_ua.webp",
+                    "pos": {
+                      "r": 1,
+                      "c": 18
+                    },
+                    "cost": {
+                        "w": 200,
+                        "g": 200,
+                        "t": 40
+                    },
+                    "up": [
+                      {
+                        "text": "-10% Cost",
+                        "positive": true
+                      },
+                      {
+                        "text": "Disables <span class=\"text-highlight\">Vani's Haste</span> and <span class=\"text-highlight\">Vani's Grip</span>",
+                        "positive": null
+                      }
+                    ]
+                  },
+                  {
+                    "tech": "IndiaTechRMMonastery_2C",
+                    "title": "Vani's Grip",
+                    "desc": "Improves Guard Tower, Fortress, Town Center.",
+                    "icon": "Celeste/UserInterface/Icons/techs/c08/c08_utility_techtree/c08_buildingtechvanisgrip_Normal_ua.webp",
+                    "iconHover": "Celeste/UserInterface/Icons/techs/C08TechVanisGripRM_ua.webp",
+                    "pos": {
+                      "r": 1,
+                      "c": 28
+                    },
+                    "cost": {
+                        "w": 250,
+                        "g": 150,
+                        "t": 40
+                    },
+                    "up": [
+                      {
+                        "text": "+35% Damage",
+                        "positive": true
+                      },
+                      {
+                        "text": "+35% Snare",
+                        "positive": true
+                      },
+                      {
+                        "text": "Disables <span class=\"text-highlight\">Vani's Wisdom</span> and <span class=\"text-highlight\">Vani's Haste</span>",
+                        "positive": null
+                      }
+                    ]
+                  }
             ],
             [
                 {
@@ -1202,7 +1284,90 @@
                         "r": 4,
                         "c": 38
                     }
-                }
+                },
+                {
+                    "tech": "IndiaTechRMMonastery_3A",
+                    "title": "Ashoka's Wrath",
+                    "desc": "Improves Military units.",
+                    "icon": "Celeste/UserInterface/Icons/techs/c08/c08_utility_techtree/c08_buildingtechashokaswrath_Normal_ua.webp",
+                    "iconHover": "Celeste/UserInterface/Icons/techs/C08TechAshokasWrathRM_ua.webp",
+                    "pos": {
+                      "r": 2,
+                      "c": 18
+                    },
+                    "cost": {
+                        "w": 600,
+                        "g": 600,
+                        "t": 60
+                    },
+                    "up": [
+                      {
+                        "text": "+15% Ignore Armor",
+                        "positive": true
+                      },
+                      {
+                        "text": "Disables Ashoka&apos;s Virtue and Ashoka&apos;s Will ",
+                        "positive": null
+                      }
+                    ]
+                  },
+                  {
+                    "tech": "IndiaTechRMMonastery_3B",
+                    "title": "Ashoka's Virtue",
+                    "desc": "Improves Military units.",
+                    "icon": "Celeste/UserInterface/Icons/techs/c08/c08_utility_techtree/c08_buildingtechashokasvirtue_Normal_ua.webp",
+                    "iconHover": "Celeste/UserInterface/Icons/techs/C08TechAshokasVirtueRM_ua.webp",
+                    "pos": {
+                      "r": 2,
+                      "c": 23
+                    },
+                    "cost": {
+                        "f": 600,
+                        "g": 600,
+                        "t": 60
+                    },
+                    "up": [
+                      {
+                        "text": "+25% Bonus Damage Protection",
+                        "positive": true
+                      },
+                      {
+                        "text": "Disables <span class=\"text-highlight\">Ashoka's Wrath</span> and <span class=\"text-highlight\">Ashoka's Will</span>",
+                        "positive": null
+                      }
+                    ]
+                  },
+                  {
+                    "tech": "IndiaTechRMMonastery_3C",
+                    "title": "Ashoka's Will",
+                    "desc": "Improves Barracks, Archery Range, Stables, Mahout Camp.",
+                    "icon": "Celeste/UserInterface/Icons/techs/c08/c08_utility_techtree/c08_buildingtechashokaswill_Normal_ua.webp",
+                    "iconHover": "Celeste/UserInterface/Icons/techs/C08TechAshokasWillRM_ua.webp",
+                    "pos": {
+                      "r": 2,
+                      "c": 28
+                    },
+                    "cost": {
+                        "f": 400,
+                        "w": 400,
+                        "g": 400,
+                        "t": 60
+                    },
+                    "up": [
+                      {
+                        "text": "-25% Cost",
+                        "positive": true
+                      },
+                      {
+                        "text": "+50% Train/Research Rate",
+                        "positive": true
+                      },
+                      {
+                        "text": "Disables <span class=\"text-highlight\">Ashoka's Wrath</span> and <span class=\"text-highlight\">Ashoka's Virtue</span>",
+                        "positive": null
+                      }
+                    ]
+                  }
             ]
         ]
     }
