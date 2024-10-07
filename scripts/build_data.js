@@ -374,9 +374,13 @@ for (let keyCiv in overrides) {
                     // PVP_PersiaTechVillagerUnlock
                     originalAge.push(tech)
                 } else {
-                    for (let key in tech) {
+                    for (const key in tech) {
                         if (typeof tech[key] != 'string' && Object.entries(tech[key]).length !== 0) {
-                            for (let keySub in tech[key]) {
+                            for (const keySub in tech[key]) {
+                                if (key === 'pos' && helpers.isFloat(tech[key][keySub])) {
+                                    originalData[key][keySub] = helpers.convertFloat(tech[key][keySub])
+                                    continue
+                                }
                                 originalData[key][keySub] = tech[key][keySub]
                             }
                         } else {
