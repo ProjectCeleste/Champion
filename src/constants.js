@@ -128,8 +128,8 @@ module.exports = {
 		'SelfHeal': { text: 'Regen. Rate', icon: 'Self_Heal.webp' },
 		'SplashDamageArmor': { text: 'Splash Damage Armor', icon: 'US_SplashDamageArmor_ua.webp' },
 		'IgnoreArmor': { text: 'Ignore Armor', icon: 'US_IgnoreArmor_ua.webp' },
-		'ConvertResist': { text: 'Conversion Resistance', icon: 'US_ConvertResist_ua.webp' },
-		'SnareResist': { text: 'Snare Resistance', icon: 'US_SnareResist_ua.webp' }
+		'SnareResist': { text: 'Snare Resistance', icon: 'US_SnareResist_ua.webp' },
+		'ConvertResist': { text: 'Conversion Resistance', icon: 'US_ConvertResist_ua.webp' }
 	},
 	statsOrder: {
 		MaxHitpoints: 0, SelfHeal: 1,
