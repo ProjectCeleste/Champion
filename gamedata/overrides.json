@@ -1133,7 +1133,59 @@
                     "stats": {
                         "SnareResist": "0.50"
                     }
-                }
+                },
+                {
+                    "tech": "IndiaTechRMMonastery_1A",
+                    "title": "Indra's Gift",
+                    "desc": "Improves Buildings.",
+                    "icon": "Celeste/UserInterface/Icons/techs/c08/c08_utility_techtree/c08_buildingtechindrasgift_Normal_ua.webp",
+                    "iconHover": "Celeste/UserInterface/Icons/techs/C08TechIndrasGiftRM_ua.webp",
+                    "pos": {
+                      "r": 7,
+                      "c": 26
+                    },
+                    "cost": {
+                        "f": 100,
+                        "g": 100,
+                        "t": 20
+                    },
+                    "up": [
+                      {
+                        "text": "-15% Build Time",
+                        "positive": true
+                      },
+                      {
+                        "text": "Disables <span class=\"text-highlight\">Indra's Prosperity</span>",
+                        "positive": null
+                      }
+                    ]
+                  },
+                  {
+                    "tech": "IndiaTechRMMonastery_1B",
+                    "title": "Indra's Prosperity",
+                    "desc": "Improves Villager, Gatherer Elephant, Caravan.",
+                    "icon": "Celeste/UserInterface/Icons/techs/c08/c08_utility_techtree/c08_buildingtechindrasprosperity_Normal_ua.webp",
+                    "iconHover": "Celeste/UserInterface/Icons/techs/C08TechIndrasProsperityRM_ua.webp",
+                    "pos": {
+                      "r": 7,
+                      "c": 20
+                    },
+                    "cost": {
+                        "w": 100,
+                        "g": 100,
+                        "t": 20
+                    },
+                    "up": [
+                      {
+                        "text": "-10% Training Time",
+                        "positive": true
+                      },
+                      {
+                        "text": "Disables <span class=\"text-highlight\">Indra's Gift</span>",
+                        "positive": null
+                      }
+                    ]
+                  }
             ],
             [
                 {
