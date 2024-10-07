@@ -144,7 +144,7 @@ module.exports = {
 		IgnoreArmor: 18,
 		RateHeal: 12, RateHealInCombat: 12, HealingArea: 13, MaxRangeHeal: 14,
 		DamageArea: 18,
-		ArmorHand: 19, ArmorRanged: 20, ArmorCavalry: 21, ArmorSiege: 22, SnareResist: 23, ConvertResist: 24, SplashDamageArmor: 25,
+		ArmorHand: 19, ArmorRanged: 20, ArmorCavalry: 21, ArmorSiege: 22, ConvertResist: 23, SnareResist: 24, SplashDamageArmor: 25,
 		LOS: 26, MaxVelocity: 27, BuildLimit: 28, TrainPoints: 29, BuildPoints: 30
 	}
 }
