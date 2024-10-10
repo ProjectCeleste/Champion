@@ -1275,16 +1275,16 @@
                         "positive": null
                       }
                     ]
-                  }
-            ],
-            [
-                {
+                  },
+                  {
                     "tech": "IndiaTechPlantation1",
                     "pos": {
                         "r": 4,
                         "c": 38
                     }
-                },
+                  }
+            ],
+            [
                 {
                     "tech": "IndiaTechRMMonastery_3A",
                     "title": "Ashoka's Wrath",
