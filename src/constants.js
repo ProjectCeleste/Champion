@@ -129,7 +129,10 @@ module.exports = {
 		'SplashDamageArmor': { text: 'Splash Damage Armor', icon: 'US_SplashDamageArmor_ua.webp' },
 		'IgnoreArmor': { text: 'Ignore Armor', icon: 'US_IgnoreArmor_ua.webp' },
 		'SnareResist': { text: 'Snare Resistance', icon: 'US_SnareResist_ua.webp' },
-		'ConvertResist': { text: 'Conversion Resistance', icon: 'US_ConvertResist_ua.webp' }
+		'ConvertResist': { text: 'Conversion Resistance', icon: 'US_ConvertResist_ua.webp' },
+		'AutoGatherFood': { text: 'Food Trickle Rate', icon: 'UserInterface/InGame/ResourceFood_ua.webp' },
+		'AutoGatherGold': { text: 'Gold Trickle Rate', icon: 'UserInterface/InGame/ResourceGold_ua.webp' },
+		'ShrineGather': { text: 'Shrine Gather Rate', icon: 'UserInterface/InGame/ResourceGold_ua.webp' }
 	},
 	statsOrder: {
 		MaxHitpoints: 0, SelfHeal: 1,
@@ -145,6 +148,6 @@ module.exports = {
 		RateHeal: 12, RateHealInCombat: 12, HealingArea: 13, MaxRangeHeal: 14,
 		DamageArea: 18,
 		ArmorHand: 19, ArmorRanged: 20, ArmorCavalry: 21, ArmorSiege: 22, ConvertResist: 23, SnareResist: 24, SplashDamageArmor: 25,
-		LOS: 26, MaxVelocity: 27, BuildLimit: 28, TrainPoints: 29, BuildPoints: 30
+		AutoGatherFood: 26, AutoGatherGold: 27, ShrineGather: 28, LOS: 29, MaxVelocity: 30, BuildLimit: 31, TrainPoints: 32, BuildPoints: 33
 	}
 }
