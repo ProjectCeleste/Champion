@@ -130,9 +130,9 @@ module.exports = {
 		'IgnoreArmor': { text: 'Ignore Armor', icon: 'US_IgnoreArmor_ua.webp' },
 		'SnareResist': { text: 'Snare Resistance', icon: 'US_SnareResist_ua.webp' },
 		'ConvertResist': { text: 'Conversion Resistance', icon: 'US_ConvertResist_ua.webp' },
-		'AutoGatherFood': { text: 'Food Trickle Rate', icon: 'UserInterface/InGame/ResourceFood_ua.webp' },
-		'AutoGatherGold': { text: 'Gold Trickle Rate', icon: 'UserInterface/InGame/ResourceGold_ua.webp' },
-		'ShrineGather': { text: 'Shrine Gather Rate', icon: 'UserInterface/InGame/ResourceGold_ua.webp' }
+		'AutoGatherFood': { text: 'Food Trickle Rate', icon: 'Art/UserInterface/InGame/ResourceFood_ua.webp' },
+		'AutoGatherGold': { text: 'Gold Trickle Rate', icon: 'Art/UserInterface/InGame/ResourceGold_ua.webp' },
+		'ShrineGather': { text: 'Shrine Gather Rate', icon: 'Art/UserInterface/InGame/ResourceGold_ua.webp' }
 	},
 	statsOrder: {
 		MaxHitpoints: 0, SelfHeal: 1,
