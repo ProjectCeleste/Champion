@@ -695,7 +695,14 @@
         ],
         "utility": [
             [],
-            [],
+            [
+                {
+                    "tech": "Ba_Ct_BldgGarden1",
+                    "stats": {
+                    "AutoGatherFood": 0.25
+                    }
+                }
+            ],
             [
                 {
                     "tech": "Ba_Ct_UnitPriest1",
@@ -1106,6 +1113,10 @@
                     "tech": "In_Ct_BldgShrine1",
                     "pos": {
                         "r": 11
+                    },
+                    "stats": {
+                    "MaxRange": 0,
+                    "AutoGatherGold": 1.0
                     }
                 }
             ],
@@ -1114,6 +1125,9 @@
                     "tech": "In_Ct_UnitSacredCow1",
                     "pos": {
                         "r": 3.5
+                    },
+                    "stats": {
+                    "AutoGatherGold": 1.0
                     }
                 },
                 {
