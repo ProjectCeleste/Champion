@@ -4119,6 +4119,8 @@
 		<InitialHitpoints>150.0000</InitialHitpoints>
 		<MaxHitpoints>150.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_SpearVillager</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
@@ -6632,6 +6634,8 @@
 		<InitialHitpoints>300.0000</InitialHitpoints>
 		<MaxHitpoints>300.0000</MaxHitpoints>
 		<LOS>15.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
@@ -6722,6 +6726,8 @@
 		<InitialHitpoints>300.0000</InitialHitpoints>
 		<MaxHitpoints>300.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
@@ -6823,6 +6829,8 @@
 		<InitialHitpoints>600.0000</InitialHitpoints>
 		<MaxHitpoints>600.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
@@ -7387,6 +7395,8 @@
 		<InitialHitpoints>600.0000</InitialHitpoints>
 		<MaxHitpoints>600.0000</MaxHitpoints>
 		<LOS>26.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>10000.0000</TargetSpeedBoostResist>
 		<AutoAttackRange>1.0000</AutoAttackRange>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>0.0000</TrainPoints>
@@ -8726,6 +8736,8 @@
 		<InitialHitpoints>100.0000</InitialHitpoints>
 		<MaxHitpoints>100.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_SpearVillager</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
@@ -11608,6 +11620,8 @@
 		<InitialHitpoints>125.0000</InitialHitpoints>
 		<MaxHitpoints>125.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_SpearChef</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
@@ -11766,6 +11780,8 @@
 		<InitialHitpoints>125.0000</InitialHitpoints>
 		<MaxHitpoints>125.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_SpearVillager</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
@@ -11919,6 +11935,8 @@
 		<InitialHitpoints>125.0000</InitialHitpoints>
 		<MaxHitpoints>125.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_SpearVillager</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
@@ -12075,6 +12093,8 @@
 		<InitialHitpoints>125.0000</InitialHitpoints>
 		<MaxHitpoints>125.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_SpearVillager</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
@@ -19599,6 +19619,8 @@
 		<InitialHitpoints>600.0000</InitialHitpoints>
 		<MaxHitpoints>600.0000</MaxHitpoints>
 		<LOS>26.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>10000.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_SpearPeltast</ProjectileProtoUnit>
 		<AutoAttackRange>5.0000</AutoAttackRange>
 		<UnitAIType>HandCombative</UnitAIType>
@@ -19892,6 +19914,8 @@
 		<InitialHitpoints>300.0000</InitialHitpoints>
 		<MaxHitpoints>300.0000</MaxHitpoints>
 		<LOS>15.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
@@ -19985,6 +20009,8 @@
 		<InitialHitpoints>300.0000</InitialHitpoints>
 		<MaxHitpoints>300.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
@@ -20087,6 +20113,8 @@
 		<InitialHitpoints>600.0000</InitialHitpoints>
 		<MaxHitpoints>600.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
@@ -20182,6 +20210,8 @@
 		<InitialHitpoints>150.0000</InitialHitpoints>
 		<MaxHitpoints>150.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_SpearVillager</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>18.0000</TrainPoints>
@@ -32187,6 +32217,8 @@
 		<InitialHitpoints>500.0000</InitialHitpoints>
 		<MaxHitpoints>500.0000</MaxHitpoints>
 		<LOS>15.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>0.0000</TrainPoints>
@@ -41068,6 +41100,8 @@
 		<InitialHitpoints>300.0000</InitialHitpoints>
 		<MaxHitpoints>300.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
@@ -41249,6 +41283,8 @@
 		<InitialHitpoints>600.0000</InitialHitpoints>
 		<MaxHitpoints>600.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
@@ -43866,6 +43902,8 @@
 		<InitialHitpoints>600.0000</InitialHitpoints>
 		<MaxHitpoints>600.0000</MaxHitpoints>
 		<LOS>26.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>10000.0000</TargetSpeedBoostResist>
 		<AutoAttackRange>1.0000</AutoAttackRange>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>0.0000</TrainPoints>
@@ -44474,6 +44512,8 @@
 		<InitialHitpoints>150.0000</InitialHitpoints>
 		<MaxHitpoints>150.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_SpearVillager</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
@@ -44649,6 +44689,8 @@
 		<InitialHitpoints>300.0000</InitialHitpoints>
 		<MaxHitpoints>300.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
@@ -44751,6 +44793,8 @@
 		<InitialHitpoints>600.0000</InitialHitpoints>
 		<MaxHitpoints>600.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
@@ -44843,6 +44887,8 @@
 		<InitialHitpoints>300.0000</InitialHitpoints>
 		<MaxHitpoints>300.0000</MaxHitpoints>
 		<LOS>15.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
@@ -55656,6 +55702,8 @@
 		<InitialHitpoints>600.0000</InitialHitpoints>
 		<MaxHitpoints>600.0000</MaxHitpoints>
 		<LOS>26.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>10000.0000</TargetSpeedBoostResist>
 		<AutoAttackRange>1.0000</AutoAttackRange>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>0.0000</TrainPoints>
@@ -56606,6 +56654,8 @@
 		<InitialHitpoints>150.0000</InitialHitpoints>
 		<MaxHitpoints>150.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_SpearVillager</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
@@ -56780,6 +56830,8 @@
 		<InitialHitpoints>300.0000</InitialHitpoints>
 		<MaxHitpoints>300.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
@@ -56878,6 +56930,8 @@
 		<InitialHitpoints>300.0000</InitialHitpoints>
 		<MaxHitpoints>300.0000</MaxHitpoints>
 		<LOS>15.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
@@ -56967,6 +57021,8 @@
 		<InitialHitpoints>600.0000</InitialHitpoints>
 		<MaxHitpoints>600.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
@@ -69992,6 +70048,8 @@
 		<InitialHitpoints>600.0000</InitialHitpoints>
 		<MaxHitpoints>600.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -71303,6 +71361,8 @@
 		<InitialHitpoints>150.0000</InitialHitpoints>
 		<MaxHitpoints>150.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_SpearVillager</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
@@ -72110,6 +72170,8 @@
 		<InitialHitpoints>150.0000</InitialHitpoints>
 		<MaxHitpoints>150.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_SpearVillager</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
@@ -72279,6 +72341,8 @@
 		<InitialHitpoints>150.0000</InitialHitpoints>
 		<MaxHitpoints>150.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_SpearVillager</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
@@ -81592,6 +81656,8 @@
 		<InitialHitpoints>150.0000</InitialHitpoints>
 		<MaxHitpoints>150.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_SpearVillager</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
@@ -81760,6 +81826,8 @@
 		<InitialHitpoints>150.0000</InitialHitpoints>
 		<MaxHitpoints>150.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_SpearVillager</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
@@ -81928,6 +81996,8 @@
 		<InitialHitpoints>150.0000</InitialHitpoints>
 		<MaxHitpoints>150.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_SpearVillager</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
@@ -84095,6 +84165,8 @@
 		<InitialHitpoints>150.0000</InitialHitpoints>
 		<MaxHitpoints>150.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_SpearVillager</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
@@ -84266,6 +84338,8 @@
 		<InitialHitpoints>300.0000</InitialHitpoints>
 		<MaxHitpoints>300.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
@@ -84364,6 +84438,8 @@
 		<InitialHitpoints>300.0000</InitialHitpoints>
 		<MaxHitpoints>300.0000</MaxHitpoints>
 		<LOS>15.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
@@ -84454,6 +84530,8 @@
 		<InitialHitpoints>600.0000</InitialHitpoints>
 		<MaxHitpoints>600.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
@@ -84547,6 +84625,8 @@
 		<InitialHitpoints>400.0000</InitialHitpoints>
 		<MaxHitpoints>400.0000</MaxHitpoints>
 		<LOS>26.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>10.0000</TrainPoints>
@@ -84919,6 +84999,8 @@
 		<InitialHitpoints>600.0000</InitialHitpoints>
 		<MaxHitpoints>600.0000</MaxHitpoints>
 		<LOS>26.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>10000.0000</TargetSpeedBoostResist>
 		<AutoAttackRange>1.0000</AutoAttackRange>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>0.0000</TrainPoints>
@@ -90058,6 +90140,8 @@
 		<InitialHitpoints>600.0000</InitialHitpoints>
 		<MaxHitpoints>600.0000</MaxHitpoints>
 		<LOS>26.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>10000.0000</TargetSpeedBoostResist>
 		<AutoAttackRange>1.0000</AutoAttackRange>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>0.0000</TrainPoints>
@@ -90888,6 +90972,8 @@
 		<InitialHitpoints>150.0000</InitialHitpoints>
 		<MaxHitpoints>150.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_SpearVillager</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>18.0000</TrainPoints>
@@ -91903,6 +91989,8 @@
 		<InitialHitpoints>150.0000</InitialHitpoints>
 		<MaxHitpoints>150.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_SpearVillager</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
@@ -92078,6 +92166,8 @@
 		<InitialHitpoints>300.0000</InitialHitpoints>
 		<MaxHitpoints>300.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
@@ -92176,6 +92266,8 @@
 		<InitialHitpoints>300.0000</InitialHitpoints>
 		<MaxHitpoints>300.0000</MaxHitpoints>
 		<LOS>15.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
@@ -92262,6 +92354,8 @@
 		<InitialHitpoints>600.0000</InitialHitpoints>
 		<MaxHitpoints>600.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
@@ -92748,6 +92842,8 @@
 		<InitialHitpoints>400.0000</InitialHitpoints>
 		<MaxHitpoints>400.0000</MaxHitpoints>
 		<LOS>26.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>10000.0000</TargetSpeedBoostResist>
 		<AutoAttackRange>1.0000</AutoAttackRange>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>0.0000</TrainPoints>
@@ -92842,6 +92938,8 @@
 		<InitialHitpoints>400.0000</InitialHitpoints>
 		<MaxHitpoints>400.0000</MaxHitpoints>
 		<LOS>26.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>10000.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<AutoAttackRange>5.0000</AutoAttackRange>
 		<UnitAIType>HandCombative</UnitAIType>
@@ -98879,6 +98977,8 @@
 		<InitialHitpoints>1000.0000</InitialHitpoints>
 		<MaxHitpoints>1000.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>10000.0000</TargetSpeedBoostResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>0.0000</TrainPoints>
 		<AllowedAge>0</AllowedAge>
@@ -98963,6 +99063,8 @@
 		<InitialHitpoints>1000.0000</InitialHitpoints>
 		<MaxHitpoints>1000.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>10000.0000</TargetSpeedBoostResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>0.0000</TrainPoints>
 		<AllowedAge>0</AllowedAge>
@@ -108464,6 +108566,8 @@
 		<InitialHitpoints>300.0000</InitialHitpoints>
 		<MaxHitpoints>300.0000</MaxHitpoints>
 		<LOS>15.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
@@ -116248,6 +116352,8 @@
 		<InitialHitpoints>150.0000</InitialHitpoints>
 		<MaxHitpoints>150.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_SpearVillager</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
@@ -116648,6 +116754,8 @@
 		<InitialHitpoints>300.0000</InitialHitpoints>
 		<MaxHitpoints>300.0000</MaxHitpoints>
 		<LOS>15.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
@@ -116732,6 +116840,8 @@
 		<InitialHitpoints>300.0000</InitialHitpoints>
 		<MaxHitpoints>300.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
@@ -116833,6 +116943,8 @@
 		<InitialHitpoints>600.0000</InitialHitpoints>
 		<MaxHitpoints>600.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
@@ -118549,6 +118661,8 @@
 		<InitialHitpoints>600.0000</InitialHitpoints>
 		<MaxHitpoints>600.0000</MaxHitpoints>
 		<LOS>26.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>10000.0000</TargetSpeedBoostResist>
 		<AutoAttackRange>1.0000</AutoAttackRange>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>0.0000</TrainPoints>
@@ -128007,8 +128121,8 @@
 		<PortraitIcon>Celeste\UserInterface\Icons\Buildings\Indians\AvatarIShrine_ua</PortraitIcon>
 		<RolloverTextID>500024</RolloverTextID>
 		<ShortRolloverTextID>500025</ShortRolloverTextID>
-		<InitialHitpoints>2250.0000</InitialHitpoints>
-		<MaxHitpoints>2250.0000</MaxHitpoints>
+		<InitialHitpoints>1000.0000</InitialHitpoints>
+		<MaxHitpoints>1000.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
 		<BuildPoints>50.0000</BuildPoints>
 		<BuildLimit>3</BuildLimit>
@@ -128769,6 +128883,8 @@
 		<InitialHitpoints>150.0000</InitialHitpoints>
 		<MaxHitpoints>150.0000</MaxHitpoints>
 		<LOS>12.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_SpearVillager</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
@@ -128942,13 +129058,15 @@
 		<SelectionPriority>10</SelectionPriority>
 		<RolloverTextID>500042</RolloverTextID>
 		<ShortRolloverTextID>500043</ShortRolloverTextID>
-		<InitialHitpoints>320.0000</InitialHitpoints>
-		<MaxHitpoints>320.0000</MaxHitpoints>
+		<InitialHitpoints>250.0000</InitialHitpoints>
+		<MaxHitpoints>250.0000</MaxHitpoints>
 		<LOS>18.0000</LOS>
 		<!-- <ProjectileProtoUnit>Proj_SpearVillager</ProjectileProtoUnit> -->
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>25.0000</TrainPoints>
-		<BuildLimit>5</BuildLimit>
+		<BuildLimit>15</BuildLimit>
 		<Bounty>1.0000</Bounty>
 		<Cost resourcetype ='Food'>120.0000</Cost>
 		<CarryCapacity resourcetype ='Food'>40.0000</CarryCapacity>
@@ -129011,7 +129129,7 @@
 		</ProtoAction>
 		<ProtoAction>
 			<Name>BuildingAttack</Name>
-			<Damage>20.000000</Damage>
+			<Damage>25.000000</Damage>
 			<ROF>0.000000</ROF>
 			<DamageType>Hand</DamageType>
 		</ProtoAction>
@@ -129035,7 +129153,7 @@
 		</ProtoAction>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<Damage>10.000000</Damage>
+			<Damage>25.000000</Damage>
 			<ROF>0.000000</ROF>
 			<DamageType>Hand</DamageType>
 			<DamageBonus type ='Deer'>15.000000</DamageBonus>
@@ -129080,6 +129198,7 @@
 		<InitialHitpoints>140.0000</InitialHitpoints>
 		<MaxHitpoints>140.0000</MaxHitpoints>
 		<LOS>34.0000</LOS>
+		<ConvertResist>2.0000</ConvertResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>20.0000</TrainPoints>
 		<Bounty>1.0000</Bounty>
@@ -129087,7 +129206,7 @@
 		<CarryCapacity resourcetype ='Food'>100.0000</CarryCapacity>
 		<AllowedAge>2</AllowedAge>
 		<VisualScale>1.1000</VisualScale>
-		<SoundFile>in_Spc_Guru</SoundFile>
+		<SoundFile>In_Spc_Guru</SoundFile>
 		<UnitType>LogicalTypeAnimalsAttack</UnitType>
 		<UnitType>LogicalTypeFailQuest</UnitType>
 		<UnitType>LogicalTypeHealed</UnitType>
@@ -129181,6 +129300,8 @@
 		<InitialHitpoints>300.0000</InitialHitpoints>
 		<MaxHitpoints>300.0000</MaxHitpoints>
 		<LOS>15.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
@@ -129265,6 +129386,8 @@
 		<InitialHitpoints>300.0000</InitialHitpoints>
 		<MaxHitpoints>300.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
@@ -129364,6 +129487,8 @@
 		<InitialHitpoints>600.0000</InitialHitpoints>
 		<MaxHitpoints>600.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>Civilian</UnitAIType>
 		<TrainPoints>30.0000</TrainPoints>
@@ -130096,7 +130221,7 @@
 		<ShortRolloverTextID>500067</ShortRolloverTextID>
 		<InitialHitpoints>380.0000</InitialHitpoints>
 		<MaxHitpoints>380.0000</MaxHitpoints>
-		<LOS>20.0000</LOS>
+		<LOS>22.0000</LOS>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>21.0000</TrainPoints>
@@ -130105,7 +130230,7 @@
 		<Cost resourcetype ='Gold'>85.0000</Cost>
 		<CarryCapacity resourcetype ='Food'>100.0000</CarryCapacity>
 		<AllowedAge>2</AllowedAge>
-		<VisualScale>0.9700</VisualScale>
+		<VisualScale>0.9600</VisualScale>
 		<SoundFile>In_Arc_BladeChariot</SoundFile>
 		<Decay delay ='0.2500' duration ='0.0150'/>
 		<UnitType>LogicalTypeAnimalsAttack</UnitType>
@@ -130189,7 +130314,7 @@
 		<MaxHitpoints>1240.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
 		<UnitAIType>HandCombative</UnitAIType>
-		<TrainPoints>19.0000</TrainPoints>
+		<TrainPoints>21.0000</TrainPoints>
 		<Bounty>5.0000</Bounty>
 		<Cost resourcetype ='Food'>225.0000</Cost>
 		<Cost resourcetype ='Gold'>50.0000</Cost>
@@ -130278,12 +130403,12 @@
 		<PortraitIcon>Celeste\UserInterface\Icons\Units\Indians\AvatarIElephantArcher_ua</PortraitIcon>
 		<RolloverTextID>500074</RolloverTextID>
 		<ShortRolloverTextID>500075</ShortRolloverTextID>
-		<InitialHitpoints>480.0000</InitialHitpoints>
-		<MaxHitpoints>480.0000</MaxHitpoints>
+		<InitialHitpoints>420.0000</InitialHitpoints>
+		<MaxHitpoints>420.0000</MaxHitpoints>
 		<LOS>23.0000</LOS>
 		<ProjectileProtoUnit>Proj_Arrow</ProjectileProtoUnit>
 		<UnitAIType>HandCombative</UnitAIType>
-		<TrainPoints>21.0000</TrainPoints>
+		<TrainPoints>23.0000</TrainPoints>
 		<Bounty>5.0000</Bounty>
 		<Cost resourcetype ='Wood'>175.0000</Cost>
 		<Cost resourcetype ='Gold'>110.0000</Cost>
@@ -130651,6 +130776,8 @@
 		<InitialHitpoints>400.0000</InitialHitpoints>
 		<MaxHitpoints>400.0000</MaxHitpoints>
 		<LOS>26.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>10000.0000</TargetSpeedBoostResist>
 		<AutoAttackRange>1.0000</AutoAttackRange>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>0.0000</TrainPoints>
@@ -130700,7 +130827,7 @@
 		<Tactics>indianScout.tactics</Tactics>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<DamageBonus type ='Huntable'>3.000000</DamageBonus>
+			<DamageBonus type ='Huntable'>5.000000</DamageBonus>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>Build</Name>
@@ -130710,7 +130837,7 @@
 			<Name>MeleeAttack</Name>
 			<DamageBonus type ='UnitTypeVillager1'>0.100000</DamageBonus>
 			<DamageBonus type ='UnitTypeMobileStorehouse1'>0.100000</DamageBonus>
-			<Damage>3.500000</Damage>
+			<Damage>4.000000</Damage>
 			<ROF>0.000000</ROF>
 			<DamageType>Cavalry</DamageType>
 			<ImpactEffect>effects\impacts\sword</ImpactEffect>
@@ -130980,7 +131107,7 @@
 		<Tactics>indianRangedMonkey.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>6.000000</Damage>
+			<Damage>7.000000</Damage>
 			<ROF>0.000000</ROF>
 			<MaxRange>15.000000</MaxRange>
 			<DamageType>Siege</DamageType>
@@ -137447,6 +137574,8 @@
 		<InitialHitpoints>2000.0000</InitialHitpoints>
 		<MaxHitpoints>2000.0000</MaxHitpoints>
 		<LOS>20.0000</LOS>
+		<!-- EDIT ADDED -->
+		<TargetSpeedBoostResist>10000.0000</TargetSpeedBoostResist>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>0.0000</TrainPoints>
 		<AllowedAge>0</AllowedAge>

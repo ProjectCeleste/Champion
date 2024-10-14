@@ -7298,10 +7298,10 @@
 		<string _locid="57309">Citizen</string>
 		<string _locid="57310">Eg_Cap_Citizen__</string>
 		<string _locid="57311">Special Ability: Cattle Rustler</string>
-		<string _locid="57312">Summons 2 Cows as a Food resource</string>
-		<string _locid="57313">Summons 3 Cows as a Food resource</string>
-		<string _locid="57314">Summons 4 Cows as a Food resource</string>
-		<string _locid="57315">Summons 5 Cows as a Food resource</string>
+		<string _locid="57312">Summons 2 Cows as a Food resource (or Gold for the Indians)</string>
+		<string _locid="57313">Summons 3 Cows as a Food resource (or Gold for the Indians)</string>
+		<string _locid="57314">Summons 4 Cows as a Food resource (or Gold for the Indians)</string>
+		<string _locid="57315">Summons 5 Cows as a Food resource (or Gold for the Indians)</string>
 		<string _locid="57316">Trade Caravan</string>
 		<string _locid="57317">Trade Caravan</string>
 		<string _locid="57318">Caravan</string>
@@ -18458,6 +18458,9 @@
 		<string _locid="191408">Agnar&apos;s Sharpened Arrows</string>
 		<string _locid="191409">King Theode&apos;s Heinous Broad Axe</string>
 		<string _locid="191410">Sacred Rune of Odin</string>
+		<!-- City Defense Factory Upgrade Rework -->
+		<string _locid="191411">{C01^Improves &lt;color=0.32 0.65 1.0&gt;Training Camp&lt;/color&gt; units.*&lt;color=0.0 1.0 0.0&gt;Grants Hypaspist Champion&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Peltast Champion&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Prodromos Champion&lt;/color&gt;^}{C02^Improves &lt;color=0.32 0.65 1.0&gt;Training Camp&lt;/color&gt; units.*&lt;color=0.0 1.0 0.0&gt;Grants Axeman Champion&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Slinger Champion&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Camel Rider Champion&lt;/color&gt;^}{C03^Improves &lt;color=0.32 0.65 1.0&gt;Training Camp&lt;/color&gt; units.*&lt;color=0.0 1.0 0.0&gt;Grants Long Swordsman Champion&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Slinger Champion&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Horseman Champion&lt;/color&gt;^}{C04^Improves &lt;color=0.32 0.65 1.0&gt;Training Camp&lt;/color&gt; units.*&lt;color=0.0 1.0 0.0&gt;Grants Spearman Champion&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Bowman Champion&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Asabara Champion&lt;/color&gt;^}{C05^Improves &lt;color=0.32 0.65 1.0&gt;Training Camp&lt;/color&gt; units.*&lt;color=0.0 1.0 0.0&gt;Grants Legionary Champion&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Cretan Bowman Champion&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Eques Champion&lt;/color&gt;^}{C06^Improves &lt;color=0.32 0.65 1.0&gt;Training Camp&lt;/color&gt; units.*&lt;color=0.0 1.0 0.0&gt;Grants Spearman Champion&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Slinger Champion&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Lancer Champion&lt;/color&gt;^}{C07^Improves &lt;color=0.32 0.65 1.0&gt;Training Camp&lt;/color&gt; units.*&lt;color=0.0 1.0 0.0&gt;Grants Harjar Champion&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Skirmisher Champion&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Horseman Champion&lt;/color&gt;^}{C08^Improves &lt;color=0.32 0.65 1.0&gt;Training Camp&lt;/color&gt; units.*&lt;color=0.0 1.0 0.0&gt;Grants Spearman Champion&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Bowman Champion&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Turanga Champion&lt;/color&gt;^}</string>
+		<string _locid="191412">Promotion</string>
 		<!-- ==================================================== -->
 		<!-- Pro Civ Notification -->
 		<string _locid="200000">This civilization starts at level 20 and is recommended for experienced players.</string>
@@ -19670,6 +19673,12 @@
 		<string _locid="300045" symbol="cStringConfirmStartOfflineMode">Are you sure you want to switch to offline mode? \n \nYou will have to restart the game to access online features.</string>
 		<string _locid="300046" symbol="cStringActionYield">Conservation: %s%.1f%%</string>
 		<string _locid="300047" symbol="cStringTooManyActiveQuests">You have reached the maximum number of active quests. Abandon some of them from the Quest Map before accepting additional quests.</string>
+		<string _locid="300048" symbol="cStringHelpStringShrineGatheringRate">Shrine Gather Rate:</string>
+		<string _locid="300049" symbol="cStringHelpStringAutoGatheringRate">%s Trickle Rate:</string>
+		<string _locid="300050" symbol="cStringFoodResourceIcon">&lt;icon=&quot;(16)(UserInterface/InGame/ResourceFood_ua)&quot;&gt;</string>
+		<string _locid="300051" symbol="cStringWoodResourceIcon">&lt;icon=&quot;(16)(UserInterface/InGame/ResourceWood_ua)&quot;&gt;</string>
+		<string _locid="300052" symbol="cStringGoldResourceIcon">&lt;icon=&quot;(16)(UserInterface/InGame/ResourceGold_ua)&quot;&gt;</string>
+		<string _locid="300053" symbol="cStringStoneResourceIcon">&lt;icon=&quot;(16)(UserInterface/InGame/ResourceStone_ua)&quot;&gt;</string>
 		<!-- ====================================================-->
 		<!-- PDLC Store Fix (301000-301999) -->
 		<string _locid="301000">Exclusive Advisors</string>
@@ -21354,10 +21363,10 @@
 		<string _locid="502028">Monkeys have 140% more health and 12 additional of each can be trained, Shrines no longer generate Gold, but 12 additional can be built</string>
 		<string _locid="502029">Monkeys have 110% more health and 8 additional of each can be trained, Shrines no longer generate Gold, but 8 additional can be built</string>
 		<string _locid="502030">Master Archer Vishkanya</string>
-		<string _locid="502031">Blade Chariots attack and move 20% faster and see 25% farther</string>
-		<string _locid="502032">Blade Chariots attack and move 16% faster and see 20% farther</string>
-		<string _locid="502033">Blade Chariots attack and move 12% faster and see 15% farther</string>
-		<string _locid="502034">Blade Chariots attack and move 8% faster and see 10% farther</string>
+		<string _locid="502031">Blade Chariots attack 25% faster and farther and can see 50% farther</string>
+		<string _locid="502032">Blade Chariots attack 20% faster and farther and can see 40% farther</string>
+		<string _locid="502033">Blade Chariots attack 15% faster and farther and can see 30% farther</string>
+		<string _locid="502034">Blade Chariots attack 10% faster and farther and can see 20% farther</string>
 		<string _locid="502035">Ashoka the Great</string>
 		<string _locid="502036">Juggernauts cost one less population</string>
 		<string _locid="502037">Chanakya</string>
@@ -21425,7 +21434,7 @@
 		<string _locid="600004">Visit Discord</string>
 		<string _locid="600005">Visit our Forums and Discord for the latest updates and information!</string>
 		<!-- This is the patch notes string -->
-		<string _locid="600006">Balance Changes:\n----------\n- Greek Temple: Cost reduced to 200w, from 300w.\n- Persian War Academy: Cost reduced to 200w, from 300w.\n- Roman Templum: Cost reduced to 200w, from 300w.\n- Norse Great Hall: Cost reduced to 200w, from 300w.\n----------\n\nSparta PvP Updates:\n----------\n-\n----------\n\nMap Updates:\n----------\n-\n----------\n\nQuest Updates:\n----------\n-\n----------\n\nBugfixes:\n----------\n- Fixed an issue where the Egyptian Elephant Archer had its stats reset to a previous patch's data.\n----------\n\nChampion Mode:\n----------\n- Greeks:\n	-\n- Egyptians\n	-\n- Celts:\n	-\n- Persians:\n	-\n- Romans:\n	-\n- Babylonians:\n	-\n- Norse:\n	-\n- Global Changes:\n	-\n----------\n\nArt Updates:\n----------\n-\n----------\n\nUI Updates:\n----------\n-\n----------\n\nOther Updates:\n----------\n-\n----------\n\nXLive Changes:\n----------\n-\n----------\n\nBackend Changes:\n----------\n-\n----------</string>
+		<string _locid="600006">Balance Changes:\n----------\n-\n----------\n\nSparta PvP Updates:\n----------\n-\n----------\n\nMap Updates:\n----------\n-\n----------\n\nQuest Updates:\n----------\n- City Defense/Conquest:\n	- Treasuries and Victory Towers now only interact with Military units.\n	- "Reserves" Upgrade replaced with a new upgrade:\n		- "Promotion": Grants the Champion Upgrade of all 3 civ-specific units in the Training Camp. Costs 150 gold.\n----------\n\nBugfixes:\n----------\n- Fixed an issue where several civilizations started with an incorrect unit lineup in the quest "Bella, Come Home".\n----------\n\nChampion Mode:\n----------\n- Greeks:\n	-\n- Egyptians\n	-\n- Celts:\n	-\n- Persians:\n	-\n- Romans:\n	-\n- Babylonians:\n	-\n- Norse:\n	-\n- Global Changes:\n	-\n----------\n\nArt Updates:\n----------\n-\n----------\n\nUI Updates:\n----------\n- Snare Resistance stats now display directly in the in-game Tech Tree.\n----------\n\nOther Updates:\n----------\n-\n----------\n\nXLive Changes:\n----------\n-\n----------\n\nBackend Changes:\n----------\n-\n----------</string>
 		<!-- == -->
 	</language>
 </stringtable>

@@ -129,7 +129,7 @@
 			<Effect type="Data" action="Gather" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="Huntable" relativity="Percent">
 				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Huntable" relativity="Percent">
+			<Effect type="Data" action="MeleeAttack" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="Huntable" relativity="Percent">
 				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
 			</Effect>
 		</Effects>
@@ -3025,6 +3025,9 @@
 			<Effect type="Data" amount="0.6600" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="Tech">RomanCapAge4</Target>
 			</Effect>
+			<Effect type="Data" amount="0.6600" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">IndiaCapAge4</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Sappho_C" type="Normal">
@@ -4023,6 +4026,9 @@
 			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="Tech">RomanCapAge4</Target>
 			</Effect>
+			<Effect type="Data" amount="0.8000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">IndiaCapAge4</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Onesiphoros_U" type="Normal">
@@ -4070,6 +4076,9 @@
 			<!-- EDIT ADDED -->
 			<Effect type="Data" amount="0.7300" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="Tech">RomanCapAge4</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7300" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">IndiaCapAge4</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -4154,6 +4163,9 @@
 			<!-- EDIT ADDED -->
 			<Effect type="Data" amount="0.6000" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="Tech">RomanCapAge4</Target>
+			</Effect>
+			<Effect type="Data" amount="0.6000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+				<Target type="Tech">IndiaCapAge4</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -6999,13 +7011,14 @@
 		<ContentPack>1</ContentPack>
 		<Flag>Shadow</Flag>
 		<Effects>
-			<Effect type="Data" amount="10000.0000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeScout1</Target>
 			</Effect>
 			<!-- EDIT ORG 100 -->
-			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
+			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">AbstractVillager</Target>
 			</Effect>
+			<!-- EDIT ORG 2.0 -->
 			<Effect type="Data" amount="10000.0000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">AbstractNuggetGuard</Target>
 			</Effect>
@@ -20281,12 +20294,12 @@
 			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_Ulfhednar</Target>
 			</Effect>
-			<!-- <Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">In_Inf_Spearman</Target>
 			</Effect>
 			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
-			</Effect> -->
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Narmer_E" type="Normal">
@@ -23114,6 +23127,9 @@
 			<Effect type="Data" action="RangedAttack" amount="0.8333" scaling="0.0000" subtype="Damage" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
 			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="0.8333" scaling="0.0000" subtype="Damage" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Monkey2</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="TechPierceAttack2" type="Normal">
@@ -23160,6 +23176,9 @@
 			<Effect type="Data" action="RangedAttack" amount="0.8333" scaling="0.0000" subtype="Damage" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
 			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="0.8333" scaling="0.0000" subtype="Damage" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Monkey2</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="TechPierceAttack3" type="Normal">
@@ -23205,6 +23224,9 @@
 			</Effect>
 			<Effect type="Data" action="RangedAttack" amount="0.8333" scaling="0.0000" subtype="Damage" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="0.8333" scaling="0.0000" subtype="Damage" relativity="Percent">
+				<Target type="ProtoUnit">In_Arc_Monkey2</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -32546,17 +32568,50 @@
 	</Tech>
 	<Tech name="CityDefenseFactory_Boost06_1" type="Normal">
 		<DBID>5671</DBID>
-		<DisplayNameID>67831</DisplayNameID>
-		<Cost resourcetype="Gold">100.0000</Cost>
-		<ResearchPoints>10.0000</ResearchPoints>
+		<DisplayNameID>191412</DisplayNameID>
+		<!-- <DisplayNameID>67831</DisplayNameID> -->
+		<Cost resourcetype="Gold">150.0000</Cost>
+		<!-- <Cost resourcetype="Gold">100.0000</Cost> -->
+		<ResearchPoints>30.0000</ResearchPoints>
+		<!-- <ResearchPoints>10.0000</ResearchPoints> -->
 		<Status>OBTAINABLE</Status>
-		<Icon>UserInterface\Icons\Techs\TechMarketExchance1_ua</Icon>
-		<RolloverTextID>67830</RolloverTextID>
+		<Icon>Celeste\UserInterface\Icons\Techs\C05TechMarianReformation_ua</Icon>
+		<!-- <Icon>UserInterface\Icons\Techs\TechMarketExchance1_ua</Icon> -->
+		<RolloverTextID>191411</RolloverTextID>
+		<!-- <RolloverTextID>67830</RolloverTextID> -->
 		<ContentPack>25</ContentPack>
 		<Flag>IsAward</Flag>
+		<Flag>CivSpecificText</Flag>
 		<Prereqs>
 			<SpecificAge>Age0</SpecificAge>
 		</Prereqs>
+		<!-- EDIT ADDED -->
+		<Effects>
+			<Effect type="TechStatus" status="active">GreekTechHypaspist_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">GreekTechPeltast_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">GreekTechPodromos_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">EgyptTechAxeman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">EgyptTechSlinger_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">EgyptTechCamelRider_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">CeltTechSwordsman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">CeltTechSlinger_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">CeltTechHorseman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechSpearman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechBowman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PersiaTechAsabara_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">RomanTechLegionary_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">RomanTechBowman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">RomanTechEques_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechSpearman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechSlinger_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">BabylonTechLancer_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">NorseTechAxeman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">NorseTechSkirmisher_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">NorseTechHorseman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechSpearman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechBowman_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">IndiaTechTuranga_Upgrade1</Effect>
+		</Effects>
 	</Tech>
 	<Tech name="C07_L05_A" type="Normal">
 		<DBID>5672</DBID>
@@ -49220,7 +49275,7 @@
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL3_ua</Icon>
-		<RolloverTextID>501001</RolloverTextID>
+		<RolloverTextID>67454</RolloverTextID>
 		<ContentPack>25</ContentPack>
 		<Flag>AgeUpgrade</Flag>
 		<Flag>IsAward</Flag>
@@ -49238,9 +49293,6 @@
 			<Effect type="Data" amount="1.3330" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">AbstractTownCenter</Target>
 			</Effect>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
-				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
-			</Effect>
 			<!-- <Effect type="Data" amount="5.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
 				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
 			</Effect> -->
@@ -49256,7 +49308,7 @@
 		<ResearchPoints>75.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
-		<RolloverTextID>501002</RolloverTextID>
+		<RolloverTextID>67456</RolloverTextID>
 		<ContentPack>25</ContentPack>
 		<Flag>AgeUpgrade</Flag>
 		<Flag>IsAward</Flag>
@@ -50731,7 +50783,7 @@
 		<Cost resourcetype="Gold">600.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
-		<Icon>UserInterface\Icons\Techs\C07TechFireshipChampion_ua</Icon>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechFireshipChampion_ua</Icon>
 		<RolloverTextID>67539</RolloverTextID>
 		<ContentPack>25</ContentPack>
 		<Flag>IsAward</Flag>
@@ -51329,10 +51381,13 @@
 		<ContentPack>25</ContentPack>
 		<Flag>Volatile</Flag>
 		<Prereqs>
-			<TypeCount unit="In_SacredCow" count="30.0000" state="aliveState" operator="gte"/>
+			<TypeCount unit="In_SacredCow" count="21.0000" state="aliveState" operator="gte"/>
 		</Prereqs>
 		<Effects>
 			<Effect type="Data" action="AutoGather" amount="-999.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">In_SacredCow</Target>
+			</Effect>
+			<Effect type="Data" action="ShrineGather" amount="0.1200" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">In_SacredCow</Target>
 			</Effect>
 		</Effects>
@@ -51509,7 +51564,7 @@
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL3_ua</Icon>
-		<RolloverTextID>501001</RolloverTextID>
+		<RolloverTextID>66638</RolloverTextID>
 		<ContentPack>25</ContentPack>
 		<Flag>AgeUpgrade</Flag>
 		<Flag>IsAward</Flag>
@@ -51527,9 +51582,6 @@
 			<Effect type="Data" amount="1.3330" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">AbstractTownCenter</Target>
 			</Effect>
-			<Effect type="Data" amount="10.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
-				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
-			</Effect>
 			<!-- <Effect type="Data" amount="5.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
 				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
 			</Effect> -->
@@ -51545,7 +51597,7 @@
 		<ResearchPoints>75.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\AgeUpL4_ua</Icon>
-		<RolloverTextID>501002</RolloverTextID>
+		<RolloverTextID>63883</RolloverTextID>
 		<ContentPack>25</ContentPack>
 		<Flag>AgeUpgrade</Flag>
 		<Flag>IsAward</Flag>
@@ -52530,13 +52582,13 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="Haste" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.2500" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.2500" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="LOS" relativity="Percent">
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="LOS" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
 			</Effect>
 		</Effects>
@@ -52547,13 +52599,13 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" action="RangedAttack" amount="1.1600" scaling="0.0000" subtype="Haste" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.2500" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
 			</Effect>
-			<Effect type="Data" amount="1.1600" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.2500" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="LOS" relativity="Percent">
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="LOS" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
 			</Effect>
 		</Effects>
@@ -52564,13 +52616,13 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" action="RangedAttack" amount="1.1200" scaling="0.0000" subtype="Haste" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
 			</Effect>
-			<Effect type="Data" amount="1.1200" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
 			</Effect>
-			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="LOS" relativity="Percent">
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="LOS" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
 			</Effect>
 		</Effects>
@@ -52581,13 +52633,13 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" action="RangedAttack" amount="1.0800" scaling="0.0000" subtype="Haste" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.1000" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
 			</Effect>
-			<Effect type="Data" amount="1.0800" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.1000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
 			</Effect>
-			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="LOS" relativity="Percent">
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="LOS" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
 			</Effect>
 		</Effects>
@@ -52767,6 +52819,9 @@
 			<Effect type="Data" amount="100.0000" scaling="0.0000" subtype="Armor" damagetype="Siege" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeCavalryHeavy1</Target>
 			</Effect>
+			<Effect type="Data" amount="100.0000" scaling="0.0000" subtype="DamageBonusReduction" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeCavalryHeavy1</Target>
+			</Effect>
 			<Effect type="Data" action="MeleeAttack" amount="2.0000" scaling="0.0000" subtype="DamageArea" relativity="Absolute">
 				<Target type="ProtoUnit">UnitTypeCavalryHeavy1</Target>
 			</Effect>
@@ -52824,6 +52879,37 @@
 		<Effects>
 			<Effect type="Data" action="AutoGather" amount="-999.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">Ce_Deer</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="IndiaTechHerdable1" type="Normal">
+		<DBID>5648</DBID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Effects>
+			<Effect type="Data" action="AutoGather" amount="-999.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">Herdable</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_IndiaTechSacredCow2" type="Normal">
+		<DBID>5649</DBID>
+		<ResearchPoints>0.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\GreekTrireme64_ua</Icon>
+		<ContentPack>25</ContentPack>
+		<Flag>Volatile</Flag>
+		<Prereqs>
+			<TypeCount unit="In_SacredCow" count="21.0000" state="aliveState" operator="gte"/>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="AutoGather" amount="-999.0000" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">In_SacredCow</Target>
+			</Effect>
+			<Effect type="Data" action="ShrineGather" amount="0.0800" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+				<Target type="ProtoUnit">In_SacredCow</Target>
 			</Effect>
 		</Effects>
 	</Tech>

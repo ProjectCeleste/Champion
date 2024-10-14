@@ -1087,7 +1087,7 @@
 		<Cost resourcetype="Wood">150.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="In_Bldg_Shrine">
-		<BuildPoints>25.0000</BuildPoints>
+		<BuildPoints>35.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="In_Bldg_MahoutCamp">
 		<BuildPoints>35.0000</BuildPoints>
@@ -1099,7 +1099,7 @@
 		<MaxRunVelocity>10.5000</MaxRunVelocity>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="In_Arc_BladeChariot">
-		<TargetSpeedBoostResist>1.3300</TargetSpeedBoostResist>
+		<TargetSpeedBoostResist>1.6666</TargetSpeedBoostResist>
 		<TrainPoints>22.5000</TrainPoints>
 		<MaxVelocity>8.0000</MaxVelocity>
 		<MaxRunVelocity>12.00000</MaxRunVelocity>
@@ -1108,25 +1108,26 @@
 	<ProtoUnitOverride name="In_Arc_Bowman">
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>8.500000</Damage>
-			<DamageBonus type="AbstractInfantry">2.500000</DamageBonus>
+			<Damage>7.500000</Damage>
+			<DamageBonus type="AbstractInfantry">3.000000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="In_Arc_Ranger">
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>8.000000</Damage>
-			<DamageBonus type="AbstractArcher">3.250000</DamageBonus>
+			<Damage>7.000000</Damage>
+			<DamageBonus type="AbstractArcher">3.750000</DamageBonus>
 			<MaxRange>20.000000</MaxRange>
 		</ProtoAction>
 		<LOS>22.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="In_Arc_ElephantArcher">
+		<Cost resourcetype ='Wood'>200.0000</Cost>
 		<Cost resourcetype ='Gold'>75.0000</Cost>
 		<Tactics>pvp_eleArcher.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>21.000000</Damage>
+			<Damage>18.000000</Damage>
 			<DamageBonus type ='In_SacredCow'>0.000100</DamageBonus>
 			<ROF>0.000000</ROF>
 			<MaxRange>20.000000</MaxRange>
@@ -2255,7 +2256,7 @@
 			<DamageBonus type="UnitTypeShipFishing1">0.500000</DamageBonus>
 			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
 			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
-			<DamageBonus type="Huntable">5.000000</DamageBonus>
+			<DamageBonus type="Huntable">8.000000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<!-- ================-->
@@ -3864,7 +3865,28 @@
 			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
+	<ProtoUnitOverride name="Tiger">
+		<MaxHitpoints>100.0000</MaxHitpoints>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>10.000000</Damage>
+			<DamageBonus type ='UnitTypeVillager1'>0.100000</DamageBonus>
+			<DamageBonus type ='UnitTypeMobileStorehouse1'>0.100000</DamageBonus>
+			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
+			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
+		</ProtoAction>
+	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Crocodile">
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>10.000000</Damage>
+			<DamageBonus type ='UnitTypeVillager1'>0.100000</DamageBonus>
+			<DamageBonus type ='UnitTypeMobileStorehouse1'>0.100000</DamageBonus>
+			<DamageBonus type="AbstractPriest">0.100000</DamageBonus>
+			<DamageBonus type="Ro_Civ_Engineer">0.100000</DamageBonus>
+		</ProtoAction>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="CrocodileMarsh">
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<Damage>10.000000</Damage>
