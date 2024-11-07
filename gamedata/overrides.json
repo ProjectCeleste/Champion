@@ -27,14 +27,7 @@
             ]
         ],
         "economy": [
-            [
-                {
-                    "tech": "GrE_GreekUnitVillager1",
-                    "stats": {
-                        "GatherHerdable": 1.0
-                    }
-                }
-            ],
+            [],
             [
                 {
                     "tech": "TechTownWatch1",
@@ -165,14 +158,7 @@
             ]
         ],
         "economy": [
-            [
-                {
-                    "tech": "Eg_Ct_UnitVillager1",
-                    "stats": {
-                        "GatherHerdable": 1.0
-                    }
-                }
-            ],
+            [],
             [
                 {
                     "tech": "TechTownWatch1",
@@ -268,14 +254,7 @@
             ]
         ],
         "economy": [
-            [
-                {
-                    "tech": "Pe_Ct_UnitVillager1",
-                    "stats": {
-                        "GatherHerdable": 1.0
-                    }
-                }
-            ],
+            [],
             [
                 {
                     "tech": "TechTownWatch1",
@@ -400,14 +379,7 @@
             ]
         ],
         "economy": [
-            [
-                {
-                    "tech": "Ce_Ct_UnitVillager1",
-                    "stats": {
-                        "GatherHerdable": 1.0
-                    }
-                }
-            ],
+            [],
             [
                 {
                     "tech": "TechTownWatch1",
@@ -638,14 +610,7 @@
             ]
         ],
         "economy": [
-            [
-                {
-                    "tech": "Ba_Ct_UnitVillager1",
-                    "stats": {
-                        "GatherHerdable": 1.0
-                    }
-                }
-            ],
+            [],
             [
                 {
                     "tech": "TechTownWatch1",
@@ -756,14 +721,7 @@
             ]
         ],
         "economy": [
-            [
-                {
-                    "tech": "No_Ct_UnitVillager1",
-                    "stats": {
-                        "GatherHerdable": 1.0
-                    }
-                }
-            ],
+            [],
             [
                 {
                     "tech": "TechTownWatch1",
