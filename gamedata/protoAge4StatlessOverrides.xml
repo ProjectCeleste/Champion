@@ -1095,6 +1095,7 @@
 		<Cost resourcetype="Wood">275.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="In_Inf_GadaWarrior">
+		<Armor type="Hand" value="0.2000"/>
 		<TrainPoints>16.5000</TrainPoints>
 		<MaxVelocity>7.0000</MaxVelocity>
 		<MaxRunVelocity>10.5000</MaxRunVelocity>
