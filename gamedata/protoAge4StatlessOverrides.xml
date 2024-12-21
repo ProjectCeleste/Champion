@@ -1358,8 +1358,9 @@
 			<Rate type ='AbstractFish'>0.800000</Rate>
 		</ProtoAction> -->
 	</ProtoUnitOverride>
-	<!-- <ProtoUnitOverride name="In_Civ_GathererElephant">
-		<ProtoAction>
+	<ProtoUnitOverride name="In_Civ_GathererElephant">
+		<TrainPoints>28.0000</TrainPoints>
+		<!-- <ProtoAction>
 			<Name>Gather</Name>
 			<Rate type ='AbstractFruit'>1.600000</Rate>
 			<Rate type ='Con_Res_BerryBush_C'>1.600000</Rate>
@@ -1373,8 +1374,8 @@
 		<ProtoAction>
 			<Name>FishGather</Name>
 			<Rate type ='AbstractFish'>1.800000</Rate>
-		</ProtoAction>
-	</ProtoUnitOverride> -->
+		</ProtoAction> -->
+	</ProtoUnitOverride>
 	<!-- ================-->
 	<!-- Spearmen -->
 	<ProtoUnitOverride name="Gr_Inf_Spearman">
