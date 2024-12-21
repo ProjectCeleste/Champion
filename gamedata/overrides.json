@@ -1085,8 +1085,8 @@
                         "r": 3.5
                     },
                     "stats": {
-                    "AutoGatherGold": 0.08,
-                    "ShrineGather": 0.10
+                    "AutoGatherGold": 0.10,
+                    "ShrineGather": 0.12
                     }
                 },
                 {
