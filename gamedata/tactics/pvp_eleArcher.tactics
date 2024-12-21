@@ -25,17 +25,17 @@
 		<anim>RangedAttack</anim>
 		<reloadanim>Reload</reloadanim>
 		<idleanim>Idle</idleanim>
-		<trackrating>14</trackrating>
+		<trackrating>16</trackrating>
 		<!-- <trackrating>10</trackrating> -->
 		<rate type="All">1.0 </rate>
-		<targetspeedboost>0.90</targetspeedboost>
+		<targetspeedboost>0.75</targetspeedboost>
 		<!-- <targetspeedboost>1.00</targetspeedboost> -->
 		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>
 		<hitpercent>1.0</hitpercent>
 		<hitpercenttype>CriticalAttack</hitpercenttype>
 		<targetground>1</targetground>
-		<maxspread>2.0</maxspread>
-		<spreadfactor>0.04</spreadfactor>
+		<maxspread>1.25</maxspread>
+		<spreadfactor>0.02</spreadfactor>
 		<damageflags>Gaia Enemy</damageflags>
 		<damagearea>1.000000</damagearea>
 	</action>
