@@ -719,7 +719,7 @@
 		<string _locid="703093">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-10% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-10% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+35% Gold Conservation&lt;/color&gt;</string>
 		<!-- <string _locid="703093">Reduces &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; cost and training time.*&lt;color=0.0 1.0 0.0&gt;-10% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-10% Training Time&lt;/color&gt;</string> -->
 		<string _locid="703094">Arch Construction</string>
-		<string _locid="703095">Improves &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-35% Stone Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Crush Armor&lt;/color&gt;</string>
+		<string _locid="703095">Improves &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-40% Stone Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Crush Armor&lt;/color&gt;</string>
 		<string _locid="703096">Enhanced Fortifications</string>
 		<string _locid="703097">Improves &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Crush Armor&lt;/color&gt;</string>
 		<string _locid="703098">Aqueducts</string>

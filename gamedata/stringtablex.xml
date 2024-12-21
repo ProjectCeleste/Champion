@@ -97,12 +97,15 @@
 		<string _locid="18300" symbol="cStringTitan">Expert</string>
 		<string _locid="18301" symbol="cStringComputer">Computer</string>
 		<string _locid="18302" symbol="cStringNone">None</string>
-		<string _locid="18397" symbol="cStringFoodGatherers">Food Gatherers: {numGatherers(food)}</string>
+		<string _locid="18397" symbol="cStringFoodGatherers">Pop. count of Food Gatherers: {numGatherersPop(food)}</string>
+		<!-- <string _locid="18397" symbol="cStringFoodGatherers">Food Gatherers: {numGatherers(food)}</string> -->
 		<string _locid="18410" symbol="cStringMenu">Game Menu</string>
 		<string _locid="18417" symbol="cStringRangeLabel">Range:</string>
 		<string _locid="18418" symbol="cStringDetailedHelp">Click to see detailed help on this unit.</string>
-		<string _locid="18419" symbol="cStringWoodGatherers">Wood Gatherers: {numGatherers(wood)}</string>
-		<string _locid="18420" symbol="cStringGoldGatherers">Gold Gatherers: {numGatherers(gold)}</string>
+		<string _locid="18419" symbol="cStringWoodGatherers">Pop. count of Wood Gatherers: {numGatherersPop(wood)}</string>
+		<string _locid="18420" symbol="cStringGoldGatherers">Pop. count of Gold Gatherers: {numGatherersPop(gold)}</string>
+		<!-- <string _locid="18419" symbol="cStringWoodGatherers">Wood Gatherers: {numGatherers(wood)}</string>
+		<string _locid="18420" symbol="cStringGoldGatherers">Gold Gatherers: {numGatherers(gold)}</string> -->
 		<string _locid="18424" symbol="cStringFlare">Flare the map to alert your allies to a particular location.</string>
 		<string _locid="18427" symbol="cStringAcceptChanges">Accept changes and close this window.</string>
 		<string _locid="18428" symbol="cStringIgnoreChanges">Ignore changes and close this window.</string>
@@ -2656,7 +2659,8 @@
 		<string _locid="51430">Increases Spearman health and damage by 15%</string>
 		<string _locid="51431">Spearman Vanguard</string>
 		<string _locid="51433" symbol="cStringInventoryRolloverHelp">Open Inventory</string>
-		<string _locid="51435" symbol="cStringStoneGatherers">Stone Gatherers: {numGatherers(stone)}</string>
+		<string _locid="51435" symbol="cStringStoneGatherers">Pop. count of Stone Gatherers: {numGatherersPop(stone)}</string>
+		<!-- <string _locid="51435" symbol="cStringStoneGatherers">Stone Gatherers: {numGatherers(stone)}</string> -->
 		<string _locid="51436">General Ahapitep</string>
 		<string _locid="51437">General Batoshipip</string>
 		<string _locid="51440">Effective against Ranged</string>
@@ -2751,7 +2755,8 @@
 		<string _locid="52086">Villagers and Gatherer Elephants gather Food 6% faster from fish, berry bushes, and huntable animals and have 20% conservation</string>
 		<!-- <string _locid="52086">Villagers gather Food 6% faster from fish, berry bushes, and huntable animals</string> -->
 		<string _locid="52087">Closet Organizer Irene</string>
-		<string _locid="52088">Storehouse upgrades cost 45% less</string>
+		<string _locid="52088">Storehouse and Ox Cart upgrades cost 45% less</string>
+		<!-- <string _locid="52088">Storehouse upgrades cost 45% less</string> -->
 		<string _locid="52089">Apprentice Mason Philon</string>
 		<string _locid="52090">Buildings build in 8% less time</string>
 		<string _locid="52091">Seed-Master Agape</string>
@@ -6935,9 +6940,12 @@
 		<!-- <string _locid="56994">Villagers gather Food 8% faster from fish, berry bushes, and huntable animals</string>
 		<string _locid="56995">Villagers gather Food 10% faster from fish, berry bushes, and huntable animals</string>
 		<string _locid="56996">Villagers gather Food 12% faster from fish, berry bushes, and huntable animals</string> -->
-		<string _locid="56997">Storehouse upgrades cost 55% less</string>
+		<string _locid="56997">Storehouse and Ox Cart upgrades cost 55% less</string>
+		<string _locid="56998">Storehouse and Ox Cart upgrades cost 65% less</string>
+		<string _locid="56999">Storehouse and Ox Cart upgrades cost 75% less</string>
+		<!-- <string _locid="56997">Storehouse upgrades cost 55% less</string>
 		<string _locid="56998">Storehouse upgrades cost 65% less</string>
-		<string _locid="56999">Storehouse upgrades cost 75% less</string>
+		<string _locid="56999">Storehouse upgrades cost 75% less</string> -->
 		<string _locid="57000">Buildings build in 12% less time</string>
 		<string _locid="57001">Buildings build in 16% less time</string>
 		<string _locid="57002">Buildings build in 20% less time</string>
@@ -17264,7 +17272,7 @@
 		<string _locid="110220">Improves &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+35% Bonus Damage Protection&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+35% Snare Resistance&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1 Health Regen. Per Second&lt;/color&gt;</string>
 		<string _locid="110221">Reduces cost of &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Centurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Aquilifer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Primus Pilus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Gold Cost&lt;/color&gt;</string>
 		<string _locid="110222">Improves &lt;color=0.32 0.65 1.0&gt;Skirmisher&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-25% Training Time&lt;/color&gt;</string>
-		<string _locid="110223">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-10% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-10% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Gold Conservation&lt;/color&gt;</string>
+		<string _locid="110223">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-15% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-15% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Gold Conservation&lt;/color&gt;</string>
 		<string _locid="110224">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; Gold gathering from &lt;color=0.32 0.65 1.0&gt;Gold Deposits&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+12% Gathering Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Conservation&lt;/color&gt;</string>
 		<string _locid="110225">Improves &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt; Stone gathering from &lt;color=0.32 0.65 1.0&gt;Stone Mines&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+12% Gathering Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+30% Conservation&lt;/color&gt;</string>
 		<string _locid="110226">Reduces damage of nearby enemy units by 8%, Immune to Conversion</string>
@@ -18021,6 +18029,13 @@
 		<string _locid="160806">All Recipes</string>
 		<string _locid="160807">Find Recipe</string>
 		<string _locid="160808">Find a recipe by typing its name.</string>
+		<string _locid="160809">Decrease output quantity by 5</string>
+		<string _locid="160810">Decrease output quantity by 1</string>
+		<string _locid="160811">Increase output quantity by 5</string>
+		<string _locid="160812">Increase output quantity by 1</string>
+		<string _locid="160813">Enter output quantity</string>
+		<string _locid="160814">Quantity</string>
+		<string _locid="160815">Output quantity</string>
 		<!-- ====================================================-->
 		<!-- ====================================================-->
 		<!-- Celeste Vendor Stuff -->
@@ -18201,6 +18216,9 @@
 		<string _locid="171224">Zahhak&apos;s Heavy Spear of the Undying</string>
 		<string _locid="171225">Zahhak&apos;s Amulet of the Undying</string>
 		<string _locid="171226">Zahhak&apos;s Light Spear of the Undying</string>
+		<string _locid="171227">Phantom Juggernaut</string>
+		<string _locid="171228">Is that a Jug-o&apos;lantern?</string>
+		<string _locid="171229">Is that a Jug-o&apos;lantern?</string>
 		<!-- ==================================================== -->
 		<!-- Celeste Winter Event Tree -->
 		<string _locid="171401">Winter Pine Tree</string>
@@ -19978,7 +19996,35 @@
 		<string _locid="308032">Warrior&apos;s Training Manual</string>
 		<string _locid="308033">Warrior&apos;s Tunic</string>
 		<string _locid="308034">Warrior&apos;s Warpaint</string>
+		<string _locid="308035">Warrior&apos;s Lookouts</string>
 		<!-- ==================================================== -->
+		<!--- Level 40 Starting Billboards (308100-308199) -->
+		<string _locid="308100">Welcome!</string>
+		<string _locid="308101">Leveled Up!</string>
+		<string _locid="308102">Technology and Gear!</string>
+		<string _locid="308103">&lt;font=MainLoginCivLevel&gt;All Ready and Good to Go!&lt;/font&gt;\n \nYour Civilization starts at Level 40.\n \nAll of your units and technologies are unlocked, and you have access to most Legendary quests.\n \nOpen the Quest Map to travel to other regions.</string>
+		<string _locid="308104">&lt;font=MainLoginCivLevel&gt;Geared Up!&lt;/font&gt;\n \nYour civilization comes with a complete set of Level 40 gear pre-equipped on your units. This will be more than enough for you to get started, but make sure to upgrade your gear as you play the game and find treasure chests and other rewards from quests!\n \nTo view your gear, select the Gear Hall.</string>
+		<string _locid="308105">Good fortune!</string>
+		<string _locid="308106">Good day, friend!</string>
+		<string _locid="308107">We have much to discuss!</string>
+		<string _locid="308108">Ahura Mazda bless you!</string>
+		<string _locid="308109">I have the perfect plan!</string>
+		<string _locid="308110">It is an honor!</string>
+		<string _locid="308111">Bless my beard. Greetings!</string>
+		<string _locid="308112">Namaste!</string>
+		<string _locid="308113">Starting Buildings</string>
+		<string _locid="308114">Technology</string>
+		<string _locid="308115">Gear</string>
+		<string _locid="308116">&lt;font=MainLoginCivLevel&gt;Welcome!&lt;/font&gt;\n \nSpeak to the Village Elder to receive your Arena, Gear Hall, Empire Store and Treasury.\n \nCongratulations on starting your Empire!\n \nThis humble Capital City will one day be the jewel of the world. For now, the people need your attention if we&apos;re all to thrive and prosper.</string>
+		<string _locid="308117">&lt;font=MainLoginCivLevel&gt;Welcome!&lt;/font&gt;\n \nSpeak to King Narmer to receive your Arena, Gear Hall, Empire Store and Treasury.\n \nCongratulations on starting your Empire!\n \nThis humble Capital City will one day be the jewel of the world. For now, the people need your attention if we&apos;re all to thrive and prosper.</string>
+		<string _locid="308118">&lt;font=MainLoginCivLevel&gt;Welcome!&lt;/font&gt;\n \nSpeak to the Tribal Chief to receive your Arena, Gear Hall and Empire Store and Treasury.\n \nCongratulations on starting your Empire!\n \nThis humble Capital City will one day be the jewel of the world. For now, the people need your attention if we&apos;re all to thrive and prosper.</string>
+		<string _locid="308119">&lt;font=MainLoginCivLevel&gt;Welcome!&lt;/font&gt;\n \nSpeak to Julius Caesar to receive your Arena, Gear Hall, Empire Store and Treasury.\n \nCongratulations on starting your Empire!\n \nThis humble Capital City will one day be the jewel of the world. For now, the people need your attention if we&apos;re all to thrive and prosper.</string>
+		<string _locid="308120">Welcome</string>
+		<string _locid="308121">&lt;font=MainLoginCivLevel&gt;Welcome!&lt;/font&gt;\n \nCongratulations on starting your Empire!\n \nThis humble Capital City will one day be the jewel of the world. For now, the people need your attention if we&apos;re all to thrive and prosper.</string>
+		<!--- Level 40 Starting Main Menu Stuff (308200-308299) -->
+		<string _locid="308200">Start at Level 40</string>
+		<string _locid="308201">Start your city at Level 40, skipping all the campaign and tutorial quests, and pre-equipping all your units and buildings with a set of Level 40 Rare gear, and giving you instant access to most Legendary quests.\n \n&lt;color=1.0 1.0 0.0&gt;Using this feature may prevent you from learning valuable tactics and could potentially negatively impact your gameplay experience. \n \nWe recommend this option only for players who have at least one civilization at Level 40 already.&lt;/color&gt;</string>
+		<string _locid="308202" symbol="cStringFullUnlockWarning">Starting your civilization at level 40 will mean that you will not get access to certain quest line reward items, as well as several capital city decoration items.</string>
 		<!-- Exclusive Gear Tags(309000-309599) -->
 		<!-- Summer -->
 		<string _locid="309101">Reinforced Construction \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive</string>
@@ -20446,7 +20492,7 @@
 		<string _locid="420052">Aqueducts</string>
 		<string _locid="420053">Improves &lt;color=0.32 0.65 1.0&gt;Roman Villager&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Engineer&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+3 Health Regen. Per Second&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Health&lt;/color&gt;</string>
 		<string _locid="420054">Arch Construction</string>
-		<string _locid="420055">Improves &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-35% Stone Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Crush Armor&lt;/color&gt;</string>
+		<string _locid="420055">Improves &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-40% Stone Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Crush Armor&lt;/color&gt;</string>
 		<string _locid="420056">Enhanced Fortifications</string>
 		<string _locid="420057">Improves &lt;color=0.32 0.65 1.0&gt;Buildings&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Crush Armor&lt;/color&gt;</string>
 		<string _locid="420058">Bolster</string>
@@ -21159,7 +21205,7 @@
 		<string _locid="500228">Decreases Market cost by 12%.</string>
 		<string _locid="500229">Timber Hauling</string>
 		<string _locid="500230">Grants a small trickle of 1.0 Wood per second.</string>
-		<string _locid="500231">Argonomy</string>
+		<string _locid="500231">Agronomy</string>
 		<string _locid="500232">Increases Villager and Gatherer Elephant gathering rate from Farms and Plantations by 6%.</string>
 		<string _locid="500233">Trade Guilds</string>
 		<string _locid="500234">Decreases Caravan cost by 8%.</string>
@@ -21333,10 +21379,10 @@
 		<string _locid="501840">Heroic Indian</string>
 		<!-- Indian Advisors -->
 		<string _locid="502000">Rajguru Param</string>
-		<string _locid="502001">Sacred Cows and Shrines generate an additional 0.75 gold per second, Shrines cost 75% less</string>
-		<string _locid="502002">Sacred Cows and Shrines generate an additional 0.65 gold per second, Shrines cost 60% less</string>
-		<string _locid="502003">Sacred Cows and Shrines generate an additional 0.55 gold per second, Shrines cost 55% less</string>
-		<string _locid="502004">Sacred Cows and Shrines generate an additional 0.45 gold per second, Shrines cost 45% less</string>
+		<string _locid="502001">Shrines and Sacred Cows tasked to Shrines generate an additional 0.75 gold per second, Shrines cost 75% less</string>
+		<string _locid="502002">Shrines and Sacred Cows tasked to Shrines generate an additional 0.65 gold per second, Shrines cost 60% less</string>
+		<string _locid="502003">Shrines and Sacred Cows tasked to Shrines generate an additional 0.55 gold per second, Shrines cost 55% less</string>
+		<string _locid="502004">Shrines and Sacred Cows tasked to Shrines generate an additional 0.45 gold per second, Shrines cost 45% less</string>
 		<string _locid="502005">Sanjay, Collector of the Scrolls</string>
 		<string _locid="502006">All Military units train in 25% less time</string>
 		<string _locid="502007">All Military units train in 20% less time</string>
@@ -21434,7 +21480,7 @@
 		<string _locid="600004">Visit Discord</string>
 		<string _locid="600005">Visit our Forums and Discord for the latest updates and information!</string>
 		<!-- This is the patch notes string -->
-		<string _locid="600006">Balance Changes:\n----------\n-\n----------\n\nSparta PvP Updates:\n----------\n-\n----------\n\nMap Updates:\n----------\n-\n----------\n\nQuest Updates:\n----------\n- City Defense/Conquest:\n	- Treasuries and Victory Towers now only interact with Military units.\n	- "Reserves" Upgrade replaced with a new upgrade:\n		- "Promotion": Grants the Champion Upgrade of all 3 civ-specific units in the Training Camp. Costs 150 gold.\n----------\n\nBugfixes:\n----------\n- Fixed an issue where several civilizations started with an incorrect unit lineup in the quest "Bella, Come Home".\n----------\n\nChampion Mode:\n----------\n- Greeks:\n	-\n- Egyptians\n	-\n- Celts:\n	-\n- Persians:\n	-\n- Romans:\n	-\n- Babylonians:\n	-\n- Norse:\n	-\n- Global Changes:\n	-\n----------\n\nArt Updates:\n----------\n-\n----------\n\nUI Updates:\n----------\n- Snare Resistance stats now display directly in the in-game Tech Tree.\n----------\n\nOther Updates:\n----------\n-\n----------\n\nXLive Changes:\n----------\n-\n----------\n\nBackend Changes:\n----------\n-\n----------</string>
+		<string _locid="600006">Changelog\n\nHalloween Event data preloaded.\n\nBalance Changes:\n----------\n- Rajguru Param: Now affects Sacred Cows that are tasked to Shrines, instead of all Sacred Cows. All other effects are unchanged.\n----------\n\nSparta PvP Updates:\n----------\n-\n----------\n\nMap Updates:\n----------\n-\n----------\n\nQuest Updates:\n----------\n-\n----------\n\nBugfixes:\n----------\n- Several bugfixes and adjustments.\n----------\n\nChampion Mode:\n----------\n- Greeks:\n	-\n- Egyptians\n	-\n- Celts:\n	-\n- Persians:\n	-\n- Romans:\n	-\n- Babylonians:\n	-\n- Norse:\n	-\n- Indians:\n	-\n- Global Changes:\n	-\n----------\n\nArt Updates:\n----------\n-\n----------\n\nUI Updates:\n----------\n- Updated the "Upgrade Your Army" tooltip to include the new tech's icon in City Defense/Conquest quests.\n----------\n\nOther Updates:\n----------\n- Made "Hood of the Resolute" untradeable. It can now only be found in certain Stores, and is only available in level 20.\n----------\n\nXLive Changes:\n----------\n- Fixed an issue where Damage Bonus tooltips were displaying incorrectly under certain circumstances.\n----------\n\nBackend Changes:\n----------\n-\n----------</string>
 		<!-- == -->
 	</language>
 </stringtable>

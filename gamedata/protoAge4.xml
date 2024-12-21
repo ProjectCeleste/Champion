@@ -6665,7 +6665,7 @@
 		<UnitType>Economic</UnitType>
 		<UnitType>ValidIdleVillager</UnitType>
 		<UnitType>CountsTowardEconomicScore</UnitType>
-		<UnitType>ConvertsHerds</UnitType>
+		<!-- <UnitType>ConvertsHerds</UnitType> -->
 		<UnitType>StandardConvertable</UnitType>
 		<UnitType>AbstractTransportable</UnitType>
 		<UnitType>UnitTypeCaravan1</UnitType>
@@ -19945,7 +19945,7 @@
 		<UnitType>Economic</UnitType>
 		<UnitType>ValidIdleVillager</UnitType>
 		<UnitType>CountsTowardEconomicScore</UnitType>
-		<UnitType>ConvertsHerds</UnitType>
+		<!-- <UnitType>ConvertsHerds</UnitType> -->
 		<UnitType>StandardConvertable</UnitType>
 		<UnitType>AbstractTransportable</UnitType>
 		<UnitType>UnitTypeCaravan1</UnitType>
@@ -44918,7 +44918,7 @@
 		<UnitType>Economic</UnitType>
 		<UnitType>ValidIdleVillager</UnitType>
 		<UnitType>CountsTowardEconomicScore</UnitType>
-		<UnitType>ConvertsHerds</UnitType>
+		<!-- <UnitType>ConvertsHerds</UnitType> -->
 		<UnitType>StandardConvertable</UnitType>
 		<UnitType>AbstractTransportable</UnitType>
 		<UnitType>UnitTypeCaravan1</UnitType>
@@ -56961,7 +56961,7 @@
 		<UnitType>Economic</UnitType>
 		<UnitType>ValidIdleVillager</UnitType>
 		<UnitType>CountsTowardEconomicScore</UnitType>
-		<UnitType>ConvertsHerds</UnitType>
+		<!-- <UnitType>ConvertsHerds</UnitType> -->
 		<UnitType>StandardConvertable</UnitType>
 		<UnitType>AbstractTransportable</UnitType>
 		<UnitType>UnitTypeCaravan1</UnitType>
@@ -84469,7 +84469,7 @@
 		<UnitType>Economic</UnitType>
 		<UnitType>ValidIdleVillager</UnitType>
 		<UnitType>CountsTowardEconomicScore</UnitType>
-		<UnitType>ConvertsHerds</UnitType>
+		<!-- <UnitType>ConvertsHerds</UnitType> -->
 		<UnitType>StandardConvertable</UnitType>
 		<UnitType>AbstractTransportable</UnitType>
 		<UnitType>UnitTypeCaravan1</UnitType>
@@ -92297,7 +92297,7 @@
 		<UnitType>Economic</UnitType>
 		<UnitType>ValidIdleVillager</UnitType>
 		<UnitType>CountsTowardEconomicScore</UnitType>
-		<UnitType>ConvertsHerds</UnitType>
+		<!-- <UnitType>ConvertsHerds</UnitType> -->
 		<UnitType>StandardConvertable</UnitType>
 		<UnitType>AbstractTransportable</UnitType>
 		<UnitType>UnitTypeCaravan1</UnitType>
@@ -94318,6 +94318,7 @@
 		<CarryCapacity resourcetype ='Food'>100.0000</CarryCapacity>
 		<AllowedAge>2</AllowedAge>
 		<VisualScale>1.0000</VisualScale>
+		<InputContext>SeerAccel</InputContext>
 		<SoundFile>No_Spc_Seer</SoundFile>
 		<UnitType>LogicalTypeAnimalsAttack</UnitType>
 		<UnitType>LogicalTypeFailQuest</UnitType>
@@ -116785,7 +116786,7 @@
 		<UnitType>Economic</UnitType>
 		<UnitType>ValidIdleVillager</UnitType>
 		<UnitType>CountsTowardEconomicScore</UnitType>
-		<UnitType>ConvertsHerds</UnitType>
+		<!-- <UnitType>ConvertsHerds</UnitType> -->
 		<UnitType>StandardConvertable</UnitType>
 		<UnitType>AbstractTransportable</UnitType>
 		<UnitType>UnitTypeCaravan1</UnitType>
@@ -122245,7 +122246,6 @@
 		<InitialHitpoints>1200.0000</InitialHitpoints>
 		<MaxHitpoints>1200.0000</MaxHitpoints>
 		<LOS>32.0000</LOS>
-		<VisualScale>0.6000</VisualScale>
 		<ProjectileProtoUnit>Proj_BoltClusterFire</ProjectileProtoUnit>
 		<BuildPoints>50.0000</BuildPoints>
 		<Bounty>5.0000</Bounty>
@@ -129331,7 +129331,7 @@
 		<UnitType>Economic</UnitType>
 		<UnitType>ValidIdleVillager</UnitType>
 		<UnitType>CountsTowardEconomicScore</UnitType>
-		<UnitType>ConvertsHerds</UnitType>
+		<!-- <UnitType>ConvertsHerds</UnitType> -->
 		<UnitType>StandardConvertable</UnitType>
 		<UnitType>AbstractTransportable</UnitType>
 		<UnitType>UnitTypeCaravan1</UnitType>
@@ -129469,8 +129469,10 @@
 		<Trait2>Arrows</Trait2>
 		<Trait3>ArmorPlt</Trait3>
 		<Trait4>GearBoat</Trait4>
-		<ObstructionRadiusX>1.9900</ObstructionRadiusX>
-		<ObstructionRadiusZ>1.9900</ObstructionRadiusZ>
+		<ObstructionRadiusX>1.1900</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.1900</ObstructionRadiusZ>
+		<!-- <ObstructionRadiusX>1.9900</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.9900</ObstructionRadiusZ> -->
 		<FormationCategory>Protected</FormationCategory>
 		<MaxVelocity>6.0000</MaxVelocity>
 		<MaxRunVelocity>9.0000</MaxRunVelocity>
@@ -129821,7 +129823,7 @@
 		</ProtoAction>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<DamageBonus type ='AbstractCavalry'>3.000000</DamageBonus>
+			<DamageBonus type ='AbstractCavalry'>3.500000</DamageBonus>
 		</ProtoAction>
 	</Unit>
 	<Unit id ='2112' name ='In_Inf_GadaWarrior'>
@@ -130376,6 +130378,7 @@
 			<ImpactEffect>effects\impacts\sword</ImpactEffect>
 			<DamageBonus type ='AbstractArcher'>2.000000</DamageBonus>
 			<DamageBonus type ='AbstractArtillery'>3.000000</DamageBonus>
+			<DamageBonus type ='Building'>1.750000</DamageBonus>
 			<DamageBonus type ='In_SacredCow'>0.000100</DamageBonus>
 		</ProtoAction>
 	</Unit>
@@ -130961,7 +130964,7 @@
 		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<BuildLimit>6</BuildLimit>
 		<Bounty>1.0000</Bounty>
-		<Cost resourcetype ='Food'>20.0000</Cost>
+		<Cost resourcetype ='Food'>25.0000</Cost>
 		<Cost resourcetype ='Gold'>5.0000</Cost>
 		<AllowedAge>1</AllowedAge>
 		<VisualScale>1.0000</VisualScale>
@@ -131057,7 +131060,7 @@
 		<TargetSpeedBoostResist>2.0000</TargetSpeedBoostResist>
 		<BuildLimit>6</BuildLimit>
 		<Bounty>1.0000</Bounty>
-		<Cost resourcetype ='Wood'>20.0000</Cost>
+		<Cost resourcetype ='Wood'>25.0000</Cost>
 		<Cost resourcetype ='Gold'>5.0000</Cost>
 		<AllowedAge>1</AllowedAge>
 		<VisualScale>1.0000</VisualScale>

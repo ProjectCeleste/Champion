@@ -39493,7 +39493,8 @@
 		<DBID>7071</DBID>
 		<DisplayNameID>420054</DisplayNameID>
 		<Cost resourcetype="Wood">300.0000</Cost>
-		<Cost resourcetype="Stone">300.0000</Cost>
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<!-- <Cost resourcetype="Stone">300.0000</Cost> -->
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C05TechArchConstruction_ua</Icon>
@@ -39504,9 +39505,12 @@
 			<SpecificAge>Age3</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="0.6500" scaling="0.0000" subtype="Cost" resource="Stone" relativity="Percent">
+			<Effect type="Data" amount="0.6000" scaling="0.0000" subtype="Cost" resource="Stone" relativity="Percent">
 				<Target type="ProtoUnit">Building</Target>
 			</Effect>
+			<!-- <Effect type="Data" amount="0.6500" scaling="0.0000" subtype="Cost" resource="Stone" relativity="Percent">
+				<Target type="ProtoUnit">Building</Target>
+			</Effect> -->
 			<Effect type="Data" amount="1.4100" scaling="0.0000" subtype="Armor" damagetype="Siege" relativity="Percent">
 				<Target type="ProtoUnit">Building</Target>
 			</Effect>
@@ -39594,8 +39598,8 @@
 	<Tech name="RomanTechOfficerTentUpgrade1" type="Normal">
 		<DBID>7075</DBID>
 		<DisplayNameID>420062</DisplayNameID>
-		<Cost resourcetype="Food">350.0000</Cost>
-		<Cost resourcetype="Gold">350.0000</Cost>
+		<Cost resourcetype="Food">250.0000</Cost>
+		<Cost resourcetype="Gold">250.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C05TechRomaInvicta_ua</Icon>
@@ -42149,8 +42153,8 @@
 	<Tech name="PVP_RomanTechOfficerTentUpgrade1" type="Normal">
 		<DBID>7180</DBID>
 		<DisplayNameID>420062</DisplayNameID>
-		<Cost resourcetype="Food">350.0000</Cost>
-		<Cost resourcetype="Gold">350.0000</Cost>
+		<Cost resourcetype="Food">250.0000</Cost>
+		<Cost resourcetype="Gold">250.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C05TechRomaInvicta_ua</Icon>
@@ -45618,10 +45622,10 @@
 			<SpecificAge>Age1</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
+			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="TrainPoints" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Civ_Villager</Target>
 			</Effect>
-			<Effect type="Data" amount="0.9000" scaling="0.0000" subtype="CostAll" relativity="Percent">
+			<Effect type="Data" amount="0.8500" scaling="0.0000" subtype="CostAll" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Civ_Villager</Target>
 			</Effect>
 			<Effect type="Data" action="Gather" amount="1.2500" scaling="0.0000" subtype="Yield" unittype="Gold" relativity="Percent">
@@ -52168,7 +52172,7 @@
 			<Effect type="Data" action="AutoGather" amount="0.7500" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
 			</Effect>
-			<Effect type="Data" action="AutoGather" amount="0.7500" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+			<Effect type="Data" action="ShrineGather" amount="0.7500" scaling="0.0000" subtype="WorkRate" unittype="AbstractShrine" relativity="Absolute">
 				<Target type="ProtoUnit">In_SacredCow</Target>
 			</Effect>
 		</Effects>
@@ -52188,7 +52192,7 @@
 			<Effect type="Data" action="AutoGather" amount="0.6500" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
 			</Effect>
-			<Effect type="Data" action="AutoGather" amount="0.6500" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+			<Effect type="Data" action="ShrineGather" amount="0.6500" scaling="0.0000" subtype="WorkRate" unittype="AbstractShrine" relativity="Absolute">
 				<Target type="ProtoUnit">In_SacredCow</Target>
 			</Effect>
 		</Effects>
@@ -52208,7 +52212,7 @@
 			<Effect type="Data" action="AutoGather" amount="0.5500" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
 			</Effect>
-			<Effect type="Data" action="AutoGather" amount="0.5500" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+			<Effect type="Data" action="ShrineGather" amount="0.5500" scaling="0.0000" subtype="WorkRate" unittype="AbstractShrine" relativity="Absolute">
 				<Target type="ProtoUnit">In_SacredCow</Target>
 			</Effect>
 		</Effects>
@@ -52228,7 +52232,7 @@
 			<Effect type="Data" action="AutoGather" amount="0.4500" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
 				<Target type="ProtoUnit">In_Bldg_Shrine</Target>
 			</Effect>
-			<Effect type="Data" action="AutoGather" amount="0.4500" scaling="0.0000" subtype="WorkRate" unittype="Gold" relativity="Absolute">
+			<Effect type="Data" action="ShrineGather" amount="0.4500" scaling="0.0000" subtype="WorkRate" unittype="AbstractShrine" relativity="Absolute">
 				<Target type="ProtoUnit">In_SacredCow</Target>
 			</Effect>
 		</Effects>
@@ -52599,10 +52603,10 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" action="RangedAttack" amount="1.2500" scaling="0.0000" subtype="Haste" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="1.2500" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
 			</Effect>
 			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="LOS" relativity="Percent">
@@ -52616,10 +52620,10 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="Haste" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.1500" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
+			<Effect type="Data" action="RangedAttack" amount="1.1500" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_BladeChariot</Target>
 			</Effect>
 			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="LOS" relativity="Percent">
@@ -52807,19 +52811,19 @@
 			<SpecificAge>Age0</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="100.0000" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
+			<Effect type="Data" amount="10000.0000" scaling="0.0000" subtype="Armor" damagetype="Ranged" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeCavalryHeavy1</Target>
 			</Effect>
-			<Effect type="Data" amount="100.0000" scaling="0.0000" subtype="Armor" damagetype="Hand" relativity="Percent">
+			<Effect type="Data" amount="10000.0000" scaling="0.0000" subtype="Armor" damagetype="Hand" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeCavalryHeavy1</Target>
 			</Effect>
-			<Effect type="Data" amount="100.0000" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
+			<Effect type="Data" amount="10000.0000" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeCavalryHeavy1</Target>
 			</Effect>
-			<Effect type="Data" amount="100.0000" scaling="0.0000" subtype="Armor" damagetype="Siege" relativity="Percent">
+			<Effect type="Data" amount="10000.0000" scaling="0.0000" subtype="Armor" damagetype="Siege" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeCavalryHeavy1</Target>
 			</Effect>
-			<Effect type="Data" amount="100.0000" scaling="0.0000" subtype="DamageBonusReduction" relativity="Percent">
+			<Effect type="Data" amount="10000.0000" scaling="0.0000" subtype="DamageBonusReduction" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeCavalryHeavy1</Target>
 			</Effect>
 			<Effect type="Data" action="MeleeAttack" amount="2.0000" scaling="0.0000" subtype="DamageArea" relativity="Absolute">
