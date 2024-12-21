@@ -128642,7 +128642,7 @@
 		<LOS>30.0000</LOS>
 		<BuildPoints>30.0000</BuildPoints>
 		<Bounty>4.0000</Bounty>
-		<Cost resourcetype ='Wood'>200.0000</Cost>
+		<Cost resourcetype ='Wood'>150.0000</Cost>
 		<CarryCapacity resourcetype ='Food'>1.0000</CarryCapacity>
 		<CarryCapacity resourcetype ='Wood'>1.0000</CarryCapacity>
 		<CarryCapacity resourcetype ='Gold'>1.0000</CarryCapacity>
