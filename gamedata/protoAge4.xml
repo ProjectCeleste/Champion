@@ -95042,7 +95042,7 @@
 		<!-- EDIT ADDED -->
 		<ProtoAction>
 			<Name>AutoGather</Name>
-			<Rate type ='Wood'>1.000000</Rate>
+			<Rate type ='Wood'>0.000000</Rate>
 			<Type>AutoGather</Type>
 			<Active>0</Active>
 		</ProtoAction>

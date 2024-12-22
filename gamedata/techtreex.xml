@@ -31275,7 +31275,8 @@
 	<Tech name="NorseTechThrowingAxeman_Upgrade1" type="Normal">
 		<DBID>5625</DBID>
 		<DisplayNameID>67549</DisplayNameID>
-		<Cost resourcetype="Gold">300.0000</Cost>
+		<Cost resourcetype="Gold">450.0000</Cost>
+		<!-- <Cost resourcetype="Gold">300.0000</Cost> -->
 		<ResearchPoints>40.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C07TechThrowingAxemanChampion_ua</Icon>
@@ -31288,6 +31289,13 @@
 		<Effects>
 			<Effect type="SetName" proto="No_Inf_ThrowingAxeman" culture="none" newName="67578"/>
 			<Effect type="Data" amount="0.4000" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
+			</Effect>
+			<!-- EDIT ADDED -->
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="Haste" relativity="Percent">
+				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.2000" scaling="0.0000" subtype="MaximumRange" relativity="Percent">
 				<Target type="ProtoUnit">No_Inf_ThrowingAxeman</Target>
 			</Effect>
 		</Effects>

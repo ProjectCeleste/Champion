@@ -362,7 +362,7 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Bldg_ImmortalCamp">
 		<Cost resourcetype="Wood">175.0000</Cost>
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Bldg_WarAcademy">
 		<BuildPoints>25.0000</BuildPoints>
@@ -952,7 +952,7 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_OfficerTent">
 		<Cost resourcetype ='Wood'>225.0000</Cost>
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Sie_Scorpio">
 		<Tactics>pvp_scorpio.tactics</Tactics>
@@ -1050,7 +1050,7 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_AuxiliaCamp">
 		<Cost resourcetype="Wood">175.0000</Cost>
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Civ_Engineer">
 		<MaxHitpoints>250.0000</MaxHitpoints>
@@ -1088,10 +1088,10 @@
 		<Cost resourcetype="Wood">150.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="In_Bldg_Shrine">
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="In_Bldg_MahoutCamp">
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 		<Cost resourcetype="Wood">275.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="In_Inf_GadaWarrior">
@@ -2953,23 +2953,23 @@
 	<!-- Siege Workshops -->
 	<ProtoUnitOverride name="Gr_Bldg_SiegeWorkshop">
 		<Cost resourcetype="Wood">250.0000</Cost>
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Bldg_SiegeWorkshop">
 		<Cost resourcetype="Wood">250.0000</Cost>
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Bldg_SiegeWorkshop">
 		<Cost resourcetype="Wood">250.0000</Cost>
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Bldg_SiegeWorkshop">
 		<Cost resourcetype="Wood">250.0000</Cost>
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_SiegeWorkshop">
 		<Cost resourcetype="Wood">250.0000</Cost>
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<!-- ================-->
 	<!-- Watch Posts -->
@@ -3306,19 +3306,19 @@
 	<!-- ================-->
 	<!-- Barracks -->
 	<ProtoUnitOverride name="Gr_Bldg_Barracks">
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Bldg_Barracks">
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Bldg_Barracks">
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Bldg_Barracks">
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_Barracks">
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 		<Tactics>pvp_castellum.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -3345,56 +3345,56 @@
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Bldg_Barracks">
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Bldg_Barracks">
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="In_Bldg_Barracks">
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<!-- ================-->
 	<!-- Archery Range -->
 	<ProtoUnitOverride name="Gr_Bldg_ArcheryRange">
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Bldg_ArcheryRange">
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Bldg_ArcheryRange">
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Bldg_ArcheryRange">
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Bldg_ArcheryRange">
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="In_Bldg_ArcheryRange">
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<!-- ================-->
 	<!-- Stables -->
 	<ProtoUnitOverride name="Gr_Bldg_Stables">
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Bldg_Stables">
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Bldg_Stables">
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Bldg_Stables">
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Bldg_Stables">
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Bldg_Stables">
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="In_Bldg_Stables">
-		<BuildPoints>35.0000</BuildPoints>
+		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<!-- ================-->
 	<!-- Docks -->
