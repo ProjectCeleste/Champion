@@ -931,9 +931,10 @@
                         "c": 28
                     },
                     "stats": {
+                        "MaxRange": 20,
                         "MaxRangeBuilding": 48,
-                        "DamageSiege": 27,
-                        "DamageSiegeEnneris": 23
+                        "DamageSiege": 20,
+                        "DamageSiegeEnneris": 20
                     }
                 }
             ],
