@@ -1095,7 +1095,6 @@
 		<Cost resourcetype="Wood">275.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="In_Inf_GadaWarrior">
-		<Armor type="Hand" value="0.2000"/>
 		<TrainPoints>16.5000</TrainPoints>
 		<MaxVelocity>7.0000</MaxVelocity>
 		<MaxRunVelocity>10.5000</MaxRunVelocity>
@@ -1176,6 +1175,28 @@
 			<Name>MeleeAttack</Name>
 			<Damage>17.000000</Damage>
 		</ProtoAction>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="In_Cav_WarElephant">
+		<Cost resourcetype="Food">200.0000</Cost>
+		<Cost resourcetype="Gold">40.0000</Cost>
+		<Tactics>melee.tactics</Tactics>
+		<ProtoAction>
+			<Name>MeleeAttack</Name>
+			<Damage>14.000000</Damage>
+			<ROF>0.000000</ROF>
+			<DamageArea>2.000000</DamageArea>
+			<DamageFlags>GaiaEnemy</DamageFlags>
+			<DamageType>Cavalry</DamageType>
+			<ImpactEffect>effects\impacts\sword</ImpactEffect>
+			<DamageBonus type ='AbstractArcher'>2.500000</DamageBonus>
+			<DamageBonus type ='AbstractArtillery'>3.000000</DamageBonus>
+			<DamageBonus type ='Building'>1.750000</DamageBonus>
+			<DamageBonus type ='In_SacredCow'>0.000100</DamageBonus>
+		</ProtoAction>
+	</ProtoUnitOverride>
+	<ProtoUnitOverride name="In_Cav_Juggernaut">
+		<Cost resourcetype="Gold">300.0000</Cost>
+		<MaxHitpoints>1880.0000</MaxHitpoints>
 	</ProtoUnitOverride>
 	<!-- ===============================-->
 	<!-- Shared UNITS -->
@@ -2622,6 +2643,9 @@
 	<!-- Fire Ships -->
 	<ProtoUnitOverride name="Gr_Shp_FireShip">
 		<MaxHitpoints>340.0000</MaxHitpoints>
+		<TrainPoints>22.0000</TrainPoints>
+		<MaxVelocity>11.0000</MaxVelocity>
+		<MaxRunVelocity>16.5000</MaxRunVelocity>
 		<Tactics>pvp_fireShip.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -2644,6 +2668,9 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Shp_FireShip">
 		<MaxHitpoints>340.0000</MaxHitpoints>
+		<TrainPoints>22.0000</TrainPoints>
+		<MaxVelocity>11.0000</MaxVelocity>
+		<MaxRunVelocity>16.5000</MaxRunVelocity>
 		<Tactics>pvp_fireShip.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -2666,6 +2693,9 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="No_Shp_FireShip">
 		<MaxHitpoints>340.0000</MaxHitpoints>
+		<TrainPoints>22.0000</TrainPoints>
+		<MaxVelocity>11.0000</MaxVelocity>
+		<MaxRunVelocity>16.5000</MaxRunVelocity>
 		<Tactics>pvp_fireShip.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -2688,6 +2718,7 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="In_Shp_FireShip">
 		<MaxHitpoints>340.0000</MaxHitpoints>
+		<TrainPoints>22.0000</TrainPoints>
 		<Tactics>pvp_fireShip.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
@@ -2712,8 +2743,8 @@
 	<!-- Anti-Ship Ships -->
 	<ProtoUnitOverride name="Pe_Shp_RamShip">
 		<MaxHitpoints>450.0000</MaxHitpoints>
-		<MaxVelocity>8.5000</MaxVelocity>
-		<MaxRunVelocity>12.75000</MaxRunVelocity>
+		<MaxVelocity>9.5000</MaxVelocity>
+		<MaxRunVelocity>14.25000</MaxRunVelocity>
 		<Armor type="Ranged" value="0.7000"/>
 		<Cost resourcetype="Wood">125.0000</Cost>
 		<ProtoAction>
@@ -2725,8 +2756,8 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Shp_RamShip">
 		<MaxHitpoints>450.0000</MaxHitpoints>
-		<MaxVelocity>8.5000</MaxVelocity>
-		<MaxRunVelocity>12.75000</MaxRunVelocity>
+		<MaxVelocity>9.5000</MaxVelocity>
+		<MaxRunVelocity>14.25000</MaxRunVelocity>
 		<Armor type="Ranged" value="0.7000"/>
 		<Cost resourcetype="Wood">125.0000</Cost>
 		<ProtoAction>
@@ -2737,17 +2768,17 @@
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Shp_Enneris">
-		<Cost resourcetype ='Wood'>200.0000</Cost>
+		<Cost resourcetype ='Wood'>225.0000</Cost>
 		<Cost resourcetype ='Gold'>150.0000</Cost>
 		<TrainPoints>30.0000</TrainPoints>
-		<Armor type="Siege" value="0.3000"/>
+		<Armor type="Siege" value="0.0000"/>
 		<Tactics>pvp_Enneris.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<DamageBonus type ='Ship'>2.250000</DamageBonus>
 			<Damage>20.000000</Damage>
 			<ROF>0.000000</ROF>
-			<MaxRange>26.000000</MaxRange>
+			<MaxRange>20.000000</MaxRange>
 			<DamageArea>1.000000</DamageArea>
 			<DamageType>Siege</DamageType>
 			<Projectile>Proj_BoltClusterLarge</Projectile>
@@ -2831,6 +2862,7 @@
 		<MaxHitpoints>400.0000</MaxHitpoints>
 		<Armor type="Cavalry" value="0.2000"/>
 		<Armor type="Hand" value="0.4000"/>
+		<Armor type ='Siege' value ='0.4000'/>
 		<Tactics>pvp_combatShip.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
