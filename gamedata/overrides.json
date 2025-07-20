@@ -407,21 +407,21 @@
                 {
                     "tech": "TechGatherWood1",
                     "pos": {
-                        "r": 2,
+                        "r": 3,
                         "c": 1
                     }
                 },
                 {
                     "tech": "PVP_TechGatherGold1",
                     "pos": {
-                        "r": 2,
+                        "r": 3,
                         "c": 5
                     }
                 },
                 {
                     "tech": "PVP_TechGatherStone1",
                     "pos": {
-                        "r": 2,
+                        "r": 3,
                         "c": 9
                     }
                 }
