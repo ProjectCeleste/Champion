@@ -405,23 +405,23 @@
                     }
                 },
                 {
-                    "tech": "PVP_TechGatherWood1",
+                    "tech": "TechGatherWood1",
                     "pos": {
-                        "r": 4,
+                        "r": 2,
                         "c": 1
                     }
                 },
                 {
                     "tech": "PVP_TechGatherGold1",
                     "pos": {
-                        "r": 4,
+                        "r": 2,
                         "c": 5
                     }
                 },
                 {
                     "tech": "PVP_TechGatherStone1",
                     "pos": {
-                        "r": 4,
+                        "r": 2,
                         "c": 9
                     }
                 }
@@ -431,7 +431,7 @@
                     "tech": "PVP_CeltTechGoldmine1",
                     "icon": "Celeste/UserInterface/Icons/techs/CeltCapTechGoldRush.webp",
                     "pos": {
-                        "r": 7,
+                        "r": 4,
                         "c": 5
                     }
                 }
