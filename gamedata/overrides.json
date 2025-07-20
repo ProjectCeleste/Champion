@@ -405,21 +405,21 @@
                     }
                 },
                 {
-                    "tech": "TechGatherWood1",
+                    "tech": "PVP_TechGatherWood1",
                     "pos": {
                         "r": 4,
                         "c": 1
                     }
                 },
                 {
-                    "tech": "TechGatherGold1",
+                    "tech": "PVP_TechGatherGold1",
                     "pos": {
                         "r": 4,
                         "c": 5
                     }
                 },
                 {
-                    "tech": "TechGatherStone1",
+                    "tech": "PVP_TechGatherStone1",
                     "pos": {
                         "r": 4,
                         "c": 9
