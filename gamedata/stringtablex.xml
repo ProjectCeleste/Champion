@@ -7781,7 +7781,8 @@
 		<string _locid="57853">Port Master&apos;s child</string>
 		<string _locid="57854">Packed-up camp</string>
 		<string _locid="57855">Camp cart</string>
-		<string _locid="57856">COD</string>
+		<string _locid="57856">Request (COD)</string>
+		<!-- <string _locid="57856">COD</string> -->
 		<string _locid="57857" symbol="cStringCODDecline">Decline</string>
 		<string _locid="57858" symbol="cStringChatCommandDescVisit">Brings you to the selected player&apos;s city</string>
 		<string _locid="57859">Consignments</string>
@@ -9840,7 +9841,8 @@
 		<string _locid="60301">Craft the selected item.</string>
 		<string _locid="60304">Click here to send the above amount.</string>
 		<string _locid="60305">Click here to collect the above amount on receipt.</string>
-		<string _locid="60306">Type an amount to send to another player or collect via COD</string>
+		<string _locid="60306">Type an amount to send to another player or collect via Request (COD)</string>
+		<!-- <string _locid="60306">Type an amount to send to another player or collect via COD</string> -->
 		<string _locid="60307">The Defense of Crete</string>
 		<string _locid="60308">The Island of Crete is under attack from hordes of invading Lelegan Mercenaries, and King Minos has sent out a call for help to all of his embassies in the known world! Defend the island&apos;s sacred wonders and, if successful, be rewarded by King Minos.</string>
 		<string _locid="60312">Difficulty</string>
@@ -12137,7 +12139,7 @@
 		<string _locid="62995">Javelin</string>
 		<string _locid="62996">Freelancer&apos;s Relentless Javelin</string>
 		<string _locid="62997" symbol="cStringGearUsableBy">Usable by:</string>
-		<string _locid="62998" symbol="cStringGearUsableByNoUnits">No units in this civilization</string>
+		<string _locid="62998" symbol="cStringGearUsableByNoUnits">&lt;color=1.0 0.0 0.0&gt;No units in this civilization&lt;/color&gt;</string>
 		<string _locid="62999">Arrows</string>
 		<string _locid="63000">Freelancer&apos;s Relentless Arrows</string>
 		<string _locid="63001" symbol="cStringGearCannotBeEquipped">Cannot be equipped</string>
@@ -13262,8 +13264,8 @@
 		<string _locid="64901">Used to create boundaries and strengthen defenses</string>
 		<string _locid="64902">Wall</string>
 		<string _locid="64903">A01_WallStraight5__</string>
-		<string _locid="64904" symbol="cStringIsSellable">Can&apos;t be sold</string>
-		<string _locid="64905" symbol="cStringIsTradeable">Can&apos;t be traded</string>
+		<string _locid="64904" symbol="cStringIsSellable">Can&apos;t be sold to a vendor</string>
+		<string _locid="64905" symbol="cStringIsTradeable">Can&apos;t be traded, added to the Empire Vault, sent via Mail or listed in the Global Marketplace</string>
 		<string _locid="64906" symbol="cStringIsDestroyable">Can&apos;t be destroyed</string>
 		<string _locid="64908">Medium Armor</string>
 		<string _locid="64909">Ra&apos;s Blessed Breastplate</string>
@@ -17206,7 +17208,7 @@
 		<string _locid="110153">Improves &lt;color=0.32 0.65 1.0&gt;Skirmisher&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110154">Improves &lt;color=0.32 0.65 1.0&gt;Champion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;</string>
 		<string _locid="110155">Boosts damage dealt by friendly units by 10% while healing them, heals friendly units in a small area</string>
-		<string _locid="110156">Builds on top of Gold Deposits and garrisons Villagers for more efficient gathering of Gold and 20% bonus Gold conservation</string>
+		<string _locid="110156">Builds on top of Gold Deposits and garrisons Villagers for more efficient gathering of Gold and 10% bonus Gold conservation</string>
 		<string _locid="110157">Trains Priestesses of Ra and advances to &lt;color=0.94 0.51 0.23&gt;Bronze Age&lt;/color&gt;; the first Temple of Ra built grants a free &lt;color=0.32 0.65 1.0&gt;Priestess of Ra&lt;/color&gt;</string>
 		<string _locid="110158">Trains Priests of Set and advances to &lt;color=0.58 0.74 0.81&gt;Silver Age&lt;/color&gt;; the first Temple of Set built grants a free &lt;color=0.32 0.65 1.0&gt;Priest of Set&lt;/color&gt;</string>
 		<string _locid="110159">Trains Priests of Ptah and advances to &lt;color=0.92 0.64 0.19&gt;Golden Age&lt;/color&gt;; the first Temple of Ptah built grants a free &lt;color=0.32 0.65 1.0&gt;Priest of Ptah&lt;/color&gt;</string>
@@ -17268,7 +17270,7 @@
 		<string _locid="110215">Improves &lt;color=0.32 0.65 1.0&gt;Log Thrower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Siege&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110216">Improves &lt;color=0.32 0.65 1.0&gt;Clinicus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Area Heal&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-25% Healing Rate&lt;/color&gt;</string>
 		<string _locid="110217">Improves &lt;color=0.32 0.65 1.0&gt;Scorpio&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Snare&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Removes Minimum Attack Range&lt;/color&gt;</string>
-		<string _locid="110218">Improves &lt;color=0.32 0.65 1.0&gt;Gold Mine&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+5 Villager Capacity&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Conservation&lt;/color&gt;</string>
+		<string _locid="110218">Improves &lt;color=0.32 0.65 1.0&gt;Gold Mine&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+5 Villager Capacity&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+30% Conservation&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+30% Health&lt;/color&gt;</string>
 		<string _locid="110219">Improves &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Damage&lt;/color&gt;</string>
 		<string _locid="110220">Improves &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+35% Bonus Damage Protection&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+35% Snare Resistance&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1 Health Regen. Per Second&lt;/color&gt;</string>
 		<string _locid="110221">Reduces cost of &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Centurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Aquilifer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Primus Pilus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Gold Cost&lt;/color&gt;</string>
@@ -17420,7 +17422,7 @@
 		<string _locid="140222">Spartan Forge</string>
 		<string _locid="140223">Gn_SpartaSpecialStore02_SpartanForge</string>
 		<string _locid="140224">Reforge</string>
-		<string _locid="140225" symbol="cStringReforgeNoLongerTradable">Do you want to reforge this item? It will no longer be tradeable.</string>
+		<string _locid="140225" symbol="cStringReforgeNoLongerTradable">Do you want to reforge this item? It will no longer be tradeable, able to be stored in the Empire Vault, sent via Mail or listed in the Global Marketplace.</string>
 		<string _locid="140226" symbol="cStringReforgeNotEnoughEmpirePoints">You have insufficient Empire Points to reforge this item.</string>
 		<string _locid="140227" symbol="cStringReforgeNotEnoughSpartaPoints">You have insufficient Sparta Points to reforge this item.</string>
 		<string _locid="140228">Drag and drop any Legendary Item of your choice to give it new statistics. All new statistics shall be within the ranges shown below. Once you reforge your item, it cannot be traded anymore.\n \nThe cost for reforging goes up every time you do it, so spend wisely! \nRemember, Store-bought Items, Questline Completion Rewards and Event Legendary Gear (with the exception of craftable ones) cannot be reforged.</string>
@@ -17706,13 +17708,13 @@
 		<string _locid="150104">War Chief Comontorios</string>
 		<string _locid="150105">Horsemen and Carpentoms deal 30% more damage, have 30% more health and deal 60% bonus damage against buildings</string>
 		<string _locid="150106">Commander Esfandiyar</string>
-		<string _locid="150107">Unlocks unique upgrades at the Immortal Camp</string>
+		<string _locid="150107">Unlocks unique upgrades at the Immortal Camp\n• Health, Bonus Dmg. Protection\n• Ranged Maximum Range\n• Melee Attack Dmg.</string>
 		<string _locid="150108">Chariot Rider Sargon</string>
 		<string _locid="150109">War Chariots and Chariot Archers attack 30% faster and farther, War Chariots gain +1 Area Damage</string>
 		<string _locid="150110">Horselord Finnulfr</string>
 		<string _locid="150111">Horsemen cost one less population, have 20% more health and deal 30% bonus damage against buildings</string>
 		<string _locid="150112">Pashotan&apos;s Strength</string>
-		<string _locid="150113">Improves &lt;color=0.32 0.65 1.0&gt;Immortal&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Melee Critical Hit Chance&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Kayanid Bloodline&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;and&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Tamarisk Arrows&lt;/color&gt; &lt;/color&gt;</string>
+		<string _locid="150113">Improves &lt;color=0.32 0.65 1.0&gt;Immortal&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Melee Attack Damage&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Kayanid Bloodline&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;and&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Tamarisk Arrows&lt;/color&gt; &lt;/color&gt;</string>
 		<string _locid="150114">Kayanid Bloodline</string>
 		<string _locid="150115">Improves &lt;color=0.32 0.65 1.0&gt;Immortal&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Bonus Damage Protection&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Pashotan&apos;s Strength&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;and&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Tamarisk Arrows&lt;/color&gt; &lt;/color&gt;</string>
 		<string _locid="150116">Tamarisk Arrows</string>
@@ -17758,10 +17760,14 @@
 		<string _locid="150155">Long Swordsmen have 20% more health</string>
 		<string _locid="150156">Long Swordsmen have 15% more health</string>
 		<string _locid="150157">Ambiorix the Brave</string>
-		<string _locid="150158">Slingers and Bowmen deal x3.0 bonus damage when dealing a critical strike, instead of x2.0</string>
+		<string _locid="150158">Slingers and Bowmen deal 50% more bonus damage when dealing a critical strike</string>
+		<string _locid="150159">Slingers and Bowmen deal 40% more bonus damage when dealing a critical strike</string>
+		<string _locid="150160">Slingers and Bowmen deal 30% more bonus damage when dealing a critical strike</string>
+		<string _locid="150161">Slingers and Bowmen deal 20% more bonus damage when dealing a critical strike</string>
+		<!-- <string _locid="150158">Slingers and Bowmen deal x3.0 bonus damage when dealing a critical strike, instead of x2.0</string>
 		<string _locid="150159">Slingers and Bowmen deal x2.8 bonus damage when dealing a critical strike, instead of x2.0</string>
 		<string _locid="150160">Slingers and Bowmen deal x2.6 bonus damage when dealing a critical strike, instead of x2.0</string>
-		<string _locid="150161">Slingers and Bowmen deal x2.4 bonus damage when dealing a critical strike, instead of x2.0</string>
+		<string _locid="150161">Slingers and Bowmen deal x2.4 bonus damage when dealing a critical strike, instead of x2.0</string> -->
 		<string _locid="150162">Grand Scholar Ormazdiyar</string>
 		<string _locid="150163">All upgrades research in 60% less time but cost 12% more</string>
 		<string _locid="150164">All upgrades research in 50% less time but cost 10% more</string>
@@ -19290,6 +19296,7 @@
 		<string _locid="208340">Complete the quest &lt;color=1.0 1.0 0.0&gt;Lost Blueprints of Socrates&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   Aiding Socrates&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;40&lt;/color&gt;</string>
 		<string _locid="208341">Complete the quest &lt;color=1.0 1.0 0.0&gt;Londinium&apos;s Savior&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   The Conquest of Britannia&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;40&lt;/color&gt;</string>
 		<string _locid="208342">Complete the quest &lt;color=1.0 1.0 0.0&gt;Jagannatha&apos;s Fury&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   Emissary to Pataliputra&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;20&lt;/color&gt;</string>
+		<string _locid="208343">Complete the quest &lt;color=1.0 1.0 0.0&gt;Power Overwhelming&lt;/color&gt; to unlock this achievement. \n \n - Quest Line Starting Quest Name: \n&lt;color=1.0 1.0 0.0&gt;   The Battle for Kalinga&lt;/color&gt;  \n - Starting Quest Location: &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; \n - Minimum Required Level: &lt;color=1.0 1.0 0.0&gt;35&lt;/color&gt;</string>
 		<!-- Quest Rotation System -->
 		<string _locid="208400">Featured Region for Legendary Quests:</string>
 		<string _locid="208401">Featured Region for Elite Quests:</string>
@@ -19698,6 +19705,11 @@
 		<string _locid="300051" symbol="cStringWoodResourceIcon">&lt;icon=&quot;(16)(UserInterface/InGame/ResourceWood_ua)&quot;&gt;</string>
 		<string _locid="300052" symbol="cStringGoldResourceIcon">&lt;icon=&quot;(16)(UserInterface/InGame/ResourceGold_ua)&quot;&gt;</string>
 		<string _locid="300053" symbol="cStringStoneResourceIcon">&lt;icon=&quot;(16)(UserInterface/InGame/ResourceStone_ua)&quot;&gt;</string>
+		<string _locid="300054" symbol="cStringHitPercentMultiplier">Critical Hit Dmg. Bonus: %s%.1f%%</string>
+		<string _locid="300055" symbol="cStringHitPercentMultiplierIcon">&lt;icon=&quot;(16)(Celeste/UserInterface/Icons/UnitStats/US_CritMultiplier_ua)&quot;&gt;</string>
+		<string _locid="300056" symbol="cStringHitPercentMultiplierName">Crit. Dmg. Bonus:</string>
+		<string _locid="300057" symbol="cStringHitPercentChanceIcon">&lt;icon=&quot;(16)(Celeste/UserInterface/Icons/UnitStats/US_CritChance_ua)&quot;&gt;</string>
+		<string _locid="300058" symbol="cStringHitPercentChanceName">Crit. Chance:</string>
 		<!-- ====================================================-->
 		<!-- PDLC Store Fix (301000-301999) -->
 		<string _locid="301000">Exclusive Advisors</string>
@@ -20144,6 +20156,163 @@
 		<string _locid="309336">Vanity Weapon \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
 		<string _locid="309337">Vanity Helm \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
 		<string _locid="309338">Vanity Shield \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<!-- Legacy Items -->
+		<string _locid="309339">Reinforced Construction \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309340">Cloth Armor \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309341">Light Armor \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309342">Medium Armor \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309343">Armor Plating \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309344">Arrows \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309345">Throwing Arm \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309346">Belly Bow \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309347">Bow \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309348">Fire Pot \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309349">Fishing Nets \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309350">Soldiers&apos; Gear \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309351">Construction Addition \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309352">Ship Accessory \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309353">Laborer Gear \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309354">Religious Item \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309355">Engineering Accessory \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309356">Javelin \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309357">Merchant Gear \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309358">Ram Head \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309359">Light Spear \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309360">Heavy Spear \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309361">Holy Staff \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309362">Shield \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309363">Sword \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309364">Work Tools \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309365">Heavy Club \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309366">Scout Special \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309367">Great Axe \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309368">Scepter \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309369">Sling \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309370">Torc \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309371">War Horn \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309372">Warpaint \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309373">Banner \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309374">Vanity Weapon \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309375">Vanity Helm \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309376">Vanity Shield \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<!-- Legacy Event Items -->
+		<!-- Summer -->
+		<string _locid="309377">Reinforced Construction \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309378">Cloth Armor \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309379">Light Armor \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309380">Medium Armor \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309381">Armor Plating \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309382">Arrows \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309383">Throwing Arm \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309384">Belly Bow \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309385">Bow \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309386">Fire Pot \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309387">Fishing Nets \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309388">Soldiers&apos; Gear \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309389">Construction Addition \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309390">Ship Accessory \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309391">Laborer Gear \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309392">Religious Item \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309393">Engineering Accessory \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309394">Javelin \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309395">Merchant Gear \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309396">Ram Head \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309397">Light Spear \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309398">Heavy Spear \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309399">Holy Staff \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309400">Shield \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309401">Sword \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309402">Work Tools \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309403">Heavy Club \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309404">Scout Special \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309405">Great Axe \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309406">Scepter \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309407">Sling \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309408">Torc \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309409">War Horn \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309410">Warpaint \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309411">Banner \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309412">Vanity Weapon \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309413">Vanity Helm \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309414">Vanity Shield \n&lt;color=1.0 0.66 0.25&gt;Summer Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<!-- Halloween -->
+		<string _locid="309415">Reinforced Construction \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309416">Cloth Armor \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309417">Light Armor \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309418">Medium Armor\n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309419">Armor Plating \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309420">Arrows \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309421">Throwing Arm \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309422">Belly Bow \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309423">Bow \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309424">Fire Pot \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309425">Fishing Nets \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309426">Soldiers&apos; Gear \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309427">Construction Addition \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309428">Ship Accessory \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309429">Laborer Gear \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309430">Religious Item \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309431">Engineering Accessory \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309432">Javelin \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309433">Merchant Gear \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309434">Ram Head \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309435">Light Spear \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309436">Heavy Spear \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309437">Holy Staff \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309438">Shield \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309439">Sword \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309440">Work Tools \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309441">Heavy Club \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309442">Scout Special \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309443">Great Axe \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309444">Scepter \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309445">Sling \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309446">Torc \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309447">War Horn \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309448">Warpaint \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309449">Banner \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309450">Vanity Weapon \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309451">Vanity Helm \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309452">Vanity Shield \n&lt;color=0.0 1.0 0.0&gt;Halloween Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<!-- Winter -->
+		<string _locid="309453">Reinforced Construction \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309454">Cloth Armor \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309455">Light Armor \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309456">Medium Armor \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309457">Armor Plating \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309458">Arrows \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309459">Throwing Arm \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309460">Belly Bow \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309461">Bow \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309462">Fire Pot \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309463">Fishing Nets \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309464">Soldiers&apos; Gear \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309465">Construction Addition \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309466">Ship Accessory \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309467">Laborer Gear \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309468">Religious Item \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309469">Engineering Accessory \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309470">Javelin \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309471">Merchant Gear \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309472">Ram Head \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309473">Light Spear \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309474">Heavy Spear \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309475">Holy Staff \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309476">Shield \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309477">Sword \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309478">Work Tools \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309479">Heavy Club \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309480">Scout Special \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309481">Great Axe \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309482">Scepter \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309483">Sling \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309484">Torc \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309485">War Horn \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309486">Warpaint \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309487">Banner \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309488">Vanity Weapon \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309489">Vanity Helm \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
+		<string _locid="309490">Vanity Shield \n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive \n&lt;color=1.0 1.0 0.0&gt;Legacy Item&lt;/color&gt;</string>
 		<!-- ==================================================== -->
 		<!-- ==================================================== -->
 		<!--- Roman Strings (400001-500000) -->
@@ -21066,12 +21235,12 @@
 		<string _locid="500090">{E^Provides a small trickle of Gold, can be tasked to &lt;color=0.32 0.65 1.0&gt;Shrines&lt;/color&gt; to generate additional Gold \n\n● Source of Food for non-Indian civilizations^}{C08^Provides a small trickle of Gold, can be tasked to &lt;color=0.32 0.65 1.0&gt;Shrines&lt;/color&gt; to generate additional Gold \n\n● Has a higher Gold trickle rate than other &lt;color=0.32 0.65 1.0&gt;Herdables&lt;/color&gt;^}</string>
 		<string _locid="500091">Sacred Cow</string>
 		<string _locid="500092">In_SacredCow__</string>
-		<string _locid="500093">Fast, Effective against Villagers \n\n● Can heal other &lt;color=0.32 0.65 1.0&gt;Club Monkeys&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Fire Monkeys&lt;/color&gt;</string>
-		<string _locid="500094">Fast, Effective against Villagers \n\n● Can heal other &lt;color=0.32 0.65 1.0&gt;Club Monkeys&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Fire Monkeys&lt;/color&gt;</string>
+		<string _locid="500093">Fast, Effective against Villagers \n\n● Can heal other &lt;color=0.32 0.65 1.0&gt;Club Monkeys&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Fire Monkeys&lt;/color&gt; out of combat</string>
+		<string _locid="500094">Fast, Effective against Villagers \n\n● Can heal other &lt;color=0.32 0.65 1.0&gt;Club Monkeys&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Fire Monkeys&lt;/color&gt; out of combat</string>
 		<string _locid="500095">Club Monkey</string>
 		<string _locid="500096">In_Inf_Monkey1__</string>
-		<string _locid="500097">Fast, Effective against Buildings \n\n● Can heal other &lt;color=0.32 0.65 1.0&gt;Fire Monkeys&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Club Monkeys&lt;/color&gt;</string>
-		<string _locid="500098">Fast, Effective against Buildings \n\n● Can heal other &lt;color=0.32 0.65 1.0&gt;Fire Monkeys&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Club Monkeys&lt;/color&gt;</string>
+		<string _locid="500097">Fast, Effective against Buildings \n\n● Can heal other &lt;color=0.32 0.65 1.0&gt;Fire Monkeys&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Club Monkeys&lt;/color&gt; out of combat</string>
+		<string _locid="500098">Fast, Effective against Buildings \n\n● Can heal other &lt;color=0.32 0.65 1.0&gt;Fire Monkeys&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Club Monkeys&lt;/color&gt; out of combat</string>
 		<string _locid="500099">Fire Monkey</string>
 		<string _locid="500100">In_Arc_Monkey2__</string>
 		<string _locid="500101">In_Cap_AdvisorHall__</string>
@@ -21472,6 +21641,56 @@
 		<string _locid="502148">Mohan the Warrior</string>
 		<string _locid="502149">Brave infantry hero of India</string>
 		<string _locid="502150">Pabbata's Lost Armor</string>
+		<string _locid="502151">Env_Cave01__</string>
+		<!-- Battle for Kalinga -->
+		<string _locid="502152">Blacksmith Agnivar</string>
+		<string _locid="502153">Sura the Monkey</string>
+		<string _locid="502154">Wielder of heavy clubs and devourer of bananas</string>
+		<string _locid="502155">Vira the Monkey</string>
+		<string _locid="502156">Thrower of torches and also devourer of bananas</string>
+		<string _locid="502157">Rathvendra the Ruthless</string>
+		<string _locid="502158">Renowned chariot rider of the Kalingan forces</string>
+		<string _locid="502159">Raktagaja the Red</string>
+		<string _locid="502160">Fearsome elephant rider</string>
+		<string _locid="502161">Gajendraja the Deathbringer</string>
+		<string _locid="502162">Kalinga's mightiest warrior and protector of King Ananta</string>
+		<string _locid="502163">Bala the Monkey</string>
+		<string _locid="502164">Monkey see, monkey... not see</string>
+		<string _locid="502165">Agnyadurg</string>
+		<string _locid="502166">The fortress of fire, armed with flaming arrows. \n\n● Increases damage of nearby friendly units by 10%</string>
+		<string _locid="502167">Vishadurg</string>
+		<string _locid="502168">The fortress of poison, armed with poisonous arrows. \n\n● Reduces damage of nearby enemy units by 10%</string>
+		<string _locid="502169">Indian Baluster</string>
+		<string _locid="502170">In_Cap_Baluster_</string>
+		<string _locid="502171">Indian Flagpole</string>
+		<string _locid="502172">Van_Cap_Flagpole8__Indian</string>
+		<string _locid="502173">Celtic Flagpole</string>
+		<string _locid="502174">Van_Cap_Flagpole5__Celtic</string>
+		<string _locid="502175">Babylonian Flagpole</string>
+		<string _locid="502176">Van_Cap_Flagpole6__Babylonian</string>
+		<string _locid="502177">Norse Flagpole</string>
+		<string _locid="502178">Van_Cap_Flagpole7__Norse</string>
+		<!-- Tooltip -->
+		<string _locid="502179">Battle for Kalinga</string>
+		<string _locid="502180">\n \nAid Ashoka in his conquest of India!</string>
+		<string _locid="502181">Fight on epic new battlegrounds!</string>
+		<string _locid="502182">Quests for players of all skill levels!</string>
+		<string _locid="502183">Available in the Pataliputra region for level 35+ players. Fortune favors the bold!</string>
+		<string _locid="502184">Visit Pataliputra</string>
+		<string _locid="502185">Are you sure you want to travel to Pataliputra?</string>
+		<string _locid="502186">Devi&apos;s Royal Silken Tunic</string>
+		<string _locid="502187">Kalingan Construction Blueprints</string>
+		<string _locid="502188">Imbalanced Nets</string>
+		<string _locid="502189">Jagannatha&apos;s Gem-Bound Gorget</string>
+		<string _locid="502190">Ram of the Dutas</string>
+		<string _locid="502191">Gajendraja&apos;s Sacred Blade</string>
+		<!-- == -->
+		<string _locid="502193">Set&apos;s Heavy Spear of the Solstice</string>
+		<string _locid="502194">Summer Very Large Chest</string>
+		<!-- Chest Information Strings -->
+		<string _locid="502195">An unknown item waits for you inside this chest, which may contain one of the following: \n• Advisor \n• Recipe \n• Gear \n \nThis chest has a very high chance dropping of &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items! (if you are Level 40) \n \n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="502196">An unknown item waits for you inside this chest, which may contain one of the following: \n• Advisor \n• Recipe \n• Gear \n \nThis chest has a high chance dropping of &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items! (if you are Level 40) \n \n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="502197">An unknown item waits for you inside this chest, which may contain one of the following: \n• Advisor \n• Recipe \n• Gear \n \nThis chest has a chance dropping of &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items! (if you are Level 40) \n \n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
 		<!-- == -->
 		<!-- Game News UI (600000-699999) -->
 		<string _locid="600000">What&apos;s New?</string>
@@ -21481,7 +21700,7 @@
 		<string _locid="600004">Visit Discord</string>
 		<string _locid="600005">Visit our Forums and Discord for the latest updates and information!</string>
 		<!-- This is the patch notes string -->
-		<string _locid="600006">Balance Changes:\n----------\n- Roman Arch Construction Upgrade: Now costs 300w/300g, from 300w/300s. Now reduces the Stone Cost of Buildings by -40%, from -35%.\n- Indian Dock: Cost reduced to 150w, from 200w.\n- Norse Throwing Axeman Champion: Now grants +20% Attack Rate and +20% Maximum Range. Upgrade Cost increased to 450g, from 300g.\n----------\n\nSparta PvP Updates:\n----------\n- Camp Lagoon and Arabia leave the Ranked Map Pool. Oasis and Swamp Pass take their places. Current Ranked Map Pool:\n	- Equal Footing\n	- Ghost Lake\n	- Treasure Island\n	- Coastal\n	- Persian Quarries\n	- Oasis\n	- Grasslands\n	- Great Lake\n	- Inland\n	- Swamp Pass\n----------\n\nMap Updates:\n----------\n-\n----------\n\nQuest Updates:\n----------\n- Run Rudolph Run: Increased the quest's star rating to 4-star, from 3-star.\n----------\n\nBugfixes:\n----------\n- Fixed an issue where the "Research Ranger Champion" and "Research Net Weights" were not correctly working for the Indian civilization.\n- Fixed an issue where the quest "Challenge: The Bronze Age" started certain civilizations with incorrect starting resource amounts.\\n- Fixed an issue where Norse Longhouses displayed an incorrect amount of 1.0 Wood Trickle Rate in the Tech Tree by default.\n- Fixed an issue where Small and Large Indian Bushes did not correctly display their icons.\n----------\n\nChampion Mode:\n----------\n- Greeks:\n	-\n- Egyptians\n	- Elephant Archer: Projectile Track Rating increased to 16, from 14. Snare increased to 0.75, from 0.90. Max Spread reduced to 1.25, from 2.0. Spread Factor reduced to 0.02, from 0.04 (meaning they are far more accurate now).\n- Celts:\n	-\n- Persians:\n	-\n- Romans:\n	- Scorpio: Cost reduced to 120w/60g, from 125w/65g. Training Time reduced to 19.5s, from 21s.\n	- Roma Invicta: Cost reduced to 250f/250g, from 350f/350g.\n	- S.P.Q.R.: Now reduces Villager Cost and Training Time by -15%, from -10%.\n	- Arch Construction: Now costs 300w/300g, from 300w/300s. Now reduces the Stone Cost of Buildings by -40%, from -35%.\n- Babylonians:\n	-\n- Norse:\n	-\n- Indians:\n	- Gada Warrior: Melee-Infantry Armor reduced to 0.20, from 0.30. DPS reduced to 14.5, from 15.\n	- Turanga: Hitpoints reduced to 445, from 460.\n	- Blade Chariot: Hitpoints reduced to 300, from 330. DPS reduced to 35, from 38.\n	- Elephant Archer: Projectile Track Rating increased to 16, from 14. Snare increased to 0.75, from 0.90. Max Spread reduced to 1.25, from 2.0. Spread Factor reduced to 0.02, from 0.04. (Meaning they are far more accurate now.)\n	- Gatherer Elephant: Training Time increased to 28s, from 25s. Gather Rates increased to match the Villager Gather Rate reverts:\n		- Berry Bushes: 2.0, from 1.6.\n		- Huntables: 2.3, from 2.2.\n		- Farms: 2.0, from 1.6.\n		- Wood: 2.3, from 1.8.\n		- Gold: 2.3, from 1.8.\n		- Stone: 2.3, from 1.8.\n		- Fish: 2.3, from 1.8.\n	- Herdables: Gold Trickle Rates increased:\n		- Sacred Cow: Passive Gold trickle increased to 0.10, from 0.08. Shrine Gold trickle increased to 0.12, from 0.10\n		- Sacred Deer: Shrine Gold trickle increased to 0.07, from 0.05\n		- Other Herdables: Passive Gold trickle increased to 0.04, from 0.03. Shrine Gold trickle increased to 0.07, from 0.05\n\n- Global Changes:\n	- Villager: Gather Rate changes from 2022 reverted:\n		- Berry Bushes: 0.75, from 0.9.\n		- Huntables: 1.05, from 1.3.\n		- Herdables: 0.8, from 1.0\n		- Farms: 0.75, from 0.9.\n		- Wood: 0.8, from 1.0.\n		- Gold: 0.8, from 1.0.\n		- Stone: 0.8, from 1.0.\n		- Fish: 0.8, from 1.0.\n	- Fishing Boat: Base Gather Rate reduced to 1.3, from 1.6.\n	- Market: Cost, Hitpoints and Build Time changes reverted:\n		- Build Time: 50s, from 60s.\n		- Hitpoints: 2250, from 4000\n		- Cost: 250w, from 300w.\n	- Armory: Build Time change reverted.\n		- Build Time: 50s, from 60s.\n	- Fortress: Cost and Hitpoint changes reverted:\n		- Greek/Persian/Celtic/Babylonian/Roman/Indian Fortress: Cost reduced to 300w/400s, from 350w/450s. Hitpoints reduced to 6750, from 7000.\n		- Egyptian/Norse Fortress: Cost reduced to 400w/300s, from 450w/300s. Hitpoints reduced to 5625, from 5750.\n	- Dock: Cost changes reverted:\n		- Greek/Egyptian/Persian/Celtic/Norse/Indian Dock: Cost increased to 150w, from 125w.\n		- Babylonian/Roman Dock: Cost increased to 200w, from 150w.\n	- Military Buildings: Build Time increased to 40s, from 35s. Barracks/Archery Range/Stables/Siege Workshops/Immortal Camp/Praetorium/Shrine/Mahout Camp\n----------\n\nArt Updates:\n----------\n-\n----------\n\nUI Updates:\n----------\n-\n----------\n\nOther Updates:\n----------\n- Starting at Level 40 now available for the Indian civilization.\n- Batch crafting now available in Crafting Schools.\n- Axe of the Piercing Frost: Stats reworked. New stats:\n	- Damage: +75.4%\n	- Ignore Armor: +25.0%\n----------\n\nXLive Changes:\n----------\n-\n----------\n\nBackend Changes:\n----------\n-\n----------</string>
+		<string _locid="600006">Balance Changes:\n----------\n-\n----------\n\nSparta PvP Updates:\n----------\n- Coastal, Marshlands, Bandit Canyon and Great Lake leave the Ranked Map Pool. Savannah, Oasis, Ghost Lake and Four Lakes take their places. Current Ranked Map Pool:\n	- Equal Footing\n	- Sheltered Pass\n	- Treasure Island\n	- Savannah\n	- Oasis\n	- Ghost Lake\n	- Grasslands\n	- Four Lakes\n	- Inland\n	- Swamp Pass\n----------\n\nMap Updates:\n----------\n-\n----------\n\nQuest Updates:\n----------\n- Legendary General Setredet's Demise: Added a missing optional objective to the quest.\n- Temporarily disabled some of the summer event archive quests to avoid having duplicate quests.\n- Added Summer Event materials and points to the quests in all 3 Alliance regions\n- Conquest of Britannia: Updated the gear of the Ships &amp; Guard Towers (less maximum range)\n- Conquest of Britannia: The enemey AI now resigns faster in every quest with "Enemies Defeated" objectives.\n- Londinium Falling (all variants): Slightly reduced the speed of enemy units production.\n- Wherever I May Rome (all variants): Increased the damage of the cold.\n----------\n\nBugfixes:\n----------\n-\n----------\n\nChampion Mode:\n----------\n- Greeks:\n	- Ballista Trireme: Bonus vs Buildings reduced to 3.5x, from 4.0x.\n	- Fire Ship: Bonus vs Buildings reduced to 1.5x, from 2.0x\n- Egyptians\n	- Temples: Now spawn free Priests upon aging up at the same rate as the Priests' regular training time, instead of instantly spawning them.\n	- Axeman: Train Time increased to 14 seconds, from 13.\n	- Catapult Trireme: Bonus vs Buildings reduced to 3.5x, from 4.0x.\n	- Fire Ship: Bonus vs Buildings reduced to 1.5x, from 2.0x\n- Celts:\n	- Spearman: Hitpoints increased to 165, from 150.\n	- Gold Mine: Moved to Age II, from Age III. Hitpoints reduced to 1500, from 2000. Baseline Gold Conservation reduced to 10%, from 20%.\n	- Gold Rush: Now also grants +30% Health. Gold Conservation increased to +30%, from 20%. Upgrade cost increased to 175w/175g, from 150w/150g.\n	- Swanship Champion: Cost reduced to 350g, from 400g.\n- Persians:\n	- Mangongel Galley: Bonus vs Buildings reduced to 3.5x, from 4.0x.\n	- Ram Ship: Bonus vs Buildings reduced to 4.0x, from 5.0x.\n- Romans:\n	- Enneris: Bonus vs Buildings reduced to 4.0x, from 5.0x.\n- Babylonians:\n	- Ram Ship: Bonus vs Buildings reduced to 4.0x, from 5.0x.\n- Norse:\n	- Fire Ship: Bonus vs Buildings reduced to 1.5x, from 2.0x\n- Indians:\n	- Fire Ship: Bonus vs Buildings reduced to 1.5x, from 2.0x\n- Global Changes:\n	- Dock: Hitpoints reduced to 1500, from 2250. Melee-Inf, Melee-Cav and Crush Armor increased to 0.35, from 0.00.\n----------\n\nArt Updates:\n----------\n-\n----------\n\nUI Updates:\n----------\n-\n----------\n\nOther Updates:\n----------\n-\n----------\n\nXLive Changes:\n----------\n-\n----------\n\nBackend Changes:\n----------\n-\n----------</string>
 		<!-- == -->
 	</language>
 </stringtable>

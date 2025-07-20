@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<tactics>
+	<action>
+		<name stringid="61888">BurningAttack</name>
+		<type>Attack</type>
+		<attackaction>1</attackaction>
+		<rangedlogic>1</rangedlogic>
+		<anim>RangedAttack</anim>
+		<maxheight>0</maxheight>
+		<trackrating>24</trackrating>
+		<projectile>Proj_BoltClusterFire</projectile>
+		<rate type="Unit">1.0 </rate>
+		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>
+		<hitpercent>1.0</hitpercent>
+		<hitpercenttype>CriticalAttack</hitpercenttype>
+		<targetground>1</targetground>
+		<maxspread>5.0</maxspread>
+		<spreadfactor>0.075</spreadfactor>
+		<damageovertimerate>80.0</damageovertimerate>
+		<damageovertimeduration>10.0</damageovertimeduration>
+		<fire>1.0</fire>
+		<active>1</active>
+	</action>
+	<action>
+		<name stringid="58250">RangedAttack</name>
+		<type>Attack</type>
+		<attackaction>1</attackaction>
+		<rangedlogic>1</rangedlogic>
+		<anim>RangedAttack</anim>
+		<maxheight>0</maxheight>
+		<trackrating>24</trackrating>
+		<projectile>Proj_BoltClusterFire</projectile>
+		<rate type="All">1.0 </rate>
+		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>
+		<hitpercent>1.0</hitpercent>
+		<hitpercenttype>CriticalAttack</hitpercenttype>
+		<targetground>1</targetground>
+		<maxspread>5.0</maxspread>
+		<spreadfactor>0.075</spreadfactor>
+	</action>
+	<action>
+		<name>DamageAura</name>
+		<type>AutoRangedModify</type>
+		<!-- Celeste Exclusive NoStack -->
+		<nostack>1</nostack>
+		<active>1</active>
+		<maxrange>144</maxrange>
+		<persistent>1</persistent>
+		<modifytype>Damage</modifytype>
+		<modifymultiplier>1.1</modifymultiplier>
+		<modelattachment>celeste\effects\gameplay\buffs\aquilifer_unitbuff_01.xml</modelattachment>
+		<modifyabstracttype>Military</modifyabstracttype>
+		<modelattachmentbone>GRANNYROOTBONE</modelattachmentbone>
+	</action>
+	<tactic>
+		Normal
+		<attacktype>LogicalTypeRangedUnitsAttack</attacktype>
+		<autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype>
+		<attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype>
+		<action priority="100">BurningAttack</action>
+		<action priority="80">RangedAttack</action>
+		<action>DamageAura</action>
+	</tactic>
+</tactics>

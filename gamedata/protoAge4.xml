@@ -103152,7 +103152,7 @@
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Vanity\CeltPillar_ua</Icon>
-		<PortraitIcon>UserInterface\Icons\Vanity\AvatarFlagpole_ua</PortraitIcon>
+		<PortraitIcon>Celeste\UserInterface\Icons\Vanity\AvatarCeltPillar_ua</PortraitIcon>
 		<RolloverTextID>68291</RolloverTextID>
 		<ShortRolloverTextID>68290</ShortRolloverTextID>
 		<InitialHitpoints>10000.0000</InitialHitpoints>
@@ -103438,7 +103438,7 @@
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Vanity\NorsePillar_ua</Icon>
-		<PortraitIcon>UserInterface\Icons\Vanity\AvatarNorsePillar_ua</PortraitIcon>
+		<PortraitIcon>Celeste\UserInterface\Icons\Vanity\AvatarNorsePillar_ua</PortraitIcon>
 		<RolloverTextID>68311</RolloverTextID>
 		<ShortRolloverTextID>68310</ShortRolloverTextID>
 		<InitialHitpoints>10000.0000</InitialHitpoints>
@@ -104124,7 +104124,7 @@
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
 		<Icon>UserInterface\Icons\Vanity\PersianPillar_ua</Icon>
-		<PortraitIcon>UserInterface\Icons\Vanity\AvatarBabylonPillar_ua</PortraitIcon>
+		<PortraitIcon>UserInterface\Icons\Vanity\AvatarPersianPillar_ua</PortraitIcon>
 		<RolloverTextID>68361</RolloverTextID>
 		<ShortRolloverTextID>68360</ShortRolloverTextID>
 		<InitialHitpoints>10000.0000</InitialHitpoints>
@@ -134733,8 +134733,8 @@
 	</Unit>
 	<Unit id ='2186' name ='In_Cap_Baluster'>
 		<DBID>4051</DBID>
-		<DisplayNameID>400197</DisplayNameID>
-		<EditorNameID>400198</EditorNameID>
+		<DisplayNameID>502169</DisplayNameID>
+		<EditorNameID>502170</EditorNameID>
 		<ObstructionRadiusX>1.0000</ObstructionRadiusX>
 		<ObstructionRadiusZ>1.0000</ObstructionRadiusZ>
 		<MaxVelocity>0.0000</MaxVelocity>
@@ -134743,8 +134743,8 @@
 		<ImpactType>Wood</ImpactType>
 		<PhysicsInfo>house</PhysicsInfo>
 		<PlacementFile>CapitalBldg.xml</PlacementFile>
-		<Icon>Celeste\UserInterface\Icons\Vanity\PersianBaluster_ua</Icon>
-		<PortraitIcon>Celeste\UserInterface\Icons\Vanity\AvatarPersianBaluster_ua</PortraitIcon>
+		<Icon>Celeste\UserInterface\Icons\Vanity\IndianBaluster_ua</Icon>
+		<PortraitIcon>Celeste\UserInterface\Icons\Vanity\AvatarIndianBaluster_ua</PortraitIcon>
 		<RolloverTextID>430048</RolloverTextID>
 		<ShortRolloverTextID>430048</ShortRolloverTextID>
 		<InitialHitpoints>10000.0000</InitialHitpoints>
@@ -134789,8 +134789,8 @@
 	</Unit>
 	<Unit id ='2187' name ='Van_Cap_Flagpole8'>
 		<DBID>4052</DBID>
-		<DisplayNameID>400195</DisplayNameID>
-		<EditorNameID>400196</EditorNameID>
+		<DisplayNameID>502171</DisplayNameID>
+		<EditorNameID>502172</EditorNameID>
 		<PopulationCapAddition>0</PopulationCapAddition>
 		<ObstructionRadiusX>1.0000</ObstructionRadiusX>
 		<ObstructionRadiusZ>1.0000</ObstructionRadiusZ>
@@ -137751,6 +137751,480 @@
 		<Flag>RMCanRotate</Flag>
 		<Flag>RotateInPlace</Flag>
 		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>Tracked</Flag>
+		<Command>Delete</Command>
+	</Unit>
+    <Unit id ='2235' name ='Env_Cave01'>
+		<DBID>4090</DBID>
+		<DisplayNameID>502151</DisplayNameID>
+		<EditorNameID>502151</EditorNameID>
+		<ObstructionRadiusX>0.5000</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.5000</ObstructionRadiusZ>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\World\CivGeneric\GroundClutter\Caves\Env_Caves01.xml</AnimFile>
+		<Icon>ui\Buildings\house_icon</Icon>
+		<PortraitIcon>ui\Buildings\house_portrait</PortraitIcon>
+		<SoundFile>Env_GreekGrassBlades</SoundFile>
+		<UnitType>EmbellishmentClass</UnitType>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>DoNotCreateUnitGroupAutomatically</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>VisibleUnderFog</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>ForceToGaia</Flag>
+		<Flag>DoNotShowOnMiniMap</Flag>
+		<Flag>NotSelectable</Flag>
+		<Flag>NonCollideable</Flag>
+		<Flag>NotCommandable</Flag>
+		<Flag>NoUnitAI</Flag>
+		<Flag>PlaceAnywhere</Flag>
+		<Flag>StartOnNoUpdate</Flag>
+		<Flag>DestroyUnderBuilding</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>Invulnerable</Flag>
+	</Unit>
+	<Unit id ='2236' name ='WoodBridges'>
+		<DBID>4091</DBID>
+		<DisplayNameID>400095</DisplayNameID>
+		<EditorNameID>400096</EditorNameID>
+		<UnitLevel>1</UnitLevel>
+		<ObstructionRadiusX>0.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\CivGeneric\Decorations\WoodBridges\WoodBridges.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>mill</PhysicsInfo>
+		<PlacementFile>farm.xml</PlacementFile>
+		<Icon>ui\Buildings\house_icon</Icon>
+		<RolloverTextID>400097</RolloverTextID>
+		<ShortRolloverTextID>400098</ShortRolloverTextID>
+		<InitialHitpoints>375.0000</InitialHitpoints>
+		<MaxHitpoints>375.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>20.0000</BuildPoints>
+		<Bounty>1.0000</Bounty>
+		<Cost resourcetype ='Wood'>100.0000</Cost>
+		<ResourceSubType>grain</ResourceSubType>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>1</AllowedAge>
+		<SoundFile>Gr_Bldg_Farm</SoundFile>
+		<BuilderLimit>20</BuilderLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>ColonyBuilding</UnitType>
+		<UnitType>CountsTowardEconomicScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>ConvertableBuilding</UnitType>
+		<UnitType>UnitTypeBldgFarm</UnitType>
+		<UnitType>EquipmentFilterEconomy</UnitType>
+		<Armor type ='Ranged' value ='0.8000'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>StartsAtFullEfficiency</Flag>
+		<Flag>NonSolid</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>UnlimitedSupply</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>ForceToGaia</Flag>
+		<Flag>Invulnerable</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>NotSelectable</Flag>
+		<Flag>DoNotShowOnMiniMap</Flag>
+		<Flag>Tracked</Flag>
+		<Command row ='0' page ='10' column ='2'>Delete</Command>
+	</Unit>
+	<Unit id ='2237' name ='WoodBridgePlanks'>
+		<DBID>4092</DBID>
+		<DisplayNameID>400099</DisplayNameID>
+		<EditorNameID>400100</EditorNameID>
+		<UnitLevel>1</UnitLevel>
+		<ObstructionRadiusX>0.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\CivGeneric\Decorations\WoodBridges\WoodBridge_Planks.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>mill</PhysicsInfo>
+		<PlacementFile>farm.xml</PlacementFile>
+		<Icon>ui\Buildings\house_icon</Icon>
+		<RolloverTextID>400097</RolloverTextID>
+		<ShortRolloverTextID>400098</ShortRolloverTextID>
+		<InitialHitpoints>375.0000</InitialHitpoints>
+		<MaxHitpoints>375.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>20.0000</BuildPoints>
+		<Bounty>1.0000</Bounty>
+		<Cost resourcetype ='Wood'>100.0000</Cost>
+		<ResourceSubType>grain</ResourceSubType>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>1</AllowedAge>
+		<SoundFile>Gr_Bldg_Farm</SoundFile>
+		<BuilderLimit>20</BuilderLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>ColonyBuilding</UnitType>
+		<UnitType>CountsTowardEconomicScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>ConvertableBuilding</UnitType>
+		<UnitType>UnitTypeBldgFarm</UnitType>
+		<UnitType>EquipmentFilterEconomy</UnitType>
+		<Armor type ='Ranged' value ='0.8000'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>StartsAtFullEfficiency</Flag>
+		<Flag>NonSolid</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>UnlimitedSupply</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>ForceToGaia</Flag>
+		<Flag>Invulnerable</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>NotSelectable</Flag>
+		<Flag>DoNotShowOnMiniMap</Flag>
+		<Flag>Tracked</Flag>
+		<Command row ='0' page ='10' column ='2'>Delete</Command>
+	</Unit>
+	<Unit id ='2238' name ='WoodBridgeSides'>
+		<DBID>4093</DBID>
+		<DisplayNameID>400101</DisplayNameID>
+		<EditorNameID>400103</EditorNameID>
+		<UnitLevel>1</UnitLevel>
+		<ObstructionRadiusX>0.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\CivGeneric\Decorations\WoodBridges\WoodBridge_Sides.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>mill</PhysicsInfo>
+		<PlacementFile>farm.xml</PlacementFile>
+		<Icon>ui\Buildings\house_icon</Icon>
+		<RolloverTextID>400097</RolloverTextID>
+		<ShortRolloverTextID>400098</ShortRolloverTextID>
+		<InitialHitpoints>375.0000</InitialHitpoints>
+		<MaxHitpoints>375.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>20.0000</BuildPoints>
+		<Bounty>1.0000</Bounty>
+		<Cost resourcetype ='Wood'>100.0000</Cost>
+		<ResourceSubType>grain</ResourceSubType>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>1</AllowedAge>
+		<SoundFile>Gr_Bldg_Farm</SoundFile>
+		<BuilderLimit>20</BuilderLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>ColonyBuilding</UnitType>
+		<UnitType>CountsTowardEconomicScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>ConvertableBuilding</UnitType>
+		<UnitType>UnitTypeBldgFarm</UnitType>
+		<UnitType>EquipmentFilterEconomy</UnitType>
+		<Armor type ='Ranged' value ='0.8000'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>StartsAtFullEfficiency</Flag>
+		<Flag>NonSolid</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>UnlimitedSupply</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>ForceToGaia</Flag>
+		<Flag>Invulnerable</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>NotSelectable</Flag>
+		<Flag>DoNotShowOnMiniMap</Flag>
+		<Flag>Tracked</Flag>
+		<Command row ='0' page ='10' column ='2'>Delete</Command>
+	</Unit>
+	<Unit id ='2239' name ='WoodBridgeRails'>
+		<DBID>4094</DBID>
+		<DisplayNameID>400101</DisplayNameID>
+		<EditorNameID>400104</EditorNameID>
+		<UnitLevel>1</UnitLevel>
+		<ObstructionRadiusX>0.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>0.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\CivGeneric\Decorations\WoodBridges\WoodBridge_Rails.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>mill</PhysicsInfo>
+		<PlacementFile>farm.xml</PlacementFile>
+		<Icon>ui\Buildings\house_icon</Icon>
+		<RolloverTextID>400097</RolloverTextID>
+		<ShortRolloverTextID>400098</ShortRolloverTextID>
+		<InitialHitpoints>375.0000</InitialHitpoints>
+		<MaxHitpoints>375.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>20.0000</BuildPoints>
+		<Bounty>1.0000</Bounty>
+		<Cost resourcetype ='Wood'>100.0000</Cost>
+		<ResourceSubType>grain</ResourceSubType>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>1</AllowedAge>
+		<SoundFile>Gr_Bldg_Farm</SoundFile>
+		<BuilderLimit>20</BuilderLimit>
+		<UnitType>LogicalTypeMinimapFilterEconomic</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>ColonyBuilding</UnitType>
+		<UnitType>CountsTowardEconomicScore</UnitType>
+		<UnitType>ConvertsHerds</UnitType>
+		<UnitType>ConvertableBuilding</UnitType>
+		<UnitType>UnitTypeBldgFarm</UnitType>
+		<UnitType>EquipmentFilterEconomy</UnitType>
+		<Armor type ='Ranged' value ='0.8000'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>StartsAtFullEfficiency</Flag>
+		<Flag>NonSolid</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>UnlimitedSupply</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>ForceToGaia</Flag>
+		<Flag>Invulnerable</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>NotSelectable</Flag>
+		<Flag>DoNotShowOnMiniMap</Flag>
+		<Flag>Tracked</Flag>
+		<Command row ='0' page ='10' column ='2'>Delete</Command>
+	</Unit>
+	<Unit id ='2240' name ='Van_Cap_Flagpole5'>
+		<DBID>4094</DBID>
+		<DisplayNameID>502173</DisplayNameID>
+		<EditorNameID>502174</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>1.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\CivCelt\Buildings\Capital\Decorations\Flags\FlagpoleV1.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>UserInterface\Icons\Vanity\Flagpole_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Vanity\AvatarFlagpole_ua</PortraitIcon>
+		<RolloverTextID>56855</RolloverTextID>
+		<ShortRolloverTextID>56854</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>5.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Van_Cap_Flagpole</SoundFile>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>RotateInPlace</Flag>
+		<Flag>Invulnerable</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>Tracked</Flag>
+		<Command>Delete</Command>
+	</Unit>
+	<Unit id ='2241' name ='Van_Cap_Flagpole6'>
+		<DBID>4095</DBID>
+		<DisplayNameID>502175</DisplayNameID>
+		<EditorNameID>502176</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>1.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\CivBabylonian\Buildings\Capital\Decorations\Flags\FlagpoleV1.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>UserInterface\Icons\Vanity\Flagpole_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Vanity\AvatarFlagpole_ua</PortraitIcon>
+		<RolloverTextID>56855</RolloverTextID>
+		<ShortRolloverTextID>56854</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>5.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Van_Cap_Flagpole</SoundFile>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>RotateInPlace</Flag>
+		<Flag>Invulnerable</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
+		<Flag>Tracked</Flag>
+		<Command>Delete</Command>
+	</Unit>
+	<Unit id ='2242' name ='Van_Cap_Flagpole7'>
+		<DBID>4096</DBID>
+		<DisplayNameID>502177</DisplayNameID>
+		<EditorNameID>502178</EditorNameID>
+		<PopulationCapAddition>0</PopulationCapAddition>
+		<ObstructionRadiusX>1.0000</ObstructionRadiusX>
+		<ObstructionRadiusZ>1.0000</ObstructionRadiusZ>
+		<MaxVelocity>0.0000</MaxVelocity>
+		<MovementType>land</MovementType>
+		<AnimFile>Celeste\CivNorse\Buildings\Capital\Decorations\Flags\FlagpoleV1.xml</AnimFile>
+		<ImpactType>Wood</ImpactType>
+		<PhysicsInfo>house</PhysicsInfo>
+		<PlacementFile>CapitalBldg.xml</PlacementFile>
+		<Icon>UserInterface\Icons\Vanity\Flagpole_ua</Icon>
+		<PortraitIcon>UserInterface\Icons\Vanity\AvatarFlagpole_ua</PortraitIcon>
+		<RolloverTextID>56855</RolloverTextID>
+		<ShortRolloverTextID>56854</ShortRolloverTextID>
+		<InitialHitpoints>10000.0000</InitialHitpoints>
+		<MaxHitpoints>10000.0000</MaxHitpoints>
+		<LOS>12.0000</LOS>
+		<BuildPoints>5.0000</BuildPoints>
+		<BuildingWorkRate>1.0000</BuildingWorkRate>
+		<AllowedAge>0</AllowedAge>
+		<SoundFile>Van_Cap_Flagpole</SoundFile>
+		<UnitType>LogicalTypeRamUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeBuildingsNotWalls</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAutoAttack</UnitType>
+		<UnitType>LogicalTypeVillagersAttack</UnitType>
+		<UnitType>LogicalTypeHandUnitsAttack</UnitType>
+		<UnitType>LogicalTypeConvertableBuildings</UnitType>
+		<UnitType>LogicalTypeShipsAndBuildings</UnitType>
+		<UnitType>LogicalTypeRangedUnitsAttack</UnitType>
+		<UnitType>LogicalTypeLandPickerTarget</UnitType>
+		<UnitType>LogicalTypeRamUnitsAttack</UnitType>
+		<UnitType>Building</UnitType>
+		<UnitType>BuildingClass</UnitType>
+		<UnitType>CapitolBldgAll</UnitType>
+		<Armor type ='Ranged' value ='0.7500'/>
+		<Flag>CollidesWithProjectiles</Flag>
+		<Flag>NonAutoFormedUnit</Flag>
+		<Flag>Immoveable</Flag>
+		<Flag>NoBloodOnDeath</Flag>
+		<Flag>ObscuresUnits</Flag>
+		<Flag>NoIdleActions</Flag>
+		<Flag>NoHPBar</Flag>
+		<Flag>Doppled</Flag>
+		<Flag>SelectWithObstruction</Flag>
+		<Flag>RMCanRotate</Flag>
+		<Flag>FlattenGround</Flag>
+		<Flag>RotateInPlace</Flag>
+		<Flag>Invulnerable</Flag>
+		<Flag>NotObscuredByUnitsAsFoundation</Flag>
+		<Flag>TieAnimTimeToBuildPercent</Flag>
 		<Flag>Tracked</Flag>
 		<Command>Delete</Command>
 	</Unit>

@@ -26051,7 +26051,10 @@
 			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="Enable" relativity="Absolute">
 				<Target type="ProtoUnit">Ce_Bldg_GoldMine</Target>
 			</Effect>
-			<Effect type="Data" action="Gather" amount="1.2000" scaling="0.0000" subtype="Yield" unittype="Gold" relativity="Percent">
+			<Effect type="Data" action="Gather" amount="1.1000" scaling="0.0000" subtype="Yield" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Bldg_GoldMine</Target>
+			</Effect>
+			<Effect type="Data" amount="-1.0000" scaling="0.0000" subtype="AllowedAge" relativity="Absolute">
 				<Target type="ProtoUnit">Ce_Bldg_GoldMine</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_CeltTechGoldmine1</Effect>
@@ -32716,6 +32719,13 @@
 			<Effect type="Data" action="RangedAttack" amount="1.0800" scaling="0.0000" subtype="Haste" relativity="Percent">
 				<Target type="ProtoUnit">AbstractInfantry</Target>
 			</Effect>
+			<!-- Fix for Immortal and Centurion -->
+			<Effect type="Data" action="RangedAttack" amount="0.9259" scaling="0.0000" subtype="Damage" relativity="Percent">
+				<Target type="ProtoUnit">Pe_Inf_Immortal</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="0.9259" scaling="0.0000" subtype="Damage" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Centurion</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 	<Tech name="C07_L30_B" type="Normal">
@@ -35314,8 +35324,8 @@
 	<Tech name="PVP_CeltTechGoldmine1" type="Normal">
 		<DBID>5801</DBID>
 		<DisplayNameID>110043</DisplayNameID>
-		<Cost resourcetype="Wood">150.0000</Cost>
-		<Cost resourcetype="Gold">150.0000</Cost>
+		<Cost resourcetype="Wood">175.0000</Cost>
+		<Cost resourcetype="Gold">175.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C03TechPVPGoldMine_ua</Icon>
@@ -35330,7 +35340,10 @@
 			<Effect type="Data" amount="5.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
 				<Target type="ProtoUnit">Ce_Bldg_GoldMine</Target>
 			</Effect>
-			<Effect type="Data" action="Gather" amount="1.2000" scaling="0.0000" subtype="Yield" unittype="Gold" relativity="Percent">
+			<Effect type="Data" action="Gather" amount="1.3000" scaling="0.0000" subtype="Yield" unittype="Gold" relativity="Percent">
+				<Target type="ProtoUnit">Ce_Bldg_GoldMine</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">Ce_Bldg_GoldMine</Target>
 			</Effect>
 		</Effects>
@@ -37732,7 +37745,7 @@
 			<SpecificAge>Age3</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" action="MeleeAttack" amount="1.5000" scaling="0.0000" subtype="HitPercent" relativity="Percent">
+			<Effect type="Data" action="MeleeAttack" amount="1.5000" scaling="0.0000" subtype="Damage" relativity="Percent">
 				<Target type="ProtoUnit">Pe_Inf_Immortal</Target>
 			</Effect>
 			<Effect type="TechStatus" status="unobtainable">PersiaTechAdvisorEsfandiyar_Upgrade2</Effect>
@@ -43435,12 +43448,18 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" action="RangedAttack" amount="3.00" subtype="HitPercentDamageMultiplier" relativity ="Assign">
+			<Effect type="Data" action="RangedAttack" amount="1.5000" subtype="HitPercentDamageMultiplier" relativity ="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Slinger</Target>
+			</Effect>
+			<Effect type="Data" action="RangedAttack" amount="1.5000" subtype="HitPercentDamageMultiplier" relativity ="Percent">
+				<Target type="ProtoUnit">Ce_Arc_Bowman</Target>
+			</Effect>
+			<!-- <Effect type="Data" action="RangedAttack" amount="3.00" subtype="HitPercentDamageMultiplier" relativity ="Assign">
 				<Target type="ProtoUnit">Ce_Arc_Slinger</Target>
 			</Effect>
 			<Effect type="Data" action="RangedAttack" amount="3.00" subtype="HitPercentDamageMultiplier" relativity ="Assign">
 				<Target type="ProtoUnit">Ce_Arc_Bowman</Target>
-			</Effect>
+			</Effect> -->
 		</Effects>
 	</Tech>
 	<Tech name="Advisor_Ambiorix_R" type="Normal">
@@ -43449,10 +43468,10 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" action="RangedAttack" amount="2.80" subtype="HitPercentDamageMultiplier" relativity ="Assign">
+			<Effect type="Data" action="RangedAttack" amount="1.4000" subtype="HitPercentDamageMultiplier" relativity ="Percent">
 				<Target type="ProtoUnit">Ce_Arc_Slinger</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="2.80" subtype="HitPercentDamageMultiplier" relativity ="Assign">
+			<Effect type="Data" action="RangedAttack" amount="1.4000" subtype="HitPercentDamageMultiplier" relativity ="Percent">
 				<Target type="ProtoUnit">Ce_Arc_Bowman</Target>
 			</Effect>
 		</Effects>
@@ -43463,10 +43482,10 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" action="RangedAttack" amount="2.60" subtype="HitPercentDamageMultiplier" relativity ="Assign">
+			<Effect type="Data" action="RangedAttack" amount="1.3000" subtype="HitPercentDamageMultiplier" relativity ="Percent">
 				<Target type="ProtoUnit">Ce_Arc_Slinger</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="2.60" subtype="HitPercentDamageMultiplier" relativity ="Assign">
+			<Effect type="Data" action="RangedAttack" amount="1.3000" subtype="HitPercentDamageMultiplier" relativity ="Percent">
 				<Target type="ProtoUnit">Ce_Arc_Bowman</Target>
 			</Effect>
 		</Effects>
@@ -43477,10 +43496,10 @@
 		<Icon>UserInterface\Icons\Techs\GreekFarmUpgrade64_ua</Icon>
 		<ContentPack>1</ContentPack>
 		<Effects>
-			<Effect type="Data" action="RangedAttack" amount="2.40" subtype="HitPercentDamageMultiplier" relativity ="Assign">
+			<Effect type="Data" action="RangedAttack" amount="1.2000" subtype="HitPercentDamageMultiplier" relativity ="Percent">
 				<Target type="ProtoUnit">Ce_Arc_Slinger</Target>
 			</Effect>
-			<Effect type="Data" action="RangedAttack" amount="2.40" subtype="HitPercentDamageMultiplier" relativity ="Assign">
+			<Effect type="Data" action="RangedAttack" amount="1.2000" subtype="HitPercentDamageMultiplier" relativity ="Percent">
 				<Target type="ProtoUnit">Ce_Arc_Bowman</Target>
 			</Effect>
 		</Effects>
@@ -45234,7 +45253,7 @@
 	<Tech name="PVP_CeltTechWarship_Upgrade1" type="Normal">
 		<DBID>7318</DBID>
 		<DisplayNameID>64675</DisplayNameID>
-		<Cost resourcetype="Gold">400.0000</Cost>
+		<Cost resourcetype="Gold">350.0000</Cost>
 		<ResearchPoints>40.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\C03TechSuperWarship_ua</Icon>
@@ -49126,22 +49145,22 @@
 			<Effect type="Data" amount="-2.0000" scaling="0.0000" subtype="PopulationCount" relativity="Absolute">
 				<Target type="ProtoUnit">In_Cav_Juggernaut</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">In_Cav_WarElephant</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_ElephantArcher</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">In_Cav_Juggernaut</Target>
 			</Effect>
-			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="ConvertResist" relativity="Percent">
+			<Effect type="Data" amount="1.7500" scaling="0.0000" subtype="ConvertResist" relativity="Percent">
 				<Target type="ProtoUnit">In_Cav_WarElephant</Target>
 			</Effect>
-			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="ConvertResist" relativity="Percent">
+			<Effect type="Data" amount="1.7500" scaling="0.0000" subtype="ConvertResist" relativity="Percent">
 				<Target type="ProtoUnit">In_Arc_ElephantArcher</Target>
 			</Effect>
-			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="ConvertResist" relativity="Percent">
+			<Effect type="Data" amount="1.7500" scaling="0.0000" subtype="ConvertResist" relativity="Percent">
 				<Target type="ProtoUnit">In_Cav_Juggernaut</Target>
 			</Effect>
 		</Effects>

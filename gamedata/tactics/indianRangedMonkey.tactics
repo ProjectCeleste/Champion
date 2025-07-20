@@ -15,9 +15,9 @@
 		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>
 		<hitpercent>1.0</hitpercent>
 		<hitpercenttype>CriticalAttack</hitpercenttype>
-		<targetground>1</targetground>
+		<!-- <targetground>1</targetground>
 		<maxspread>2.0</maxspread>
-		<spreadfactor>0.075</spreadfactor>
+		<spreadfactor>0.075</spreadfactor> -->
 		<perfectaccuracy>1</perfectaccuracy>
 	</action>
 	<action>

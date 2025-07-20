@@ -396,16 +396,37 @@
                         "r": 4,
                         "c": 50
                     }
-                }
-            ],
-            [
+                },
                 {
                     "tech": "PVP_Ce_Ct_BldgGoldMine1",
                     "pos": {
-                        "r": 1,
+                        "r": 7,
                         "c": 5
                     }
                 },
+                {
+                    "tech": "TechGatherWood1",
+                    "pos": {
+                        "r": 4,
+                        "c": 1
+                    }
+                },
+                {
+                    "tech": "TechGatherGold1",
+                    "pos": {
+                        "r": 4,
+                        "c": 5
+                    }
+                },
+                {
+                    "tech": "TechGatherStone1",
+                    "pos": {
+                        "r": 4,
+                        "c": 9
+                    }
+                },
+            ],
+            [
                 {
                     "tech": "PVP_CeltTechGoldmine1",
                     "icon": "Celeste/UserInterface/Icons/techs/CeltCapTechGoldRush.webp",

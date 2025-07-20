@@ -3381,7 +3381,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>3</grantinglevel>
 		<ranks>
-			<rank cost="0" descid="700488"/>
+			<rank cost="0" descid="707011"/>
 		</ranks>
 	</equipment>
 	<equipment version="0" id="307">
@@ -3400,7 +3400,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>7</grantinglevel>
 		<ranks>
-			<rank cost="0" descid="700490"/>
+			<rank cost="0" descid="707012"/>
 		</ranks>
 	</equipment>
 	<equipment version="0" id="308">
@@ -3419,7 +3419,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>15</grantinglevel>
 		<ranks>
-			<rank cost="0" descid="700492"/>
+			<rank cost="0" descid="707013"/>
 		</ranks>
 	</equipment>
 	<equipment version="0" id="309">
@@ -3457,7 +3457,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>3</grantinglevel>
 		<ranks>
-			<rank cost="0" descid="700488"/>
+			<rank cost="0" descid="707014"/>
 		</ranks>
 	</equipment>
 	<equipment version="0" id="311">
@@ -3476,7 +3476,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>7</grantinglevel>
 		<ranks>
-			<rank cost="0" descid="700490"/>
+			<rank cost="0" descid="707015"/>
 		</ranks>
 	</equipment>
 	<equipment version="0" id="312">
@@ -3495,7 +3495,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>15</grantinglevel>
 		<ranks>
-			<rank cost="0" descid="700492"/>
+			<rank cost="0" descid="707016"/>
 		</ranks>
 	</equipment>
 	<equipment version="0" id="313">
@@ -7279,7 +7279,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>3</grantinglevel>
 		<ranks>
-			<rank cost="0" descid="700488"/>
+			<rank cost="0" descid="707017"/>
 		</ranks>
 	</equipment>
 	<equipment version="0" id="647">
@@ -7298,7 +7298,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>7</grantinglevel>
 		<ranks>
-			<rank cost="0" descid="700490"/>
+			<rank cost="0" descid="707018"/>
 		</ranks>
 	</equipment>
 	<equipment version="0" id="648">
@@ -7317,7 +7317,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>15</grantinglevel>
 		<ranks>
-			<rank cost="0" descid="700492"/>
+			<rank cost="0" descid="707019"/>
 		</ranks>
 	</equipment>
 	<equipment version="0" id="649">
@@ -7355,7 +7355,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>1</grantinglevel>
 		<ranks>
-			<rank cost="0" descid="700488"/>
+			<rank cost="0" descid="707011"/>
 		</ranks>
 	</equipment>
 	<equipment version="0" id="651">
@@ -7374,7 +7374,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>1</grantinglevel>
 		<ranks>
-			<rank cost="0" descid="700490"/>
+			<rank cost="0" descid="707012"/>
 		</ranks>
 	</equipment>
 	<equipment version="0" id="652">
@@ -7393,7 +7393,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>1</grantinglevel>
 		<ranks>
-			<rank cost="0" descid="700492"/>
+			<rank cost="0" descid="707013"/>
 		</ranks>
 	</equipment>
 	<equipment version="0" id="653">
@@ -10584,7 +10584,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>3</grantinglevel>
 		<ranks>
-			<rank cost="0" descid="700488"/>
+			<rank cost="0" descid="707020"/>
 		</ranks>
 	</equipment>
 	<equipment version="0" id="1007">
@@ -10603,7 +10603,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>7</grantinglevel>
 		<ranks>
-			<rank cost="0" descid="700490"/>
+			<rank cost="0" descid="707021"/>
 			<rank tech="BabylonRMAge3" cost="0" descid="0"/>
 		</ranks>
 	</equipment>
@@ -10623,7 +10623,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>15</grantinglevel>
 		<ranks>
-			<rank cost="0" descid="700492"/>
+			<rank cost="0" descid="707022"/>
 			<rank tech="BabylonRMAge4" cost="0" descid="0"/>
 		</ranks>
 	</equipment>
@@ -12743,7 +12743,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>3</grantinglevel>
 		<ranks>
-			<rank cost="0" descid="700488"/>
+			<rank cost="0" descid="707011"/>
 		</ranks>
 	</equipment>
 	<equipment version="0" id="1120">
@@ -12762,7 +12762,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>7</grantinglevel>
 		<ranks>
-			<rank cost="0" descid="700490"/>
+			<rank cost="0" descid="707012"/>
 		</ranks>
 	</equipment>
 	<equipment version="0" id="1121">
@@ -12781,7 +12781,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>15</grantinglevel>
 		<ranks>
-			<rank cost="0" descid="700492"/>
+			<rank cost="0" descid="707013"/>
 		</ranks>
 	</equipment>
 	<!-- EDIT ADDED -->
@@ -12840,7 +12840,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>3</grantinglevel>
 		<ranks>
-			<rank cost="0" descid="700488"/>
+			<rank cost="0" descid="707011"/>
 		</ranks>
 	</equipment>
 	<equipment version="0" id="1203">
@@ -12859,7 +12859,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>7</grantinglevel>
 		<ranks>
-			<rank cost="0" descid="700490"/>
+			<rank cost="0" descid="707012"/>
 		</ranks>
 	</equipment>
 	<equipment version="0" id="1204">
@@ -12878,7 +12878,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>15</grantinglevel>
 		<ranks>
-			<rank cost="0" descid="700492"/>
+			<rank cost="0" descid="707013"/>
 		</ranks>
 	</equipment>
 	<equipment version="0" id="1205">
@@ -15131,7 +15131,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>3</grantinglevel>
 		<ranks>
-			<rank cost="0" descid="700488"/>
+			<rank cost="0" descid="707011"/>
 		</ranks>
 	</equipment>
 	<equipment version="0" id="1403">
@@ -15150,7 +15150,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>7</grantinglevel>
 		<ranks>
-			<rank cost="0" descid="700490"/>
+			<rank cost="0" descid="707012"/>
 		</ranks>
 	</equipment>
 	<equipment version="0" id="1404">
@@ -15169,7 +15169,7 @@
 		<grantedatlevel>true</grantedatlevel>
 		<grantinglevel>15</grantinglevel>
 		<ranks>
-			<rank cost="0" descid="700492"/>
+			<rank cost="0" descid="707013"/>
 		</ranks>
 	</equipment>
 	<!-- ===============-->

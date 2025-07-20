@@ -8,15 +8,15 @@
 	<!-- Map 3 -->
 	<map displayNameID="62845">Core\Skirmish\TreasureIsland</map>
 	<!-- Map 4 -->
-	<map displayNameID="57842">Core\Skirmish\Coastal</map>
+	<map displayNameID="130005">Core\Skirmish\Savannah</map>
 	<!-- Map 5 -->
-	<map displayNameID="130001">Core\Skirmish\Marshlands</map>
+	<map displayNameID="57844">Core\Skirmish\Oasis</map>
 	<!-- Map 6 -->
-	<map displayNameID="62853">Core\Skirmish\BanditCanyon</map>
+	<map displayNameID="130010">Core\Skirmish\GhostLake</map>
 	<!-- Map 7 -->
 	<map displayNameID="130024">Core\Skirmish\Grasslands</map>
 	<!-- Map 8 -->
-	<map displayNameID="66652">Core\Skirmish\GreatLake</map>
+	<map displayNameID="130019">Core\Skirmish\FourLakes</map>
 	<!-- Map 9 -->
 	<map displayNameID="130006">Core\Skirmish\NewInland</map>
 	<!-- Map 10 -->

@@ -7,7 +7,8 @@
 		<MaintainEntry>
 		  <TrainCount>1</TrainCount>
 		  <UnitsOwned>2</UnitsOwned>
-		  <RateMultiplier>10000.0</RateMultiplier>
+		  <RateMultiplier>1.0</RateMultiplier>
+		  <!-- <RateMultiplier>10000.0</RateMultiplier> -->
 		  <TrainProtoUnit>Eg_Spc_PriestRa</TrainProtoUnit>
 		</MaintainEntry>
 		<active>0</active>
