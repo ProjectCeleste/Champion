@@ -13,7 +13,7 @@
 		<hitpercentanim hitpercenttype="KillingBlow">Finisher</hitpercentanim>
 		<impacteffect>effects\impacts\melee</impacteffect>
 		<basedamagecap>1</basedamagecap>
-		<targetspeedboost>0.90</targetspeedboost>
+		<targetspeedboost>0.80</targetspeedboost>
 		<hitpercentdamagemultiplier>2.0</hitpercentdamagemultiplier>
 		<hitpercent>1.0</hitpercent>
 		<hitpercenttype>CriticalAttack</hitpercenttype>

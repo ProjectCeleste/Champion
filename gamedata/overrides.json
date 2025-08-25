@@ -872,7 +872,8 @@
                     "tech": "Ro_Ct_UnitDecurion1",
                     "stats": {
                         "BuildLimit": "8",
-                        "ConvertResist": "1.25"
+                        "ConvertResist": "1.25",
+                        "SnareResist": "0.25"
                     }
                 }
             ],

@@ -42064,8 +42064,8 @@
 	<Tech name="PVP_RomanTechAuxiliaCampUpgrade1" type="Normal">
 		<DBID>7177</DBID>
 		<DisplayNameID>420008</DisplayNameID>
-		<Cost resourcetype="Food">50.0000</Cost>
-		<Cost resourcetype="Wood">50.0000</Cost>
+		<Cost resourcetype="Food">25.0000</Cost>
+		<Cost resourcetype="Wood">25.0000</Cost>
 		<Cost resourcetype="Gold">25.0000</Cost>
 		<ResearchPoints>20.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
@@ -45494,7 +45494,7 @@
 			<Effect type="Data" action="RangedAttack" amount="0.7500" scaling="0.0000" subtype="TargetSpeedBoost" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Sie_Scorpio</Target>
 			</Effect>
-			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractInfantry" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Sie_Scorpio</Target>
 			</Effect>
 			<Effect type="Data" action="RangedAttack" amount="0.0000" scaling="0.0000" subtype="MinimumRange" relativity="Assign">
@@ -45530,7 +45530,7 @@
 	<Tech name="PVP_RomanTechLegionary_Upgrade1" type="Normal">
 		<DBID>5757</DBID>
 		<DisplayNameID>420020</DisplayNameID>
-		<Cost resourcetype="Gold">400.0000</Cost>
+		<Cost resourcetype="Gold">450.0000</Cost>
 		<ResearchPoints>40.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C05TechLegionaryChampion_ua</Icon>
@@ -45546,6 +45546,9 @@
 				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
 			</Effect>
 			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="AreaDamageReduction" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_RomanTechLegionary_Upgrade2</Effect>
@@ -45566,10 +45569,10 @@
 		</Prereqs>
 		<Effects>
 			<Effect type="SetName" proto="Ro_Cav_Decurion" culture="none" newName="420067"/>
-			<Effect type="Data" amount="1.3500" scaling="0.0000" subtype="DamageBonusReduction" relativity="Percent">
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="DamageBonusReduction" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
 			</Effect>
-			<Effect type="Data" amount="1.3500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Cav_Decurion</Target>
 			</Effect>
 			<Effect type="Data" action="SelfHeal" amount="1.0000" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Absolute">
@@ -45925,7 +45928,7 @@
 	<Tech name="PVP_RomanTechHorseman_Upgrade1" type="Normal">
 		<DBID>5772</DBID>
 		<DisplayNameID>420031</DisplayNameID>
-		<Cost resourcetype="Gold">1200.0000</Cost>
+		<Cost resourcetype="Gold">1000.0000</Cost>
 		<ResearchPoints>60.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C05TechGallicHorsemanChampion_ua</Icon>
@@ -45941,6 +45944,9 @@
 				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
 			</Effect>
 			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractArtillery" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
+			</Effect>
+			<Effect type="Data" action="MeleeAttack" amount="0.5000" scaling="0.0000" subtype="TargetSpeedBoost" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Cav_Horseman</Target>
 			</Effect>
 		</Effects>

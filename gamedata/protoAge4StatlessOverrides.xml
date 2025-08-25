@@ -80,7 +80,7 @@
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Bldg_Temple">
-		<Cost resourcetype="Wood">125.0000</Cost>
+		<Cost resourcetype="Wood">100.0000</Cost>
 		<BuildPoints>25.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Arc_Peltast">
@@ -361,7 +361,7 @@
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Bldg_ImmortalCamp">
-		<Cost resourcetype="Wood">175.0000</Cost>
+		<Cost resourcetype="Wood">150.0000</Cost>
 		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Bldg_WarAcademy">
@@ -886,7 +886,7 @@
 		<TrainPoints>25.0000</TrainPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_Templum">
-		<Cost resourcetype="Wood">125.0000</Cost>
+		<Cost resourcetype="Wood">100.0000</Cost>
 		<BuildPoints>25.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_Forum">
@@ -904,9 +904,10 @@
 		<MaxHitpoints>730.0000</MaxHitpoints>
 		<TrainPoints>21.0000</TrainPoints>
 		<ConvertResist>1.2500</ConvertResist>
+		<TargetSpeedBoostResist>1.3333</TargetSpeedBoostResist>
 		<Armor type ='Ranged' value ='0.4000'/>
 		<Cost resourcetype="Food">65.0000</Cost>
-		<Cost resourcetype="Gold">90.0000</Cost>
+		<Cost resourcetype="Gold">85.0000</Cost>
 		<MaxVelocity>8.5000</MaxVelocity>
 		<MaxRunVelocity>12.75000</MaxRunVelocity>
 		<ProtoAction>
@@ -944,8 +945,8 @@
 		<Armor type="Cavalry" value="0.3000"/>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_Millarium">
-		<BuildPoints>20.0000</BuildPoints>
-		<Cost resourcetype ='Wood'>50.0000</Cost>
+		<BuildPoints>10.0000</BuildPoints>
+		<Cost resourcetype ='Wood'>25.0000</Cost>
 		<LOS>15.0000</LOS>
 		<Tactics>pvp_millarium.tactics</Tactics>
 		<RolloverTextID>110235</RolloverTextID>
@@ -972,13 +973,13 @@
 			<DamageBonus type ='AbstractInfantry'>2.750000</DamageBonus>
 			<DamageBonus type="AbstractArcher">2.250000</DamageBonus>
 		</ProtoAction>
-		<MaxVelocity>5.0000</MaxVelocity>
-		<MaxRunVelocity>7.5000</MaxRunVelocity>
-		<TrainPoints>19.5000</TrainPoints>
+		<MaxVelocity>5.5000</MaxVelocity>
+		<MaxRunVelocity>8.2500</MaxRunVelocity>
+		<TrainPoints>19.0000</TrainPoints>
 		<Cost resourcetype ='Wood'>120.0000</Cost>
-		<Cost resourcetype="Gold">60.0000</Cost>
+		<Cost resourcetype="Gold">50.0000</Cost>
 		<Armor type ='Ranged' value ='0.7000'/>
-		<Armor type ='Hand' value ='0.0000'/>
+		<Armor type ='Hand' value ='0.3000'/>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Inf_Centurion">
 		<MaxVelocity>6.5000</MaxVelocity>
@@ -1040,17 +1041,18 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Arc_Bowman">
 		<MaxHitpoints>140.0000</MaxHitpoints>
-		<Cost resourcetype="Wood">40.0000</Cost>
+		<Cost resourcetype="Wood">35.0000</Cost>
+		<Cost resourcetype="Gold">25.0000</Cost>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>9.500000</Damage>
-			<MaxRange>15.000000</MaxRange>
+			<Damage>10.000000</Damage>
+			<MaxRange>16.000000</MaxRange>
 			<DamageType>Ranged</DamageType>
 			<DamageBonus type ='AbstractInfantry'>2.000000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Bldg_AuxiliaCamp">
-		<Cost resourcetype="Wood">175.0000</Cost>
+		<Cost resourcetype="Wood">150.0000</Cost>
 		<BuildPoints>40.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ro_Civ_Engineer">
@@ -3514,7 +3516,11 @@
 		<Armor type ='Siege' value ='0.3500'/>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="In_Bldg_Dock">
-		<Cost resourcetype="Wood">125.0000</Cost>
+		<!-- <Cost resourcetype="Wood">125.0000</Cost> -->
+		<MaxHitpoints>1500.0000</MaxHitpoints>
+		<Armor type="Hand" value="0.3500"/>
+		<Armor type ='Cavalry' value ='0.3500'/>
+		<Armor type ='Siege' value ='0.3500'/>
 	</ProtoUnitOverride>
 	<!-- == -->
 	<!-- ================-->
