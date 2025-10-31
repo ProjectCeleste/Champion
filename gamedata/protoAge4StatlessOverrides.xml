@@ -551,10 +551,11 @@
 	<ProtoUnitOverride name="Ba_Civ_OxCart">
 		<Cost resourcetype="Food">40.0000</Cost>
 		<Cost resourcetype="Wood">40.0000</Cost>
-		<MaxHitpoints>500.0000</MaxHitpoints>
+		<MaxHitpoints>450.0000</MaxHitpoints>
 		<MaxVelocity>7.0000</MaxVelocity>
 		<MaxRunVelocity>10.5000</MaxRunVelocity>
 		<TrainPoints>8.0000</TrainPoints>
+		<Armor type="Ranged" value="0.2000"/>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Arc_Bowman">
 		<MaxHitpoints>110.0000</MaxHitpoints>
@@ -573,14 +574,19 @@
 		<LOS>22.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Inf_Sapper">
+		<RolloverTextID>50729</RolloverTextID>
+		<ShortRolloverTextID>50730</ShortRolloverTextID>
 		<TrainPoints>18.0000</TrainPoints>
+		<Armor type ='Siege' value ='0.5000'/>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
 			<DamageBonus type="Building">3.000000</DamageBonus>
+			<DamageBonus type ='AbstractArtillery'>2.500000</DamageBonus>
 		</ProtoAction>
 		<ProtoAction>
 			<Name>BuildingAttack</Name>
 			<DamageBonus type="Building">3.000000</DamageBonus>
+			<DamageBonus type ='AbstractArtillery'>2.500000</DamageBonus>
 		</ProtoAction>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ba_Cav_Lancer">
@@ -669,6 +675,7 @@
 		<TrainPoints>15.0000</TrainPoints>
 		<MaxHitpoints>225.0000</MaxHitpoints>
 		<Armor type="Hand" value="0.2000"/>
+		<Armor type ='Siege' value ='0.4000'/>
 	</ProtoUnitOverride>
 	<!-- ===============================-->
 	<!-- Non-shared Norse - NO -->
@@ -905,7 +912,7 @@
 		<TrainPoints>21.0000</TrainPoints>
 		<ConvertResist>1.2500</ConvertResist>
 		<TargetSpeedBoostResist>1.3333</TargetSpeedBoostResist>
-		<Armor type ='Ranged' value ='0.4000'/>
+		<Armor type ='Ranged' value ='0.3000'/>
 		<Cost resourcetype="Food">65.0000</Cost>
 		<Cost resourcetype="Gold">85.0000</Cost>
 		<MaxVelocity>8.5000</MaxVelocity>
@@ -973,10 +980,10 @@
 			<DamageBonus type ='AbstractInfantry'>2.750000</DamageBonus>
 			<DamageBonus type="AbstractArcher">2.250000</DamageBonus>
 		</ProtoAction>
-		<MaxVelocity>5.5000</MaxVelocity>
-		<MaxRunVelocity>8.2500</MaxRunVelocity>
+		<MaxVelocity>5.0000</MaxVelocity>
+		<MaxRunVelocity>7.5000</MaxRunVelocity>
 		<TrainPoints>19.0000</TrainPoints>
-		<Cost resourcetype ='Wood'>120.0000</Cost>
+		<Cost resourcetype ='Wood'>125.0000</Cost>
 		<Cost resourcetype="Gold">50.0000</Cost>
 		<Armor type ='Ranged' value ='0.7000'/>
 		<Armor type ='Hand' value ='0.3000'/>
@@ -1095,7 +1102,7 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="In_Bldg_MahoutCamp">
 		<BuildPoints>40.0000</BuildPoints>
-		<Cost resourcetype="Wood">275.0000</Cost>
+		<Cost resourcetype="Wood">250.0000</Cost>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="In_Inf_GadaWarrior">
 		<TrainPoints>16.5000</TrainPoints>
@@ -1148,7 +1155,7 @@
 		<Tactics>pvp_eleArcher.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>18.000000</Damage>
+			<Damage>21.000000</Damage>
 			<DamageBonus type ='In_SacredCow'>0.000100</DamageBonus>
 			<ROF>0.000000</ROF>
 			<MaxRange>20.000000</MaxRange>
@@ -1190,6 +1197,7 @@
 	<ProtoUnitOverride name="In_Cav_Juggernaut">
 		<Cost resourcetype="Gold">300.0000</Cost>
 		<MaxHitpoints>1880.0000</MaxHitpoints>
+		<ConvertResist>0.9500</ConvertResist>
 	</ProtoUnitOverride>
 	<!-- ===============================-->
 	<!-- Shared UNITS -->
@@ -1689,7 +1697,7 @@
 		<ProtoAction>
 			<Name>Repair</Name>
 			<Rate type ='Ship'>0.300000</Rate>
-			<Rate type ='Building'>0.500000</Rate>
+			<Rate type ='Building'>0.300000</Rate>
 			<Type>Repair</Type>
 		</ProtoAction>
 		<ProtoAction>
@@ -1709,7 +1717,7 @@
 		<ProtoAction>
 			<Name>Repair</Name>
 			<Rate type ='Ship'>0.300000</Rate>
-			<Rate type ='Building'>0.500000</Rate>
+			<Rate type ='Building'>0.300000</Rate>
 			<Type>Repair</Type>
 		</ProtoAction>
 		<ProtoAction>
@@ -1734,7 +1742,7 @@
 		<ProtoAction>
 			<Name>Repair</Name>
 			<Rate type ='Ship'>0.300000</Rate>
-			<Rate type ='Building'>0.500000</Rate>
+			<Rate type ='Building'>0.300000</Rate>
 			<Type>Repair</Type>
 		</ProtoAction>
 		<ProtoAction>
@@ -1754,7 +1762,7 @@
 		<ProtoAction>
 			<Name>Repair</Name>
 			<Rate type ='Ship'>0.300000</Rate>
-			<Rate type ='Building'>0.500000</Rate>
+			<Rate type ='Building'>0.300000</Rate>
 			<Type>Repair</Type>
 		</ProtoAction>
 		<ProtoAction>
@@ -1774,7 +1782,7 @@
 		<ProtoAction>
 			<Name>Repair</Name>
 			<Rate type ='Ship'>0.300000</Rate>
-			<Rate type ='Building'>0.500000</Rate>
+			<Rate type ='Building'>0.300000</Rate>
 			<Type>Repair</Type>
 		</ProtoAction>
 		<ProtoAction>
@@ -1794,7 +1802,7 @@
 		<ProtoAction>
 			<Name>Repair</Name>
 			<Rate type ='Ship'>0.300000</Rate>
-			<Rate type ='Building'>0.500000</Rate>
+			<Rate type ='Building'>0.300000</Rate>
 			<Type>Repair</Type>
 		</ProtoAction>
 		<ProtoAction>
@@ -1814,7 +1822,7 @@
 		<ProtoAction>
 			<Name>Repair</Name>
 			<Rate type ='Ship'>0.300000</Rate>
-			<Rate type ='Building'>0.500000</Rate>
+			<Rate type ='Building'>0.300000</Rate>
 			<Type>Repair</Type>
 		</ProtoAction>
 		<ProtoAction>
@@ -1834,7 +1842,7 @@
 		<ProtoAction>
 			<Name>Repair</Name>
 			<Rate type ='Ship'>0.300000</Rate>
-			<Rate type ='Building'>0.500000</Rate>
+			<Rate type ='Building'>0.300000</Rate>
 			<Type>Repair</Type>
 		</ProtoAction>
 		<ProtoAction>

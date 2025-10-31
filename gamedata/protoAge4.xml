@@ -430,7 +430,9 @@
 		<MaxVelocity>30.0000</MaxVelocity>
 		<MovementType>air</MovementType>
 		<AnimFile>Equipment\Generic\Projectile_SiegeBolt.xml</AnimFile>
-		<Lifespan>3.0000</Lifespan>
+		<Lifespan>4.0000</Lifespan>
+		<!-- increased lifespan for higher ranges -->
+		<!-- <Lifespan>3.0000</Lifespan> -->
 		<LOS>0.0000</LOS>
 		<VisualScale>1.0000</VisualScale>
 		<SoundFile>Proj_Bolt</SoundFile>
@@ -18165,7 +18167,8 @@
 		<Command row ='0' page ='10' column ='0'>Stance1</Command>
 		<Command row ='0' page ='10' column ='2'>Stance3</Command>
 		<Command row ='0' page ='10' column ='1'>Delete</Command>
-		<Tactics>multiRanged.tactics</Tactics>
+		<!-- <Tactics>multiRanged.tactics</Tactics> -->
+		<Tactics>elephantArcher.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>40.000000</Damage>
@@ -19428,6 +19431,12 @@
 			<DamageType>Ranged</DamageType>
 			<MaxHeight>4.000000</MaxHeight>
 		</ProtoAction>
+		<ProtoAction>
+			<Name>AutoGather</Name>
+			<Rate type ='Gold'>5.000000</Rate>
+			<Type>AutoGather</Type>
+			<Active>0</Active>
+		</ProtoAction>
 	</Unit>
 	<Unit id ='306' name ='Eg_Bldg_Wonder'>
 		<DBID>1795</DBID>
@@ -19802,8 +19811,10 @@
 		<ObstructionRadiusX>0.9900</ObstructionRadiusX>
 		<ObstructionRadiusZ>0.9900</ObstructionRadiusZ>
 		<FormationCategory>Body</FormationCategory>
-		<MaxVelocity>9.0000</MaxVelocity>
-		<MaxRunVelocity>13.5000</MaxRunVelocity>
+		<MaxVelocity>8.0000</MaxVelocity>
+		<MaxRunVelocity>12.0000</MaxRunVelocity>
+		<!-- <MaxVelocity>9.0000</MaxVelocity>
+		<MaxRunVelocity>13.5000</MaxRunVelocity> -->
 		<MovementType>land</MovementType>
 		<TurnRate>10.0000</TurnRate>
 		<AnimFile>CivEgyptian\Units\Mounted\ElephantWar\ElephantWar.xml</AnimFile>
@@ -56058,7 +56069,8 @@
 		<Tactics>melee.tactics</Tactics>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<Damage>20.000000</Damage>
+			<Damage>25.000000</Damage>
+			<!-- <Damage>20.000000</Damage> -->
 			<ROF>0.000000</ROF>
 			<DamageType>Cavalry</DamageType>
 			<ImpactEffect>effects\impacts\sword</ImpactEffect>
@@ -84817,8 +84829,10 @@
 		<PortraitIcon>UserInterface\Icons\Units\AvatarBRoyalGuard_ua</PortraitIcon>
 		<RolloverTextID>65959</RolloverTextID>
 		<ShortRolloverTextID>65958</ShortRolloverTextID>
-		<InitialHitpoints>320.0000</InitialHitpoints>
-		<MaxHitpoints>320.0000</MaxHitpoints>
+		<InitialHitpoints>340.0000</InitialHitpoints>
+		<MaxHitpoints>340.0000</MaxHitpoints>
+		<!-- <InitialHitpoints>320.0000</InitialHitpoints>
+		<MaxHitpoints>320.0000</MaxHitpoints> -->
 		<LOS>20.0000</LOS>
 		<UnitAIType>HandCombative</UnitAIType>
 		<TrainPoints>15.0000</TrainPoints>
@@ -84861,6 +84875,8 @@
 		<UnitType>EquipmentFilterMilitary</UnitType>
 		<Armor type ='Hand' value ='0.3000'/>
 		<Armor type ='Siege' value ='0.3000'/>
+		<!-- EDIT ADDED -->
+		<Armor type ='Ranged' value ='0.2000'/>
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>ObscuredByUnits</Flag>
 		<Flag>VisibleUnderFogIfGaia</Flag>
@@ -118067,7 +118083,7 @@
 		<Tactics>decurion.tactics</Tactics>
 		<ProtoAction>
 			<Name>MeleeAttack</Name>
-			<Damage>24.000000</Damage>
+			<Damage>28.000000</Damage>
 			<ROF>0.000000</ROF>
 			<DamageType>Cavalry</DamageType>
 			<ImpactEffect>effects\impacts\sword</ImpactEffect>
@@ -127995,6 +128011,11 @@
 		<Tech row ='1' page ='0' column ='3'>IndiaTechMonastery3A</Tech>
 		<Tech row ='1' page ='0' column ='4'>IndiaTechMonastery3B</Tech>
 		<Tech row ='1' page ='0' column ='5'>IndiaTechMonastery3C</Tech>
+		<!-- == -->
+		<Tech row ='0' page ='0' column ='4'>PVP_IndiaTechMonastery2A</Tech>
+		<Tech row ='0' page ='0' column ='3'>PVP_IndiaTechMonastery2B</Tech>
+		<Tech row ='0' page ='0' column ='5'>PVP_IndiaTechMonastery2C</Tech>
+		<!-- == -->
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>
 		<Flag>HasGatherPoint</Flag>
@@ -129268,7 +129289,7 @@
 		<!-- This is the heal from the Legendary Advisor-->
 		<ProtoAction>
 			<Name>AreaHeal</Name>
-			<Rate type ='LogicalTypeHealed'>14.000000</Rate>
+			<Rate type ='LogicalTypeHealed'>15.000000</Rate>
 			<MaxRange>16.000000</MaxRange>
 			<Active>0</Active>
 		</ProtoAction>
@@ -130459,7 +130480,8 @@
 		<Command row ='0' page ='10' column ='0'>Stance1</Command>
 		<Command row ='0' page ='10' column ='2'>Stance3</Command>
 		<Command row ='0' page ='10' column ='1'>Delete</Command>
-		<Tactics>multiRanged.tactics</Tactics>
+		<!-- <Tactics>multiRanged.tactics</Tactics> -->
+		<Tactics>elephantArcher.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>25.000000</Damage>

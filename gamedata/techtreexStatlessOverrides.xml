@@ -302,6 +302,7 @@
 	<Tech name="IndiaTechMahoutCampUpgrade2">PVP_IndiaTechMahoutCampUpgrade2</Tech>
 	<Tech name="IndiaTechPalintonon_Upgrade1">PVP_IndiaTechPalintonon_Upgrade1</Tech>
 	<Tech name="IndiaTechSacredCow2">PVP_IndiaTechSacredCow2</Tech>
+	<Tech name="IndiaTechGadaWarrior_Upgrade1">PVP_IndiaTechGadaWarrior_Upgrade1</Tech>
 	<!-- GLOBAL -->
 	<Tech name="TechCaravan1">PVP_TechCaravan1</Tech>
 	<Tech name="TechGatherWood2">PVP_TechGatherWood2</Tech>
