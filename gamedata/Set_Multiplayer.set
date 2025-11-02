@@ -8,7 +8,7 @@
 	<!-- Map 3 -->
 	<map displayNameID="62845">Core\Skirmish\TreasureIsland</map>
 	<!-- Map 4 -->
-	<map displayNameID="130005">Core\Skirmish\Savannah</map>
+	<map displayNameID="130003">Core\Skirmish\Wildwoods</map>
 	<!-- Map 5 -->
 	<map displayNameID="57844">Core\Skirmish\Oasis</map>
 	<!-- Map 6 -->
@@ -16,11 +16,11 @@
 	<!-- Map 7 -->
 	<map displayNameID="130024">Core\Skirmish\Grasslands</map>
 	<!-- Map 8 -->
-	<map displayNameID="130019">Core\Skirmish\FourLakes</map>
+	<map displayNameID="57838">Core\Skirmish\Arabia</map>
 	<!-- Map 9 -->
 	<map displayNameID="130006">Core\Skirmish\NewInland</map>
 	<!-- Map 10 -->
-	<map displayNameID="62847">Core\Skirmish\SwampPass</map>
+	<map displayNameID="130008">Core\Skirmish\LowlandGroves</map>
 	<!-- ====== -->
 <!-- ======================================================== -->
 <!-- Classic Maps -->
@@ -63,6 +63,6 @@
 	<map displayNameID="130022">Core\Skirmish\RiverNile</map>
 	<map displayNameID="130023">Core\Skirmish\SpiralValley</map>
 	<map displayNameID="130024">Core\Skirmish\TeutoburgForest</map>
-	<map displayNameID="130024">Core\Skirmish\Grasslands</map>
+	<map displayNameID="130025">Core\Skirmish\Grasslands</map>
 	-->
 </randomMaps>
