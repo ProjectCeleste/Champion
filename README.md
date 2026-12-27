@@ -40,8 +40,15 @@ It needs these under *Settings > Secrets and variables > Actions*:
 | Name | Kind | Value |
 |---|---|---|
 | `DEPLOY_SSH_KEY` | Secret | Private SSH key that can log in as `DEPLOY_USERNAME` |
-| `DEPLOY_HOST`, `DEPLOY_PORT`, `DEPLOY_USERNAME` | Variable | Web server address and user |
-| `DEPLOY_KNOWN_HOSTS` | Variable | The server's host key, as printed by `ssh-keyscan` |
+| `DEPLOY_HOST`, `DEPLOY_USERNAME` | Secret | Web server address and user. Secret so that they are masked in the public logs |
+| `DEPLOY_KNOWN_HOSTS` | Secret | The server's host key, as printed by `ssh-keyscan` |
+| `DEPLOY_PORT` | Variable | SSH port |
 | `DEPLOY_TARGET_PROD`, `DEPLOY_TARGET_STAGING` | Variable | Folder each site is served from |
 
 The user must be able to write to those folders, and the server needs `rsync`.
+
+## License
+The source code is licensed under the [GNU GPL v3](LICENSE). This does not cover the following, which belong to their respective owners:
+
+- The game data in `gamedata` and the images in `src/assets/img`, from Age of Empires Online © Microsoft Corporation.
+- The Ashley Crawford MT font in `src/assets/fonts`, © The Monotype Corporation.
