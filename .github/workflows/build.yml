@@ -18,7 +18,8 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
-      - run: npm run lint -- --no-fix
+      - run: npm run lint
+      - run: npm test
       - run: npm run build
       - name: Upload artifact
         uses: actions/upload-artifact@v7

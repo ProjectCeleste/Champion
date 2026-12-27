@@ -2,7 +2,7 @@
   <div class="techtree-tab">
     <img
       class="techtree-background"
-      :src="require(`../assets/img/${C.backgrounds[tab].replace(/%CIV%/g, C.civs[civ])}`)"
+      :src="image(C.backgrounds[tab].replace(/%CIV%/g, C.civs[civ]))"
     />
     <div class="techtree-age-container">
       <div v-for="i in 4" :class="['techtree-elements-container', 'age-' + i]" :key="i">
@@ -30,6 +30,8 @@ export default {
 }
 </script>
 <style scoped lang="scss">
+@use "sass:math";
+
 .techtree-tab {
   width: 1024px;
   height: 1024px;
@@ -71,18 +73,18 @@ export default {
 $maxcol: 58;
 @for $i from 1 through $maxcol {
   .tt-col-#{$i} {
-    left: ($i / $maxcol) * 100%;
+    left: math.div($i, $maxcol) * 100%;
   }
 }
 
 .tt-col-6-5 {
-  left: (6.5 / $maxcol) * 100%;
+  left: math.div(6.5, $maxcol) * 100%;
 }
 
 $maxrow: 7;
 @for $i from 1 through $maxrow {
   .tt-row-#{$i} {
-    top: (($i - 1) / $maxrow) * 100%;
+    top: math.div($i - 1, $maxrow) * 100%;
   }
 }
 
@@ -91,42 +93,42 @@ $maxrow: 7;
 }
 
 .tt-row-0-5 {
-  top: ((0.5 - 1) / $maxrow) * 100%;
+  top: math.div(0.5 - 1, $maxrow) * 100%;
 }
 
 .tt-row-1-5 {
-  top: ((1.5 - 1) / $maxrow) * 100%;
+  top: math.div(1.5 - 1, $maxrow) * 100%;
 }
 
 .tt-row-2-5 {
-  top: ((2.5 - 1) / $maxrow) * 100%;
+  top: math.div(2.5 - 1, $maxrow) * 100%;
 }
 
 .tt-row-3-5 {
-  top: ((3.5 - 1) / $maxrow) * 100%;
+  top: math.div(3.5 - 1, $maxrow) * 100%;
 }
 
 .tt-row-4-5 {
-  top: ((4.5 - 1) / $maxrow) * 100%;
+  top: math.div(4.5 - 1, $maxrow) * 100%;
 }
 
 .tt-row-5-5 {
-  top: ((5.5 - 1) / $maxrow) * 100%;
+  top: math.div(5.5 - 1, $maxrow) * 100%;
 }
 
 .tt-row-6-5 {
-  top: ((6.5 - 1) / $maxrow) * 100%;
+  top: math.div(6.5 - 1, $maxrow) * 100%;
 }
 
 .tt-row-7-5 {
-  top: ((7.5 - 1) / $maxrow) * 100%;
+  top: math.div(7.5 - 1, $maxrow) * 100%;
 }
 
 .tt-row-8-5 {
-  top: ((8.5 - 1) / $maxrow) * 100%;
+  top: math.div(8.5 - 1, $maxrow) * 100%;
 }
 
 .tt-row-11 {
-  top: ((11 - 1) / $maxrow) * 100%;
+  top: math.div(11 - 1, $maxrow) * 100%;
 }
 </style>

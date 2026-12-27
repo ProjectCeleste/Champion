@@ -5,7 +5,7 @@
       <techtreetabselector tab="economy" />
       <techtreetabselector tab="utility" />
     </div>
-    <img class="techtree-civ-icon" :src="require(`../assets/img/civ/${civ}.webp`)" />
+    <img class="techtree-civ-icon" :src="image(`civ/${civ}.webp`)" />
     <h1 class="techtree-header text-heading">Technology</h1>
     <div class="techtree-age-container">
       <techtreeage :age="1" />
@@ -13,9 +13,7 @@
       <techtreeage :age="3" />
       <techtreeage :age="4" />
     </div>
-    <keep-alive>
-      <router-view></router-view>
-    </keep-alive>
+    <router-view />
     <div class="tech-tree-cover">
       <span class="text-heading">These stats are for Champion Skirmish and PvP modes only</span>
     </div>
@@ -34,6 +32,8 @@ export default {
 }
 </script>
 <style scoped lang="scss">
+@use "sass:math";
+
 .techtree {
   position: relative;
   margin: auto;
@@ -87,7 +87,7 @@ export default {
   .tech-tree-cover {
     position: absolute;
     bottom: 128px;
-    left: (1024px - 983px) / 2 + 74px;
+    left: math.div(1024px - 983px, 2) + 74px;
     width: 983px;
     height: 86px;
 
@@ -95,7 +95,7 @@ export default {
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
-    background-image: url("~@/assets/img/CoverCropped.webp");
+    background-image: url("@/assets/img/CoverCropped.webp");
 
     .text-heading {
       font-size: 20px;

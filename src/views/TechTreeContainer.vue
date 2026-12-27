@@ -1,9 +1,7 @@
 <template>
   <div class="techtree-container">
     <navigation />
-    <keep-alive>
-      <router-view />
-    </keep-alive>
+    <router-view />
   </div>
 </template>
 <script>

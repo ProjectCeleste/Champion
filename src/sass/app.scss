@@ -1,5 +1,6 @@
-@import "fonts";
-@import "animations";
+@use "variables" as *;
+@use "fonts";
+@use "animations";
 
 * {
     box-sizing: border-box;
@@ -29,7 +30,7 @@ img {
 
 body {
     margin: 0;
-    background-image: url("~@/assets/img/TechtreeBG5.webp");
+    background-image: url("@/assets/img/TechtreeBG5.webp");
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -107,19 +108,19 @@ h5 {
     background-size: contain;
 
     &.wood {
-        background-image: url("~@/assets/img/Art/UserInterface/InGame/ResourceWood_ua.webp");
+        background-image: url("@/assets/img/Art/UserInterface/InGame/ResourceWood_ua.webp");
     }
 
     &.food {
-        background-image: url("~@/assets/img/Art/UserInterface/InGame/ResourceFood_ua.webp");
+        background-image: url("@/assets/img/Art/UserInterface/InGame/ResourceFood_ua.webp");
     }
 
     &.gold {
-        background-image: url("~@/assets/img/Art/UserInterface/InGame/ResourceGold_ua.webp");
+        background-image: url("@/assets/img/Art/UserInterface/InGame/ResourceGold_ua.webp");
     }
 
     &.stone {
-        background-image: url("~@/assets/img/Art/UserInterface/InGame/ResourceStone_ua.webp");
+        background-image: url("@/assets/img/Art/UserInterface/InGame/ResourceStone_ua.webp");
     }
 }
 

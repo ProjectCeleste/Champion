@@ -4,35 +4,30 @@ A repository used to display AoEO's Champion Mode techs and unit stats, similar 
 
 Age of Empires Online © Microsoft Corporation. This website was created under Microsoft's [Game Content Usage Rules](https://www.xbox.com/en-us/developers/rules) using assets from Age of Empires Online, and it is not endorsed by or affiliated with Microsoft.
 
+Built with [Vue 3](https://vuejs.org) and [Vite](https://vite.dev).
+
 ## Project setup
+Requires the Node.js version in `.nvmrc`.
 ```
 npm install
-npm run prebuild
 ```
 
-You will likely have path sensitiveness issues with images. Solve this by running:
+| Command | What it does |
+|---|---|
+| `npm run serve` | Starts a development server with hot reload |
+| `npm run build` | Builds the site for production into `dist` |
+| `npm run preview` | Serves the built site locally |
+| `npm test` | Checks the generated data and that its images exist |
+| `npm run lint` | Lints the code (`npm run lint -- --fix` to fix) |
+
+### Updating the game data
+Copy the new game files into `gamedata`. See [gamedata/README.md](gamedata/README.md) for how to override what's in them. Serving, building and testing all regenerate the app's data from these files, or run `npm run data` to do only that.
+
+This fails if a tech uses an icon that isn't in `src/assets/img/Art`, and lists the missing files. File names are case-sensitive. If newly extracted icons have the wrong case, this can fix them:
 ```
 cd scripts
 node rename.js
 ```
-
-### Compiles and hot-reloads for development
-```
-npm run serve
-```
-
-### Compiles and minifies for production
-```
-npm run build
-```
-
-### Lints and fixes files
-```
-npm run lint
-```
-
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
 
 ## Deployment
 GitHub Actions builds every pull request. Deploys go through the `Deploy` workflow:

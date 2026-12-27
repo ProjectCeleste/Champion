@@ -1,30 +1,31 @@
 <template>
-  <transition name="fade" @after-leave="selectedMap = null">
-    <div class="maps-list-container" @click.stop>
-      <h4 class="text-heading">Maps</h4>
-      <div class="maps-list">
-        <div
-          v-for="map in this.maps"
-          :key="map"
-          @click="selectedMap = selectedMap == map ? null : map"
-          class="maps-list-item"
-        >
-          <img :src="require(`../assets/img/maps/MapPics${map}.webp`)" class="maps-list-img" />
-        </div>
+  <div class="maps-list-container" @click.stop>
+    <h4 class="text-heading">Maps</h4>
+    <div class="maps-list">
+      <div
+        v-for="map in maps"
+        :key="map"
+        @click="selectedMap = selectedMap == map ? null : map"
+        class="maps-list-item"
+      >
+        <img :src="image(`maps/MapPics${map}.webp`)" class="maps-list-img" />
       </div>
-      <keep-alive>
-        <mapdetails v-if="selectedMap" :map="mapsData[selectedMap]" :identifier="selectedMap" />
-      </keep-alive>
     </div>
-  </transition>
+    <transition name="fade">
+      <mapdetails v-if="selectedMap" :map="mapsData[selectedMap]" :identifier="selectedMap" />
+    </transition>
+  </div>
 </template>
 <script>
+import maps from "../maps.json"
+import mapsData from "../maps_data.json"
+
 export default {
   name: "MapsList",
   data() {
     return {
-      maps: require("../maps.json"),
-      mapsData: require("../maps_data.json"),
+      maps,
+      mapsData,
       selectedMap: null
     }
   }
@@ -33,7 +34,7 @@ export default {
 <style scoped lang="scss">
 .maps-list-container {
   position: absolute;
-  background-image: url("~@/assets/img/maps/MapsListBG.webp");
+  background-image: url("@/assets/img/maps/MapsListBG.webp");
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;

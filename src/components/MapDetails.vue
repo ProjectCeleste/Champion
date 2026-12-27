@@ -1,27 +1,25 @@
 <template>
-  <transition name="fade">
-    <div class="map-details-container" @click.stop>
-      <h4 class="text-heading">{{ map.n }}</h4>
-      <img :src="require(`../assets/img/maps/MapThumb_${identifier}.webp`)" class="map-details-img" />
-      <div class="map-details-info-container">
-        <mapdetailsinfo type="size" :value="map.s" />
-      </div>
-      <span class="text-green-shadow">Resource distribution:</span>
-      <div class="map-details-info-container">
-        <mapdetailsinfo type="berries" :value="map.r.b" />
-        <mapdetailsinfo type="huntables" :value="map.r.h" />
-        <mapdetailsinfo type="wood" :value="map.r.w" />
-        <mapdetailsinfo type="gold" :value="map.r.g" />
-        <mapdetailsinfo type="stone" :value="map.r.s" />
-        <mapdetailsinfo type="fish" :value="map.r.f" />
-      </div>
-      <div class="map-details-background"></div>
+  <div class="map-details-container" @click.stop>
+    <h4 class="text-heading">{{ map.n }}</h4>
+    <img :src="image(`maps/MapThumb_${identifier}.webp`)" class="map-details-img" />
+    <div class="map-details-info-container">
+      <mapdetailsinfo type="size" :value="map.s" />
     </div>
-  </transition>
+    <span class="text-green-shadow">Resource distribution:</span>
+    <div class="map-details-info-container">
+      <mapdetailsinfo type="berries" :value="map.r.b" />
+      <mapdetailsinfo type="huntables" :value="map.r.h" />
+      <mapdetailsinfo type="wood" :value="map.r.w" />
+      <mapdetailsinfo type="gold" :value="map.r.g" />
+      <mapdetailsinfo type="stone" :value="map.r.s" />
+      <mapdetailsinfo type="fish" :value="map.r.f" />
+    </div>
+    <div class="map-details-background"></div>
+  </div>
 </template>
 <script>
 export default {
-  name: "MapsList",
+  name: "MapDetails",
   props: {
     map: {
       type: Object,
@@ -90,7 +88,7 @@ export default {
     height: (726px * 0.7);
     min-width: (632px * 0.7);
     min-height: (726px * 0.7);
-    background-image: url("~@/assets/img/maps/MapDetailsBG.webp");
+    background-image: url("@/assets/img/maps/MapDetailsBG.webp");
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;

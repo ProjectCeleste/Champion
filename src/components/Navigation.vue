@@ -1,21 +1,19 @@
 <template>
   <div class="nav-container">
-    <keep-alive>
-      <civdrawer v-if="openCivs" />
-      <mapslist v-if="openMaps" />
-      <patchnotes v-if="openPatchnotes" />
-    </keep-alive>
+    <transition name="fade">
+      <civdrawer v-if="open === 'civs'" />
+      <mapslist v-else-if="open === 'maps'" />
+      <patchnotes v-else-if="open === 'patchnotes'" />
+    </transition>
     <div
       title="Civilizations"
       class="nav-button civ-drawer-button"
-      @click="openCivs = !openCivs"
-      @click.stop="openMaps = openPatchnotes = false"
+      @click.stop="toggle('civs')"
     ></div>
     <div
       title="Current Ranked Maps"
       class="nav-button maps-button"
-      @click="openMaps = !openMaps"
-      @click.stop="openCivs = openPatchnotes = false"
+      @click.stop="toggle('maps')"
     ></div>
     <a
       title="Join the PvP Discord!"
@@ -32,16 +30,15 @@ export default {
   name: "Navigation",
   data() {
     return {
-      openCivs: false,
-      openMaps: false,
-      openPatchnotes: false
+      open: null // civs, maps or patchnotes
     }
   },
   methods: {
+    toggle(panel) {
+      this.open = this.open === panel ? null : panel
+    },
     onClickOutside() {
-      this.openCivs = false
-      this.openMaps = false
-      this.openPatchnotes = false
+      this.open = null
     },
     bindClickOutside() {
       document.addEventListener("click", this.onClickOutside)
@@ -53,7 +50,7 @@ export default {
   mounted() {
     this.bindClickOutside()
   },
-  beforeDestroy() {
+  beforeUnmount() {
     this.unbindClickOutside()
   }
 }
@@ -71,30 +68,30 @@ export default {
     z-index: 1;
 
     &.civ-drawer-button {
-      background-image: url("~@/assets/img/List-Normal.webp");
+      background-image: url("@/assets/img/List-Normal.webp");
 
       &:hover {
         cursor: pointer;
-        background-image: url("~@/assets/img/List-Hover.webp");
+        background-image: url("@/assets/img/List-Hover.webp");
       }
     }
 
     &.maps-button {
-      background-image: url("~@/assets/img/MapsList-Normal.webp");
+      background-image: url("@/assets/img/MapsList-Normal.webp");
 
       &:hover {
         cursor: pointer;
-        background-image: url("~@/assets/img/MapsList-Hover.webp");
+        background-image: url("@/assets/img/MapsList-Hover.webp");
       }
     }
 
 
     &.discord-button {
-      background-image: url("~@/assets/img/DiscordV2-Normal.webp");
+      background-image: url("@/assets/img/DiscordV2-Normal.webp");
 
       &:hover {
         cursor: pointer;
-        background-image: url("~@/assets/img/DiscordV2-Hover.webp");
+        background-image: url("@/assets/img/DiscordV2-Hover.webp");
       }
     }
   }

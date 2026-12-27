@@ -1,7 +1,9 @@
-const fs = require('fs')
-const parser = require('fast-xml-parser')
-const helpers = require('./helpers.js')
-const constants = require('../src/constants.js')
+import fs from 'node:fs'
+import { XMLParser } from 'fast-xml-parser'
+import helpers from './helpers.js'
+import * as constants from '../src/constants.js'
+
+const readJSON = file => JSON.parse(fs.readFileSync(file, 'utf8'))
 
 const equipmentXML = fs.readFileSync('./gamedata/equipment.xml').toString()
 const protoXML = fs.readFileSync('./gamedata/protoAge4.xml').toString()
@@ -11,37 +13,34 @@ const overridesXML = fs.readFileSync('./gamedata/techtreexStatlessOverrides.xml'
 const protoOverridesXML = fs.readFileSync('./gamedata/protoAge4StatlessOverrides.xml').toString()
 const mapsXML = fs.readFileSync('./gamedata/Set_Multiplayer.set').toString()
 
-const options = {
+const parser = new XMLParser({
     attributeNamePrefix: "",
-    attrNodeName: "attr", //default is 'false'
+    attributesGroupName: "attr",
     textNodeName: "#text",
     ignoreAttributes: false,
-    ignoreNameSpace: false,
     allowBooleanAttributes: true,
-    parseNodeValue: true,
+    parseTagValue: true,
     parseAttributeValue: true,
     trimValues: true,
-    cdataTagName: "__cdata", //default is 'false'
-    cdataPositionChar: "\\c",
-    localeRange: "", //To support non english character in tag/attribute values.
-    parseTrueNumberOnly: false,
-}
+    // The code below matches on the encoded text, such as "&lt;color=...&gt;"
+    processEntities: false,
+})
 
-const equipment = parser.parse(equipmentXML, options).equipmentdata.equipment
-const proto = parser.parse(protoXML, options).Proto.Unit
-const language = parser.parse(stringsXML, options).stringtable.language.string
-const techtree = parser.parse(techtreeXML, options).TechTree.Tech
-const pvpOverrides = parser.parse(overridesXML, options).TechTreeOverrides.Tech
-const mapsSrc = parser.parse(mapsXML, options).randomMaps.map
-const protoOverrides = parser.parse(protoOverridesXML, options).ProtoUnitOverrides.ProtoUnitOverride
+const equipment = parser.parse(equipmentXML).equipmentdata.equipment
+const proto = parser.parse(protoXML).Proto.Unit
+const language = parser.parse(stringsXML).stringtable.language.string
+const techtree = parser.parse(techtreeXML).TechTree.Tech
+const pvpOverrides = parser.parse(overridesXML).TechTreeOverrides.Tech
+const mapsSrc = parser.parse(mapsXML).randomMaps.map
+const protoOverrides = parser.parse(protoOverridesXML).ProtoUnitOverrides.ProtoUnitOverride
 
 const highlightedWords = helpers.buildHighlightedWords(language)
 
 const maps = helpers.buildMaps(mapsSrc)
 
-const overrides = require('../gamedata/overrides.json')
-const ageOverrides = require('../gamedata/ageOverrides.json')
-const tabOverrides = require('../gamedata/tabOverrides.json')
+const overrides = readJSON('./gamedata/overrides.json')
+const ageOverrides = readJSON('./gamedata/ageOverrides.json')
+const tabOverrides = readJSON('./gamedata/tabOverrides.json')
 const data = {}
 
 for (let key in constants.civs) {
@@ -230,7 +229,7 @@ function parseTech(e, tech, data) {
 
             let tactics
             if (tacticsFile) {
-                tactics = parser.parse(fs.readFileSync('./gamedata/tactics/' + tacticsFile).toString(), options).tactics.action
+                tactics = parser.parse(fs.readFileSync('./gamedata/tactics/' + tacticsFile).toString()).tactics.action
 
                 for (let keyTactic in tactics) {
                     const tactic = tactics[keyTactic]
@@ -294,9 +293,6 @@ function parseTech(e, tech, data) {
         if (Object.entries(stats).length !== 0) {
             entry.stats = stats
         }
-
-        helpers.placeHolderIfMissing(entry.icon)
-        helpers.placeHolderIfMissing(entry.iconHover)
 
         data[civ.toLowerCase()][tab][age - 1].push(entry)
     }
@@ -393,7 +389,12 @@ for (let keyCiv in overrides) {
     }
 }
 
-// helpers.removeTechAttribute(data)
+const missingIcons = helpers.findMissingIcons(data, './src/assets/img/Art')
+if (missingIcons.length) {
+    console.error('These icons are missing from src/assets/img/Art (names are case-sensitive):')
+    missingIcons.forEach(line => console.error('  ' + line))
+    process.exit(1)
+}
 
 helpers.save(highlightedWords, './src/highlight.json')
 helpers.save(data, './src/data.json')

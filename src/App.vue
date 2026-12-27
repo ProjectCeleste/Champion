@@ -1,25 +1,31 @@
 <template>
     <div id="app">
         <router-view/>
-        <keep-alive>
-            <tooltip v-if="hover"
-                :title="item.title || item.tech || 'undefined'"
-                :icon="item.iconHover"
-                :description="item.desc"
-                :type="item.type"
-                :cost="item.cost"
-                :upgrades="item.up"
-                :stats="item.stats"
-                :style="'top:' + y + 'px; left:' + x + 'px;'"
-                @mousemove="onMouseMove"
-                ref="tooltip"/>
-        </keep-alive>
+        <tooltip v-if="hover"
+            :title="item.title || item.tech || 'undefined'"
+            :icon="item.iconHover"
+            :description="item.desc"
+            :type="item.type"
+            :cost="item.cost"
+            :upgrades="item.up"
+            :stats="item.stats"
+            :style="'top:' + y + 'px; left:' + x + 'px;'"
+            ref="tooltip"/>
         <legalnotice />
     </div>
 </template>
 <script>
     export default {
         name: 'App',
+        provide() {
+            return {
+                // Used by the tech tree items to control the tooltip
+                tooltip: {
+                    move: this.onMouseMove,
+                    hide: () => this.onHover(null)
+                }
+            }
+        },
         data() {
             return {
                 hover: false,
@@ -32,7 +38,10 @@
             onMouseMove(event, item) {
                 this.onHover(item)
                 if(this.hover) {
-                    window.Vue.nextTick(() => {
+                    this.$nextTick(() => {
+                        // The mouse may have left in the meantime
+                        if (!this.$refs.tooltip) return
+
                         this.x = event.clientX + 15 - this.$el.parentElement.getBoundingClientRect().left
 
                         if(this.x + this.$el.parentElement.getBoundingClientRect().left + this.$refs.tooltip.$el.clientWidth + 6 > document.body.clientWidth) {
@@ -59,19 +68,11 @@
                 this.hover = item != null
                 this.item = item
             },
-        },
-        mounted() {
-            window.GlobalEvent.$on('TechTreeItemHover', this.onHover)
-            window.GlobalEvent.$on('TechTreeItemHoverMove', this.onMouseMove)
-        },
-        beforeDestroy() {
-            window.GlobalEvent.$off('TechTreeItemHover', this.onHover)
-            window.GlobalEvent.$off('TechTreeItemHoverMove', this.onMouseMove)
         }
     }
 </script>
 <style lang="scss">
-@import "./sass/app.scss";
+@use "./sass/app.scss";
 
 #app {
     font-family: 'Avenir', Helvetica, Arial, sans-serif;
