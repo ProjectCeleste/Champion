@@ -1,25 +1,24 @@
 <template>
   <div class="techtree-element" @mouseleave="onMouseLeave" @mousemove="onMouseMove">
     <img
-      v-if="item.title && item.icon"
-      :src="require(`../assets/img/Art/${item.icon}`)"
+      :src="image(`Art/${item.icon}`)"
       :class="{'small-bldg-img': item.title.indexOf('Farm') != -1 || item.title.indexOf('Gold Mine') != -1 || item.title.indexOf('Millarium') != -1  || item.title.indexOf('Plantation') != -1}"
     />
-    <img v-else src="https://via.placeholder.com/64"/>
   </div>
 </template>
 <script>
 export default {
   name: "TechTreeItem",
+  inject: ["tooltip"],
   props: {
     item: Object
   },
   methods: {
     onMouseLeave() {
-      window.GlobalEvent.$emit("TechTreeItemHover", null)
+      this.tooltip.hide()
     },
     onMouseMove(event) {
-      window.GlobalEvent.$emit("TechTreeItemHoverMove", event, this.item)
+      this.tooltip.move(event, this.item)
     }
   }
 }

@@ -9,7 +9,7 @@
 </template>
 <script>
 export default {
-  name: "MapsList",
+  name: "MapDetailsInfo",
   props: {
     type: {
       type: String,
@@ -75,19 +75,19 @@ export default {
     icon() {
       switch (this.type) {
         case "size":
-          return require("../assets/img/Art/UserInterface/InGame/MapSize.webp")
+          return this.image("Art/UserInterface/InGame/MapSize.webp")
         case "berries":
-          return require("../assets/img/Art/UserInterface/InGame/Berry.webp")
+          return this.image("Art/UserInterface/InGame/Berry.webp")
         case "huntables":
-          return require("../assets/img/Art/UserInterface/InGame/ResourceFood_ua.webp")
+          return this.image("Art/UserInterface/InGame/ResourceFood_ua.webp")
         case "wood":
-          return require("../assets/img/Art/UserInterface/InGame/ResourceWood_ua.webp")
+          return this.image("Art/UserInterface/InGame/ResourceWood_ua.webp")
         case "gold":
-          return require("../assets/img/Art/UserInterface/InGame/ResourceGold_ua.webp")
+          return this.image("Art/UserInterface/InGame/ResourceGold_ua.webp")
         case "stone":
-          return require("../assets/img/Art/UserInterface/InGame/ResourceStone_ua.webp")
+          return this.image("Art/UserInterface/InGame/ResourceStone_ua.webp")
         case "fish":
-          return require("../assets/img/Art/UserInterface/InGame/Fish.webp")
+          return this.image("Art/UserInterface/InGame/Fish.webp")
         default:
           return null
       }

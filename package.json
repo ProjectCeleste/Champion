@@ -1,39 +1,45 @@
 {
   "name": "champion-mode-tech-tree",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "private": true,
+  "type": "module",
   "description": "AoEO's Champion Mode techs and unit stats, similar to how the in-game tech tree works, but for Champion Mode PvP.",
   "scripts": {
-    "prebuild": "node ./scripts/build_data.js",
-    "serve": "npm run prebuild && vue-cli-service serve",
-    "build": "vue-cli-service build",
-    "lint": "vue-cli-service lint"
+    "data": "node scripts/build_data.js",
+    "preserve": "npm run data",
+    "serve": "vite",
+    "prebuild": "npm run data",
+    "build": "vite build",
+    "preview": "vite preview",
+    "pretest": "npm run data",
+    "test": "node --test",
+    "lint": "eslint ."
   },
   "repository": {
     "type": "git",
-    "url": "git+https://gitlab.com/celeste-webdev/champion-mode-tech-tree.git"
+    "url": "git+https://github.com/ProjectCeleste/Champion.git"
   },
   "author": "Jérémy LAMBERT (SystemGlitch)",
   "license": "GPL-3.0",
   "bugs": {
-    "url": "https://gitlab.com/celeste-webdev/champion-mode-tech-tree/issues"
+    "url": "https://github.com/ProjectCeleste/Champion/issues"
   },
-  "homepage": "https://gitlab.com/celeste-webdev/champion-mode-tech-tree#readme",
+  "homepage": "https://champion.projectceleste.com",
+  "engines": {
+    "node": ">=22.13"
+  },
   "dependencies": {
-    "core-js": "^2.6.12",
-    "vue": "^2.6.12",
-    "vue-router": "^3.4.9"
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.7"
   },
   "devDependencies": {
-    "@vue/cli-plugin-babel": "^3.12.1",
-    "@vue/cli-plugin-eslint": "^3.12.1",
-    "@vue/cli-service": "^4.5.8",
-    "babel-eslint": "^10.1.0",
-    "eslint": "^5.16.0",
-    "eslint-plugin-vue": "^5.2.3",
-    "fast-xml-parser": "^3.17.4",
-    "node-sass": "^4.14.1",
-    "sass-loader": "^7.3.1",
-    "vue-template-compiler": "^2.6.12"
+    "@eslint/js": "^10.0.1",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "eslint": "^10.17.0",
+    "eslint-plugin-vue": "^10.14.0",
+    "fast-xml-parser": "^5.12.2",
+    "globals": "^17.15.1",
+    "sass": "^1.109.0",
+    "vite": "^8.4.6"
   }
 }

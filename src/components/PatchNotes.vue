@@ -1,30 +1,28 @@
 <template>
-  <transition name="fade">
-    <div class="patch-notes-container" @click.stop>
-      <button
-        class="control-button button-left"
-        :disabled="index <= 0"
-        @click="index--"
-      ></button>
-      <div class="patch-notes-image-container">
-        <h4 class="text-heading">Patch Notes</h4>
-        <img
-          :src="require(`../assets/img/patchnotes/${this.patches[index]}`)"
-        />
-      </div>
-      <button
-        class="control-button button-right"
-        :disabled="index >= this.patches.length - 1"
-        @click="index++"
-      ></button>
+  <div class="patch-notes-container" @click.stop>
+    <button
+      class="control-button button-left"
+      :disabled="index <= 0"
+      @click="index--"
+    ></button>
+    <div class="patch-notes-image-container">
+      <h4 class="text-heading">Patch Notes</h4>
       <img
-        class="patch-notes-overlay"
-        :src="
-          require(`../assets/img/Art/UserInterface/Core/PatchNotesViewerTopOverlay2.webp`)
-        "
+        :src="image(`patchnotes/${patches[index]}`)"
       />
     </div>
-  </transition>
+    <button
+      class="control-button button-right"
+      :disabled="index >= patches.length - 1"
+      @click="index++"
+    ></button>
+    <img
+      class="patch-notes-overlay"
+      :src="
+        image(`Art/UserInterface/Core/PatchNotesViewerTopOverlay2.webp`)
+      "
+    />
+  </div>
 </template>
 <script>
 export default {
@@ -140,27 +138,27 @@ export default {
 
     &.button-left {
       transform: translate(14px, 2px);
-      background-image: url("~@/assets/img/Art/UserInterface/Core/LeftButtonNormal.webp");
+      background-image: url("@/assets/img/Art/UserInterface/Core/LeftButtonNormal.webp");
 
       &:hover {
-        background-image: url("~@/assets/img/Art/UserInterface/Core/LeftButtonRollover.webp");
+        background-image: url("@/assets/img/Art/UserInterface/Core/LeftButtonRollover.webp");
       }
 
       &:disabled {
-        background-image: url("~@/assets/img/Art/UserInterface/Core/LeftButtonDisabled.webp");
+        background-image: url("@/assets/img/Art/UserInterface/Core/LeftButtonDisabled.webp");
       }
     }
 
     &.button-right {
       transform: translate(-12px, 2px);
-      background-image: url("~@/assets/img/Art/UserInterface/Core/RightButtonNormal.webp");
+      background-image: url("@/assets/img/Art/UserInterface/Core/RightButtonNormal.webp");
 
       &:hover {
-        background-image: url("~@/assets/img/Art/UserInterface/Core/RightButtonRollover.webp");
+        background-image: url("@/assets/img/Art/UserInterface/Core/RightButtonRollover.webp");
       }
 
       &:disabled {
-        background-image: url("~@/assets/img/Art/UserInterface/Core/RightButtonDisabled.webp");
+        background-image: url("@/assets/img/Art/UserInterface/Core/RightButtonDisabled.webp");
       }
     }
   }

@@ -1,30 +1,23 @@
 <template>
-  <transition name="fade">
-    <div class="civ-drawer" @click.stop>
-      <h4 class="text-heading">Civilizations</h4>
-      <ul class="civ-drawer-list">
-        <li v-for="(_, civ) in C.civs" :key="civ" @click="$router.push('/' + civ)" :class="{hidden: C.hiddenCivs.includes(civ)}">
-          <img :src="icon(civ)" class="civ-drawer-list-img" />
-          {{ C.civNames[civ] }}
-        </li>
-        <li v-for="(_, civ) in C.hiddenCivs" :key="civ">Soon...</li>
-      </ul>
-    </div>
-  </transition>
+  <div class="civ-drawer" @click.stop>
+    <h4 class="text-heading">Civilizations</h4>
+    <ul class="civ-drawer-list">
+      <li v-for="(_, civ) in C.civs" :key="civ" @click="$router.push('/' + civ)" :class="{hidden: C.hiddenCivs.includes(civ)}">
+        <img :src="icon(civ)" class="civ-drawer-list-img" />
+        {{ C.civNames[civ] }}
+      </li>
+      <li v-for="(_, civ) in C.hiddenCivs" :key="civ">Soon...</li>
+    </ul>
+  </div>
 </template>
 <script>
 export default {
   name: "CivDrawer",
-  watch: {
-    $route() {
-      this.$forceUpdate()
-    }
-  },
   methods: {
     icon: function(civ) {
       return this.$route.name.startsWith(civ)
-        ? require(`../assets/img/civ/${civ}.webp`)
-        : require(`../assets/img/civ/${civ}-Unselected.webp`)
+        ? this.image(`civ/${civ}.webp`)
+        : this.image(`civ/${civ}-Unselected.webp`)
     }
   }
 }
@@ -32,7 +25,7 @@ export default {
 <style scoped lang="scss">
 .civ-drawer {
   position: absolute;
-  background-image: url("~@/assets/img/civ/CivsListBG.webp");
+  background-image: url("@/assets/img/civ/CivsListBG.webp");
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;

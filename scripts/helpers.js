@@ -1,7 +1,6 @@
-const fs = require('fs')
-const https = require('https')
+import fs from 'node:fs'
 
-module.exports = {
+export default {
     // Returns the first object having the given value for the
     // given attribute in the given array
     findByAttributeValue(arr, attributeName, value) {
@@ -356,53 +355,23 @@ module.exports = {
         }
         return maps
     },
-    removeTechAttribute(data) {
-        for (let keyCiv in data) {
-            const civ = data[keyCiv]
-            for (let keyTab in civ) {
-                const tab = civ[keyTab]
-                for (let keyAge in tab) {
-                    const age = tab[keyAge]
-                    for (let i = age.length - 1; i >= 0; i--) {
-                        const tech = age[i]
-                        delete tech.tech
+    // Lists the icons used by the techs that don't exist in the given directory.
+    // Compares exact names, so a wrong case is also caught on Windows and macOS.
+    findMissingIcons(data, dir) {
+        const files = new Set(fs.readdirSync(dir, { recursive: true }).map(file => file.replace(/\\/g, '/')))
+        const missing = new Map()
+        for (const civ in data) {
+            for (const tab in data[civ]) {
+                for (const tech of data[civ][tab].flat()) {
+                    for (const icon of [tech.icon, tech.iconHover]) {
+                        if (!files.has(icon)) {
+                            missing.set(icon, `${icon} (${civ} ${tab}: ${tech.tech})`)
+                        }
                     }
                 }
             }
         }
-    },
-    placeHolderIfMissing(icon) {
-        const path = `./src/assets/img/Art/${icon}`
-        if (!fs.existsSync(path)) {
-            this.downloadImage('https://via.placeholder.com/64', path)
-        }
-    },
-    downloadImage(url, dest) {
-        if (!fs.existsSync(dest)) {
-            console.log('Download image: ' + url + ' to ' + dest)
-
-            fs.promises.mkdir(dest.substring(0, dest.lastIndexOf('/')), { recursive: true })
-                .then(() => {
-                    https.get(url, (res) => {
-
-                        if (res.statusCode == 200) {
-                            const file = fs.createWriteStream(dest)
-                            res.on('data', (d) => {
-                                file.write(d)
-                            })
-
-                            res.on('end', () => {
-                                file.end()
-                            })
-                        } else {
-                            console.error('GET ' + url + ' returned code ' + res.statusCode)
-                        }
-
-                    }).on('error', (e) => {
-                        console.error(e)
-                    })
-                }).catch(console.error)
-        }
+        return [...missing.values()]
     },
     isFloat(n) {
         return Number(n) === n && n % 1 !== 0
@@ -412,9 +381,6 @@ module.exports = {
     },
     // Save a JSON element to a file
     save(json, file) {
-        const fs = require('fs')
-        fs.writeFile(file, JSON.stringify(json), 'utf8', err => {
-            if (err) throw err
-        })
+        fs.writeFileSync(file, JSON.stringify(json))
     }
 }

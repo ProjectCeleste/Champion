@@ -1,30 +1,29 @@
 <template>
   <div class="tooltip">
     <div class="tooltip-header">
-      <img v-if="icon" :src="require(`../assets/img/Art/${icon}`)" class="tooltip-icon" />
-      <img v-else src="https://via.placeholder.com/64" class="tooltip-icon" />
+      <img :src="image(`Art/${icon}`)" class="tooltip-icon" />
       <div class="tooltip-header-text">
         <span class="tooltip-title">{{ title }}</span>
         <div class="tooltip-cost">
           <span class="tooltip-cost-item" v-if="cost.f">
-            <img :src="require('../assets/img/Art/UserInterface/InGame/ResourceFood_ua.webp')" />
+            <img :src="image('Art/UserInterface/InGame/ResourceFood_ua.webp')" />
             {{ cost.f }}
           </span>
           <span class="tooltip-cost-item" v-if="cost.w">
-            <img :src="require('../assets/img/Art/UserInterface/InGame/ResourceWood_ua.webp')" />
+            <img :src="image('Art/UserInterface/InGame/ResourceWood_ua.webp')" />
             {{ cost.w }}
           </span>
           <span class="tooltip-cost-item" v-if="cost.g">
-            <img :src="require('../assets/img/Art/UserInterface/InGame/ResourceGold_ua.webp')" />
+            <img :src="image('Art/UserInterface/InGame/ResourceGold_ua.webp')" />
             {{ cost.g }}
           </span>
           <span class="tooltip-cost-item" v-if="cost.s">
-            <img :src="require('../assets/img/Art/UserInterface/InGame/ResourceStone_ua.webp')" />
+            <img :src="image('Art/UserInterface/InGame/ResourceStone_ua.webp')" />
             {{ cost.s }}
           </span>
           <span class="tooltip-cost-item" v-if="cost.p">
             <img
-              :src="require('../assets/img/Art/UserInterface/InGame/ResourcePopulationHover_ua.webp')"
+              :src="image('Art/UserInterface/InGame/ResourcePopulationHover_ua.webp')"
             />
             {{ cost.p }}
           </span>
@@ -32,7 +31,7 @@
       </div>
     </div>
     <div class="tooltip-content">
-      <span class="tooltip-description" v-html="$options.filters.highlight(description)"></span>
+      <span class="tooltip-description" v-html="highlight(description)"></span>
       <ul class="upgrades-list" v-if="upgrades">
         <li
           v-for="(upgrade, key) in upgrades"
@@ -42,20 +41,20 @@
                         'text-negative': upgrade.positive === false,
                         'text-neutral': upgrade.positive === null
                     }"
-          v-html="$options.filters.highlight(upgrade.text)"
+          v-html="highlight(upgrade.text)"
         ></li>
       </ul>
       <div class="stats-list" v-if="stats">
         <div class="stat-row">
           <span class="stat-title" v-if="type">Type:</span>
-          <span class="stat-value" v-if="type" v-html="$options.filters.highlight(type)"></span>
+          <span class="stat-value" v-if="type" v-html="highlight(type)"></span>
         </div>
         <div v-for="key in orderedStatsKeys" v-bind:key="key" class="stat-row">
-          <span class="stat-title" v-html="$options.filters.highlight((C.unitStats[key] || {text: key}).text) + ':'"></span>
+          <span class="stat-title" v-html="highlight((C.unitStats[key] || {text: key}).text) + ':'"></span>
           <span class="stat-value">{{ stats[key] }}</span>
           <img
             v-if="C.unitStats[key]"
-            :src="require(`../assets/img/Art/UserInterface/Icons/UnitStats/${C.unitStats[key].icon}`)"
+            :src="image(`Art/UserInterface/Icons/UnitStats/${C.unitStats[key].icon}`)"
             class="stat-icon"
           />
         </div>
@@ -66,7 +65,7 @@
         <span class="stat-title">Research Time:</span>
         <span class="stat-value">{{ cost.t }}s</span>
         <img
-          :src="require('../assets/img/Art/UserInterface/Icons/UnitStats/US_BuildTime_ua.webp')"
+          :src="image('Art/UserInterface/Icons/UnitStats/US_BuildTime_ua.webp')"
           class="stat-icon"
         />
       </div>

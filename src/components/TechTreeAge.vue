@@ -2,11 +2,11 @@
   <div class="techtree-age">
     <img
       class="techtree-age-background"
-      :src="require('../assets/img/Art/UserInterface/CapitalTech/AgeTabBackground_ua.webp')"
+      :src="image('Art/UserInterface/CapitalTech/AgeTabBackground_ua.webp')"
     />
     <img
       class="techtree-age-icon"
-      :src="require(`../assets/img/Art/UserInterface/CapitalTech/AgeUpIcon${age}Active_ua.webp`)"
+      :src="image(`Art/UserInterface/CapitalTech/AgeUpIcon${age}Active_ua.webp`)"
     />
   </div>
 </template>

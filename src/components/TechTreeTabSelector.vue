@@ -7,9 +7,7 @@
     @mouseup="clicked = false"
     @click="onClick(tab)"
   >
-    <keep-alive>
-      <img class="techtree-tab-selector-background" :src="tabBackground" />
-    </keep-alive>
+    <img class="techtree-tab-selector-background" :src="tabBackground" />
     <span class="techtree-tab-selector-text text-category">{{
       C.tabs[tab].text
     }}</span>
@@ -27,23 +25,18 @@ export default {
       clicked: false,
     }
   },
-  watch: {
-    $route() {
-      this.$forceUpdate()
-    },
-  },
   computed: {
     selected: function () {
       return this.$route.path.endsWith(this.tab)
     },
     tabBackground: function () {
       if (this.selected)
-        return require(`../assets/img/${this.C.tabs[this.tab].selected}`)
+        return this.image(this.C.tabs[this.tab].selected)
       else if (this.clicked)
-        return require(`../assets/img/${this.C.tabs[this.tab].clicked}`)
+        return this.image(this.C.tabs[this.tab].clicked)
       else if (this.hover)
-        return require(`../assets/img/${this.C.tabs[this.tab].hover}`)
-      else return require(`../assets/img/${this.C.tabs[this.tab].unselected}`)
+        return this.image(this.C.tabs[this.tab].hover)
+      else return this.image(this.C.tabs[this.tab].unselected)
     },
   },
   methods: {
