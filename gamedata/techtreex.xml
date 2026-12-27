@@ -34211,16 +34211,16 @@
 			<SpecificAge>Age3</SpecificAge>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" action="Convert" amount="0.6668" scaling="0.0000" subtype="WorkRate" unittype="StandardConvertable" relativity="Percent">
+			<Effect type="Data" action="Convert" amount="0.7500" scaling="0.0000" subtype="WorkRate" unittype="StandardConvertable" relativity="Percent">
 				<Target type="ProtoUnit">Pe_Spc_Magus</Target>
 			</Effect>
-			<Effect type="Data" action="Convert" amount="0.6668" scaling="0.0000" subtype="WorkRate" unittype="ConvertableInfantry" relativity="Percent">
+			<Effect type="Data" action="Convert" amount="0.7500" scaling="0.0000" subtype="WorkRate" unittype="ConvertableInfantry" relativity="Percent">
 				<Target type="ProtoUnit">Pe_Spc_Magus</Target>
 			</Effect>
-			<Effect type="Data" action="Convert" amount="0.6668" scaling="0.0000" subtype="WorkRate" unittype="ConvertableCavalry" relativity="Percent">
+			<Effect type="Data" action="Convert" amount="0.7500" scaling="0.0000" subtype="WorkRate" unittype="ConvertableCavalry" relativity="Percent">
 				<Target type="ProtoUnit">Pe_Spc_Magus</Target>
 			</Effect>
-			<Effect type="Data" action="Convert" amount="0.6668" scaling="0.0000" subtype="WorkRate" unittype="ConvertableSiege" relativity="Percent">
+			<Effect type="Data" action="Convert" amount="0.7500" scaling="0.0000" subtype="WorkRate" unittype="ConvertableSiege" relativity="Percent">
 				<Target type="ProtoUnit">Pe_Spc_Magus</Target>
 			</Effect>
 			<Effect type="SetName" proto="Pe_Spc_Magus" culture="none" newName="110051"/>
@@ -34892,6 +34892,9 @@
 				<Target type="ProtoUnit">Ba_Civ_OxCart</Target>
 			</Effect>
 			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Civ_OxCart</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
 				<Target type="ProtoUnit">Ba_Civ_OxCart</Target>
 			</Effect>
 		</Effects>
@@ -35734,7 +35737,7 @@
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
-			<Effect type="Data" amount="-35.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
+			<Effect type="Data" amount="-30.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
 				<Target type="ProtoUnit">Gr_Bldg_TownCenter</Target>
 			</Effect>
 			<Effect type="Data" amount="150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
@@ -35799,7 +35802,7 @@
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
-			<Effect type="Data" amount="-35.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
+			<Effect type="Data" amount="-30.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
 				<Target type="ProtoUnit">Eg_Bldg_TownCenter</Target>
 			</Effect>
 			<Effect type="Data" amount="150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
@@ -35842,7 +35845,7 @@
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
-			<Effect type="Data" amount="-35.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
+			<Effect type="Data" amount="-30.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
 				<Target type="ProtoUnit">Pe_Bldg_TownCenter</Target>
 			</Effect>
 			<Effect type="Data" amount="150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
@@ -35886,7 +35889,7 @@
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
-			<Effect type="Data" amount="-35.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
+			<Effect type="Data" amount="-30.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
 				<Target type="ProtoUnit">Ce_Bldg_TownCenter</Target>
 			</Effect>
 			<Effect type="Data" amount="150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
@@ -35981,7 +35984,7 @@
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
-			<Effect type="Data" amount="-35.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
+			<Effect type="Data" amount="-30.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
 				<Target type="ProtoUnit">Ba_Bldg_TownCenter</Target>
 			</Effect>
 			<Effect type="Data" amount="150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
@@ -36025,7 +36028,7 @@
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
-			<Effect type="Data" amount="-35.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
+			<Effect type="Data" amount="-30.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
 				<Target type="ProtoUnit">No_Bldg_TownCenter</Target>
 			</Effect>
 			<Effect type="Data" amount="150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
@@ -40122,7 +40125,7 @@
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Civ_Engineer</Target>
 			</Effect>
-			<Effect type="Data" amount="-35.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
+			<Effect type="Data" amount="-30.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
 				<Target type="ProtoUnit">Ro_Bldg_TownCenter</Target>
 			</Effect>
 			<Effect type="Data" amount="-2.0000" scaling="0.0000" subtype="BuildLimit" relativity="Absolute">
@@ -40335,8 +40338,10 @@
 	<Tech name="PVP_RomanTechCivilEngineering" type="Normal">
 		<DBID>7088</DBID>
 		<DisplayNameID>420079</DisplayNameID>
-		<Cost resourcetype="Wood">50.0000</Cost>
-		<Cost resourcetype="Gold">50.0000</Cost>
+		<!-- EDIT ORG 50 -->
+		<Cost resourcetype="Wood">125.0000</Cost>
+		<!-- EDIT ORG 50 -->
+		<Cost resourcetype="Gold">125.0000</Cost>
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C05TechPVPCivilEngineering_ua</Icon>
@@ -46150,7 +46155,7 @@
 			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Damage" allactions="1" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
 			</Effect>
-			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="AreaDamageReduction" relativity="Percent">
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="AreaDamageReduction" relativity="Percent">
 				<Target type="ProtoUnit">Ro_Inf_Legionary</Target>
 			</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_RomanTechLegionary_Upgrade2</Effect>
@@ -46482,8 +46487,8 @@
 	<Tech name="PVP_TechGatherFarm2" type="Normal">
 		<DBID>5770</DBID>
 		<DisplayNameID>49918</DisplayNameID>
-		<Cost resourcetype="Wood">150.0000</Cost>
-		<Cost resourcetype="Gold">450.0000</Cost>
+		<Cost resourcetype="Wood">75.0000</Cost>
+		<Cost resourcetype="Gold">375.0000</Cost>
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechGatherFarm2_ua</Icon>
@@ -46495,7 +46500,7 @@
 		<Flag>CivSpecificText</Flag>
 		<Prereqs>
 			<SpecificAge>Age2</SpecificAge>
-			<TechStatus status="Active">TechGatherFarm1</TechStatus>
+			<TechStatus status="Active">PVP_TechGatherFarm1</TechStatus>
 		</Prereqs>
 		<Effects>
 			<Effect type="Data" action="Gather" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="AbstractFarm" relativity="Percent">
@@ -46506,8 +46511,8 @@
 	<Tech name="PVP_TechGatherFarm3" type="Normal">
 		<DBID>5771</DBID>
 		<DisplayNameID>52769</DisplayNameID>
-		<Cost resourcetype="Wood">300.0000</Cost>
-		<Cost resourcetype="Gold">900.0000</Cost>
+		<Cost resourcetype="Wood">150.0000</Cost>
+		<Cost resourcetype="Gold">750.0000</Cost>
 		<ResearchPoints>30.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>UserInterface\Icons\Techs\TechGatherFarm3_ua</Icon>
@@ -47130,7 +47135,7 @@
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechGatherWood1</Effect>
 			<Effect type="TechStatus" status="active">PVP_TechGatherGold1</Effect>
-			<Effect type="TechStatus" status="active">TechGatherFarm1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherFarm1</Effect>
 			<Effect type="TechStatus" status="active">PVP_TechGatherStone1</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">PVP_TechFishingBoat1</Effect>
@@ -47486,7 +47491,7 @@
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechGatherWood1</Effect>
 			<Effect type="TechStatus" status="active">PVP_TechGatherGold1</Effect>
-			<Effect type="TechStatus" status="active">TechGatherFarm1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherFarm1</Effect>
 			<Effect type="TechStatus" status="active">PVP_TechGatherStone1</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">PVP_TechFishingBoat1</Effect>
@@ -47782,7 +47787,7 @@
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechGatherWood1</Effect>
 			<Effect type="TechStatus" status="active">PVP_TechGatherGold1</Effect>
-			<Effect type="TechStatus" status="active">TechGatherFarm1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherFarm1</Effect>
 			<Effect type="TechStatus" status="active">PVP_TechGatherStone1</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">PVP_TechFishingBoat1</Effect>
@@ -48080,7 +48085,7 @@
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechGatherWood1</Effect>
 			<Effect type="TechStatus" status="active">PVP_TechGatherGold1</Effect>
-			<Effect type="TechStatus" status="active">TechGatherFarm1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherFarm1</Effect>
 			<Effect type="TechStatus" status="active">PVP_TechGatherStone1</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">PVP_TechFishingBoat1</Effect>
@@ -48377,7 +48382,7 @@
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechGatherWood1</Effect>
 			<Effect type="TechStatus" status="active">PVP_TechGatherGold1</Effect>
-			<Effect type="TechStatus" status="active">TechGatherFarm1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherFarm1</Effect>
 			<Effect type="TechStatus" status="active">PVP_TechGatherStone1</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">PVP_TechFishingBoat1</Effect>
@@ -48703,7 +48708,7 @@
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechGatherWood1</Effect>
 			<Effect type="TechStatus" status="active">PVP_TechGatherGold1</Effect>
-			<Effect type="TechStatus" status="active">TechGatherFarm1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherFarm1</Effect>
 			<Effect type="TechStatus" status="active">PVP_TechGatherStone1</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">PVP_TechFishingBoat1</Effect>
@@ -48766,7 +48771,7 @@
 			<Effect type="TechStatus" status="active">PVP_BabylonTechArmorWall2</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">PVP_BabylonTechCultivation1</Effect>
-			<Effect type="TechStatus" status="active">BabylonTechIronWheels1</Effect>
+			<Effect type="TechStatus" status="active">PVP_BabylonTechIronWheels1</Effect>
 			<Effect type="TechStatus" status="active">PVP_BabylonTechGarden_Upgrade1</Effect>
 		</Effects>
 	</Tech>
@@ -49003,7 +49008,7 @@
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechGatherWood1</Effect>
 			<Effect type="TechStatus" status="active">PVP_TechGatherGold1</Effect>
-			<Effect type="TechStatus" status="active">TechGatherFarm1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherFarm1</Effect>
 			<Effect type="TechStatus" status="active">PVP_TechGatherStone1</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">PVP_TechFishingBoat1</Effect>
@@ -49330,7 +49335,7 @@
 			<!-- == -->
 			<Effect type="TechStatus" status="active">TechGatherWood1</Effect>
 			<Effect type="TechStatus" status="active">PVP_TechGatherGold1</Effect>
-			<Effect type="TechStatus" status="active">TechGatherFarm1</Effect>
+			<Effect type="TechStatus" status="active">PVP_TechGatherFarm1</Effect>
 			<Effect type="TechStatus" status="active">PVP_TechGatherStone1</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">PVP_TechFishingBoat1</Effect>
@@ -49371,7 +49376,7 @@
 		<Effects>
 			<Effect type="TechStatus" status="active">PVP_IndiaTechGadaWarrior_Upgrade1</Effect>
 			<Effect type="TechStatus" status="active">IndiaTechBowman_Upgrade1</Effect>
-			<Effect type="TechStatus" status="active">IndiaTechTuranga_Upgrade1</Effect>
+			<Effect type="TechStatus" status="active">PVP_IndiaTechTuranga_Upgrade1</Effect>
 			<Effect type="TechStatus" status="active">IndiaTechBarracksUpgrade2</Effect>
 			<Effect type="TechStatus" status="active">IndiaTechArcheryUpgrade2</Effect>
 			<Effect type="TechStatus" status="active">IndiaTechStablesUpgrade2</Effect>
@@ -49455,7 +49460,7 @@
 			<Effect type="TechStatus" status="active">PVP_TechTower3</Effect>
 			<!-- == -->
 			<Effect type="TechStatus" status="active">IndiaTechPlantation1</Effect>
-			<Effect type="TechStatus" status="active">IndiaTechPriest1</Effect>
+			<Effect type="TechStatus" status="active">PVP_IndiaTechPriest1</Effect>
 			<Effect type="TechStatus" status="active">PVP_IndiaTechPalintonon_Upgrade1</Effect>
 			<!-- == -->
 			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="ResearchPoints" relativity="Assign">
@@ -49465,7 +49470,7 @@
 				<Target type="Tech">IndiaTechMonastery3B</Target>
 			</Effect>
 			<Effect type="Data" amount="1.0000" scaling="0.0000" subtype="ResearchPoints" relativity="Assign">
-				<Target type="Tech">IndiaTechMonastery3C</Target>
+				<Target type="Tech">PVP_IndiaTechMonastery3C</Target>
 			</Effect>
 		</Effects>
 	</Tech>
@@ -49598,16 +49603,16 @@
 			<TypeCount unit="Pe_Bldg_Wonder" count="1.0000" state="aliveState" operator="gte"/>
 		</Prereqs>
 		<Effects>
-			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
 			</Effect>
-			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">Military</Target>
 			</Effect>
-			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
-			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeCaravan1</Target>
 			</Effect>
 			<Effect type="Data" amount="40.0000" scaling="0.0000" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
@@ -52581,16 +52586,22 @@
 			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery2A</Effect>
 			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery2B</Effect>
 			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery2C</Effect>
+			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery3A</Effect>
+			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery3B</Effect>
+			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery3C</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_IndiaTechMonastery2A</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_IndiaTechMonastery2B</Effect>
 			<Effect type="TechStatus" status="obtainable">PVP_IndiaTechMonastery2C</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_IndiaTechMonastery3A</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_IndiaTechMonastery3B</Effect>
+			<Effect type="TechStatus" status="obtainable">PVP_IndiaTechMonastery3C</Effect>
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">UnitTypeVillager1</Target>
 			</Effect>
 			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="TargetSpeedBoostResist" relativity="Percent">
 				<Target type="ProtoUnit">In_Civ_GathererElephant</Target>
 			</Effect>
-			<Effect type="Data" amount="-35.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
+			<Effect type="Data" amount="-30.0000" scaling="0.0000" subtype="MaximumContained" relativity="Absolute">
 				<Target type="ProtoUnit">In_Bldg_TownCenter</Target>
 			</Effect>
 			<Effect type="Data" amount="150.000" scaling="0.0000" subtype="CarryCapacity" resource="Gold" relativity="Absolute">
@@ -53895,7 +53906,7 @@
 	<Tech name="PVP_IndiaTechGadaWarrior_Upgrade1" type="Normal">
 		<DBID>6687</DBID>
 		<DisplayNameID>501016</DisplayNameID>
-		<Cost resourcetype="Gold">400.0000</Cost>
+		<Cost resourcetype="Gold">450.0000</Cost>
 		<ResearchPoints>40.0000</ResearchPoints>
 		<Status>UNOBTAINABLE</Status>
 		<Icon>Celeste\UserInterface\Icons\Techs\C08TechGadaWarriorChampion_ua</Icon>
@@ -53907,10 +53918,10 @@
 		</Prereqs>
 		<Effects>
 			<Effect type="SetName" proto="In_Inf_GadaWarrior" culture="none" newName="501016"/>
-			<Effect type="Data" amount="1.2000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+			<Effect type="Data" amount="1.1500" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
 				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
 			</Effect>
-			<Effect type="Data" amount="0.2000" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+			<Effect type="Data" amount="0.1500" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
 				<Target type="ProtoUnit">In_Inf_GadaWarrior</Target>
 			</Effect>
 			<Effect type="Data" action="MeleeAttack" amount="2.0000" scaling="0.0000" subtype="MaximumRange" relativity="Absolute">
@@ -54013,6 +54024,237 @@
 			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery2A</Effect>
 			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery2B</Effect>
 			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery2C</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_IndiaTechTuranga_Upgrade1" type="Normal">
+		<DBID>6694</DBID>
+		<DisplayNameID>501022</DisplayNameID>
+		<Cost resourcetype="Gold">450.0000</Cost>
+		<ResearchPoints>40.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechTurangaChampion_ua</Icon>
+		<RolloverTextID>110266</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="In_Cav_Turanga" culture="none" newName="501022"/>
+			<Effect type="Data" amount="2.0000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractCavalry" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+			<Effect type="Data" amount="1.5000" scaling="0.0000" subtype="DamageBonus" unittype="AbstractPriest" allactions="1" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="Armor" damagetype="Cavalry" relativity="Percent">
+				<Target type="ProtoUnit">In_Cav_Turanga</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_IndiaTechMonastery3A" type="Normal">
+		<DBID>6695</DBID>
+		<DisplayNameID>501048</DisplayNameID>
+		<Cost resourcetype="Wood">600.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechAshokasWrath_ua</Icon>
+		<RolloverTextID>501049</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Flag>YPNeverObtainableAfterUse</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.1500" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="0.1500" scaling="0.0000" subtype="ArmorVulnerability" relativity="Absolute">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery3A</Effect>
+			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery3B</Effect>
+			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery3C</Effect>
+			<Effect type="TechStatus" status="unobtainable">PVP_IndiaTechMonastery3B</Effect>
+			<Effect type="TechStatus" status="unobtainable">PVP_IndiaTechMonastery3C</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_IndiaTechMonastery3B" type="Normal">
+		<DBID>6696</DBID>
+		<DisplayNameID>501050</DisplayNameID>
+		<Cost resourcetype="Food">600.0000</Cost>
+		<Cost resourcetype="Gold">600.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechAshokasVirtue_ua</Icon>
+		<RolloverTextID>501051</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Flag>YPNeverObtainableAfterUse</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonusReduction" relativity="Percent">
+				<Target type="ProtoUnit">Military</Target>
+			</Effect>
+			<Effect type="Data" amount="1.2500" scaling="0.0000" subtype="DamageBonusReduction" relativity="Percent">
+				<Target type="ProtoUnit">UnitTypeShipUtility1</Target>
+			</Effect>
+			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery3A</Effect>
+			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery3B</Effect>
+			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery3C</Effect>
+			<Effect type="TechStatus" status="unobtainable">PVP_IndiaTechMonastery3A</Effect>
+			<Effect type="TechStatus" status="unobtainable">PVP_IndiaTechMonastery3C</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_IndiaTechMonastery3C" type="Normal">
+		<DBID>6697</DBID>
+		<DisplayNameID>501052</DisplayNameID>
+		<Cost resourcetype="Food">400.0000</Cost>
+		<Cost resourcetype="Wood">400.0000</Cost>
+		<Cost resourcetype="Gold">400.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechAshokasWill_ua</Icon>
+		<RolloverTextID>110268</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Flag>YPNeverObtainableAfterUse</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
+				<Target type="ProtoUnit">In_Bldg_Barracks</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3500" scaling="0.0000" subtype="BuildingWorkRate" relativity="Percent">
+				<Target type="ProtoUnit">In_Bldg_Barracks</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
+				<Target type="ProtoUnit">In_Bldg_ArcheryRange</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3500" scaling="0.0000" subtype="BuildingWorkRate" relativity="Percent">
+				<Target type="ProtoUnit">In_Bldg_ArcheryRange</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
+				<Target type="ProtoUnit">In_Bldg_Stables</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3500" scaling="0.0000" subtype="BuildingWorkRate" relativity="Percent">
+				<Target type="ProtoUnit">In_Bldg_Stables</Target>
+			</Effect>
+			<Effect type="Data" amount="0.7500" scaling="0.0000" subtype="Cost" resource="Wood" relativity="Percent">
+				<Target type="ProtoUnit">In_Bldg_MahoutCamp</Target>
+			</Effect>
+			<Effect type="Data" amount="1.3500" scaling="0.0000" subtype="BuildingWorkRate" relativity="Percent">
+				<Target type="ProtoUnit">In_Bldg_MahoutCamp</Target>
+			</Effect>
+			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery3A</Effect>
+			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery3B</Effect>
+			<Effect type="TechStatus" status="unobtainable">IndiaTechMonastery3C</Effect>
+			<Effect type="TechStatus" status="unobtainable">PVP_IndiaTechMonastery3A</Effect>
+			<Effect type="TechStatus" status="unobtainable">PVP_IndiaTechMonastery3B</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_IndiaTechPriest1" type="Normal">
+		<DBID>6698</DBID>
+		<DisplayNameID>501058</DisplayNameID>
+		<Cost resourcetype="Gold">1000.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>Celeste\UserInterface\Icons\Techs\C08TechDharma_ua</Icon>
+		<RolloverTextID>110267</RolloverTextID>
+		<ContentPack>25</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age3</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="SetName" proto="In_Spc_Guru" culture="none" newName="501060"/>
+			<Effect type="Data" action="Convert" amount="0.8000" scaling="0.0000" subtype="WorkRate" unittype="StandardConvertable" relativity="Percent">
+				<Target type="ProtoUnit">In_Spc_Guru</Target>
+			</Effect>
+			<Effect type="Data" action="Convert" amount="0.8000" scaling="0.0000" subtype="WorkRate" unittype="ConvertableInfantry" relativity="Percent">
+				<Target type="ProtoUnit">In_Spc_Guru</Target>
+			</Effect>
+			<Effect type="Data" action="Convert" amount="0.8000" scaling="0.0000" subtype="WorkRate" unittype="ConvertableCavalry" relativity="Percent">
+				<Target type="ProtoUnit">In_Spc_Guru</Target>
+			</Effect>
+			<Effect type="Data" action="Convert" amount="0.8000" scaling="0.0000" subtype="WorkRate" unittype="ConvertableSiege" relativity="Percent">
+				<Target type="ProtoUnit">In_Spc_Guru</Target>
+			</Effect>
+			<Effect type="Data" action="Heal" amount="1.7500" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Percent">
+				<Target type="ProtoUnit">In_Spc_Guru</Target>
+			</Effect>
+			<Effect type="Data" action="AreaHeal" amount="1.7500" scaling="0.0000" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="Percent">
+				<Target type="ProtoUnit">In_Spc_Guru</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_TechGatherFarm1" type="Normal">
+		<DBID>6699</DBID>
+		<DisplayNameID>49917</DisplayNameID>
+		<Cost resourcetype="Wood">25.0000</Cost>
+		<Cost resourcetype="Gold">125.0000</Cost>
+		<ResearchPoints>30.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\TechGatherFarm1_ua</Icon>
+		<!-- <RolloverTextID>51366</RolloverTextID> -->
+		<RolloverTextID>501077</RolloverTextID>
+		<ContentPack>1</ContentPack>
+		<Flag>IsAward</Flag>
+		<!-- EDIT ADDED -->
+		<Flag>CivSpecificText</Flag>
+		<Prereqs>
+			<SpecificAge>Age1</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" action="Gather" amount="1.1000" scaling="0.0000" subtype="WorkRate" unittype="AbstractFarm" relativity="Percent">
+				<Target type="ProtoUnit">AbstractVillager</Target>
+			</Effect>
+		</Effects>
+	</Tech>
+	<Tech name="PVP_BabylonTechIronWheels1" type="Normal">
+		<DBID>6700</DBID>
+		<DisplayNameID>66240</DisplayNameID>
+		<Cost resourcetype="Wood">200.0000</Cost>
+		<Cost resourcetype="Gold">200.0000</Cost>
+		<ResearchPoints>60.0000</ResearchPoints>
+		<Status>UNOBTAINABLE</Status>
+		<Icon>UserInterface\Icons\Techs\C06TechIronWheels_ua</Icon>
+		<RolloverTextID>110269</RolloverTextID>
+		<ContentPack>22</ContentPack>
+		<Flag>IsAward</Flag>
+		<Prereqs>
+			<SpecificAge>Age2</SpecificAge>
+		</Prereqs>
+		<Effects>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_ChariotArcher</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_ChariotArcher</Target>
+			</Effect>
+			<Effect type="Data" amount="1.4000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Civ_OxCart</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Civ_OxCart</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_WarChariot</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Arc_WarChariot</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="Hitpoints" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Sie_SiegeTower</Target>
+			</Effect>
+			<Effect type="Data" amount="1.1000" scaling="0.0000" subtype="MaximumVelocity" relativity="Percent">
+				<Target type="ProtoUnit">Ba_Sie_SiegeTower</Target>
+			</Effect>
 		</Effects>
 	</Tech>
 </TechTree>

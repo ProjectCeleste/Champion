@@ -17100,7 +17100,7 @@
 		<string _locid="110045">Reduces training time of &lt;color=0.32 0.65 1.0&gt;Villager&lt;/color&gt;, but changes their cost to Gold.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-40 Food Cost&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;+40 Gold Cost&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Can Be Toggled On/Off&lt;/color&gt;</string>
 		<string _locid="110046">Activate Paid Labor - Villagers train in 30% less time, but changes their cost to Gold</string>
 		<string _locid="110047">Improves &lt;color=0.32 0.65 1.0&gt;Berserker&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+4 Health Regen. Per Second&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Charge&lt;/color&gt;</string>
-		<string _locid="110048">Improves &lt;color=0.32 0.65 1.0&gt;Magus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+30% Conversion Rate&lt;/color&gt;</string>
+		<string _locid="110048">Improves &lt;color=0.32 0.65 1.0&gt;Magus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+25% Conversion Rate&lt;/color&gt;</string>
 		<string _locid="110049">Improves &lt;color=0.32 0.65 1.0&gt;Priest&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Conversion Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Conversion Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Line-of-Sight&lt;/color&gt;</string>
 		<string _locid="110050">Grand Priest</string>
 		<string _locid="110051">Celestial Magus</string>
@@ -17250,7 +17250,7 @@
 		<string _locid="110195">Increases attack range of &lt;color=0.32 0.65 1.0&gt;Bowman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Takabara&lt;/color&gt;, but decreases their health.*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-10% Health&lt;/color&gt;</string>
 		<string _locid="110196">Improves &lt;color=0.32 0.65 1.0&gt;Priest&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Healing Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Conversion Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Line-of-Sight&lt;/color&gt;</string>
 		<string _locid="110197">Improves &lt;color=0.32 0.65 1.0&gt;Ox Cart&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Grants Ability to Garrison 8 &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Villagers&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+0.5 Health Regen. Per Second&lt;/color&gt;</string>
-		<string _locid="110198">Improves &lt;color=0.32 0.65 1.0&gt;Ox Cart&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+4 Transport Capacity&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;</string>
+		<string _locid="110198">Improves &lt;color=0.32 0.65 1.0&gt;Ox Cart&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+4 Transport Capacity&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Movement Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Melee-Cavalry Armor&lt;/color&gt;</string>
 		<string _locid="110199">Improves &lt;color=0.32 0.65 1.0&gt;Hoplite&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Snare&lt;/color&gt;</string>
 		<string _locid="110200">Improves &lt;color=0.32 0.65 1.0&gt;Ulfheðinn&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Snare&lt;/color&gt;</string>
 		<string _locid="110201">Improves &lt;color=0.32 0.65 1.0&gt;Long Swordsman&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Melee-Infantry Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Pierce Armor&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Splash Damage Armor&lt;/color&gt;</string>
@@ -17271,7 +17271,7 @@
 		<string _locid="110216">Improves &lt;color=0.32 0.65 1.0&gt;Clinicus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;Grants Area Heal&lt;/color&gt;*&lt;color=1.0 0.0 0.0&gt;-25% Healing Rate&lt;/color&gt;</string>
 		<string _locid="110217">Improves &lt;color=0.32 0.65 1.0&gt;Scorpio&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Infantry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Snare&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;Removes Minimum Attack Range&lt;/color&gt;</string>
 		<string _locid="110218">Improves &lt;color=0.32 0.65 1.0&gt;Gold Mine&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+5 Villager Capacity&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+30% Conservation&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+30% Health&lt;/color&gt;</string>
-		<string _locid="110219">Improves &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Splash Damage Armor&lt;/color&gt;</string>
+		<string _locid="110219">Improves &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Splash Damage Armor&lt;/color&gt;</string>
 		<string _locid="110220">Improves &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+40% Bonus Damage Protection&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+40% Snare Resistance&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+1 Health Regen. Per Second&lt;/color&gt;</string>
 		<string _locid="110221">Reduces cost of &lt;color=0.32 0.65 1.0&gt;Legionary&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Decurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Centurion&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Aquilifer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Primus Pilus&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Gold Cost&lt;/color&gt;</string>
 		<string _locid="110222">Improves &lt;color=0.32 0.65 1.0&gt;Skirmisher&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+20% Maximum Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ranged&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;-25% Training Time&lt;/color&gt;</string>
@@ -17292,7 +17292,7 @@
 		<string _locid="110237">Statue of Zeus: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +20% Damage for all Military units \n   ● +20% Maximum Range for all Ranged and Siege units \n   ● +30% Fortress Health</string>
 		<string _locid="110238">Great Pyramid: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +20 Maximum Population Cap (provided by the Wonder itself) \n   ● +30% Health for all Barracks units  \n   ● +30% Movement Speed for all Barracks units \n   ● +3.0 Health Regen. for all Barracks units</string>
 		<string _locid="110239">Tree of Life: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● -15% Training Time all Military units  \n   ● +10% Movement Speed for all Military units \n   ● +10% Damage for all Military units \n   ● +25% Bonus Damage vs Buildings for all Military units</string>
-		<string _locid="110240">Gate of All Nations: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +40% Movement Speed for all Military units \n   ● +40% Movement Speed for Villagers and Caravans \n   ● +40.0 Gold per second</string>
+		<string _locid="110240">Gate of All Nations: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +20% Movement Speed for all Military units \n   ● +20% Movement Speed for Villagers and Caravans \n   ● +40.0 Gold per second</string>
 		<string _locid="110241">Colosseum: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +25% Damage for all Siege units \n   ● +50% Bonus Damage vs Buildings for all Military units except Siege \n   ● -1 Population Count for all Praetorium units</string>
 		<string _locid="110242">Hanging Gardens: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +15.0 Food per second \n   ● +15.0 Wood per second \n   ● +15% Train/Research Rate \n   ● +50% Villager Build/Repair Rate</string>
 		<string _locid="110243">Dragonship: Possessing one can lead to victory \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +15% Bonus Damage Protection for all Military units \n   ● +30% Attack Rate for all Infantry units \n   ● +50% Building Construction Speed for all Infantry units \n   ● +1 Chief Build Limit</string>
@@ -17300,7 +17300,7 @@
 		<string _locid="110245">Statue of Zeus  \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +20% Damage for all Military units \n   ● +20% Maximum Range for all Ranged and Siege units \n   ● +30% Fortress Health</string>
 		<string _locid="110246">Great Pyramid \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +20 Maximum Population Cap (provided by the Wonder itself) \n   ● +30% Health for all Barracks units  \n   ● +30% Movement Speed for all Barracks units  \n   ● +3.0 Health Regen. for all Barracks units</string>
 		<string _locid="110247">Tree of Life  \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● -15% Training Time all Military units  \n   ● +10% Movement Speed for all Military units \n   ● +10% Damage for all Military units \n   ● +25% Bonus Damage vs Buildings for all Military units</string>
-		<string _locid="110248">Gate of All Nations \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +40% Movement Speed for all Military units \n   ● +40% Movement Speed for Villagers and Caravans \n   ● +40.0 Gold per second</string>
+		<string _locid="110248">Gate of All Nations \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +20% Movement Speed for all Military units \n   ● +20% Movement Speed for Villagers and Caravans \n   ● +40.0 Gold per second</string>
 		<string _locid="110249">Colosseum \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +25% Damage for all Siege units \n   ● +50% Bonus Damage vs Buildings for all Military units except Siege \n   ● -1 Population Count for all Praetorium units</string>
 		<string _locid="110250">Hanging Gardens \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +10.0 Food per second \n   ● +10.0 Wood per second \n   ● +15% Train/Research Rate \n   ● +50% Villager Build/Repair Rate</string>
 		<string _locid="110251">Dragonship \n ● &lt;color=1.0 1.0 0.0&gt;Passive Bonus:&lt;/color&gt; \n   ● +15% Bonus Damage Protection for all Military units \n   ● +30% Attack Rate for all Infantry units \n   ● +50% Building Construction Speed for all Infantry units \n   ● +1 Chief Build Limit</string>
@@ -17316,8 +17316,12 @@
 		<string _locid="110260">Improves &lt;color=0.32 0.65 1.0&gt;Turanga&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Blade Chariot&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Snare Resistance&lt;/color&gt;</string>
 		<string _locid="110261">Improves &lt;color=0.32 0.65 1.0&gt;Turanga&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Blade Chariot&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Damage&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
 		<string _locid="110263">Improves &lt;color=0.32 0.65 1.0&gt;Spearman&lt;/color&gt; and &lt;color=0.32 0.65 1.0&gt;Gada Warrior&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-30% Training Time&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;</string>
-		<string _locid="110264">Improves &lt;color=0.32 0.65 1.0&gt;Gada Warrior&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+2 Melee Attack Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Ignore Armor&lt;/color&gt;</string>
+		<string _locid="110264">Improves &lt;color=0.32 0.65 1.0&gt;Gada Warrior&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+2 Melee Attack Range&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+15% Ignore Armor&lt;/color&gt;</string>
 		<string _locid="110265">Increases &lt;color=0.32 0.65 1.0&gt;Military&lt;/color&gt; unit movement speed.*&lt;color=0.0 1.0 0.0&gt;+5% Movement Speed&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Vani&apos;s Wisdom&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;and&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Vani&apos;s Grip&lt;/color&gt; &lt;/color&gt;</string>
+		<string _locid="110266">Improves &lt;color=0.32 0.65 1.0&gt;Turanga&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+100% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Cavalry&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+50% Bonus Damage vs. &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Priests&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+25% Melee-Cavalry Armor&lt;/color&gt;</string>
+		<string _locid="110267">Improves &lt;color=0.32 0.65 1.0&gt;Guru&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+75% Healing Rate&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+20% Conversion Rate&lt;/color&gt;</string>
+		<string _locid="110268">Improves &lt;color=0.32 0.65 1.0&gt;Barracks&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Archery Range&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Stables&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Mahout Camp&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;-25% Cost&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+35% Train/Research Rate&lt;/color&gt;*&lt;color=1.0 1.0 0.0&gt;Disables &lt;color=0.32 0.65 1.0&gt;Ashoka&apos;s Wrath&lt;/color&gt; &lt;color=1.0 1.0 0.0&gt;and&lt;/color&gt; &lt;color=0.32 0.65 1.0&gt;Ashoka&apos;s Virtue&lt;/color&gt; &lt;/color&gt;</string>
+		<string _locid="110269">Improves &lt;color=0.32 0.65 1.0&gt;Ox Cart&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Chariot Archer&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;War Chariot&lt;/color&gt;, &lt;color=0.32 0.65 1.0&gt;Siege Tower&lt;/color&gt;.*&lt;color=0.0 1.0 0.0&gt;+10% Health&lt;/color&gt;*&lt;color=0.0 1.0 0.0&gt;+10% Movement Speed&lt;/color&gt;&lt;color=0.0 1.0 0.0&gt;\n(+30% &lt;/color&gt;&lt;color=0.32 0.65 1.0&gt;Ox Cart&lt;/color&gt;&lt;color=0.0 1.0 0.0&gt;)&lt;/color&gt;</string>
 		<!-- ====================================================-->
 		<!-- Celeste New PvP Maps -->
 		<string _locid="130001" symbol="cStringMarshlands">Marshlands</string>
@@ -18305,6 +18309,7 @@
 		<string _locid="171553">Marduk&apos;s Siege Arm of the Unyielding</string>
 		<string _locid="171554">Marduk&apos;s Fire Flask of the Unyielding</string>
 		<string _locid="171555">Jack and Lucifer</string>
+		<string _locid="171556">Zahhak&apos;s Heavy Club of the Undying</string>
 		<!-- ====================================================-->
 		<!-- Celeste System Message -->
 		<string _locid="185011">January</string>
@@ -18903,6 +18908,31 @@
 		<string _locid="201315">Select All Indian Monkeys</string>
 		<string _locid="201316">Select All Indian Gatherer Elephants</string>
 		<string _locid="201317">Select All Herdables</string>
+		<string _locid="201318">Instantly Eject Garrisoned Units</string>
+		<string _locid="201319">Select All Hotkeys</string>
+		<string _locid="201320">Select All Barracks/Castellums</string>
+		<string _locid="201321">Select All Archery Ranges/Auxilia Camps</string>
+		<string _locid="201322">Select All Stables/Praetoriums</string>
+		<string _locid="201323">Select All Siege Workshops</string>
+		<string _locid="201324">Select All Docks</string>
+		<string _locid="201325">Select All Town Centers</string>
+		<string _locid="201326">Select All Markets</string>
+		<string _locid="201327">Select All Fortresses</string>
+		<string _locid="201328">Select All Greek Temples</string>
+		<string _locid="201329">Select All Egyptian Temples of Ra</string>
+		<string _locid="201330">Select All Egyptian Temples of Set</string>
+		<string _locid="201331">Select All Egyptian Temples of Ptah</string>
+		<string _locid="201332">Select All Celtic Sacred Halls</string>
+		<string _locid="201333">Select All Persian War Academies</string>
+		<string _locid="201334">Select All Persian Immortal Camps</string>
+		<string _locid="201335">Select All Roman Forums</string>
+		<string _locid="201336">Select All Roman Templums</string>
+		<string _locid="201337">Select All Babylonian Ziggurats</string>
+		<string _locid="201338">Select All Norse Great Halls</string>
+		<string _locid="201339">Select All Norse Outposts</string>
+		<string _locid="201340">Select All Indian Monasteries</string>
+		<string _locid="201341">Select All Indian Shrines</string>
+		<string _locid="201342">Select All Indian Mahout Camps</string>
 		<!-- ====================================================-->
 		<!-- New Server Tooltips (202001-205000) -->
 		<!-- ==================================================== -->
@@ -21168,6 +21198,23 @@
 		<string _locid="440389">Elite Warship \n\n● Reduces damage of nearby enemy units by 30%</string>
 		<string _locid="440390">Boudicca's lieutenant, converts enemy units, heals friendly units out of combat \n\n● Converts all nearby enemy units to sheep when damaged</string>
 		<string _locid="440391">Boudicca's lieutenant, boosts damage dealt by friendly units, heals friendly units in a large area</string>
+		<!-- Winter Event 2025 -->
+		<string _locid="440392">Gauntlets of the Ice King</string>
+		<string _locid="440393">Soldiers&apos; Gear \n&lt;color=1.0 1.0 0.0&gt;Can be Reforged&lt;/color&gt;\n&lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt; Exclusive</string>
+		<string _locid="440394">Used to craft special winter event items \n• Found in &lt;color=&quot;1.0 1.0 0.0&quot;&gt;Sea of Crete&lt;/color&gt;\n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="440395">Used to craft special winter event items \n• Found in &lt;color=&quot;1.0 1.0 0.0&quot;&gt;Ieropotamos River&lt;/color&gt;\n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="440396">Used to craft special winter event items \n• Found in &lt;color=&quot;1.0 1.0 0.0&quot;&gt;The White Mountains&lt;/color&gt;\n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="440397">Used to craft special winter event items \n• Found in &lt;color=&quot;1.0 1.0 0.0&quot;&gt;Elafonisi Island&lt;/color&gt;\n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="440398">Used to craft special winter event items \n• Found in &lt;color=&quot;1.0 1.0 0.0&quot;&gt;Martsalo Gorge&lt;/color&gt;\n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="440399">Used to craft special winter event items \n• Found in &lt;color=&quot;1.0 1.0 0.0&quot;&gt;Lasithi Plateau&lt;/color&gt;\n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="440400">Used to craft special winter event items \n• Found in &lt;color=&quot;1.0 1.0 0.0&quot;&gt;Mount Kedros&lt;/color&gt;\n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="440401">Used to craft special winter event items \n• Found in &lt;color=&quot;1.0 1.0 0.0&quot;&gt;Cretan Land Bridge&lt;/color&gt;\n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="440402">Used to craft special winter event items \n• Found in &lt;color=&quot;1.0 1.0 0.0&quot;&gt;Myrtoan Sea&lt;/color&gt;\n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="440403">Travel to the &lt;color=1.0 1.0 0.0&gt;Crete&lt;/color&gt; region, where you can access the &lt;color=1.0 1.0 0.0&gt;Defense of Crete&lt;/color&gt; Game Mode. \n \n• For a limited time, earn exclusive rewards while playing &lt;color=1.0 1.0 0.0&gt;Defense of Crete&lt;/color&gt; during the &lt;color=0.27 0.78 1.0&gt;Winter Event&lt;/color&gt;! (Make sure to start the event from your &lt;color=1.0 1.0 0.0&gt;Capital City&lt;/color&gt; first.)</string>
+		<string _locid="440404">Play the Defense of Crete Game Mode during the Winter Event for exclusive rewards!</string>
+		<string _locid="440405">After accessing the Winter Event from your Capital City, Speak to King Minos in Crete to get started.</string>
+		<string _locid="440406">Cretan Bounty Board</string>
+		<string _locid="440407">On order of King Minos himself, the worthiest of warriors shall be given tasks worthy of legend here.</string>
 		<!-- ==================================================== -->
 		<!--- Indian Strings (500001-600000) -->
 		<!-- ==================================================== -->
@@ -21719,6 +21766,10 @@
 		<string _locid="502195">An unknown item waits for you inside this chest, which may contain one of the following: \n• Advisor \n• Recipe \n• Gear \n \nThis chest has a very high chance dropping of &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items! (if you are Level 40) \n \n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
 		<string _locid="502196">An unknown item waits for you inside this chest, which may contain one of the following: \n• Advisor \n• Recipe \n• Gear \n \nThis chest has a high chance dropping of &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items! (if you are Level 40) \n \n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
 		<string _locid="502197">An unknown item waits for you inside this chest, which may contain one of the following: \n• Advisor \n• Recipe \n• Gear \n \nThis chest has a chance dropping of &lt;color=1.0 0.66 0.25&gt;Legendary&lt;/color&gt; items! (if you are Level 40) \n \n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<!-- Non Level 40 -->
+		<string _locid="502198">An unknown item waits for you inside this chest, which may contain one of the following: \n• Advisor \n• Recipe \n• Gear\n \n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="502199">An unknown item waits for you inside this chest, which may contain one of the following: \n• Advisor \n• Recipe \n• Gear\n \n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
+		<string _locid="502200">An unknown item waits for you inside this chest, which may contain one of the following: \n• Advisor \n• Recipe \n• Gear\n \n&lt;color=&quot;0.0 1.0 0.0&quot;&gt;Limited Release&lt;/color&gt;</string>
 		<!-- == -->
 		<!-- Advisor Rework Strings -->
 		<string _locid="503001">All upgrades cost 30% less and research 30% faster</string>
@@ -21774,7 +21825,7 @@
 		<string _locid="600004">Visit Discord</string>
 		<string _locid="600005">Visit our Forums and Discord for the latest updates and information!</string>
 		<!-- This is the patch notes string -->
-		<string _locid="600006">Balance Changes:\n----------\n-\n----------\n\nSparta PvP Updates:\n----------\n-\n----------\n\nMap Updates:\n----------\n-\n----------\n\nQuest Updates:\n----------\n- Added event materials to the global Skirmish Hall quests. Quest Cooldown increased to 36hr, from 12hr. (This will be reverted after the event)\n- Lots of Ghouls: Added a minimum level requirement of 20\n----------\n\nBugfixes:\n----------\n- Fixed an issue where the Halloween Point rewards from the Halloween Event Daily Login Rewards incorrectly granted Summer Points.\n- Fixed an issue where the crafting quest for Zahhak's Heavy and Light Spears of the Undying was not available. (This quest allows players to choose between one of the two spears when crafting, and it is not bugged.)\n----------\n\nChampion Mode:\n----------\n- Greeks:\n	-\n- Egyptians\n	-\n- Celts:\n	-\n- Persians:\n	-\n- Romans:\n	-\n- Babylonians:\n	-\n- Norse:\n	-\n- Indians:\n	-\n- Global Changes:\n	-\n----------\n\nArt Updates:\n----------\n-\n----------\n\nUI Updates:\n----------\n-\n----------\n\nOther Updates:\n----------\n- Added some missing translations.\n----------\n\nXLive Changes:\n----------\n-\n----------\n\nBackend Changes:\n----------\n-\n----------</string>
+		<string _locid="600006">Winter Event data pre-loaded. The Event goes live at 2025/12/29 00:01 UTC.\n\nBalance Changes:\n----------\n-\n----------\n\nSparta PvP Updates:\n----------\n-\n----------\n\nMap Updates:\n----------\n-\n----------\n\nQuest Updates:\n----------\n- Added several new quests to Crete. Added a new Questgiver that has Crete Mastery repeatable global quests.\n----------\n\nBugfixes:\n----------\n- Fixed an issue where "Dhana Nanda's Royal Elephant Armor" Repeatable Quest was not included in Pataliputra's featured quests list.\n----------\n\nChampion Mode:\n----------\n- Greeks:\n	-\n- Egyptians\n	-\n- Celts:\n	-\n- Persians:\n	-\n- Romans:\n	-\n- Babylonians:\n	-\n- Norse:\n	-\n- Indians:\n	-\n- Global Changes:\n	-\n----------\n\nArt Updates:\n----------\n-\n----------\n\nUI Updates:\n----------\n- Changed the order of settings in the Defense of Crete interface, increased the maximum number of visible options for "Quest Setting" and "Difficulty" dropdown menus so there is no scrolling required. Added several visual improvements.\n----------\n\nOther Updates:\n----------\n- Temporarily removed notifications from Sparta PvP daily and weekly playtime quests. These quests will still be running during gameplay and you can receive your rewards as normal by speaking to the Spartan Commander, but you will get no notifications during gameplay. We will revert this change based on community feedback if necessary.\n- Arrows of the Ice King: Now grant +20% Snare, from +14.8%.\n----------\n\nXLive Changes:\n----------\n-\n----------\n\nBackend Changes:\n----------\n-\n----------</string>
 		<!-- == -->
 	</language>
 </stringtable>

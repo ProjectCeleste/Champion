@@ -94,7 +94,7 @@
 		<maxrange>24</maxrange>
 		<persistent>1</persistent>
 		<modifytype>MaxHP</modifytype>
-		<modifymultiplier>1.35</modifymultiplier>
+		<modifymultiplier>1.4</modifymultiplier>
 		<modelattachment>effects\gameplay\buffs\chief_unitbuff_01.xml</modelattachment>
 		<modelattachmentbone>GRANNYROOTBONE</modelattachmentbone>
 	</action>
@@ -108,7 +108,7 @@
 		<maxrange>24</maxrange>
 		<persistent>1</persistent>
 		<modifytype>MaxHP</modifytype>
-		<modifymultiplier>1.32</modifymultiplier>
+		<modifymultiplier>1.36</modifymultiplier>
 		<modelattachment>effects\gameplay\buffs\chief_unitbuff_01.xml</modelattachment>
 		<modelattachmentbone>GRANNYROOTBONE</modelattachmentbone>
 	</action>
@@ -122,7 +122,7 @@
 		<maxrange>24</maxrange>
 		<persistent>1</persistent>
 		<modifytype>MaxHP</modifytype>
-		<modifymultiplier>1.29</modifymultiplier>
+		<modifymultiplier>1.32</modifymultiplier>
 		<modelattachment>effects\gameplay\buffs\chief_unitbuff_01.xml</modelattachment>
 		<modelattachmentbone>GRANNYROOTBONE</modelattachmentbone>
 	</action>
@@ -136,7 +136,7 @@
 		<maxrange>24</maxrange>
 		<persistent>1</persistent>
 		<modifytype>MaxHP</modifytype>
-		<modifymultiplier>1.26</modifymultiplier>
+		<modifymultiplier>1.28</modifymultiplier>
 		<modelattachment>effects\gameplay\buffs\chief_unitbuff_01.xml</modelattachment>
 		<modelattachmentbone>GRANNYROOTBONE</modelattachmentbone>
 	</action>

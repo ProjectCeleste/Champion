@@ -95,6 +95,12 @@
 		<singleuse>1</singleuse>
 		<persistent>1</persistent>
 	</action>
+	<action>
+		<name stringid="43019">AutoGather</name>
+		<type>AutoGather</type>
+		<persistent>1</persistent>
+		<active>0</active>
+	</action>
 	<tactic>
 		Normal
 		<attacktype>LogicalTypeRangedUnitsAttack</attacktype>
@@ -107,5 +113,6 @@
 		<action>SpawnSheep_R</action>
 		<action>SpawnSheep_U</action>
 		<action>SpawnSheep_C</action>
+		<action>AutoGather</action>
 	</tactic>
 </tactics>

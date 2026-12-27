@@ -97,6 +97,7 @@
 		<LOS>22.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Gr_Inf_Hoplite">
+		<MaxHitpoints>375.0000</MaxHitpoints>
 		<TrainPoints>18.0000</TrainPoints>
 		<Armor type="Ranged" value="0.2000"/>
 		<AreaDamageArmor>0.2000</AreaDamageArmor>
@@ -223,6 +224,7 @@
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Eg_Arc_ElephantArcher">
 		<MaxHitpoints>770.0000</MaxHitpoints>
+		<Armor type="Ranged" value="0.3000"/>
 		<PopulationCount>4</PopulationCount>
 		<Tactics>pvp_eleArcher.tactics</Tactics>
 		<ProtoAction>
@@ -290,6 +292,7 @@
 		<Tactics>pvp_sparabara.tactics</Tactics>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Pe_Arc_Bowman">
+		<TrainPoints>10.0000</TrainPoints>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
 			<Damage>8.000000</Damage>
@@ -408,7 +411,7 @@
 		<Tactics>pvp_splashranged.tactics</Tactics>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<Damage>17.500000</Damage>
+			<Damage>20.000000</Damage>
 			<!--EDIT ORG 18-->
 			<ROF>0.000000</ROF>
 			<MaxRange>18.000000</MaxRange>
@@ -419,7 +422,7 @@
 		</ProtoAction>
 		<ProtoAction>
 			<Name>RangedAttack</Name>
-			<DamageBonus type="AbstractArcher">4.000000</DamageBonus>
+			<DamageBonus type="AbstractArcher">3.500000</DamageBonus>
 			<!--EDIT ORG 3x-->
 		</ProtoAction>
 		<MaxHitpoints>260.0000</MaxHitpoints>
@@ -522,6 +525,7 @@
 		<BuildPoints>25.0000</BuildPoints>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="Ce_Arc_Bowman">
+		<TrainPoints>11.0000</TrainPoints>
 		<RolloverTextID>65970</RolloverTextID>
 		<ShortRolloverTextID>65970</ShortRolloverTextID>
 		<MaxHitpoints>115.0000</MaxHitpoints>
@@ -1150,6 +1154,7 @@
 		<LOS>22.0000</LOS>
 	</ProtoUnitOverride>
 	<ProtoUnitOverride name="In_Arc_ElephantArcher">
+		<Armor type="Ranged" value="0.3000"/>
 		<Cost resourcetype ='Wood'>200.0000</Cost>
 		<Cost resourcetype ='Gold'>75.0000</Cost>
 		<Tactics>pvp_eleArcher.tactics</Tactics>
@@ -1197,7 +1202,7 @@
 	<ProtoUnitOverride name="In_Cav_Juggernaut">
 		<Cost resourcetype="Gold">300.0000</Cost>
 		<MaxHitpoints>1880.0000</MaxHitpoints>
-		<ConvertResist>0.9500</ConvertResist>
+		<ConvertResist>1.0000</ConvertResist>
 	</ProtoUnitOverride>
 	<!-- ===============================-->
 	<!-- Shared UNITS -->

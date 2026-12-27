@@ -228,6 +228,7 @@
 	<Tech name="BabylonTechOxCart2">PVP_BabylonTechOxCart2</Tech>
 	<Tech name="Ba_Ct_UnitMountedArcher1">PVP_Ba_Ct_UnitMountedArcher1</Tech>
 	<Tech name="Ba_Ct_UnitChariotArcher1">PVP_Ba_Ct_UnitChariotArcher1</Tech>
+	<Tech name="BabylonTechIronWheels1">PVP_BabylonTechIronWheels1</Tech>
 	<!-- NO -->
 	<Tech name="NorseTechBurningPitch1">PVP_NorseTechBurningPitch1</Tech>
 	<Tech name="NorseTechRaider_Upgrade1">PVP_NorseTechRaider_Upgrade1</Tech>
@@ -303,6 +304,8 @@
 	<Tech name="IndiaTechPalintonon_Upgrade1">PVP_IndiaTechPalintonon_Upgrade1</Tech>
 	<Tech name="IndiaTechSacredCow2">PVP_IndiaTechSacredCow2</Tech>
 	<Tech name="IndiaTechGadaWarrior_Upgrade1">PVP_IndiaTechGadaWarrior_Upgrade1</Tech>
+	<Tech name="IndiaTechTuranga_Upgrade1">PVP_IndiaTechTuranga_Upgrade1</Tech>
+	<Tech name="IndiaTechPriest1">PVP_IndiaTechPriest1</Tech>
 	<!-- GLOBAL -->
 	<Tech name="TechCaravan1">PVP_TechCaravan1</Tech>
 	<Tech name="TechGatherWood2">PVP_TechGatherWood2</Tech>
@@ -313,6 +316,7 @@
 	<Tech name="TechGatherStone1">PVP_TechGatherStone1</Tech>
 	<Tech name="TechGatherStone2">PVP_TechGatherStone2</Tech>
 	<Tech name="TechGatherStone3">PVP_TechGatherStone3</Tech>
+	<Tech name="TechGatherFarm1">PVP_TechGatherFarm1</Tech>
 	<Tech name="TechGatherFarm2">PVP_TechGatherFarm2</Tech>
 	<Tech name="TechGatherFarm3">PVP_TechGatherFarm3</Tech>
 </TechTreeOverrides>

@@ -128010,11 +128010,14 @@
 		<Tech row ='0' page ='0' column ='5'>IndiaTechMonastery2C</Tech>
 		<Tech row ='1' page ='0' column ='3'>IndiaTechMonastery3A</Tech>
 		<Tech row ='1' page ='0' column ='4'>IndiaTechMonastery3B</Tech>
-		<Tech row ='1' page ='0' column ='5'>IndiaTechMonastery3C</Tech>
 		<!-- == -->
+		<Tech row ='1' page ='0' column ='3'>PVP_IndiaTechMonastery3A</Tech>
+		<Tech row ='1' page ='0' column ='4'>PVP_IndiaTechMonastery3B</Tech>
+		<Tech row ='1' page ='0' column ='5'>PVP_IndiaTechMonastery3C</Tech>
 		<Tech row ='0' page ='0' column ='4'>PVP_IndiaTechMonastery2A</Tech>
 		<Tech row ='0' page ='0' column ='3'>PVP_IndiaTechMonastery2B</Tech>
 		<Tech row ='0' page ='0' column ='5'>PVP_IndiaTechMonastery2C</Tech>
+		<Tech row ='1' page ='0' column ='5'>IndiaTechMonastery3C</Tech>
 		<!-- == -->
 		<Flag>CollidesWithProjectiles</Flag>
 		<Flag>NonAutoFormedUnit</Flag>

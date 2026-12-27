@@ -1035,7 +1035,6 @@
                 {
                     "tech": "In_Ct_UnitJuggernaut1",
                     "stats": {
-                        "ConvertResist": "0.95",
                         "SnareResist": "0.25"
                     }
                 },
