@@ -1,0 +1,90 @@
+name: Deploy
+# A push to master deploys to production.
+# "Run workflow" deploys the chosen branch to staging, or master to production.
+on:
+  push:
+    branches:
+      - master
+  workflow_dispatch:
+    inputs:
+      target:
+        description: Where to deploy
+        type: choice
+        options:
+          - staging
+          - production
+        default: staging
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-${{ inputs.target || 'production' }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    uses: ./.github/workflows/build.yml
+
+  deploy:
+    needs: build
+    if: inputs.target == 'staging' || github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TARGET: ${{ inputs.target || 'production' }}
+      DEPLOY_HOST: ${{ vars.DEPLOY_HOST }}
+      DEPLOY_PORT: ${{ vars.DEPLOY_PORT }}
+      DEPLOY_USERNAME: ${{ vars.DEPLOY_USERNAME }}
+      DEPLOY_PATH: ${{ inputs.target == 'staging' && vars.DEPLOY_TARGET_STAGING || vars.DEPLOY_TARGET_PROD }}
+    steps:
+      - name: Download artifact
+        uses: actions/download-artifact@v8
+        with:
+          name: dist
+          path: dist
+
+      - name: Set up SSH
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          KNOWN_HOSTS: ${{ vars.DEPLOY_KNOWN_HOSTS }}
+        run: |
+          for name in DEPLOY_HOST DEPLOY_PORT DEPLOY_USERNAME DEPLOY_PATH SSH_PRIVATE_KEY KNOWN_HOSTS; do
+            if [ -z "${!name}" ]; then
+              echo "::error::$name is empty. See the Deployment section in README.md."
+              exit 1
+            fi
+          done
+          install -d -m 700 ~/.ssh
+          (umask 077; printf '%s\n' "$SSH_PRIVATE_KEY" > ~/.ssh/id_deploy)
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          cat > ~/.ssh/config <<EOF
+          Host web
+            HostName $DEPLOY_HOST
+            Port $DEPLOY_PORT
+            User $DEPLOY_USERNAME
+            IdentityFile ~/.ssh/id_deploy
+            IdentitiesOnly yes
+            BatchMode yes
+            StrictHostKeyChecking yes
+          EOF
+
+      - name: Choose robots.txt
+        run: |
+          # The default robots.txt blocks crawlers, which is right for staging.
+          if [ "$TARGET" = production ]; then
+            mv dist/robots.prod.txt dist/robots.txt
+          else
+            rm dist/robots.prod.txt
+          fi
+
+      # New files are uploaded first and swapped in at the end, and old ones are
+      # removed last, so the site stays up and a failed upload changes nothing.
+      - name: Upload files
+        run: |
+          test -s dist/index.html
+          ssh web "test -d '$DEPLOY_PATH' && test -w '$DEPLOY_PATH'" || {
+            echo "::error::Can't connect, or $DEPLOY_PATH is missing or not writable by $DEPLOY_USERNAME."
+            exit 1
+          }
+          rsync -rlz --checksum --chmod=D755,F644 --delay-updates --delete-after --stats dist/ "web:$DEPLOY_PATH/"

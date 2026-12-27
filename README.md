@@ -33,3 +33,20 @@ npm run lint
 
 ### Customize configuration
 See [Configuration Reference](https://cli.vuejs.org/config/).
+
+## Deployment
+GitHub Actions builds every pull request. Deploys go through the `Deploy` workflow:
+
+- **Production** (https://champion.projectceleste.com): every push to `master`.
+- **Staging**: run the workflow by hand, pick a branch and choose `staging`.
+
+It needs these under *Settings > Secrets and variables > Actions*:
+
+| Name | Kind | Value |
+|---|---|---|
+| `DEPLOY_SSH_KEY` | Secret | Private SSH key that can log in as `DEPLOY_USERNAME` |
+| `DEPLOY_HOST`, `DEPLOY_PORT`, `DEPLOY_USERNAME` | Variable | Web server address and user |
+| `DEPLOY_KNOWN_HOSTS` | Variable | The server's host key, as printed by `ssh-keyscan` |
+| `DEPLOY_TARGET_PROD`, `DEPLOY_TARGET_STAGING` | Variable | Folder each site is served from |
+
+The user must be able to write to those folders, and the server needs `rsync`.
