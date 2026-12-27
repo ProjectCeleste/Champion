@@ -33,9 +33,10 @@ jobs:
     timeout-minutes: 15
     env:
       TARGET: ${{ inputs.target || 'production' }}
-      DEPLOY_HOST: ${{ vars.DEPLOY_HOST }}
+      # Secrets, so that GitHub masks them in the logs
+      DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+      DEPLOY_USERNAME: ${{ secrets.DEPLOY_USERNAME }}
       DEPLOY_PORT: ${{ vars.DEPLOY_PORT }}
-      DEPLOY_USERNAME: ${{ vars.DEPLOY_USERNAME }}
       DEPLOY_PATH: ${{ inputs.target == 'staging' && vars.DEPLOY_TARGET_STAGING || vars.DEPLOY_TARGET_PROD }}
     steps:
       - name: Download artifact
@@ -47,7 +48,7 @@ jobs:
       - name: Set up SSH
         env:
           SSH_PRIVATE_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
-          KNOWN_HOSTS: ${{ vars.DEPLOY_KNOWN_HOSTS }}
+          KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
         run: |
           for name in DEPLOY_HOST DEPLOY_PORT DEPLOY_USERNAME DEPLOY_PATH SSH_PRIVATE_KEY KNOWN_HOSTS; do
             if [ -z "${!name}" ]; then
